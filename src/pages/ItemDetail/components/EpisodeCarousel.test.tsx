@@ -1,4 +1,5 @@
 import { renderToStaticMarkup } from "react-dom/server";
+import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { describe, expect, it, vi } from "vitest";
 import EpisodeCarousel from "./EpisodeCarousel";
@@ -24,6 +25,62 @@ vi.mock("@/hooks/useCarouselEmbla", () => ({
 }));
 
 describe("EpisodeCarousel", () => {
+  it("places the watched circle-check beside the episode label instead of over the artwork", () => {
+    render(
+      <MemoryRouter>
+        <EpisodeCarousel
+          currentEpisodeNumber={2}
+          episodes={[
+            {
+              content_id: "ep-1",
+              season_number: 1,
+              episode_number: 1,
+              title: "Pilot",
+              overview: "",
+              air_date: null,
+              runtime: 42,
+              still_url: "",
+              still_thumbhash: "",
+              files: [],
+              user_data: {
+                played: true,
+                position_seconds: 1800,
+                duration_seconds: 1800,
+              },
+            },
+            {
+              content_id: "ep-2",
+              season_number: 1,
+              episode_number: 2,
+              title: "Next",
+              overview: "",
+              air_date: null,
+              runtime: 43,
+              still_url: "",
+              still_thumbhash: "",
+              files: [],
+              user_data: {
+                played: false,
+                position_seconds: 0,
+                duration_seconds: 1800,
+              },
+            },
+          ]}
+        />
+      </MemoryRouter>,
+    );
+
+    const episodeLabel = screen.getByText("Episode 1");
+    const watchedIndicator = screen.getByLabelText("Watched");
+
+    expect(episodeLabel.parentElement).toContainElement(watchedIndicator);
+    expect(watchedIndicator).toHaveAttribute("data-watched-indicator", "icon-only");
+    expect(watchedIndicator.querySelector(".lucide-circle-check")).toBeTruthy();
+    expect(watchedIndicator.closest(".surface-panel-subtle")).toBeNull();
+    expect(screen.getByText("Episode 2").parentElement).not.toContainElement(watchedIndicator);
+    expect(screen.getAllByLabelText("Watched")).toHaveLength(1);
+  });
+
   it("passes partial-progress restart eligibility to episode menus", () => {
     capturedMenuProps.length = 0;
 
