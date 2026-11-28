@@ -115358,7 +115358,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo tidak dapat menyambung semula ke pelayan."
+      "value": "CouchNight tidak dapat menyambung semula ke pelayan."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -115658,7 +115658,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo terputus sambungan ke pelayan dan tidak dapat menyambung semula. Semak sambungan anda, kemudian cuba lagi untuk menyambung semula dari tempat anda berhenti."
+      "value": "CouchNight terputus sambungan ke pelayan dan tidak dapat menyambung semula. Semak sambungan anda, kemudian cuba lagi untuk menyambung semula dari tempat anda berhenti."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -115866,7 +115866,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo tidak dapat mencapai pelayan. Semak sambungan anda, kemudian cuba lagi."
+      "value": "CouchNight tidak dapat mencapai pelayan. Semak sambungan anda, kemudian cuba lagi."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -125482,7 +125482,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Pautan di bahagian atas Silo dalam pelayar web anda. Carian dan profil anda sentiasa ada."
+      "value": "Pautan di bahagian atas CouchNight dalam pelayar web anda. Carian dan profil anda sentiasa ada."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -125762,7 +125762,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Jadikan Silo berfungsi mengikut cara anda."
+      "value": "Jadikan CouchNight berfungsi mengikut cara anda."
     }
   ],
   "web.settings.layout.title": [
@@ -127082,7 +127082,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Terima pemberitahuan walaupun Silo ditutup. Pemberitahuan disulitkan hujung ke hujung — perkhidmatan push vendor pelayar tidak pernah melihat kandungannya."
+      "value": "Terima pemberitahuan walaupun CouchNight ditutup. Pemberitahuan disulitkan hujung ke hujung — perkhidmatan push vendor pelayar tidak pernah melihat kandungannya."
     }
   ],
   "web.settings.notifications.push.disable": [

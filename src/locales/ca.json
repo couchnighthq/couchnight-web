@@ -138156,7 +138156,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo no s’ha pogut tornar a connectar al servidor."
+      "value": "CouchNight no s’ha pogut tornar a connectar al servidor."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -138516,7 +138516,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo ha perdut la connexió amb el servidor i no s’ha pogut tornar a connectar. Comprova la connexió i torna-ho a provar per continuar on ho havies deixat."
+      "value": "CouchNight ha perdut la connexió amb el servidor i no s’ha pogut tornar a connectar. Comprova la connexió i torna-ho a provar per continuar on ho havies deixat."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138724,7 +138724,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo no ha pogut connectar amb el servidor. Comprova la connexió i torna-ho a provar."
+      "value": "CouchNight no ha pogut connectar amb el servidor. Comprova la connexió i torna-ho a provar."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -149666,7 +149666,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Els enllaços de la part superior de Silo als teus navegadors web. La cerca i el teu perfil sempre hi són."
+      "value": "Els enllaços de la part superior de CouchNight als teus navegadors web. La cerca i el teu perfil sempre hi són."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149946,7 +149946,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Fes que Silo funcioni com t’agrada."
+      "value": "Fes que CouchNight funcioni com t’agrada."
     }
   ],
   "web.settings.layout.title": [
@@ -151362,7 +151362,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Rep notificacions fins i tot quan Silo està tancat. Les notificacions estan xifrades d’extrem a extrem — el servei push del proveïdor del navegador no en veu mai el contingut."
+      "value": "Rep notificacions fins i tot quan CouchNight està tancat. Les notificacions estan xifrades d’extrem a extrem — el servei push del proveïdor del navegador no en veu mai el contingut."
     }
   ],
   "web.settings.notifications.push.disable": [

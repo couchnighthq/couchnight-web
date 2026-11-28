@@ -127042,7 +127042,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo không thể kết nối lại với máy chủ."
+      "value": "CouchNight không thể kết nối lại với máy chủ."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127372,7 +127372,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo đã mất kết nối với máy chủ và không thể kết nối lại. Kiểm tra kết nối, rồi thử lại để tiếp tục từ chỗ bạn đã dừng."
+      "value": "CouchNight đã mất kết nối với máy chủ và không thể kết nối lại. Kiểm tra kết nối, rồi thử lại để tiếp tục từ chỗ bạn đã dừng."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127580,7 +127580,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo không thể kết nối với máy chủ. Kiểm tra kết nối, rồi thử lại."
+      "value": "CouchNight không thể kết nối với máy chủ. Kiểm tra kết nối, rồi thử lại."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137838,7 +137838,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Các liên kết ở đầu Silo trong trình duyệt web của bạn. Tìm kiếm và hồ sơ của bạn luôn có ở đó."
+      "value": "Các liên kết ở đầu CouchNight trong trình duyệt web của bạn. Tìm kiếm và hồ sơ của bạn luôn có ở đó."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -138118,7 +138118,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Tùy chỉnh Silo theo cách bạn thích."
+      "value": "Tùy chỉnh CouchNight theo cách bạn thích."
     }
   ],
   "web.settings.layout.title": [
@@ -139480,7 +139480,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Nhận thông báo ngay cả khi Silo đã đóng. Thông báo được mã hóa đầu cuối — dịch vụ đẩy của nhà cung cấp trình duyệt không bao giờ thấy được nội dung."
+      "value": "Nhận thông báo ngay cả khi CouchNight đã đóng. Thông báo được mã hóa đầu cuối — dịch vụ đẩy của nhà cung cấp trình duyệt không bao giờ thấy được nội dung."
     }
   ],
   "web.settings.notifications.push.disable": [

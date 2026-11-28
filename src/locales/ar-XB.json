@@ -133092,7 +133092,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't reconnect to the server.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't reconnect to the server.\u202C"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -133422,7 +133422,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo lost its connection to the server and couldn't reconnect. Check your connection, then try again to continue where you left off.\u202C"
+      "value": "\u200F\u202ECouchNight lost its connection to the server and couldn't reconnect. Check your connection, then try again to continue where you left off.\u202C"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -133630,7 +133630,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't reach the server. Check your connection, then try again.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't reach the server. Check your connection, then try again.\u202C"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -144344,7 +144344,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe links along the top of Silo in your web browsers. Search and your profile are always there.\u202C"
+      "value": "\u200F\u202EThe links along the top of CouchNight in your web browsers. Search and your profile are always there.\u202C"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -144632,7 +144632,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EMake Silo work the way you like.\u202C"
+      "value": "\u200F\u202EMake CouchNight work the way you like.\u202C"
     }
   ],
   "web.settings.layout.title": [
@@ -146018,7 +146018,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EGet notified even when Silo is closed. Notifications are encrypted end-to-end — the browser vendor's push service never sees their content.\u202C"
+      "value": "\u200F\u202EGet notified even when CouchNight is closed. Notifications are encrypted end-to-end — the browser vendor's push service never sees their content.\u202C"
     }
   ],
   "web.settings.notifications.push.disable": [

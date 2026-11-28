@@ -137854,7 +137854,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo no pudo volver a conectarse al servidor."
+      "value": "CouchNight no pudo volver a conectarse al servidor."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -138214,7 +138214,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo perdió la conexión con el servidor y no pudo volver a conectarse. Comprueba tu conexión y vuelve a intentarlo para continuar donde lo dejaste."
+      "value": "CouchNight perdió la conexión con el servidor y no pudo volver a conectarse. Comprueba tu conexión y vuelve a intentarlo para continuar donde lo dejaste."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138422,7 +138422,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo no pudo conectar con el servidor. Comprueba tu conexión y vuelve a intentarlo."
+      "value": "CouchNight no pudo conectar con el servidor. Comprueba tu conexión y vuelve a intentarlo."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -149337,7 +149337,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Los enlaces de la parte superior de Silo en tus navegadores web. La búsqueda y tu perfil siempre están ahí."
+      "value": "Los enlaces de la parte superior de CouchNight en tus navegadores web. La búsqueda y tu perfil siempre están ahí."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149609,7 +149609,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Haz que Silo funcione como prefieras."
+      "value": "Haz que CouchNight funcione como prefieras."
     }
   ],
   "web.settings.layout.title": [
@@ -151013,7 +151013,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Recibe notificaciones incluso cuando Silo está cerrado. Las notificaciones tienen cifrado de extremo a extremo: el servicio push del fabricante del navegador nunca ve su contenido."
+      "value": "Recibe notificaciones incluso cuando CouchNight está cerrado. Las notificaciones tienen cifrado de extremo a extremo: el servicio push del fabricante del navegador nunca ve su contenido."
     }
   ],
   "web.settings.notifications.push.disable": [

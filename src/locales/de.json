@@ -126102,7 +126102,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo konnte die Verbindung zum Server nicht wiederherstellen."
+      "value": "CouchNight konnte die Verbindung zum Server nicht wiederherstellen."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126416,7 +126416,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo hat die Verbindung zum Server verloren und konnte sie nicht wiederherstellen. Prüfe deine Verbindung und versuche es dann erneut, um dort weiterzumachen, wo du aufgehört hast."
+      "value": "CouchNight hat die Verbindung zum Server verloren und konnte sie nicht wiederherstellen. Prüfe deine Verbindung und versuche es dann erneut, um dort weiterzumachen, wo du aufgehört hast."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -126624,7 +126624,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo konnte den Server nicht erreichen. Prüfe deine Verbindung und versuche es dann erneut."
+      "value": "CouchNight konnte den Server nicht erreichen. Prüfe deine Verbindung und versuche es dann erneut."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -136883,7 +136883,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Die Links oben in Silo in deinen Webbrowsern. Suche und dein Profil sind immer da."
+      "value": "Die Links oben in CouchNight in deinen Webbrowsern. Suche und dein Profil sind immer da."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137155,7 +137155,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Richte Silo so ein, wie es dir gefällt."
+      "value": "Richte CouchNight so ein, wie es dir gefällt."
     }
   ],
   "web.settings.layout.title": [
@@ -138521,7 +138521,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Erhalte Benachrichtigungen, auch wenn Silo geschlossen ist. Benachrichtigungen sind Ende-zu-Ende-verschlüsselt – der Push-Dienst des Browseranbieters sieht ihren Inhalt nie."
+      "value": "Erhalte Benachrichtigungen, auch wenn CouchNight geschlossen ist. Benachrichtigungen sind Ende-zu-Ende-verschlüsselt – der Push-Dienst des Browseranbieters sieht ihren Inhalt nie."
     }
   ],
   "web.settings.notifications.push.disable": [

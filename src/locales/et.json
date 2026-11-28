@@ -127484,7 +127484,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo ei saanud serveriga uuesti ühendust."
+      "value": "CouchNight ei saanud serveriga uuesti ühendust."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127814,7 +127814,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo kaotas ühenduse serveriga ega suutnud uuesti ühenduda. Kontrollige oma ühendust ja proovige siis uuesti, et jätkata sealt, kus pooleli jäite."
+      "value": "CouchNight kaotas ühenduse serveriga ega suutnud uuesti ühenduda. Kontrollige oma ühendust ja proovige siis uuesti, et jätkata sealt, kus pooleli jäite."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -128022,7 +128022,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo ei saanud serveriga ühendust. Kontrollige oma ühendust ja proovige siis uuesti."
+      "value": "CouchNight ei saanud serveriga ühendust. Kontrollige oma ühendust ja proovige siis uuesti."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -138304,7 +138304,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Lingid Silo ülaosas teie veebibrauserites. Otsing ja teie profiil on alati olemas."
+      "value": "Lingid CouchNight ülaosas teie veebibrauserites. Otsing ja teie profiil on alati olemas."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -138584,7 +138584,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Kohandage Silo endale sobivaks."
+      "value": "Kohandage CouchNight endale sobivaks."
     }
   ],
   "web.settings.layout.title": [
@@ -139962,7 +139962,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Saate teavitusi ka siis, kui Silo on suletud. Teavitused on otsast lõpuni krüpteeritud – brauseri tootja tõuketeenus ei näe kunagi nende sisu."
+      "value": "Saate teavitusi ka siis, kui CouchNight on suletud. Teavitused on otsast lõpuni krüpteeritud – brauseri tootja tõuketeenus ei näe kunagi nende sisu."
     }
   ],
   "web.settings.notifications.push.disable": [

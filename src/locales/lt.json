@@ -151110,7 +151110,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "„Silo“ nepavyko vėl prisijungti prie serverio."
+      "value": "„CouchNight“ nepavyko vėl prisijungti prie serverio."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -151500,7 +151500,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "„Silo“ prarado ryšį su serveriu ir nepavyko vėl prisijungti. Patikrinkite ryšį ir bandykite dar kartą, kad tęstumėte nuo ten, kur baigėte."
+      "value": "„CouchNight“ prarado ryšį su serveriu ir nepavyko vėl prisijungti. Patikrinkite ryšį ir bandykite dar kartą, kad tęstumėte nuo ten, kur baigėte."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -151708,7 +151708,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "„Silo“ nepavyko pasiekti serverio. Patikrinkite ryšį ir bandykite dar kartą."
+      "value": "„CouchNight“ nepavyko pasiekti serverio. Patikrinkite ryšį ir bandykite dar kartą."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -163452,7 +163452,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Nuorodos „Silo“ viršuje jūsų žiniatinklio naršyklėse. Paieška ir jūsų profilis rodomi visada."
+      "value": "Nuorodos „CouchNight“ viršuje jūsų žiniatinklio naršyklėse. Paieška ir jūsų profilis rodomi visada."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -163736,7 +163736,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Pritaikykite „Silo“ pagal save."
+      "value": "Pritaikykite „CouchNight“ pagal save."
     }
   ],
   "web.settings.layout.title": [
@@ -165202,7 +165202,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Gaukite pranešimus net uždarius „Silo“. Pranešimai šifruojami ištisai – naršyklės gamintojo tiesioginių pranešimų paslauga niekada nemato jų turinio."
+      "value": "Gaukite pranešimus net uždarius „CouchNight“. Pranešimai šifruojami ištisai – naršyklės gamintojo tiesioginių pranešimų paslauga niekada nemato jų turinio."
     }
   ],
   "web.settings.notifications.push.disable": [

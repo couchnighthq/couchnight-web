@@ -137446,7 +137446,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo n’a pas pu se reconnecter au serveur."
+      "value": "CouchNight n’a pas pu se reconnecter au serveur."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -137806,7 +137806,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo a perdu la connexion au serveur et n’a pas pu se reconnecter. Vérifiez votre connexion, puis réessayez pour reprendre la lecture là où elle s’était arrêtée."
+      "value": "CouchNight a perdu la connexion au serveur et n’a pas pu se reconnecter. Vérifiez votre connexion, puis réessayez pour reprendre la lecture là où elle s’était arrêtée."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138014,7 +138014,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo n’a pas pu joindre le serveur. Vérifiez votre connexion, puis réessayez."
+      "value": "CouchNight n’a pas pu joindre le serveur. Vérifiez votre connexion, puis réessayez."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -148912,7 +148912,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Les liens en haut de Silo dans vos navigateurs web. La recherche et votre profil y figurent toujours."
+      "value": "Les liens en haut de CouchNight dans vos navigateurs web. La recherche et votre profil y figurent toujours."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149184,7 +149184,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Adaptez Silo à vos préférences."
+      "value": "Adaptez CouchNight à vos préférences."
     }
   ],
   "web.settings.layout.title": [
@@ -150588,7 +150588,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Recevez des notifications même quand Silo est fermé. Les notifications sont chiffrées de bout en bout — le service push de l’éditeur du navigateur n’en voit jamais le contenu."
+      "value": "Recevez des notifications même quand CouchNight est fermé. Les notifications sont chiffrées de bout en bout — le service push de l’éditeur du navigateur n’en voit jamais le contenu."
     }
   ],
   "web.settings.notifications.push.disable": [

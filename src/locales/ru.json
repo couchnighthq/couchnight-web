@@ -150700,7 +150700,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo не удалось переподключиться к серверу."
+      "value": "CouchNight не удалось переподключиться к серверу."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -151090,7 +151090,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo потерял соединение с сервером, и переподключиться не удалось. Проверьте подключение и повторите попытку, чтобы продолжить с того места, где вы остановились."
+      "value": "CouchNight потерял соединение с сервером, и переподключиться не удалось. Проверьте подключение и повторите попытку, чтобы продолжить с того места, где вы остановились."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -151298,7 +151298,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo не удалось связаться с сервером. Проверьте подключение и повторите попытку."
+      "value": "CouchNight не удалось связаться с сервером. Проверьте подключение и повторите попытку."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -162874,7 +162874,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Ссылки в верхней части Silo в ваших браузерах. Поиск и ваш профиль отображаются всегда."
+      "value": "Ссылки в верхней части CouchNight в ваших браузерах. Поиск и ваш профиль отображаются всегда."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -163146,7 +163146,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Настройте Silo под себя."
+      "value": "Настройте CouchNight под себя."
     }
   ],
   "web.settings.layout.title": [
@@ -164612,7 +164612,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Получайте уведомления, даже когда Silo закрыт. Уведомления защищены сквозным шифрованием — push-сервис разработчика браузера не видит их содержимое."
+      "value": "Получайте уведомления, даже когда CouchNight закрыт. Уведомления защищены сквозным шифрованием — push-сервис разработчика браузера не видит их содержимое."
     }
   ],
   "web.settings.notifications.push.disable": [

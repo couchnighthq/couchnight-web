@@ -168633,7 +168633,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "تعذّر على Silo إعادة الاتصال بالخادم."
+      "value": "تعذّر على CouchNight إعادة الاتصال بالخادم."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -169055,7 +169055,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "فقد Silo الاتصال بالخادم وتعذّرت إعادة الاتصال. تحقق من اتصالك، ثم حاول مرة أخرى لمتابعة المشاهدة من حيث توقفت."
+      "value": "فقد CouchNight الاتصال بالخادم وتعذّرت إعادة الاتصال. تحقق من اتصالك، ثم حاول مرة أخرى لمتابعة المشاهدة من حيث توقفت."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -169263,7 +169263,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "تعذّر على Silo الوصول إلى الخادم. تحقق من اتصالك، ثم حاول مرة أخرى."
+      "value": "تعذّر على CouchNight الوصول إلى الخادم. تحقق من اتصالك، ثم حاول مرة أخرى."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -182024,7 +182024,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "الروابط في أعلى Silo في متصفحات الويب لديك. البحث وملفك الشخصي موجودان دائمًا."
+      "value": "الروابط في أعلى CouchNight في متصفحات الويب لديك. البحث وملفك الشخصي موجودان دائمًا."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -182304,7 +182304,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "اجعل Silo يعمل بالطريقة التي تفضّلها."
+      "value": "اجعل CouchNight يعمل بالطريقة التي تفضّلها."
     }
   ],
   "web.settings.layout.title": [
@@ -183802,7 +183802,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "تلقَّ الإشعارات حتى عندما يكون Silo مغلقًا. الإشعارات مشفرة من طرف إلى طرف — لا ترى خدمة الإشعارات الفورية لدى مزوّد المتصفح محتواها أبدًا."
+      "value": "تلقَّ الإشعارات حتى عندما يكون CouchNight مغلقًا. الإشعارات مشفرة من طرف إلى طرف — لا ترى خدمة الإشعارات الفورية لدى مزوّد المتصفح محتواها أبدًا."
     }
   ],
   "web.settings.notifications.push.disable": [

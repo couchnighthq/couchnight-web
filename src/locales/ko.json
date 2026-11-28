@@ -116096,7 +116096,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo가 서버에 다시 연결하지 못했어요."
+      "value": "CouchNight이 서버에 다시 연결하지 못했어요."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -116388,7 +116388,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo가 서버와의 연결이 끊긴 후 다시 연결하지 못했어요. 연결 상태를 확인한 다음 다시 시도해 중단한 지점부터 이어서 보세요."
+      "value": "CouchNight이 서버와의 연결이 끊긴 후 다시 연결하지 못했어요. 연결 상태를 확인한 다음 다시 시도해 중단한 지점부터 이어서 보세요."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -116596,7 +116596,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo에서 서버에 연결할 수 없어요. 연결 상태를 확인한 다음 다시 시도해 주세요."
+      "value": "CouchNight에서 서버에 연결할 수 없어요. 연결 상태를 확인한 다음 다시 시도해 주세요."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -126200,7 +126200,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "웹 브라우저에서 Silo 상단에 표시되는 링크예요. 검색과 프로필은 항상 표시돼요."
+      "value": "웹 브라우저에서 CouchNight 상단에 표시되는 링크예요. 검색과 프로필은 항상 표시돼요."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -126472,7 +126472,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Silo를 원하는 대로 설정하세요."
+      "value": "CouchNight을 원하는 대로 설정하세요."
     }
   ],
   "web.settings.layout.title": [
@@ -127792,7 +127792,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Silo를 닫아도 알림을 받을 수 있어요. 알림은 종단 간 암호화되어 브라우저 제조사의 푸시 서비스도 내용을 볼 수 없어요."
+      "value": "CouchNight을 닫아도 알림을 받을 수 있어요. 알림은 종단 간 암호화되어 브라우저 제조사의 푸시 서비스도 내용을 볼 수 없어요."
     }
   ],
   "web.settings.notifications.push.disable": [

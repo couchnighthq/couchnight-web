@@ -126830,7 +126830,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo ei voinut muodostaa yhteyttä palvelimeen uudelleen."
+      "value": "CouchNight ei voinut muodostaa yhteyttä palvelimeen uudelleen."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127144,7 +127144,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo menetti yhteyden palvelimeen eikä voinut muodostaa sitä uudelleen. Tarkista yhteytesi ja yritä sitten uudelleen jatkaaksesi siitä, mihin jäit."
+      "value": "CouchNight menetti yhteyden palvelimeen eikä voinut muodostaa sitä uudelleen. Tarkista yhteytesi ja yritä sitten uudelleen jatkaaksesi siitä, mihin jäit."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127352,7 +127352,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo ei saanut yhteyttä palvelimeen. Tarkista yhteytesi ja yritä sitten uudelleen."
+      "value": "CouchNight ei saanut yhteyttä palvelimeen. Tarkista yhteytesi ja yritä sitten uudelleen."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137642,7 +137642,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Silon yläreunan linkit verkkoselaimissasi. Haku ja profiilisi näkyvät aina."
+      "value": "CouchNightin yläreunan linkit verkkoselaimissasi. Haku ja profiilisi näkyvät aina."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137914,7 +137914,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Muokkaa Silosta mieleisesi."
+      "value": "Muokkaa CouchNightista mieleisesi."
     }
   ],
   "web.settings.layout.title": [
@@ -139288,7 +139288,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Saat ilmoituksia, vaikka Silo olisi suljettuna. Ilmoitukset ovat päästä päähän salattuja – selaimen valmistajan push-palvelu ei koskaan näe niiden sisältöä."
+      "value": "Saat ilmoituksia, vaikka CouchNight olisi suljettuna. Ilmoitukset ovat päästä päähän salattuja – selaimen valmistajan push-palvelu ei koskaan näe niiden sisältöä."
     }
   ],
   "web.settings.notifications.push.disable": [

@@ -126660,7 +126660,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo kunne ikke koble til serveren igjen."
+      "value": "CouchNight kunne ikke koble til serveren igjen."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126990,7 +126990,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo mistet tilkoblingen til serveren og kunne ikke koble til igjen. Sjekk tilkoblingen din, og prøv igjen for å fortsette der du slapp."
+      "value": "CouchNight mistet tilkoblingen til serveren og kunne ikke koble til igjen. Sjekk tilkoblingen din, og prøv igjen for å fortsette der du slapp."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127198,7 +127198,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo fikk ikke kontakt med serveren. Sjekk tilkoblingen din, og prøv igjen."
+      "value": "CouchNight fikk ikke kontakt med serveren. Sjekk tilkoblingen din, og prøv igjen."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137440,7 +137440,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Lenkene øverst i Silo i nettleserne dine. Søk og profilen din er alltid der."
+      "value": "Lenkene øverst i CouchNight i nettleserne dine. Søk og profilen din er alltid der."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137720,7 +137720,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Få Silo til å fungere slik du vil."
+      "value": "Få CouchNight til å fungere slik du vil."
     }
   ],
   "web.settings.layout.title": [
@@ -139082,7 +139082,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Få varsler selv når Silo er lukket. Varslene er ende-til-ende-kryptert – push-tjenesten til nettleserleverandøren ser aldri innholdet."
+      "value": "Få varsler selv når CouchNight er lukket. Varslene er ende-til-ende-kryptert – push-tjenesten til nettleserleverandøren ser aldri innholdet."
     }
   ],
   "web.settings.notifications.push.disable": [

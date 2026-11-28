@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Silo",
-  "short_name": "Silo",
+  "name": "CouchNight",
+  "short_name": "CouchNight",
   "icons": [
     {
       "src": "/web-app-icon-192.png",

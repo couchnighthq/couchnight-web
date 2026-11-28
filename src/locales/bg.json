@@ -127062,7 +127062,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo не можа да се свърже отново със сървъра."
+      "value": "CouchNight не можа да се свърже отново със сървъра."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127392,7 +127392,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo загуби връзката със сървъра и не можа да се свърже отново. Проверете връзката си и опитайте отново, за да продължите оттам, докъдето бяхте стигнали."
+      "value": "CouchNight загуби връзката със сървъра и не можа да се свърже отново. Проверете връзката си и опитайте отново, за да продължите оттам, докъдето бяхте стигнали."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127600,7 +127600,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo не можа да се свърже със сървъра. Проверете връзката си и опитайте отново."
+      "value": "CouchNight не можа да се свърже със сървъра. Проверете връзката си и опитайте отново."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137890,7 +137890,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Връзките в горната част на Silo във вашите уеб браузъри. Търсенето и профилът ви са винаги там."
+      "value": "Връзките в горната част на CouchNight във вашите уеб браузъри. Търсенето и профилът ви са винаги там."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -138162,7 +138162,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Настройте Silo така, както ви харесва."
+      "value": "Настройте CouchNight така, както ви харесва."
     }
   ],
   "web.settings.layout.title": [
@@ -139532,7 +139532,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Получавайте известия дори когато страницата на Silo е затворена. Известията са шифровани от край до край – услугата за push известия на производителя на браузъра никога не вижда съдържанието им."
+      "value": "Получавайте известия дори когато страницата на CouchNight е затворена. Известията са шифровани от край до край – услугата за push известия на производителя на браузъра никога не вижда съдържанието им."
     }
   ],
   "web.settings.notifications.push.disable": [

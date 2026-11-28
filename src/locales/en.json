@@ -126696,7 +126696,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo couldn't reconnect to the server."
+      "value": "CouchNight couldn't reconnect to the server."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127026,7 +127026,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo lost its connection to the server and couldn't reconnect. Check your connection, then try again to continue where you left off."
+      "value": "CouchNight lost its connection to the server and couldn't reconnect. Check your connection, then try again to continue where you left off."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127234,7 +127234,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo couldn't reach the server. Check your connection, then try again."
+      "value": "CouchNight couldn't reach the server. Check your connection, then try again."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137480,7 +137480,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "The links along the top of Silo in your web browsers. Search and your profile are always there."
+      "value": "The links along the top of CouchNight in your web browsers. Search and your profile are always there."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137760,7 +137760,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Make Silo work the way you like."
+      "value": "Make CouchNight work the way you like."
     }
   ],
   "web.settings.layout.title": [
@@ -139126,7 +139126,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Get notified even when Silo is closed. Notifications are encrypted end-to-end — the browser vendor's push service never sees their content."
+      "value": "Get notified even when CouchNight is closed. Notifications are encrypted end-to-end — the browser vendor's push service never sees their content."
     }
   ],
   "web.settings.notifications.push.disable": [

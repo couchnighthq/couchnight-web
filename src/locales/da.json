@@ -126506,7 +126506,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo kunne ikke genoprette forbindelsen til serveren."
+      "value": "CouchNight kunne ikke genoprette forbindelsen til serveren."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126836,7 +126836,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo mistede forbindelsen til serveren og kunne ikke genoprette den. Tjek din forbindelse, og prøv derefter igen for at fortsætte, hvor du slap."
+      "value": "CouchNight mistede forbindelsen til serveren og kunne ikke genoprette den. Tjek din forbindelse, og prøv derefter igen for at fortsætte, hvor du slap."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127044,7 +127044,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo kunne ikke nå serveren. Tjek din forbindelse, og prøv derefter igen."
+      "value": "CouchNight kunne ikke nå serveren. Tjek din forbindelse, og prøv derefter igen."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137270,7 +137270,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Linkene øverst i Silo i dine webbrowsere. Søgning og din profil er der altid."
+      "value": "Linkene øverst i CouchNight i dine webbrowsere. Søgning og din profil er der altid."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137550,7 +137550,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Få Silo til at fungere, som du vil."
+      "value": "Få CouchNight til at fungere, som du vil."
     }
   ],
   "web.settings.layout.title": [
@@ -138912,7 +138912,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Få besked, selv når Silo er lukket. Notifikationer er end-to-end-krypterede — browserproducentens pushtjeneste ser aldrig indholdet."
+      "value": "Få besked, selv når CouchNight er lukket. Notifikationer er end-to-end-krypterede — browserproducentens pushtjeneste ser aldrig indholdet."
     }
   ],
   "web.settings.notifications.push.disable": [

@@ -115096,7 +115096,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Siloはサーバーに再接続できませんでした。"
+      "value": "CouchNightはサーバーに再接続できませんでした。"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -115388,7 +115388,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Siloはサーバーとの接続が切れ、再接続できませんでした。接続を確認してから、もう一度お試しください。中断したところから再開できます。"
+      "value": "CouchNightはサーバーとの接続が切れ、再接続できませんでした。接続を確認してから、もう一度お試しください。中断したところから再開できます。"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -115596,7 +115596,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Siloはサーバーに接続できませんでした。接続を確認してから、もう一度お試しください。"
+      "value": "CouchNightはサーバーに接続できませんでした。接続を確認してから、もう一度お試しください。"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -125136,7 +125136,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "ウェブブラウザでSiloの上部に表示されるリンクです。検索とプロフィールは常に表示されます。"
+      "value": "ウェブブラウザでCouchNightの上部に表示されるリンクです。検索とプロフィールは常に表示されます。"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -125408,7 +125408,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Siloを好みに合わせて設定できます。"
+      "value": "CouchNightを好みに合わせて設定できます。"
     }
   ],
   "web.settings.layout.title": [
@@ -126720,7 +126720,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Siloを閉じていても通知を受け取れます。通知はエンドツーエンドで暗号化され、ブラウザー提供元のプッシュサービスが内容を見ることはありません。"
+      "value": "CouchNightを閉じていても通知を受け取れます。通知はエンドツーエンドで暗号化され、ブラウザー提供元のプッシュサービスが内容を見ることはありません。"
     }
   ],
   "web.settings.notifications.push.disable": [

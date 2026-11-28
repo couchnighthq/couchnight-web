@@ -116782,7 +116782,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo 無法重新連線至伺服器。"
+      "value": "CouchNight 無法重新連線至伺服器。"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -117082,7 +117082,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo 與伺服器的連線已中斷，且無法重新連線。請檢查你的連線，然後再試一次，從上次停止的地方繼續。"
+      "value": "CouchNight 與伺服器的連線已中斷，且無法重新連線。請檢查你的連線，然後再試一次，從上次停止的地方繼續。"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -117290,7 +117290,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo 無法連線至伺服器。請檢查你的連線，然後再試一次。"
+      "value": "CouchNight 無法連線至伺服器。請檢查你的連線，然後再試一次。"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -126974,7 +126974,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "你的網頁瀏覽器中 Silo 頂端的連結。搜尋和你的個人檔案一律會顯示。"
+      "value": "你的網頁瀏覽器中 CouchNight 頂端的連結。搜尋和你的個人檔案一律會顯示。"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -127254,7 +127254,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "讓 Silo 依你喜歡的方式運作。"
+      "value": "讓 CouchNight 依你喜歡的方式運作。"
     }
   ],
   "web.settings.layout.title": [
@@ -128574,7 +128574,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "即使 Silo 已關閉也能收到通知。通知採用端對端加密，瀏覽器廠商的推播服務永遠無法看到內容。"
+      "value": "即使 CouchNight 已關閉也能收到通知。通知採用端對端加密，瀏覽器廠商的推播服務永遠無法看到內容。"
     }
   ],
   "web.settings.notifications.push.disable": [

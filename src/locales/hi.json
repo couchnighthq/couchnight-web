@@ -125908,7 +125908,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo सर्वर से फिर से कनेक्ट नहीं हो सका।"
+      "value": "CouchNight सर्वर से फिर से कनेक्ट नहीं हो सका।"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126222,7 +126222,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo का सर्वर से कनेक्शन टूट गया और फिर से कनेक्ट नहीं हो सका। अपना कनेक्शन जाँचें, फिर जहाँ आपने छोड़ा था वहीं से जारी रखने के लिए फिर से कोशिश करें।"
+      "value": "CouchNight का सर्वर से कनेक्शन टूट गया और फिर से कनेक्ट नहीं हो सका। अपना कनेक्शन जाँचें, फिर जहाँ आपने छोड़ा था वहीं से जारी रखने के लिए फिर से कोशिश करें।"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -126430,7 +126430,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo सर्वर तक नहीं पहुँच सका। अपना कनेक्शन जाँचें और फिर से कोशिश करें।"
+      "value": "CouchNight सर्वर तक नहीं पहुँच सका। अपना कनेक्शन जाँचें और फिर से कोशिश करें।"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -136636,7 +136636,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "आपके वेब ब्राउज़र में Silo के ऊपर दिखने वाले लिंक। खोज और आपकी प्रोफ़ाइल हमेशा वहाँ रहती हैं।"
+      "value": "आपके वेब ब्राउज़र में CouchNight के ऊपर दिखने वाले लिंक। खोज और आपकी प्रोफ़ाइल हमेशा वहाँ रहती हैं।"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -136908,7 +136908,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Silo को अपनी पसंद के मुताबिक बनाएँ।"
+      "value": "CouchNight को अपनी पसंद के मुताबिक बनाएँ।"
     }
   ],
   "web.settings.layout.title": [
@@ -138262,7 +138262,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Silo बंद होने पर भी सूचनाएँ पाएँ। सूचनाएँ एंड-टू-एंड एन्क्रिप्टेड होती हैं — ब्राउज़र कंपनी की पुश सेवा उनका कंटेंट कभी नहीं देखती।"
+      "value": "CouchNight बंद होने पर भी सूचनाएँ पाएँ। सूचनाएँ एंड-टू-एंड एन्क्रिप्टेड होती हैं — ब्राउज़र कंपनी की पुश सेवा उनका कंटेंट कभी नहीं देखती।"
     }
   ],
   "web.settings.notifications.push.disable": [

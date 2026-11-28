@@ -115460,7 +115460,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo tidak dapat terhubung kembali ke server."
+      "value": "CouchNight tidak dapat terhubung kembali ke server."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -115760,7 +115760,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo kehilangan koneksi ke server dan tidak dapat terhubung kembali. Periksa koneksi Anda, lalu coba lagi untuk melanjutkan dari posisi terakhir."
+      "value": "CouchNight kehilangan koneksi ke server dan tidak dapat terhubung kembali. Periksa koneksi Anda, lalu coba lagi untuk melanjutkan dari posisi terakhir."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -115968,7 +115968,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo tidak dapat menjangkau server. Periksa koneksi Anda, lalu coba lagi."
+      "value": "CouchNight tidak dapat menjangkau server. Periksa koneksi Anda, lalu coba lagi."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -125588,7 +125588,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Tautan di bagian atas Silo di browser web Anda. Pencarian dan profil Anda selalu ada di sana."
+      "value": "Tautan di bagian atas CouchNight di browser web Anda. Pencarian dan profil Anda selalu ada di sana."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -125868,7 +125868,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Atur Silo sesuai keinginan Anda."
+      "value": "Atur CouchNight sesuai keinginan Anda."
     }
   ],
   "web.settings.layout.title": [
@@ -127188,7 +127188,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Dapatkan notifikasi meskipun Silo ditutup. Notifikasi dienkripsi end-to-end — layanan push dari vendor browser tidak pernah melihat isinya."
+      "value": "Dapatkan notifikasi meskipun CouchNight ditutup. Notifikasi dienkripsi end-to-end — layanan push dari vendor browser tidak pernah melihat isinya."
     }
   ],
   "web.settings.notifications.push.disable": [

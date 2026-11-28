@@ -136583,7 +136583,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "לא ניתן היה ל-Silo להתחבר מחדש לשרת."
+      "value": "לא ניתן היה ל-CouchNight להתחבר מחדש לשרת."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -136913,7 +136913,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "החיבור בין Silo לשרת אבד ולא ניתן היה לחדש אותו. יש לבדוק את החיבור ואז לנסות שוב כדי להמשיך מהמקום שבו הפסקת."
+      "value": "החיבור בין CouchNight לשרת אבד ולא ניתן היה לחדש אותו. יש לבדוק את החיבור ואז לנסות שוב כדי להמשיך מהמקום שבו הפסקת."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -137121,7 +137121,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "לא ניתן היה להתחבר מ-Silo לשרת. יש לבדוק את החיבור ואז לנסות שוב."
+      "value": "לא ניתן היה להתחבר מ-CouchNight לשרת. יש לבדוק את החיבור ואז לנסות שוב."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -147895,7 +147895,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "הקישורים בחלק העליון של Silo בדפדפני האינטרנט שלך. החיפוש והפרופיל שלך תמיד מופיעים שם."
+      "value": "הקישורים בחלק העליון של CouchNight בדפדפני האינטרנט שלך. החיפוש והפרופיל שלך תמיד מופיעים שם."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -148175,7 +148175,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "אפשר להתאים את Silo בדיוק כמו שנוח לך."
+      "value": "אפשר להתאים את CouchNight בדיוק כמו שנוח לך."
     }
   ],
   "web.settings.layout.title": [
@@ -149583,7 +149583,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "קבלת התראות גם כש-Silo סגור. ההתראות מוצפנות מקצה לקצה – שירות ה-push של יצרן הדפדפן אף פעם לא רואה את התוכן שלהן."
+      "value": "קבלת התראות גם כש-CouchNight סגור. ההתראות מוצפנות מקצה לקצה – שירות ה-push של יצרן הדפדפן אף פעם לא רואה את התוכן שלהן."
     }
   ],
   "web.settings.notifications.push.disable": [

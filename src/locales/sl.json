@@ -149246,7 +149246,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Aplikacija Silo se ni mogla znova povezati s strežnikom."
+      "value": "Aplikacija CouchNight se ni mogla znova povezati s strežnikom."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -149844,7 +149844,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo ne more doseči strežnika. Preverite povezavo in poskusite znova."
+      "value": "CouchNight ne more doseči strežnika. Preverite povezavo in poskusite znova."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -161452,7 +161452,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Povezave na vrhu aplikacije Silo v vaših spletnih brskalnikih. Iskanje in vaš profil sta vedno tam."
+      "value": "Povezave na vrhu aplikacije CouchNight v vaših spletnih brskalnikih. Iskanje in vaš profil sta vedno tam."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -161732,7 +161732,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Prilagodite aplikacijo Silo po svoje."
+      "value": "Prilagodite aplikacijo CouchNight po svoje."
     }
   ],
   "web.settings.layout.title": [
@@ -163194,7 +163194,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Prejemajte obvestila, tudi ko je aplikacija Silo zaprta. Obvestila so šifrirana od konca do konca – storitev potisnih obvestil ponudnika brskalnika nikoli ne vidi njihove vsebine."
+      "value": "Prejemajte obvestila, tudi ko je aplikacija CouchNight zaprta. Obvestila so šifrirana od konca do konca – storitev potisnih obvestil ponudnika brskalnika nikoli ne vidi njihove vsebine."
     }
   ],
   "web.settings.notifications.push.disable": [

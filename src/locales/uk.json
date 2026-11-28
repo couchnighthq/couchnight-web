@@ -149286,7 +149286,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo не вдалося повторно підключитися до сервера."
+      "value": "CouchNight не вдалося повторно підключитися до сервера."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -149676,7 +149676,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "З’єднання Silo із сервером втрачено, і повторно підключитися не вдалося. Перевірте з’єднання й спробуйте ще раз, щоб продовжити з того місця, де ви зупинилися."
+      "value": "З’єднання CouchNight із сервером втрачено, і повторно підключитися не вдалося. Перевірте з’єднання й спробуйте ще раз, щоб продовжити з того місця, де ви зупинилися."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -149884,7 +149884,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo не вдалося зв’язатися із сервером. Перевірте з’єднання й спробуйте ще раз."
+      "value": "CouchNight не вдалося зв’язатися із сервером. Перевірте з’єднання й спробуйте ще раз."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -161420,7 +161420,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Посилання вгорі Silo у ваших веббраузерах. Пошук і ваш профіль завжди на місці."
+      "value": "Посилання вгорі CouchNight у ваших веббраузерах. Пошук і ваш профіль завжди на місці."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -161700,7 +161700,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Налаштуйте Silo на свій смак."
+      "value": "Налаштуйте CouchNight на свій смак."
     }
   ],
   "web.settings.layout.title": [
@@ -163162,7 +163162,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Отримуйте сповіщення, навіть коли Silo закрито. Сповіщення наскрізно зашифровано – push-сервіс розробника браузера ніколи не бачить їхнього вмісту."
+      "value": "Отримуйте сповіщення, навіть коли CouchNight закрито. Сповіщення наскрізно зашифровано – push-сервіс розробника браузера ніколи не бачить їхнього вмісту."
     }
   ],
   "web.settings.notifications.push.disable": [

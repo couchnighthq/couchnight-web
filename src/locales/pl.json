@@ -150500,7 +150500,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Aplikacja Silo utraciła połączenie z serwerem i nie udało się połączyć ponownie. Sprawdź połączenie, a potem spróbuj ponownie, aby kontynuować od miejsca, w którym przerwano."
+      "value": "Aplikacja CouchNight utraciła połączenie z serwerem i nie udało się połączyć ponownie. Sprawdź połączenie, a potem spróbuj ponownie, aby kontynuować od miejsca, w którym przerwano."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -162276,7 +162276,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Linki u góry aplikacji Silo w twoich przeglądarkach. Wyszukiwanie i profil są zawsze widoczne."
+      "value": "Linki u góry aplikacji CouchNight w twoich przeglądarkach. Wyszukiwanie i profil są zawsze widoczne."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -162548,7 +162548,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Dostosuj Silo do swoich potrzeb."
+      "value": "Dostosuj CouchNight do swoich potrzeb."
     }
   ],
   "web.settings.layout.title": [
@@ -164010,7 +164010,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Otrzymuj powiadomienia nawet wtedy, gdy aplikacja Silo jest zamknięta. Powiadomienia są szyfrowane end-to-end — usługa push dostawcy przeglądarki nigdy nie widzi ich treści."
+      "value": "Otrzymuj powiadomienia nawet wtedy, gdy aplikacja CouchNight jest zamknięta. Powiadomienia są szyfrowane end-to-end — usługa push dostawcy przeglądarki nigdy nie widzi ich treści."
     }
   ],
   "web.settings.notifications.push.disable": [

@@ -126576,7 +126576,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo kunde inte återansluta till servern."
+      "value": "CouchNight kunde inte återansluta till servern."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126906,7 +126906,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo förlorade anslutningen till servern och kunde inte återansluta. Kontrollera anslutningen och försök sedan igen för att fortsätta där du slutade."
+      "value": "CouchNight förlorade anslutningen till servern och kunde inte återansluta. Kontrollera anslutningen och försök sedan igen för att fortsätta där du slutade."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127114,7 +127114,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo kunde inte nå servern. Kontrollera anslutningen och försök sedan igen."
+      "value": "CouchNight kunde inte nå servern. Kontrollera anslutningen och försök sedan igen."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -137364,7 +137364,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Länkarna längst upp i Silo i dina webbläsare. Sök och din profil finns alltid där."
+      "value": "Länkarna längst upp i CouchNight i dina webbläsare. Sök och din profil finns alltid där."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137636,7 +137636,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Få Silo att fungera som du vill."
+      "value": "Få CouchNight att fungera som du vill."
     }
   ],
   "web.settings.layout.title": [
@@ -138998,7 +138998,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Få aviseringar även när Silo är stängt. Aviseringarna är end-to-end-krypterade – webbläsartillverkarens pushtjänst ser aldrig innehållet."
+      "value": "Få aviseringar även när CouchNight är stängt. Aviseringarna är end-to-end-krypterade – webbläsartillverkarens pushtjänst ser aldrig innehållet."
     }
   ],
   "web.settings.notifications.push.disable": [

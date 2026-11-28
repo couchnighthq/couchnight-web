@@ -137688,7 +137688,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Não foi possível o Silo se reconectar ao servidor."
+      "value": "Não foi possível o CouchNight se reconectar ao servidor."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -138048,7 +138048,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "O Silo perdeu a conexão com o servidor e não conseguiu se reconectar. Verifique sua conexão e tente novamente para continuar de onde parou."
+      "value": "O CouchNight perdeu a conexão com o servidor e não conseguiu se reconectar. Verifique sua conexão e tente novamente para continuar de onde parou."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138256,7 +138256,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "O Silo não conseguiu acessar o servidor. Verifique sua conexão e tente novamente."
+      "value": "O CouchNight não conseguiu acessar o servidor. Verifique sua conexão e tente novamente."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -149158,7 +149158,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Os links na parte superior do Silo nos seus navegadores. A busca e o seu perfil estão sempre lá."
+      "value": "Os links na parte superior do CouchNight nos seus navegadores. A busca e o seu perfil estão sempre lá."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149438,7 +149438,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Deixe o Silo do jeito que você gosta."
+      "value": "Deixe o CouchNight do jeito que você gosta."
     }
   ],
   "web.settings.layout.title": [
@@ -150842,7 +150842,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Receba notificações mesmo com o Silo fechado. As notificações têm criptografia de ponta a ponta — o serviço de push do fabricante do navegador nunca vê o conteúdo delas."
+      "value": "Receba notificações mesmo com o CouchNight fechado. As notificações têm criptografia de ponta a ponta — o serviço de push do fabricante do navegador nunca vê o conteúdo delas."
     }
   ],
   "web.settings.notifications.push.disable": [

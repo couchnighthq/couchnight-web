@@ -126198,7 +126198,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "A Silónak nem sikerült újracsatlakoznia a szerverhez."
+      "value": "A CouchNightnak nem sikerült újracsatlakoznia a szerverhez."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126528,7 +126528,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "A Silo kapcsolata a szerverrel megszakadt, és nem sikerült újracsatlakozni. Ellenőrizze a kapcsolatot, majd próbálja újra, hogy ott folytathassa, ahol abbahagyta."
+      "value": "A CouchNight kapcsolata a szerverrel megszakadt, és nem sikerült újracsatlakozni. Ellenőrizze a kapcsolatot, majd próbálja újra, hogy ott folytathassa, ahol abbahagyta."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -126736,7 +126736,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "A Silónak nem sikerült elérnie a szervert. Ellenőrizze a kapcsolatot, majd próbálja újra."
+      "value": "A CouchNightnak nem sikerült elérnie a szervert. Ellenőrizze a kapcsolatot, majd próbálja újra."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -136962,7 +136962,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "A Silo tetején látható hivatkozások a webböngészőkben. A keresés és a profil mindig ott van."
+      "value": "A CouchNight tetején látható hivatkozások a webböngészőkben. A keresés és a profil mindig ott van."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -137234,7 +137234,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Szabja a Silót a saját igényeire."
+      "value": "Szabja a CouchNightot a saját igényeire."
     }
   ],
   "web.settings.layout.title": [
@@ -138596,7 +138596,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Akkor is értesítést kaphat, ha a Silo be van zárva. Az értesítések végponttól végpontig titkosítottak – a böngésző gyártójának push-szolgáltatása soha nem látja a tartalmukat."
+      "value": "Akkor is értesítést kaphat, ha a CouchNight be van zárva. Az értesítések végponttól végpontig titkosítottak – a böngésző gyártójának push-szolgáltatása soha nem látja a tartalmukat."
     }
   ],
   "web.settings.notifications.push.disable": [

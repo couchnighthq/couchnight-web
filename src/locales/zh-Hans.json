@@ -116280,7 +116280,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo无法重新连接到服务器。"
+      "value": "CouchNight无法重新连接到服务器。"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -116580,7 +116580,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo与服务器的连接已断开，且无法重新连接。请检查你的网络连接，然后重试，从上次停下的位置继续。"
+      "value": "CouchNight与服务器的连接已断开，且无法重新连接。请检查你的网络连接，然后重试，从上次停下的位置继续。"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -116788,7 +116788,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo无法连接到服务器。请检查你的网络连接，然后重试。"
+      "value": "CouchNight无法连接到服务器。请检查你的网络连接，然后重试。"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -126460,7 +126460,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "在你的网页浏览器中显示于Silo顶部的链接。搜索和你的个人资料始终显示。"
+      "value": "在你的网页浏览器中显示于CouchNight顶部的链接。搜索和你的个人资料始终显示。"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -126732,7 +126732,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "按你喜欢的方式使用Silo。"
+      "value": "按你喜欢的方式使用CouchNight。"
     }
   ],
   "web.settings.layout.title": [
@@ -128052,7 +128052,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "即使Silo已关闭也能收到通知。通知采用端到端加密，浏览器厂商的推送服务无法看到其内容。"
+      "value": "即使CouchNight已关闭也能收到通知。通知采用端到端加密，浏览器厂商的推送服务无法看到其内容。"
     }
   ],
   "web.settings.notifications.push.disable": [

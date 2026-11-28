@@ -116808,7 +116808,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo เชื่อมต่อกับเซิร์ฟเวอร์อีกครั้งไม่ได้"
+      "value": "CouchNight เชื่อมต่อกับเซิร์ฟเวอร์อีกครั้งไม่ได้"
     }
   ],
   "web.player.connection.lostTitle": [
@@ -117108,7 +117108,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo ขาดการเชื่อมต่อกับเซิร์ฟเวอร์และเชื่อมต่อใหม่ไม่ได้ ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้งเพื่อดูต่อจากที่ค้างไว้"
+      "value": "CouchNight ขาดการเชื่อมต่อกับเซิร์ฟเวอร์และเชื่อมต่อใหม่ไม่ได้ ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้งเพื่อดูต่อจากที่ค้างไว้"
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -117316,7 +117316,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo เข้าถึงเซิร์ฟเวอร์ไม่ได้ ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้ง"
+      "value": "CouchNight เข้าถึงเซิร์ฟเวอร์ไม่ได้ ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้ง"
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -127008,7 +127008,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "ลิงก์ที่อยู่ด้านบนของ Silo ในเว็บเบราว์เซอร์ การค้นหาและโปรไฟล์จะแสดงอยู่เสมอ"
+      "value": "ลิงก์ที่อยู่ด้านบนของ CouchNight ในเว็บเบราว์เซอร์ การค้นหาและโปรไฟล์จะแสดงอยู่เสมอ"
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -127292,7 +127292,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "ปรับแต่ง Silo ให้ทำงานในแบบที่คุณชอบ"
+      "value": "ปรับแต่ง CouchNight ให้ทำงานในแบบที่คุณชอบ"
     }
   ],
   "web.settings.layout.title": [
@@ -128624,7 +128624,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "รับการแจ้งเตือนแม้ปิด Silo อยู่ การแจ้งเตือนเข้ารหัสแบบต้นทางถึงปลายทาง บริการพุชของผู้ผลิตเบราว์เซอร์จึงไม่เห็นเนื้อหา"
+      "value": "รับการแจ้งเตือนแม้ปิด CouchNight อยู่ การแจ้งเตือนเข้ารหัสแบบต้นทางถึงปลายทาง บริการพุชของผู้ผลิตเบราว์เซอร์จึงไม่เห็นเนื้อหา"
     }
   ],
   "web.settings.notifications.push.disable": [

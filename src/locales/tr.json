@@ -125310,7 +125310,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo sunucuya yeniden bağlanamadı."
+      "value": "CouchNight sunucuya yeniden bağlanamadı."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -125624,7 +125624,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo’nun sunucuyla bağlantısı kesildi ve yeniden bağlanılamadı. Bağlantınızı kontrol edin, ardından kaldığınız yerden devam etmek için tekrar deneyin."
+      "value": "CouchNight’nun sunucuyla bağlantısı kesildi ve yeniden bağlanılamadı. Bağlantınızı kontrol edin, ardından kaldığınız yerden devam etmek için tekrar deneyin."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -125832,7 +125832,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo sunucuya ulaşamadı. Bağlantınızı kontrol edin, ardından tekrar deneyin."
+      "value": "CouchNight sunucuya ulaşamadı. Bağlantınızı kontrol edin, ardından tekrar deneyin."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -135950,7 +135950,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Web tarayıcılarınızda Silo’nun üst kısmında yer alan bağlantılar. Arama ve profiliniz her zaman oradadır."
+      "value": "Web tarayıcılarınızda CouchNight’nun üst kısmında yer alan bağlantılar. Arama ve profiliniz her zaman oradadır."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -136222,7 +136222,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Silo’yu istediğiniz gibi çalışacak şekilde ayarlayın."
+      "value": "CouchNight’yu istediğiniz gibi çalışacak şekilde ayarlayın."
     }
   ],
   "web.settings.layout.title": [
@@ -137580,7 +137580,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Silo kapalıyken bile bildirim alın. Bildirimler uçtan uca şifrelenir — tarayıcı sağlayıcısının push hizmeti içeriklerini asla göremez."
+      "value": "CouchNight kapalıyken bile bildirim alın. Bildirimler uçtan uca şifrelenir — tarayıcı sağlayıcısının push hizmeti içeriklerini asla göremez."
     }
   ],
   "web.settings.notifications.push.disable": [

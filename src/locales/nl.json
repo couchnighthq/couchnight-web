@@ -125892,7 +125892,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo kan niet opnieuw verbinding maken met de server."
+      "value": "CouchNight kan niet opnieuw verbinding maken met de server."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -126206,7 +126206,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo heeft de verbinding met de server verloren en kan niet opnieuw verbinden. Controleer je verbinding en probeer het opnieuw om verder te gaan waar je was gebleven."
+      "value": "CouchNight heeft de verbinding met de server verloren en kan niet opnieuw verbinden. Controleer je verbinding en probeer het opnieuw om verder te gaan waar je was gebleven."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -126414,7 +126414,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo kan de server niet bereiken. Controleer je verbinding en probeer het opnieuw."
+      "value": "CouchNight kan de server niet bereiken. Controleer je verbinding en probeer het opnieuw."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -136624,7 +136624,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "De links bovenaan Silo in je webbrowsers. Zoeken en je profiel staan er altijd."
+      "value": "De links bovenaan CouchNight in je webbrowsers. Zoeken en je profiel staan er altijd."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -136896,7 +136896,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Laat Silo werken zoals jij wilt."
+      "value": "Laat CouchNight werken zoals jij wilt."
     }
   ],
   "web.settings.layout.title": [
@@ -138262,7 +138262,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Ontvang meldingen, ook als Silo gesloten is. Meldingen zijn end-to-end versleuteld — de pushdienst van de browsermaker ziet de inhoud nooit."
+      "value": "Ontvang meldingen, ook als CouchNight gesloten is. Meldingen zijn end-to-end versleuteld — de pushdienst van de browsermaker ziet de inhoud nooit."
     }
   ],
   "web.settings.notifications.push.disable": [

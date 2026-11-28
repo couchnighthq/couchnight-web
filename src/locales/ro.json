@@ -138222,7 +138222,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo nu s-a putut reconecta la server."
+      "value": "CouchNight nu s-a putut reconecta la server."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -138582,7 +138582,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo a pierdut conexiunea cu serverul și nu s-a putut reconecta. Verificați conexiunea, apoi încercați din nou pentru a continua de unde ați rămas."
+      "value": "CouchNight a pierdut conexiunea cu serverul și nu s-a putut reconecta. Verificați conexiunea, apoi încercați din nou pentru a continua de unde ați rămas."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138790,7 +138790,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo nu a putut accesa serverul. Verificați conexiunea, apoi încercați din nou."
+      "value": "CouchNight nu a putut accesa serverul. Verificați conexiunea, apoi încercați din nou."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -149716,7 +149716,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Linkurile din partea de sus a interfeței Silo în browserele dvs. web. Căutarea și profilul dvs. sunt mereu acolo."
+      "value": "Linkurile din partea de sus a interfeței CouchNight în browserele dvs. web. Căutarea și profilul dvs. sunt mereu acolo."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149996,7 +149996,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Faceți ca Silo să funcționeze cum vă place."
+      "value": "Faceți ca CouchNight să funcționeze cum vă place."
     }
   ],
   "web.settings.layout.title": [
@@ -151400,7 +151400,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Primiți notificări chiar și când Silo este închis. Notificările sunt criptate integral — serviciul push al producătorului browserului nu le vede niciodată conținutul."
+      "value": "Primiți notificări chiar și când CouchNight este închis. Notificările sunt criptate integral — serviciul push al producătorului browserului nu le vede niciodată conținutul."
     }
   ],
   "web.settings.notifications.push.disable": [

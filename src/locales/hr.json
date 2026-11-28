@@ -138105,7 +138105,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo se nije uspio ponovno povezati s poslužiteljem."
+      "value": "CouchNight se nije uspio ponovno povezati s poslužiteljem."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -138441,7 +138441,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo je izgubio vezu s poslužiteljem i nije se uspio ponovno povezati. Provjerite vezu, a zatim pokušajte ponovno da biste nastavili tamo gdje ste stali."
+      "value": "CouchNight je izgubio vezu s poslužiteljem i nije se uspio ponovno povezati. Provjerite vezu, a zatim pokušajte ponovno da biste nastavili tamo gdje ste stali."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -138649,7 +138649,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo se nije mogao povezati s poslužiteljem. Provjerite vezu, a zatim pokušajte ponovno."
+      "value": "CouchNight se nije mogao povezati s poslužiteljem. Provjerite vezu, a zatim pokušajte ponovno."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -149587,7 +149587,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Poveznice na vrhu aplikacije Silo u vašim web-preglednicima. Pretraživanje i vaš profil uvijek su ondje."
+      "value": "Poveznice na vrhu aplikacije CouchNight u vašim web-preglednicima. Pretraživanje i vaš profil uvijek su ondje."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -149867,7 +149867,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Prilagodite Silo svojim željama."
+      "value": "Prilagodite CouchNight svojim željama."
     }
   ],
   "web.settings.layout.title": [
@@ -151283,7 +151283,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Primajte obavijesti čak i kada je Silo zatvoren. Obavijesti su šifrirane od kraja do kraja — push usluga proizvođača preglednika nikada ne vidi njihov sadržaj."
+      "value": "Primajte obavijesti čak i kada je CouchNight zatvoren. Obavijesti su šifrirane od kraja do kraja — push usluga proizvođača preglednika nikada ne vidi njihov sadržaj."
     }
   ],
   "web.settings.notifications.push.disable": [

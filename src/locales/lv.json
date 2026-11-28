@@ -139927,7 +139927,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo neizdevās atkārtoti izveidot savienojumu ar serveri."
+      "value": "CouchNight neizdevās atkārtoti izveidot savienojumu ar serveri."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -140287,7 +140287,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo zaudēja savienojumu ar serveri un nevarēja to atjaunot. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz, lai turpinātu no vietas, kur pārtraucāt."
+      "value": "CouchNight zaudēja savienojumu ar serveri un nevarēja to atjaunot. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz, lai turpinātu no vietas, kur pārtraucāt."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -140495,7 +140495,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo nevarēja sasniegt serveri. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz."
+      "value": "CouchNight nevarēja sasniegt serveri. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -151529,7 +151529,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Saites Silo augšdaļā jūsu tīmekļa pārlūkprogrammās. Meklēšana un jūsu profils tur ir vienmēr."
+      "value": "Saites CouchNight augšdaļā jūsu tīmekļa pārlūkprogrammās. Meklēšana un jūsu profils tur ir vienmēr."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -151813,7 +151813,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Pielāgojiet Silo savām vajadzībām."
+      "value": "Pielāgojiet CouchNight savām vajadzībām."
     }
   ],
   "web.settings.layout.title": [
@@ -153229,7 +153229,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Saņemiet paziņojumus arī tad, kad Silo lietotne ir aizvērta. Paziņojumi ir pilnībā šifrēti – pārlūkprogrammas izstrādātāja push pakalpojums nekad neredz to saturu."
+      "value": "Saņemiet paziņojumus arī tad, kad CouchNight lietotne ir aizvērta. Paziņojumi ir pilnībā šifrēti – pārlūkprogrammas izstrādātāja push pakalpojums nekad neredz to saturu."
     }
   ],
   "web.settings.notifications.push.disable": [

@@ -149592,7 +149592,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo se nepodařilo znovu připojit k serveru."
+      "value": "CouchNight se nepodařilo znovu připojit k serveru."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -149982,7 +149982,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo ztratilo připojení k serveru a nepodařilo se ho obnovit. Zkontrolujte připojení a zkuste to znovu, abyste mohli pokračovat tam, kde jste skončili."
+      "value": "CouchNight ztratilo připojení k serveru a nepodařilo se ho obnovit. Zkontrolujte připojení a zkuste to znovu, abyste mohli pokračovat tam, kde jste skončili."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -150190,7 +150190,7 @@
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo se nepodařilo spojit se serverem. Zkontrolujte připojení a zkuste to znovu."
+      "value": "CouchNight se nepodařilo spojit se serverem. Zkontrolujte připojení a zkuste to znovu."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -161862,7 +161862,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Odkazy v horní části Silo ve vašich webových prohlížečích. Hledání a váš profil jsou zde vždy."
+      "value": "Odkazy v horní části CouchNight ve vašich webových prohlížečích. Hledání a váš profil jsou zde vždy."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -162142,7 +162142,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Přizpůsobte si Silo podle sebe."
+      "value": "Přizpůsobte si CouchNight podle sebe."
     }
   ],
   "web.settings.layout.title": [
@@ -163604,7 +163604,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Dostávejte oznámení, i když je Silo zavřené. Oznámení jsou koncově šifrovaná — push služba výrobce prohlížeče nikdy nevidí jejich obsah."
+      "value": "Dostávejte oznámení, i když je CouchNight zavřené. Oznámení jsou koncově šifrovaná — push služba výrobce prohlížeče nikdy nevidí jejich obsah."
     }
   ],
   "web.settings.notifications.push.disable": [
