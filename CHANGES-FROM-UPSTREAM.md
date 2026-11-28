@@ -63,4 +63,34 @@ Modified:
 - `public/sw.js` — fallback push-notification title Silo → CouchNight (used when a payload has no title).
 - `src/player/hooks/usePlaybackSession.test.ts` — one expected English string follows the `web.player.error.serverUnreachable` rename.
 - `src/lib/documentTitle.ts` — `PRODUCT_NAME` string (tab title when the server sets no name) Silo → CouchNight; the identifier is unchanged.
-- `src/locales/*.json` (all 41 catalogs) — "Silo" → "CouchNight" in six messages that name this app rather than the server: `web.settings.layout.subtitle`, `web.settings.interface.menuDescription`, `web.settings.notifications.push.description`, `web.player.connection.lostDetail`, `web.player.error.connectionLost.message`, `web.player.error.serverUnreachable`. Inflected forms were adjusted by hand in `fi`, `hu`, `ko` and the `en-XA` pseudo-locale. These catalogs are generated from silo-translations (`scripts/sync-translations` in the server repo): the next sync overwrites them unless the same change lands in couchnight-translations.
+- `src/locales/*.json`, `src/locales/keys.ts` — superseded in pass 2: the pass-1 hand edits were dropped and the catalogs are now generated from couchnight-translations (see below).
+
+## Rename pass 2 (owner decisions: CouchNight everywhere)
+
+Added:
+
+- `scripts/sync-translations` — vendored from the server repo's `scripts/sync-translations` (= silo-translations `tools/sync-translations.sh`). Differences, all marked `CouchNight`: `REPO` is `couchnighthq/couchnight-translations`, and web outputs install at `src/locales/` instead of `web/src/locales/` because this repo's root is upstream's `web/`. Regenerate with `scripts/sync-translations --local ~/couchnight/couchnight-translations` (first run also passed `--platform web`).
+- `.silo-translations` — sync pin (`platform=web`, `version=local-<commit>` of couchnight-translations, `sha256=-`). Upstream keeps it at the server repo root.
+- `.silo-translations-files` — the generated file list the sync uses to prune dropped languages.
+
+Modified:
+
+- `src/locales/*.json` (41 catalogs), `src/locales/keys.ts` — regenerated from couchnight-translations `rename/pass1` (260a5d0); replaces the pass-1 hand edits. Never edit by hand; change couchnight-translations and re-run the sync.
+- `src/contexts/BrandingProvider.tsx` — `DEFAULT_SERVER_NAME` (server name shown when the server sets none) Silo → CouchNight.
+- `src/pages/admin-settings/GeneralSettings.tsx` — `DEFAULT_SERVER_NAME` (server-name placeholder) Silo → CouchNight.
+- `src/pages/SetupWizard.tsx` — setup wizard wordmark text Silo → CouchNight (logo component unchanged).
+- `src/pages/setup-wizard/steps/ServerStep.tsx` — server-name example hint Silo → CouchNight.
+- `src/pages/admin-settings/EmailSettings.tsx` — email "from name" example hint Silo → CouchNight.
+- `src/api/v2/request.ts` — `X-Silo-Client` header value `Silo Web` → `CouchNight Web` (header name kept).
+- `src/api/v2/request.test.ts` — expects the new `X-Silo-Client` value.
+- `src/lib/plexAuth.ts` — `X-Plex-Product` Silo → CouchNight, `X-Plex-Device-Name` `Silo Web` → `CouchNight Web` (what Plex shows for the history-import sign-in).
+- `src/lib/loginSessionDevice.ts` — sessions list labels a CouchNight (or Silo) app user agent "CouchNight app" instead of "Silo app".
+- `src/player/hooks/useSubtitleTracks.ts` — label of the programmatic subtitle text track (visible in some browsers' native caption menus) Silo → CouchNight.
+
+Unchanged on purpose:
+
+- Diagnostics: the web app sends no crash/diagnostic reports to Silo's hosted service; Admin → Client Diagnostics only reads reports that clients upload to the admin's own server. Nothing to switch off.
+- Source-code / AGPL links: the web app has none of its own (plugin "Source code" links point at each plugin's repository).
+- `PUSH_RELAY_TITLE` "Silo Push Relay", `https://push.siloserver.org` and `PUSH_RELAY_SOURCE_URL` (Silo's own hosted service); `X-Silo-*` header names, `siloserver.org/cap/silo`, problem-type URLs, `silo-*` storage keys, code identifiers.
+- `src/lib/settingsContract.ts` — generated from the server's settings manifest; its English descriptions still say Silo but the UI shows the catalog strings (`settingsManifest.*`).
+

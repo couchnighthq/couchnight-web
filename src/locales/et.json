@@ -215,6 +215,12 @@
       "value": "See on juba selle kontoga seotud."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "See kood on tundmatu, kasutatud või aegunud. Hankige uus kood serveri lehelt."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Selle väärtuse tüüp on vale."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "See võti on selles serveris juba kasutusel."
     }
   ],
   "error.field.malformed_form": [
@@ -2521,6 +2533,30 @@
     {
       "type": 0,
       "value": "Automaatne"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Valiku „Ainult otseühendus“ korral kasutatakse siiski kohaliku võrgu ühendust, kui see on saadaval."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Ühendusviis"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automaatne"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Ainult otseühendus"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5280,7 +5316,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Need reeglid tulevad iga Silo väljalaskega ja kehtivad alati – Silo uuendamine värskendab neid teie alistusi muutmata. Allpool on kokkuvõtted; iga kaardi all olev Rego lähtekood on autoriteetne versioon."
+      "value": "Need reeglid tulevad iga CouchNight väljalaskega ja kehtivad alati – CouchNight uuendamine värskendab neid teie alistusi muutmata. Allpool on kokkuvõtted; iga kaardi all olev Rego lähtekood on autoriteetne versioon."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5820,7 +5856,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "See erand on välja lülitatud: Silo baasreeglid kehtivad muutmata kujul, kuni see erandite loendist uuesti sisse lülitatakse."
+      "value": "See erand on välja lülitatud: CouchNight baasreeglid kehtivad muutmata kujul, kuni see erandite loendist uuesti sisse lülitatakse."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6422,7 +6458,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo määrab baastaseme"
+      "value": "CouchNight määrab baastaseme"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6694,7 +6730,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Leibkonna juurdepääsureeglid: mida Silo vaikimisi lubab ja kus te seda karmistate."
+      "value": "Leibkonna juurdepääsureeglid: mida CouchNight vaikimisi lubab ja kus te seda karmistate."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9486,7 +9522,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Ükski Silo meediakogu kaust ei sisalda seda teed. Lisage selle allika jaoks teekaardistus või kontrollige meediakogu kaustu."
+      "value": "Ükski CouchNight meediakogu kaust ei sisalda seda teed. Lisage selle allika jaoks teekaardistus või kontrollige meediakogu kaustu."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9510,7 +9546,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo ei saanud seda teed kontrollida."
+      "value": "CouchNight ei saanud seda teed kontrollida."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9522,7 +9558,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silol pole õigust seda teed lugeda."
+      "value": "CouchNightil pole õigust seda teed lugeda."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10376,7 +10412,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silol on need identimisandmed juba olemas – neid pole vaja uuesti sisestada."
+      "value": "CouchNightil on need identimisandmed juba olemas – neid pole vaja uuesti sisestada."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10428,7 +10464,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo skannib meediakogu uuesti kohe, kui midagi muutub, selle asemel et oodata järgmist ajastatud skannimist. Lisage allikas kõige jaoks, mida soovite jälgida."
+      "value": "CouchNight skannib meediakogu uuesti kohe, kui midagi muutub, selle asemel et oodata järgmist ajastatud skannimist. Lisage allikas kõige jaoks, mida soovite jälgida."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10464,7 +10500,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Vajalik ainult siis, kui see allikas teatab teedest, mis erinevad Silo nähtavatest, näiteks kui Sonarr töötab teises konteineris. Kui mõlemad pooled ühtivad, jätke tühjaks."
+      "value": "Vajalik ainult siis, kui see allikas teatab teedest, mis erinevad CouchNight nähtavatest, näiteks kui Sonarr töötab teises konteineris. Kui mõlemad pooled ühtivad, jätke tühjaks."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10538,7 +10574,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Silo kasutatav tee"
+      "value": "CouchNight kasutatav tee"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10558,7 +10594,7 @@
     },
     {
       "type": 0,
-      "value": " tee – oma juurkausta, mitte allalaadimiskliendi töökausta. Kui see juurkaust erineb teest, mida Silo näeb, vastendage see siin. Mõlemal pool sama tee? Sisestage see kaks korda."
+      "value": " tee – oma juurkausta, mitte allalaadimiskliendi töökausta. Kui see juurkaust erineb teest, mida CouchNight näeb, vastendage see siin. Mõlemal pool sama tee? Sisestage see kaks korda."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10696,7 +10732,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Silos vastet pole ("
+      "value": "CouchNightis vastet pole ("
     },
     {
       "type": 1,
@@ -10716,7 +10752,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Valige, mida Silo jälgima peab. Iga allikas küsib ainult seda, mida tal tegelikult vaja on."
+      "value": "Valige, mida CouchNight jälgima peab. Iga allikas küsib ainult seda, mida tal tegelikult vaja on."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10764,13 +10800,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo küsib ajakava järgi. Toimib ilma lähteteenuses midagi muutmata."
+      "value": "CouchNight küsib ajakava järgi. Toimib ilma lähteteenuses midagi muutmata."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo kontrollib teenust"
+      "value": "CouchNight kontrollib teenust"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10782,13 +10818,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Teenus teavitab Silot"
+      "value": "Teenus teavitab CouchNighti"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Kuidas peaks Silo muudatustest teada saama?"
+      "value": "Kuidas peaks CouchNight muudatustest teada saama?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10960,7 +10996,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Mida peaks Silo jälgima?"
+      "value": "Mida peaks CouchNight jälgima?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11782,7 +11818,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Jätke kõik muud päästikud märkimata – Silo eirab neid."
+      "value": "Jätke kõik muud päästikud märkimata – CouchNight eirab neid."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11842,7 +11878,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo võtab testandmed vastu ja näitab edastust selle allika juures."
+      "value": " – CouchNight võtab testandmed vastu ja näitab edastust selle allika juures."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11904,19 +11940,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "See, mida teie teenus pakub – võimaldab Silol eemaldada failid, mille te kustutasite."
+      "value": "See, mida teie teenus pakub – võimaldab CouchNightil eemaldada failid, mille te kustutasite."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "See, mida teie teenus pakub – võimaldab Silol eemaldada pealkirjad, mille te koos nende failidega kustutasite."
+      "value": "See, mida teie teenus pakub – võimaldab CouchNightil eemaldada pealkirjad, mille te koos nende failidega kustutasite."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Võimaldab Silol eemaldada osad, mille te kustutasite, selle asemel et jätta alles kehtetuid kirjeid."
+      "value": "Võimaldab CouchNightil eemaldada osad, mille te kustutasite, selle asemel et jätta alles kehtetuid kirjeid."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11934,25 +11970,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Võimaldab Silol eemaldada filmi, mille te koos selle failidega kustutasite."
+      "value": "Võimaldab CouchNightil eemaldada filmi, mille te koos selle failidega kustutasite."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Võimaldab Silol eemaldada filmid, mille te kustutasite, selle asemel et jätta alles kehtetuid kirjeid."
+      "value": "Võimaldab CouchNightil eemaldada filmid, mille te kustutasite, selle asemel et jätta alles kehtetuid kirjeid."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Käivitub failide ümbernimetamisel, et Silo neid silmist ei kaotaks."
+      "value": "Käivitub failide ümbernimetamisel, et CouchNight neid silmist ei kaotaks."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Võimaldab Silol eemaldada sarja, mille te koos selle failidega kustutasite."
+      "value": "Võimaldab CouchNightil eemaldada sarja, mille te koos selle failidega kustutasite."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12102,7 +12138,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "See asendab kogu andmebaasi, seega peatage Silo enne selle käsu käivitamist."
+      "value": "See asendab kogu andmebaasi, seega peatage CouchNight enne selle käsu käivitamist."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12180,7 +12216,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Muudab iga koopia suuremaks. Ilma nendeta analüüsib Silo hooaega uuesti, kui selle järgmine osa saabub."
+      "value": "Muudab iga koopia suuremaks. Ilma nendeta analüüsib CouchNight hooaega uuesti, kui selle järgmine osa saabub."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12684,7 +12720,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Server ei vastanud. Kontrollige, kas Silo töötab, ja proovige uuesti."
+      "value": "Server ei vastanud. Kontrollige, kas CouchNight töötab, ja proovige uuesti."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12696,7 +12732,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Silo salvestab igal ööl oma andmebaasi ja kasutajate üleslaaditud failid."
+      "value": "CouchNight salvestab igal ööl oma andmebaasi ja kasutajate üleslaaditud failid."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12776,7 +12812,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Varukoopia taastamiseks on vaja selle serveri SECRET_KEY-d. Silo ei näita võtit kunagi ega hoia selle koopiat kusagil mujal. Kui võti on olemas ainult selle serveri .env-failis ja ketas rikneb, ei saa neid varukoopiaid taastada ja keegi ei saa neid päästa."
+      "value": "Varukoopia taastamiseks on vaja selle serveri SECRET_KEY-d. CouchNight ei näita võtit kunagi ega hoia selle koopiat kusagil mujal. Kui võti on olemas ainult selle serveri .env-failis ja ketas rikneb, ei saa neid varukoopiaid taastada ja keegi ei saa neid päästa."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13202,7 +13238,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Kasutab Silo privaatset S3 ämbrit (ühine avataride ja diagnostikapakettidega), krüpteerituna teie võtmega SECRET_KEY."
+      "value": "Kasutab CouchNight privaatset S3 ämbrit (ühine avataride ja diagnostikapakettidega), krüpteerituna teie võtmega SECRET_KEY."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13220,7 +13256,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Silo andmekaustas, andmebaasiga samal kettal. Kaitseb ebaõnnestunud uuenduste ja vigade eest, mitte ketta rikke eest."
+      "value": "CouchNight andmekaustas, andmebaasiga samal kettal. Kaitseb ebaõnnestunud uuenduste ja vigade eest, mitte ketta rikke eest."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -15316,7 +15352,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Enne muudatuste tegemist salvestab Silo selle serveri praegusest olekust varukoopia. See koopia on täieliku taastamise taastepunkt."
+      "value": "Enne muudatuste tegemist salvestab CouchNight selle serveri praegusest olekust varukoopia. See koopia on täieliku taastamise taastepunkt."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15400,7 +15436,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo teeb järgmist"
+      "value": "CouchNight teeb järgmist"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15838,7 +15874,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "Silo versiooniga "
+      "value": "CouchNight versiooniga "
     },
     {
       "type": 1,
@@ -17578,19 +17614,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Siin vastab selle kasutajanimele või e-posti aadressile rohkem kui üks konto, seega ei suuda Silo kindlaks teha, milline neist see on."
+      "value": "Siin vastab selle kasutajanimele või e-posti aadressile rohkem kui üks konto, seega ei suuda CouchNight kindlaks teha, milline neist see on."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Siin on selle nimega rohkem kui üks kollektsioon, seega ei suuda Silo kindlaks teha, millisesse lisada."
+      "value": "Siin on selle nimega rohkem kui üks kollektsioon, seega ei suuda CouchNight kindlaks teha, millisesse lisada."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Siinsel kontol on selle nimega rohkem kui üks profiil, seega ei suuda Silo kindlaks teha, milline neist see on."
+      "value": "Siinsel kontol on selle nimega rohkem kui üks profiil, seega ei suuda CouchNight kindlaks teha, milline neist see on."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17924,7 +17960,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo ei saanud enne selle serveri varukoopiat salvestada, seega midagi ei taastatud."
+      "value": "CouchNight ei saanud enne selle serveri varukoopiat salvestada, seega midagi ei taastatud."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17984,7 +18020,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Võtab umbes minuti. Silo varundab enne selle serveri."
+      "value": "Võtab umbes minuti. CouchNight varundab enne selle serveri."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -18008,7 +18044,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo ei alustanud taastamist. "
+      "value": "CouchNight ei alustanud taastamist. "
     },
     {
       "type": 1,
@@ -18036,7 +18072,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo ei saa kinnitada, et see varukoopia on muutmata: see kirjutati teise võtmega SECRET_KEY, nii et igaüks, kes sai selle salvestusruumi kirjutada, võis seda muuta."
+      "value": "CouchNight ei saa kinnitada, et see varukoopia on muutmata: see kirjutati teise võtmega SECRET_KEY, nii et igaüks, kes sai selle salvestusruumi kirjutada, võis seda muuta."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18456,7 +18492,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo varundab enne selle serveri."
+      "value": "CouchNight varundab enne selle serveri."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18764,7 +18800,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo peatub pärast üksust, millega praegu tegeleb. Juba taastatud üksused jäävad taastatuks ja aruanne loetleb need. Sama taastamise hiljem uuesti käivitamine on ohutu."
+      "value": "CouchNight peatub pärast üksust, millega praegu tegeleb. Juba taastatud üksused jäävad taastatuks ja aruanne loetleb need. Sama taastamise hiljem uuesti käivitamine on ohutu."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -19034,7 +19070,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "See on üles laaditud, kirjutatud teise SECRET_KEY-ga või Silo versiooniga, mis ei salvestanud, mida selle kontrollimiseks vaja on. Igaüks, kes sai faili muuta, võis muuta ka seda, mida see taastab. Avage see ainult siis, kui usaldate selle päritolu. Väliste teenustega ühenduvaid seadistusi ja pistikprogrammide seadistusi sellest kunagi ei taastata."
+      "value": "See on üles laaditud, kirjutatud teise SECRET_KEY-ga või CouchNight versiooniga, mis ei salvestanud, mida selle kontrollimiseks vaja on. Igaüks, kes sai faili muuta, võis muuta ka seda, mida see taastab. Avage see ainult siis, kui usaldate selle päritolu. Väliste teenustega ühenduvaid seadistusi ja pistikprogrammide seadistusi sellest kunagi ei taastata."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -19322,7 +19358,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo hoiab alles kõige uuema koopia."
+              "value": "CouchNight hoiab alles kõige uuema koopia."
             }
           ]
         },
@@ -19330,7 +19366,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo hoiab alles "
+              "value": "CouchNight hoiab alles "
             },
             {
               "type": 1,
@@ -20034,7 +20070,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Varundamise seadete lugemine ebaõnnestus. Kontrollige, kas Silo töötab, ja proovige uuesti."
+      "value": "Varundamise seadete lugemine ebaõnnestus. Kontrollige, kas CouchNight töötab, ja proovige uuesti."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -20272,7 +20308,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo versioon"
+      "value": "CouchNight versioon"
     }
   ],
   "web.admin.backups.table.size": [
@@ -20404,7 +20440,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Kasutage taastekomplekti faili. Selle saate mis tahes Silo serveri lehelt „Varukoopiad“ nupuga „Laadi alla“."
+      "value": "Kasutage taastekomplekti faili. Selle saate mis tahes CouchNight serveri lehelt „Varukoopiad“ nupuga „Laadi alla“."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20582,7 +20618,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Server ei vastanud. Kontrollige, kas Silo töötab."
+      "value": "Server ei vastanud. Kontrollige, kas CouchNight töötab."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20638,7 +20674,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20710,13 +20746,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "See varukoopia on tehtud uuema Silo versiooniga"
+      "value": "See varukoopia on tehtud uuema CouchNight versiooniga"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Kasutage faili restore-set.tar, mille saate Silo serveri lehelt „Varukoopiad“ nupuga „Laadi alla“."
+      "value": "Kasutage faili restore-set.tar, mille saate CouchNight serveri lehelt „Varukoopiad“ nupuga „Laadi alla“."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20886,7 +20922,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -22270,7 +22306,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo laadib valitud algandmed otse seadistatud operatiivsest S3 ämbrist."
+      "value": "CouchNight laadib valitud algandmed otse seadistatud operatiivsest S3 ämbrist."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -22360,7 +22396,7 @@
     },
     {
       "type": 0,
-      "value": "). Silo laadib alla selle faili serveri poolel enne importimist."
+      "value": "). CouchNight laadib alla selle faili serveri poolel enne importimist."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23660,7 +23696,7 @@
             },
             {
               "type": 0,
-              "value": " logib sisse selle teenusepakkuja kontoga. Hädajuurdepääsu kontona jääb sellele alles Silo parool."
+              "value": " logib sisse selle teenusepakkuja kontoga. Hädajuurdepääsu kontona jääb sellele alles CouchNight parool."
             }
           ]
         },
@@ -23676,7 +23712,7 @@
             },
             {
               "type": 0,
-              "value": " logib sisse selle teenusepakkuja kontoga. Ka Silo parool jääb alles."
+              "value": " logib sisse selle teenusepakkuja kontoga. Ka CouchNight parool jääb alles."
             }
           ]
         },
@@ -23790,7 +23826,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Teenusepakkuja täpne ID selle isiku jaoks, nagu Silo selle salvestab. OpenID Connect: väljaandja ja subjekt, ühendatud märgiga | (Entra ID: rentniku ID ja objekti ID). LDAP: kataloogi kordumatu ID, näiteks entryUUID või objectGUID. Silo ei sobita kunagi nime ega e-posti aadressi järgi."
+      "value": "Teenusepakkuja täpne ID selle isiku jaoks, nagu CouchNight selle salvestab. OpenID Connect: väljaandja ja subjekt, ühendatud märgiga | (Entra ID: rentniku ID ja objekti ID). LDAP: kataloogi kordumatu ID, näiteks entryUUID või objectGUID. CouchNight ei sobita kunagi nime ega e-posti aadressi järgi."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23828,7 +23864,7 @@
     },
     {
       "type": 0,
-      "value": " ei saa Silo parooliga sisse logida."
+      "value": " ei saa CouchNight parooliga sisse logida."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23842,7 +23878,7 @@
     },
     {
       "type": 0,
-      "value": " saab Silo parooliga sisse logida."
+      "value": " saab CouchNight parooliga sisse logida."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23894,7 +23930,7 @@
     },
     {
       "type": 0,
-      "value": " Silo parooliga sisse logida enne, kui see uuesti sisse lülitatakse."
+      "value": " CouchNight parooliga sisse logida enne, kui see uuesti sisse lülitatakse."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23945,6 +23981,87 @@
               "value": " ei saa enam selle teenusepakkuja kontoga sisse logida."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei saa enam selle teenusepakkuja kontoga sisse logida. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei saa sisse logida enne, kui määrate parooli või ühendate uuesti teenusepakkuja."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei saa enam selle teenusepakkuja kontoga sisse logida."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Kasutaja "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " CouchNight rakenduse võtmed, mis on selle teenusepakkuja kontoga seotud, eemaldatakse ja need seadmed logitakse välja."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Kui kasutajal "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " on selle teenusepakkuja kontoga seotud CouchNight rakenduse võtmeid, eemaldatakse need ja need seadmed logitakse välja."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -24388,7 +24505,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo salvestab 1 kuni "
+      "value": "; CouchNight salvestab 1 kuni "
     },
     {
       "type": 1,
@@ -24474,7 +24591,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo salvestab kõige rohkem "
+      "value": "; CouchNight salvestab kõige rohkem "
     },
     {
       "type": 1,
@@ -24542,7 +24659,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Kõnetuvastusmudel ei tagasta ajatemplitega lõike, mida Silo vajab subtiitrite loomiseks. Valige mudel, mis toetab lõikude ajatempleid, näiteks whisper-1 teenuses OpenAI."
+      "value": "Kõnetuvastusmudel ei tagasta ajatemplitega lõike, mida CouchNight vajab subtiitrite loomiseks. Valige mudel, mis toetab lõikude ajatempleid, näiteks whisper-1 teenuses OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24670,13 +24787,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo ei saanud tekstipõhise AI teenusepakkujaga ühendust. Kontrollige teenusepakkuja baas-URL-i ja seda, kas see server saab sellega ühenduse luua."
+      "value": "CouchNight ei saanud tekstipõhise AI teenusepakkujaga ühendust. Kontrollige teenusepakkuja baas-URL-i ja seda, kas see server saab sellega ühenduse luua."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Tekstimudel tagastas vastuse, mida Silo ei saa kasutada. Valige muu mudel."
+      "value": "Tekstimudel tagastas vastuse, mida CouchNight ei saa kasutada. Valige muu mudel."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -26245,6 +26362,18 @@
       "value": "Loob seadistatud avalikku varade salvestusruumi pisipildid, mida esitajad kerimise ajal näitavad. Faile töödeldakse taustal madala prioriteediga. Selle väljalülitamine kustutab meediakogu eelvaated."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Loo puuduvad eelvaated FFmpegiga"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Esmalt kasutatakse meediafailide kõrval olevaid .trickplay- ja .bif-kõrvalfaile. Lülitage see välja, et importida ainult kõrvalfaile ja jätta FFmpegiga loomine vahele."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -26272,7 +26401,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Filmisarjad ilmuvad, kui Silo on teie filmide kollektsioonid üles otsinud; see toimub pärast salvestamist taustal."
+      "value": "Filmisarjad ilmuvad, kui CouchNight on teie filmide kollektsioonid üles otsinud; see toimub pärast salvestamist taustal."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -27110,7 +27239,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo skannib nendest kaustadest meediat ja jälgib neis muudatusi."
+      "value": "CouchNight skannib nendest kaustadest meediat ja jälgib neis muudatusi."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -28500,7 +28629,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo lülitub välja. See käivitub iseenesest uuesti ainult siis, kui selle taaskäivitab teenusehaldur, näiteks Docker või systemd; muul juhul käivitage see ise uuesti. Aktiivsed voogedastused katkevad."
+      "value": "CouchNight lülitub välja. See käivitub iseenesest uuesti ainult siis, kui selle taaskäivitab teenusehaldur, näiteks Docker või systemd; muul juhul käivitage see ise uuesti. Aktiivsed voogedastused katkevad."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -28518,7 +28647,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo lülitub taaskäivitamiseks välja."
+      "value": "CouchNight lülitub taaskäivitamiseks välja."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -30303,6 +30432,40 @@
       "value": "Halduse kasutajad"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fail ootab kõrvalfaili"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " faili ootab kõrvalfaili"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -30433,6 +30596,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "ainult kõrvalfailid"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30597,6 +30766,42 @@
     {
       "type": 0,
       "value": "Mängijad kasutavad praeguseid eelvaateid, kuni uued on valmis."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Ootab kõrvalfaili"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Vigane kõrvalfail"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Kõrvalfail aegunud"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Loodud"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Kõrvalfail (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Kõrvalfail (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -32448,7 +32653,7 @@
     },
     {
       "type": 0,
-      "value": ". Tema teised seadmed jäävad sisse logituks. Klient saab konto parooliga uuesti sisse logida."
+      "value": ". Tema teised seadmed jäävad sisse logituks. Klient saab uuesti sisse logida."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -34274,7 +34479,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo protsess"
+      "value": "CouchNight protsess"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -37616,7 +37821,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo rakendus kustutab selle järgmisel korral, kui seade ("
+              "value": "CouchNight rakendus kustutab selle järgmisel korral, kui seade ("
             },
             {
               "type": 1,
@@ -37632,7 +37837,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo rakendus kustutab need järgmisel korral, kui seade ("
+              "value": "CouchNight rakendus kustutab need järgmisel korral, kui seade ("
             },
             {
               "type": 1,
@@ -37658,7 +37863,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo rakendus kustutab selle järgmisel korral, kui profiili "
+              "value": "CouchNight rakendus kustutab selle järgmisel korral, kui profiili "
             },
             {
               "type": 1,
@@ -37682,7 +37887,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo rakendus kustutab need järgmisel korral, kui profiili "
+              "value": "CouchNight rakendus kustutab need järgmisel korral, kui profiili "
             },
             {
               "type": 1,
@@ -38599,7 +38804,7 @@
     },
     {
       "type": 0,
-      "value": ". Eelarve ületamisel kustutab Silo vahemälus olevad failid varem, alustades kõige kauem kasutamata failidest. Failid, mida mõni seade veel ootab, jäävad alles."
+      "value": ". Eelarve ületamisel kustutab CouchNight vahemälus olevad failid varem, alustades kõige kauem kasutamata failidest. Failid, mida mõni seade veel ootab, jäävad alles."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -41773,7 +41978,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Seade ootab seda veel. Kui selle kustutate, valmistab Silo selle nende seadmete jaoks uuesti ette. Ruumi jäädavaks vabastamiseks tühistage hoopis allalaadimised vahekaardil „Seadmete koopiad“."
+              "value": "Seade ootab seda veel. Kui selle kustutate, valmistab CouchNight selle nende seadmete jaoks uuesti ette. Ruumi jäädavaks vabastamiseks tühistage hoopis allalaadimised vahekaardil „Seadmete koopiad“."
             }
           ]
         },
@@ -41781,7 +41986,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Seadmed ootavad neid veel. Kui need kustutate, valmistab Silo need nende seadmete jaoks uuesti ette. Ruumi jäädavaks vabastamiseks tühistage hoopis allalaadimised vahekaardil „Seadmete koopiad“."
+              "value": "Seadmed ootavad neid veel. Kui need kustutate, valmistab CouchNight need nende seadmete jaoks uuesti ette. Ruumi jäädavaks vabastamiseks tühistage hoopis allalaadimised vahekaardil „Seadmete koopiad“."
             }
           ]
         }
@@ -42961,7 +43166,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silol pole nende failide kohta kirjeid, seega puhastus ei eemalda neid kunagi."
+      "value": "CouchNightil pole nende failide kohta kirjeid, seega puhastus ei eemalda neid kunagi."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -43189,7 +43394,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Silo kirjete järgi "
+      "value": "CouchNight kirjete järgi "
     },
     {
       "type": 1,
@@ -43211,13 +43416,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Kettal olev vastab Silo kirjetele"
+      "value": "Kettal olev vastab CouchNight kirjetele"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Kettal olev vastab Silo kirjetele · mõõdetud "
+      "value": "Kettal olev vastab CouchNight kirjetele · mõõdetud "
     },
     {
       "type": 1,
@@ -43227,7 +43432,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Silo kirjete järgi "
+      "value": "CouchNight kirjete järgi "
     },
     {
       "type": 1,
@@ -43633,7 +43838,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "pole Silo kirjetes"
+      "value": "pole CouchNight kirjetes"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -43685,7 +43890,7 @@
             },
             {
               "type": 0,
-              "value": " failis. Silo loetleb esmalt kataloogi uuesti ja kustutab ainult failid, mida ükski ettevalmistatud faili kirje ei kata ja kuhu pole tunni aja jooksul midagi kirjutatud."
+              "value": " failis. CouchNight loetleb esmalt kataloogi uuesti ja kustutab ainult failid, mida ükski ettevalmistatud faili kirje ei kata ja kuhu pole tunni aja jooksul midagi kirjutatud."
             }
           ]
         },
@@ -43709,7 +43914,7 @@
             },
             {
               "type": 0,
-              "value": " failis. Silo loetleb esmalt kataloogi uuesti ja kustutab ainult failid, mida ükski ettevalmistatud faili kirje ei kata ja kuhu pole tunni aja jooksul midagi kirjutatud."
+              "value": " failis. CouchNight loetleb esmalt kataloogi uuesti ja kustutab ainult failid, mida ükski ettevalmistatud faili kirje ei kata ja kuhu pole tunni aja jooksul midagi kirjutatud."
             }
           ]
         }
@@ -44278,6 +44483,12 @@
       "value": "Profiil"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Edenemine"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -44312,6 +44523,12 @@
     {
       "type": 0,
       "value": "Seansi logid"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Tagasi koondesituse juurde"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -44422,6 +44639,12 @@
       "value": "Vaatamisaeg"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Uuri"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -44506,6 +44729,12 @@
       "value": "Miks otseesitust ei kasutatud"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Selle esituse seansid"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -44516,6 +44745,94 @@
     {
       "type": 0,
       "value": "Ajastus ja vaatamise edenemine"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Kuvatakse selle esituse esimesed "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " seanssi, kokku "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Sellel esitusel on "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " seanss. Allolevad voo, seadme ja marsruudi üksikasjad kajastavad seda."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "See esitus hõlmab "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " seanssi. Allolevad voo, seadme ja marsruudi üksikasjad kajastavad selle peamist seanssi; mõne seansi eraldi uurimiseks valige see allpool."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Lõppes"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Meetod"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Algas"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Vaadatud"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -44744,6 +45061,12 @@
       "value": "Kõik võrgud"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Kogu meedia"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -44780,6 +45103,24 @@
       "value": "Lõpetatud"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Osad"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Peida <30 s"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Peida lõpetamata seansid, mis on lühemad kui 30 sekundit"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -44790,6 +45131,12 @@
     {
       "type": 0,
       "value": "Kaugühendus"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filmid"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44986,6 +45333,12 @@
       "value": "Viimased esitused"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Subtiitrid on videosse sisse põletatud"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -45006,6 +45359,48 @@
     {
       "type": 0,
       "value": "Hinnanguline (salvestatud enne täpse vaatamisaja mõõtmist)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Koondatud "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " seansist"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Koondatud "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " seansist"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -45038,6 +45433,12 @@
       "value": "Osaline"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Esituse edenemine"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -45048,16 +45449,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " konto"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " kontot"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Lõpetatud"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 0,
+      "value": "Lõpetatud: "
+    },
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " · osalised: "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Osaline"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Esitusi kokku"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Seansse kokku"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Erinevad profiilid"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Erinevad pealkirjad"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -45076,6 +45553,24 @@
     {
       "type": 0,
       "value": "Esitusajalugu"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Ajaloo vaade"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Esitused"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Kõik seansid"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -45161,7 +45656,7 @@
     },
     {
       "type": 0,
-      "value": " Silo kasutaja ja profiiliga:"
+      "value": " CouchNight kasutaja ja profiiliga:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -45223,7 +45718,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo kasutaja"
+      "value": "CouchNight kasutaja"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -45403,7 +45898,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo kasutaja"
+      "value": "CouchNight kasutaja"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -45559,7 +46054,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Importige vaatamisajalugu välistest serveritest Silo kasutajaprofiilidesse."
+      "value": "Importige vaatamisajalugu välistest serveritest CouchNight kasutajaprofiilidesse."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -45577,7 +46072,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo loeb selle serveri esitusajalugu, mis salvestab iga pealkirja, mille keegi lõpuni esitas, ja selle aja. Muud Silo ei näe, seega järgmist ei impordita:"
+      "value": "CouchNight loeb selle serveri esitusajalugu, mis salvestab iga pealkirja, mille keegi lõpuni esitas, ja selle aja. Muud CouchNight ei näe, seega järgmist ei impordita:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -46439,7 +46934,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Selle võtme abil avastatakse serveris kasutajad ja imporditakse nende vaatamisajalugu Silosse."
+      "value": "Selle võtme abil avastatakse serveris kasutajad ja imporditakse nende vaatamisajalugu CouchNightisse."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -46659,7 +47154,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Taastab sellel lehel read, millega Silo algselt alustab."
+      "value": "Taastab sellel lehel read, millega CouchNight algselt alustab."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -47005,7 +47500,7 @@
     },
     {
       "type": 0,
-      "value": ": see võib olla taastatud, kuid Silo ei saanud seda kinnitada. Kontrollimiseks laadige see uuesti."
+      "value": ": see võib olla taastatud, kuid CouchNight ei saanud seda kinnitada. Kontrollimiseks laadige see uuesti."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -48601,19 +49096,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo rakendused"
+      "value": "CouchNight rakendused"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Seansid Silo enda rakendustest ja rakendustest, mis ühenduvad Jellyfini ühilduvuse kaudu"
+      "value": "Seansid CouchNight enda rakendustest ja rakendustest, mis ühenduvad Jellyfini ühilduvuse kaudu"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo rakendused vs. Jellyfini rakendused"
+      "value": "CouchNight rakendused vs. Jellyfini rakendused"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -51633,7 +52128,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo ei proovi seda enam sobitada. Saate selle vaatest „Ignoreeritud“ taastada."
+      "value": "CouchNight ei proovi seda enam sobitada. Saate selle vaatest „Ignoreeritud“ taastada."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -51853,7 +52348,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "See on tagasi sobitamata üksuste loendis ja Silo proovib seda uuesti sobitada."
+      "value": "See on tagasi sobitamata üksuste loendis ja CouchNight proovib seda uuesti sobitada."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -51959,7 +52454,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Märgi see üksus teadlikult sobitamata jäetuks: Silo lõpetab selle sobitamise katsed ja teisaldab selle vaatesse „Ignoreeritud“"
+      "value": "Märgi see üksus teadlikult sobitamata jäetuks: CouchNight lõpetab selle sobitamise katsed ja teisaldab selle vaatesse „Ignoreeritud“"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51981,7 +52476,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Pane see üksus tagasi sobitamata üksuste loendisse, et Silo prooviks seda uuesti sobitada"
+      "value": "Pane see üksus tagasi sobitamata üksuste loendisse, et CouchNight prooviks seda uuesti sobitada"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -55111,13 +55606,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "Silo protsessi RAM"
+      "value": "CouchNight protsessi RAM"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Selle Silo protsessi residentne mälu, sealhulgas natiivsed eraldised ja jagatud vastendused. Alamprotsesside mälu on eraldi; Go kuhja lahutamine ei anna täpset natiivse mälu mahtu."
+      "value": "Selle CouchNight protsessi residentne mälu, sealhulgas natiivsed eraldised ja jagatud vastendused. Alamprotsesside mälu on eraldi; Go kuhja lahutamine ei anna täpset natiivse mälu mahtu."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -56132,7 +56627,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "See pistikprogramm pole installitud ja Silo ei saanud selle otsimiseks kataloogi lugeda."
+      "value": "See pistikprogramm pole installitud ja CouchNight ei saanud selle otsimiseks kataloogi lugeda."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -56156,7 +56651,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo ei saanud installitud pistikprogramme lugeda. Proovige hetke pärast uuesti."
+      "value": "CouchNight ei saanud installitud pistikprogramme lugeda. Proovige hetke pärast uuesti."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -56246,7 +56741,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "See pistikprogramm pole installitud ega ole üheski kataloogis, mida Silo näeb."
+      "value": "See pistikprogramm pole installitud ega ole üheski kataloogis, mida CouchNight näeb."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -56286,7 +56781,7 @@
     },
     {
       "type": 0,
-      "value": " Heakskiidetud kogukonna pistikprogrammid on välja lülitatud, seega ei otsi Silo pistikprogrammi "
+      "value": " Heakskiidetud kogukonna pistikprogrammid on välja lülitatud, seega ei otsi CouchNight pistikprogrammi "
     },
     {
       "type": 1,
@@ -56366,7 +56861,7 @@
     },
     {
       "type": 0,
-      "value": " on keelatud, seega ei otsi Silo pistikprogrammi "
+      "value": " on keelatud, seega ei otsi CouchNight pistikprogrammi "
     },
     {
       "type": 1,
@@ -56438,7 +56933,7 @@
     },
     {
       "type": 0,
-      "value": " Selle hoidla on keelatud, seega ei otsi Silo pistikprogrammi "
+      "value": " Selle hoidla on keelatud, seega ei otsi CouchNight pistikprogrammi "
     },
     {
       "type": 1,
@@ -56556,7 +57051,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56586,7 +57081,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56626,7 +57121,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56664,7 +57159,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56712,7 +57207,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56742,7 +57237,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on selle "
+              "value": " CouchNight on selle "
             },
             {
               "type": 1,
@@ -56780,7 +57275,7 @@
     },
     {
       "type": 0,
-      "value": " Silo proovib uuesti, kui pistikprogrammi järgmine kord vaja on."
+      "value": " CouchNight proovib uuesti, kui pistikprogrammi järgmine kord vaja on."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -56816,7 +57311,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo peatab pistikprogrammi ning eemaldab seejärel selle installi, seadistuse ja installitud failid. Seda ei saa tagasi võtta."
+      "value": "CouchNight peatab pistikprogrammi ning eemaldab seejärel selle installi, seadistuse ja installitud failid. Seda ei saa tagasi võtta."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -56852,7 +57347,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo ei saanud pistikprogrammi "
+          "value": "CouchNight ei saanud pistikprogrammi "
         },
         {
           "type": 1,
@@ -57388,7 +57883,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Lisage Silole metaandmete allikaid, esitusmarkereid, taotluste suunamist ja vaatamise sünkroonimist."
+      "value": "Lisage CouchNightile metaandmete allikaid, esitusmarkereid, taotluste suunamist ja vaatamise sünkroonimist."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -57612,7 +58107,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Kust Silo pistikprogramme leiab."
+      "value": "Kust CouchNight pistikprogramme leiab."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -57904,7 +58399,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "See pole seotud ühegi teie kataloogiga, seega ei saa Silo seda kontrollida ega selle värskendusi otsida. Käivitage see ainult siis, kui usaldate selle allikat. Värskendamiseks laadige üles uus versioon."
+      "value": "See pole seotud ühegi teie kataloogiga, seega ei saa CouchNight seda kontrollida ega selle värskendusi otsida. Käivitage see ainult siis, kui usaldate selle allikat. Värskendamiseks laadige üles uus versioon."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -58366,7 +58861,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Käivitage esmalt töö „Manustused“, et Silol oleks meediakogu vektoreid, millega võrrelda."
+      "value": "Käivitage esmalt töö „Manustused“, et CouchNightil oleks meediakogu vektoreid, millega võrrelda."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -58768,7 +59263,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo lukustub esimesena kasutatud manustusmudelile, et kõik salvestatud manustused jääksid ühilduvaks."
+      "value": "CouchNight lukustub esimesena kasutatud manustusmudelile, et kõik salvestatud manustused jääksid ühilduvaks."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -60576,7 +61071,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "See on vaikimisi paigutus, mis järgib Silo vaikeseadeid, kuni te seda muudate."
+      "value": "See on vaikimisi paigutus, mis järgib CouchNight vaikeseadeid, kuni te seda muudate."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -60658,13 +61153,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Kõigi kasutajate lehel „Avasta“ taastatakse read, millega Silo alustab."
+      "value": "Kõigi kasutajate lehel „Avasta“ taastatakse read, millega CouchNight alustab."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Leht järgib taas Silo vaikeseadeid, kuni te seda muudate."
+      "value": "Leht järgib taas CouchNight vaikeseadeid, kuni te seda muudate."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -61852,7 +62347,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Kleepige avalik loend saidilt themoviedb.org. Silo loeb seda uuesti umbes iga 12 tunni järel."
+      "value": "Kleepige avalik loend saidilt themoviedb.org. CouchNight loeb seda uuesti umbes iga 12 tunni järel."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -62630,7 +63125,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Peatamiskäsk ei jõudnud otse mängijani. Silo lõpetab selle asemel peagi seansi."
+      "value": "Peatamiskäsk ei jõudnud otse mängijani. CouchNight lõpetab selle asemel peagi seansi."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -62680,7 +63175,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Teie varasem peatamistaotlus on juba vastu võetud. Silo ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Peata“."
+              "value": "Teie varasem peatamistaotlus on juba vastu võetud. CouchNight ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Peata“."
             }
           ]
         },
@@ -62688,7 +63183,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Teie varasem jätkamistaotlus on juba vastu võetud. Silo ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Jätka“."
+              "value": "Teie varasem jätkamistaotlus on juba vastu võetud. CouchNight ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Jätka“."
             }
           ]
         },
@@ -62696,7 +63191,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Teie varasem seiskamistaotlus on juba vastu võetud. Silo ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Seiska“."
+              "value": "Teie varasem seiskamistaotlus on juba vastu võetud. CouchNight ei jõudnud mängijani ja ajastas seansi lõpetamise. Uue käsu saatmiseks valige uuesti „Seiska“."
             }
           ]
         }
@@ -62706,7 +63201,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Jätkamiskäsk ei jõudnud otse mängijani. Silo lõpetab selle asemel peagi seansi."
+      "value": "Jätkamiskäsk ei jõudnud otse mängijani. CouchNight lõpetab selle asemel peagi seansi."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -62718,7 +63213,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Seiskamiskäsk ei jõudnud otse mängijani. Silo lõpetab selle asemel peagi seansi."
+      "value": "Seiskamiskäsk ei jõudnud otse mängijani. CouchNight lõpetab selle asemel peagi seansi."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -62730,7 +63225,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Lõpetamiskäsk ei jõudnud otse mängijani. Silo lõpetab selle asemel peagi seansi."
+      "value": "Lõpetamiskäsk ei jõudnud otse mängijani. CouchNight lõpetab selle asemel peagi seansi."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -62972,7 +63467,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Lõpetage kümne minuti jooksul. Silo salvestab ühendatud konto mandaadid turvaliselt teie serverisse."
+      "value": "Lõpetage kümne minuti jooksul. CouchNight salvestab ühendatud konto mandaadid turvaliselt teie serverisse."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -63036,7 +63531,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Silost eemaldatud, kuid ChatGPT ei saanud ühenduse katkestamist kinnitada. Kontrollige ChatGPT kasutuse seadeid, et seal juurdepääs tühistada."
+      "value": "CouchNightist eemaldatud, kuid ChatGPT ei saanud ühenduse katkestamist kinnitada. Kontrollige ChatGPT kasutuse seadeid, et seal juurdepääs tühistada."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -63136,7 +63631,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Avage ChatGPT ja lubage Silol teie paketti kasutada."
+      "value": "Avage ChatGPT ja lubage CouchNightil teie paketti kasutada."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -63176,7 +63671,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Sobivad tekstipõhised AI-päringud kasutavad Silos teie ChatGPT paketti. Silo juurdepääsu ja kasutuslimiite saate hallata ChatGPT seadetes."
+      "value": "Sobivad tekstipõhised AI-päringud kasutavad CouchNightis teie ChatGPT paketti. CouchNight juurdepääsu ja kasutuslimiite saate hallata ChatGPT seadetes."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -63586,7 +64081,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Kasutage URL-i, millele Silo ligi pääseb. Dockeris viitab localhost Silo konteinerile endale."
+      "value": "Kasutage URL-i, millele CouchNight ligi pääseb. Dockeris viitab localhost CouchNight konteinerile endale."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -64670,7 +65165,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Lähtestab kogu serveri märkide vaikeväärtused Silo sisseehitatud seadetele. Märkide pealüliti jääb muutmata ja midagi ei rakendu enne, kui salvestate."
+      "value": "Lähtestab kogu serveri märkide vaikeväärtused CouchNight sisseehitatud seadetele. Märkide pealüliti jääb muutmata ja midagi ei rakendu enne, kui salvestate."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -64868,7 +65363,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Vaikimisi kasutatakse Silo hallatavat kausta."
+      "value": "Vaikimisi kasutatakse CouchNight hallatavat kausta."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -65478,7 +65973,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo saadab selle kaudu kutseid, parooli lähtestamise kirju ja teavitusmeile."
+      "value": "CouchNight saadab selle kaudu kutseid, parooli lähtestamise kirju ja teavitusmeile."
     }
   ],
   "web.admin.settings.email.password": [
@@ -65646,7 +66141,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Võimaldab samas võrgus olevatel Silo rakendustel selle serveri automaatselt leida. Vajab multiedastusvõrku (kasutage Dockeris hostirežiimi, mitte vaikimisi silda)."
+      "value": "Võimaldab samas võrgus olevatel CouchNight rakendustel selle serveri automaatselt leida. Vajab multiedastusvõrku (kasutage Dockeris hostirežiimi, mitte vaikimisi silda)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -65670,7 +66165,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "HTTPS-aadress, mille kaudu Silole ligi pääseb. Vajalik WebSocketi ühenduste, sisselogimise ümbersuunamiste ja e-kirja linkide jaoks."
+      "value": "HTTPS-aadress, mille kaudu CouchNightile ligi pääseb. Vajalik WebSocketi ühenduste, sisselogimise ümbersuunamiste ja e-kirja linkide jaoks."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -66240,7 +66735,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo saadab lingi e-kirjaga. Saate selle ka kopeerida."
+      "value": "CouchNight saadab lingi e-kirjaga. Saate selle ka kopeerida."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -67208,7 +67703,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Teenusepakkujaga ei õnnestunud ühendust saada; Silo proovib järgmisel värskendamisel uuesti"
+      "value": "Teenusepakkujaga ei õnnestunud ühendust saada; CouchNight proovib järgmisel värskendamisel uuesti"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -67256,7 +67751,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "See teenusepakkuja konto on juba ühendatud teise Silo kontoga. Eemaldage kõigepealt seal sidumine."
+      "value": "See teenusepakkuja konto on juba ühendatud teise CouchNight kontoga. Eemaldage kõigepealt seal sidumine."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -67398,7 +67893,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Mitu kujunduspilti Silo korraga kodeerib. 0 kasutab ühte protsessori tuuma kohta."
+      "value": "Mitu kujunduspilti CouchNight korraga kodeerib. 0 kasutab ühte protsessori tuuma kohta."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -67422,7 +67917,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Mitu üksust Silo korraga metaandmete teenusepakkujatega sobitab."
+      "value": "Mitu üksust CouchNight korraga metaandmete teenusepakkujatega sobitab."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -67464,7 +67959,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Mitu faili Silo korraga loeb."
+      "value": "Mitu faili CouchNight korraga loeb."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -67804,7 +68299,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo kasutab kõige suurema usaldusväärsusega märki. Kui kaks teenusepakkujat on võrdselt usaldusväärsed, eelistab see väiksemat numbrit."
+      "value": "CouchNight kasutab kõige suurema usaldusväärsusega märki. Kui kaks teenusepakkujat on võrdselt usaldusväärsed, eelistab see väiksemat numbrit."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -68916,7 +69411,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Juurdepääs Silole teie võrgu "
+      "value": "Juurdepääs CouchNightile teie võrgu "
     },
     {
       "type": 1,
@@ -69140,7 +69635,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silo vaikeväärtused"
+      "value": "CouchNight vaikeväärtused"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -69244,7 +69739,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Valige, kuhu Silo teavitusi saadab. Saate mis tahes kanali enne selle sisselülitamist seadistada."
+      "value": "Valige, kuhu CouchNight teavitusi saadab. Saate mis tahes kanali enne selle sisselülitamist seadistada."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -69450,7 +69945,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo ei ühendu kunagi lüüsiga; see saadab ainult otsesõnumeid."
+      "value": " – CouchNight ei ühendu kunagi lüüsiga; see saadab ainult otsesõnumeid."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -69790,7 +70285,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "E-posti serverit pole veel seadistatud. Silo ei saa e-kirju saata enne, kui seadistate selle jaotises "
+      "value": "E-posti serverit pole veel seadistatud. CouchNight ei saa e-kirju saata enne, kui seadistate selle jaotises "
     },
     {
       "type": 8,
@@ -69992,13 +70487,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Mandaadi aegumisaeg pole teada. Silo värskendab seda automaatselt."
+      "value": "Mandaadi aegumisaeg pole teada. CouchNight värskendab seda automaatselt."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Mandaat on aegunud. Silo uuendab selle enne järgmist tõuketeavitust."
+      "value": "Mandaat on aegunud. CouchNight uuendab selle enne järgmist tõuketeavitust."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -70012,7 +70507,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo uuendab selle automaatselt."
+      "value": ". CouchNight uuendab selle automaatselt."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -70024,7 +70519,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Pole veel registreeritud. Silo registreerib automaatselt esimesel tõuketeavitusel."
+      "value": "Pole veel registreeritud. CouchNight registreerib automaatselt esimesel tõuketeavitusel."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -70232,7 +70727,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo lõpetab serveri sündmuste postitamise sellesse kanalisse. Seda ei saa tagasi võtta."
+      "value": "CouchNight lõpetab serveri sündmuste postitamise sellesse kanalisse. Seda ei saa tagasi võtta."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -70816,7 +71311,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Sidumata kontode puhul kuvatakse selle asemel Silo kasutajanimi."
+      "value": "Sidumata kontode puhul kuvatakse selle asemel CouchNight kasutajanimi."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -71034,7 +71529,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Valik „Auto“ valib parima seadme. Kui GPU-transkodeerimise käivitamine ebaõnnestub, proovib Silo enne tarkvarale üleminekut CPU-dekodeerimist koos GPU-kodeerimisega."
+      "value": "Valik „Auto“ valib parima seadme. Kui GPU-transkodeerimise käivitamine ebaõnnestub, proovib CouchNight enne tarkvarale üleminekut CPU-dekodeerimist koos GPU-kodeerimisega."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -71120,7 +71615,7 @@
     },
     {
       "type": 0,
-      "value": " vajab, et Silo töötaks otse macOS-is, mitte Dockeris"
+      "value": " vajab, et CouchNight töötaks otse macOS-is, mitte Dockeris"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -71308,7 +71803,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Veebimarkerid on eelisjärjekorras – Silo jätab kohaliku tuvastamise vahele, kui sissejuhatuse või lõputiitrite veebimarker on juba salvestatud. Kohalik tuvastamine kasutab protsessorit."
+      "value": "Veebimarkerid on eelisjärjekorras – CouchNight jätab kohaliku tuvastamise vahele, kui sissejuhatuse või lõputiitrite veebimarker on juba salvestatud. Kohalik tuvastamine kasutab protsessorit."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -71344,7 +71839,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo salvestab markerid lubatud teenusepakkujatelt, näiteks teenusest TheIntroDB. Ülesanne „Sünkrooni veebimarkerid“ laadib puuduvad markerid ja värskendab salvestatud markereid vaikimisi iga päev kell 03:00 (serveri aja järgi)."
+      "value": "CouchNight salvestab markerid lubatud teenusepakkujatelt, näiteks teenusest TheIntroDB. Ülesanne „Sünkrooni veebimarkerid“ laadib puuduvad markerid ja värskendab salvestatud markereid vaikimisi iga päev kell 03:00 (serveri aja järgi)."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -71380,7 +71875,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Lõpetab Silo rakendustes peatatud videoseansid, et vabastada vood ja transkodeerimised; esitus jätkub samast kohast. Ei mõjuta funktsiooni „Vaata koos“, ülekandmist ega audioraamatuid. 0–1440 (0 lülitab selle välja)."
+      "value": "Lõpetab CouchNight rakendustes peatatud videoseansid, et vabastada vood ja transkodeerimised; esitus jätkub samast kohast. Ei mõjuta funktsiooni „Vaata koos“, ülekandmist ega audioraamatuid. 0–1440 (0 lülitab selle välja)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -71764,7 +72259,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Kui see on väljas, ei kodeeri Silo videot kunagi ümber. Faile pakitakse siiski ümber ja heli teisendatakse, kui seade seda vajab."
+      "value": "Kui see on väljas, ei kodeeri CouchNight videot kunagi ümber. Faile pakitakse siiski ümber ja heli teisendatakse, kui seade seda vajab."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -72118,7 +72613,7 @@
     },
     {
       "type": 0,
-      "value": " välja ja eemaldab selle salvestatud mandaadid. Pärast salvestamist näitab Silo, kas see server rakendas muudatuse; teised serverid võivad endiselt kasutada vanemaid seadeid."
+      "value": " välja ja eemaldab selle salvestatud mandaadid. Pärast salvestamist näitab CouchNight, kas see server rakendas muudatuse; teised serverid võivad endiselt kasutada vanemaid seadeid."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -72486,7 +72981,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Asendab URL-is oleva andmebaasi numbri. Igal Silo serveril, mis jagab Redist, peab olema oma number."
+      "value": "Asendab URL-is oleva andmebaasi numbri. Igal CouchNight serveril, mis jagab Redist, peab olema oma number."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -75498,7 +75993,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Valige, kuidas Silo iga taotluse jaoks serveri valib. Muudatused salvestatakse kohe."
+      "value": "Valige, kuidas CouchNight iga taotluse jaoks serveri valib. Muudatused salvestatakse kohe."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -75622,7 +76117,7 @@
     },
     {
       "type": 0,
-      "value": " Silo kasutab režiimi „Täpsem“ reegleid, kuni lülitute režiimile „Täpsem“ või eemaldate serveri."
+      "value": " CouchNight kasutab režiimi „Täpsem“ reegleid, kuni lülitute režiimile „Täpsem“ või eemaldate serveri."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -75794,7 +76289,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo lõpetab sellele serverile taotluste saatmise ning kõik seda jagavad Autoscani ühendused kaotavad oma ühenduse üksikasjad."
+      "value": "CouchNight lõpetab sellele serverile taotluste saatmise ning kõik seda jagavad Autoscani ühendused kaotavad oma ühenduse üksikasjad."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -75806,7 +76301,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lõpetab sellele serverile taotluste saatmise ning jagatud Autoscani ühendused kaotavad oma ühenduse üksikasjad. See tühjendab ka sarjade marsruudi „Kõik muu“, nii et taotlusi, millele ükski reegel ei vasta, ei marsruudita enne, kui lisate teise serveri."
+              "value": "CouchNight lõpetab sellele serverile taotluste saatmise ning jagatud Autoscani ühendused kaotavad oma ühenduse üksikasjad. See tühjendab ka sarjade marsruudi „Kõik muu“, nii et taotlusi, millele ükski reegel ei vasta, ei marsruudita enne, kui lisate teise serveri."
             }
           ]
         },
@@ -75814,7 +76309,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lõpetab sellele serverile taotluste saatmise ning jagatud Autoscani ühendused kaotavad oma ühenduse üksikasjad. See tühjendab ka filmide marsruudi „Kõik muu“, nii et taotlusi, millele ükski reegel ei vasta, ei marsruudita enne, kui lisate teise serveri."
+              "value": "CouchNight lõpetab sellele serverile taotluste saatmise ning jagatud Autoscani ühendused kaotavad oma ühenduse üksikasjad. See tühjendab ka filmide marsruudi „Kõik muu“, nii et taotlusi, millele ükski reegel ei vasta, ei marsruudita enne, kui lisate teise serveri."
             }
           ]
         }
@@ -75850,7 +76345,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo saadab siia kinnitatud taotlused vastavalt teie marsruutimise seadetele."
+      "value": "CouchNight saadab siia kinnitatud taotlused vastavalt teie marsruutimise seadetele."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -77236,7 +77731,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Silo avalik URL"
+      "value": "CouchNight avalik URL"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -77458,7 +77953,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Vajalik ainult siis, kui mitu Silo serverit kasutab ühist Meilisearchi."
+      "value": "Vajalik ainult siis, kui mitu CouchNight serverit kasutab ühist Meilisearchi."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -77506,7 +78001,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Selle sisselülitamine muudab indeksi vormingut. Pärast salvestamist ja taaskäivitamist loob Silo indeksi automaatselt uuesti. Märksõnaotsing jääb uuesti loomise ajal kättesaadavaks."
+      "value": "Selle sisselülitamine muudab indeksi vormingut. Pärast salvestamist ja taaskäivitamist loob CouchNight indeksi automaatselt uuesti. Märksõnaotsing jääb uuesti loomise ajal kättesaadavaks."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -78390,7 +78885,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silo paroolid ja registreerumised, ühekordne sisselogimine ning võrgu kaudu sisselogimine."
+      "value": "CouchNight paroolid ja registreerumised, ühekordne sisselogimine ning võrgu kaudu sisselogimine."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -78504,7 +78999,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silo paroolid"
+      "value": "CouchNight paroolid"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -79452,7 +79947,7 @@
     },
     {
       "type": 0,
-      "value": " uued kasutajad saavad esimesel sisselogimisel Silo konto."
+      "value": " uued kasutajad saavad esimesel sisselogimisel CouchNight konto."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -79536,7 +80031,7 @@
     },
     {
       "type": 0,
-      "value": " Silo administraatori ja "
+      "value": " CouchNight administraatori ja "
     },
     {
       "type": 8,
@@ -79550,7 +80045,7 @@
     },
     {
       "type": 0,
-      "value": " tavakasutaja jaoks. Igaüks, kes saab poliitikat muuta, saab teha end Silo administraatoriks. Õiguse eemaldamine jätab rollid muutmata; administraatori rolli alandamiseks andke õigus "
+      "value": " tavakasutaja jaoks. Igaüks, kes saab poliitikat muuta, saab teha end CouchNight administraatoriks. Õiguse eemaldamine jätab rollid muutmata; administraatori rolli alandamiseks andke õigus "
     },
     {
       "type": 8,
@@ -79748,7 +80243,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Konto, millesse iga avaliku demo külastaja sisse logib. Kui demorežiim on sees, ei arvestata selle konto sisselogimisnimede ja Silo parooliga ebaõnnestunud sisselogimisi nimepõhise limiidi hulka, mida muidu jagaksid kõik külastajad. Aadressipõhised päringulimiidid ei muutu. Kui te ei soovi ühtegi kontot määrata, jätke väli tühjaks."
+      "value": "Konto, millesse iga avaliku demo külastaja sisse logib. Kui demorežiim on sees, ei arvestata selle konto sisselogimisnimede ja CouchNight parooliga ebaõnnestunud sisselogimisi nimepõhise limiidi hulka, mida muidu jagaksid kõik külastajad. Aadressipõhised päringulimiidid ei muutu. Kui te ei soovi ühtegi kontot määrata, jätke väli tühjaks."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -79780,7 +80275,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Esimesel sisselogimisel luuakse ühendus olemasoleva sama e-posti aadressiga Silo kontoga, kui teenusepakkuja märgib selle kinnitatuks. Administraatori-, omaniku- ja hädaolukorra kontosid ei seota kunagi."
+      "value": "Esimesel sisselogimisel luuakse ühendus olemasoleva sama e-posti aadressiga CouchNight kontoga, kui teenusepakkuja märgib selle kinnitatuks. Administraatori-, omaniku- ja hädaolukorra kontosid ei seota kunagi."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -79792,13 +80287,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Igaüks, kelle kontrolli all on mõni e-posti aadress teie teenusepakkuja juures, saab üle võtta Silo konto, mis selle esimesena registreeris või määras (Silo ei kinnita e-posti aadresse). Sidumine logib selle konto kõikjal välja ja kustutab selle API-võtmed. Lülitage see sisse ainult siis, kui teie teenusepakkuja kinnitab iga e-posti aadressi ja inimesed ei saa oma aadressi ise muuta."
+      "value": "Igaüks, kelle kontrolli all on mõni e-posti aadress teie teenusepakkuja juures, saab üle võtta CouchNight konto, mis selle esimesena registreeris või määras (CouchNight ei kinnita e-posti aadresse). Sidumine logib selle konto kõikjal välja ja kustutab selle API-võtmed. Lülitage see sisse ainult siis, kui teie teenusepakkuja kinnitab iga e-posti aadressi ja inimesed ei saa oma aadressi ise muuta."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Väline sisselogimine pole selles serveris saadaval. Inimesed saavad sisse logida ainult Silo paroolidega."
+      "value": "Väline sisselogimine pole selles serveris saadaval. Inimesed saavad sisse logida ainult CouchNight paroolidega."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -79944,7 +80439,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo paroolid"
+      "value": "CouchNight paroolid"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -80092,7 +80587,7 @@
     },
     {
       "type": 0,
-      "value": " kinnitab sisselogimisel mõne neist e-posti aadressidest, ühendab Silo selle kasutaja tema kontoga."
+      "value": " kinnitab sisselogimisel mõne neist e-posti aadressidest, ühendab CouchNight selle kasutaja tema kontoga."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -80242,7 +80737,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Loob automaatselt Silo konto, kui keegi logib esimest korda teie teenusepakkuja kaudu sisse. Kui see on väljas, saavad sisse logida ainult juba ühendatud Silo kontod."
+      "value": "Loob automaatselt CouchNight konto, kui keegi logib esimest korda teie teenusepakkuja kaudu sisse. Kui see on väljas, saavad sisse logida ainult juba ühendatud CouchNight kontod."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -80304,7 +80799,7 @@
     },
     {
       "type": 0,
-      "value": " kasutavad inimesed ei saa sisse logida enne, kui te selle uuesti sisse lülitate. Nende Silo kontod ja ühendused teenusega "
+      "value": " kasutavad inimesed ei saa sisse logida enne, kui te selle uuesti sisse lülitate. Nende CouchNight kontod ja ühendused teenusega "
     },
     {
       "type": 1,
@@ -80326,7 +80821,7 @@
     },
     {
       "type": 0,
-      "value": " on uuesti sees. Silo kontod ja nende ühendused teenusega "
+      "value": " on uuesti sees. CouchNight kontod ja nende ühendused teenusega "
     },
     {
       "type": 1,
@@ -80362,7 +80857,7 @@
     },
     {
       "type": 0,
-      "value": " on välja lülitatud. Inimesed saavad sisse logida ainult Silo paroolidega."
+      "value": " on välja lülitatud. Inimesed saavad sisse logida ainult CouchNight paroolidega."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -80600,13 +81095,13 @@
     },
     {
       "type": 0,
-      "value": " on sisse lülitatud. Ainult Silo paroolidega sisselogimiseks lülitage see välja."
+      "value": " on sisse lülitatud. Ainult CouchNight paroolidega sisselogimiseks lülitage see välja."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Ükski sisselogimise teenusepakkuja pole sisse lülitatud, seega logivad inimesed sisse Silo paroolidega. Seadistamiseks valige ülalt teenusepakkuja."
+      "value": "Ükski sisselogimise teenusepakkuja pole sisse lülitatud, seega logivad inimesed sisse CouchNight paroolidega. Seadistamiseks valige ülalt teenusepakkuja."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -80626,7 +81121,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Looge Silo jaoks konfidentsiaalne klient ja lisage sellele see ümbersuunamise URI."
+      "value": "Looge CouchNight jaoks konfidentsiaalne klient ja lisage sellele see ümbersuunamise URI."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -80688,7 +81183,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Registreerige Silo oma teenusepakkuja juures"
+      "value": "Registreerige CouchNight oma teenusepakkuja juures"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -80748,7 +81243,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Ainult Silo paroolid."
+      "value": "Ainult CouchNight paroolid."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -80870,7 +81365,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Sisestage kasutajanimi, et näha selle inimese gruppide ja Silo rolli eelvaadet. Parooli pole vaja."
+      "value": "Sisestage kasutajanimi, et näha selle inimese gruppide ja CouchNight rolli eelvaadet. Parooli pole vaja."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -81074,7 +81569,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Kus Silo hoiab pildimaterjali, subtiitreid ja muid meediakogu faile."
+      "value": "Kus CouchNight hoiab pildimaterjali, subtiitreid ja muid meediakogu faile."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -81134,7 +81629,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo kontrollib ja kopeerib teie valitud failid enne ümberlülitamist. Kui avalik salvestusruum muutub, värskendatakse meediakogu pildimaterjali linke pärast taaskäivitust taustal. Teie vana salvestusruumi ei kustutata kunagi automaatselt."
+      "value": "CouchNight kontrollib ja kopeerib teie valitud failid enne ümberlülitamist. Kui avalik salvestusruum muutub, värskendatakse meediakogu pildimaterjali linke pärast taaskäivitust taustal. Teie vana salvestusruumi ei kustutata kunagi automaatselt."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -81366,7 +81861,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Teie uued salvestusruumi seaded on salvestatud, kuid Silo ei saanud automaatselt taaskäivituda. Uue salvestusruumi kasutamiseks taaskäivitage server."
+      "value": "Teie uued salvestusruumi seaded on salvestatud, kuid CouchNight ei saanud automaatselt taaskäivituda. Uue salvestusruumi kasutamiseks taaskäivitage server."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -81744,25 +82239,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Salvestamisel avaneb salvestusruumi teisaldamine. Saate alustada nullist või kopeerida profiilide avatarid, diagnostikapaketid ja kataloogitööde failid; Silo kontrollib enne ümberlülitamist mõlemat asukohta."
+      "value": "Salvestamisel avaneb salvestusruumi teisaldamine. Saate alustada nullist või kopeerida profiilide avatarid, diagnostikapaketid ja kataloogitööde failid; CouchNight kontrollib enne ümberlülitamist mõlemat asukohta."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Salvestamisel avaneb salvestusruumi teisaldamine. Saate alustada nullist või kopeerida failid praegusest S3-asukohast; Silo kontrollib enne ümberlülitamist mõlemat asukohta."
+      "value": "Salvestamisel avaneb salvestusruumi teisaldamine. Saate alustada nullist või kopeerida failid praegusest S3-asukohast; CouchNight kontrollib enne ümberlülitamist mõlemat asukohta."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo lukustab seadistatud privaatse ämbri käivitamisel. Valige see enne profiilide avataride, diagnostikapakettide või kataloogitööde failide salvestamist; hilisem muutmine nõuab salvestusruumi teisaldamist."
+      "value": "CouchNight lukustab seadistatud privaatse ämbri käivitamisel. Valige see enne profiilide avataride, diagnostikapakettide või kataloogitööde failide salvestamist; hilisem muutmine nõuab salvestusruumi teisaldamist."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "See asukoht lukustatakse, kui Silo salvestab esimese pildimaterjali. Üleslaaditud plakateid, kollektsioonide pildimaterjali ja brändingut ei saa uuesti alla laadida, seega valige ämber enne skannimist."
+      "value": "See asukoht lukustatakse, kui CouchNight salvestab esimese pildimaterjali. Üleslaaditud plakateid, kollektsioonide pildimaterjali ja brändingut ei saa uuesti alla laadida, seega valige ämber enne skannimist."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -83952,7 +84447,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Loeb uuesti nende ASS-subtiitritega MKV-failide päise, mis skanniti enne, kui Silo hakkas manustatud fonte bitikiirusest välja jätma, et neid ei transkooditaks bitikiiruse tõttu, millega neid tegelikult ei voogedastata."
+      "value": "Loeb uuesti nende ASS-subtiitritega MKV-failide päise, mis skanniti enne, kui CouchNight hakkas manustatud fonte bitikiirusest välja jätma, et neid ei transkooditaks bitikiiruse tõttu, millega neid tegelikult ei voogedastata."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -83976,7 +84471,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Loeb nende HDR-videote esimese kaadri, mis skanniti enne, kui Silo oskas HDR10+ tuvastada, iga faili kohta üks kord, et HDR10+ failid oleksid tähistatud kui HDR10+, mitte HDR10."
+      "value": "Loeb nende HDR-videote esimese kaadri, mis skanniti enne, kui CouchNight oskas HDR10+ tuvastada, iga faili kohta üks kord, et HDR10+ failid oleksid tähistatud kui HDR10+, mitte HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -83988,7 +84483,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Loeb nende tekstisubtiitritega MKV-failide radade loendi, mis skanniti enne, kui Silo hakkas subtiitrite radade numbreid salvestama, iga faili kohta üks kord, et rakendused saaksid manustatud subtiitreid näidata ilma serveripoolse eraldamiseta."
+      "value": "Loeb nende tekstisubtiitritega MKV-failide radade loendi, mis skanniti enne, kui CouchNight hakkas subtiitrite radade numbreid salvestama, iga faili kohta üks kord, et rakendused saaksid manustatud subtiitreid näidata ilma serveripoolse eraldamiseta."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -84396,7 +84891,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Kontrollib kinnitatud ja aktiivseid meediataotlusi Radarri, Sonarri ja Silo kataloogi alusel"
+      "value": "Kontrollib kinnitatud ja aktiivseid meediataotlusi Radarri, Sonarri ja CouchNight kataloogi alusel"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -87117,6 +87612,234 @@
     {
       "type": 0,
       "value": ")"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei saa kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontole sisse logida. Kui see oli tema seade, saab ta selle CouchNight rakenduses uuesti lisada."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Eemalda võti"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Juba sisse logitud seadmed töötavad edasi, kuni te need eemaldate. Selle võtmega ei saa uusi seadmeid lisada ja selle lisatud seadmed, mis alles ootavad, lükatakse tagasi. Kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight rakendus seadistab uue võtme, kui ta järgmine kord sisselogituna seadme lisab."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Kas eemaldada kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontovõti?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Seadme "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eemaldamine logib selle kohe kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontolt välja ja tühistab selle võtme: seade ei saa sellega enam sisse logida. Seadme uuesti kasutamiseks peab kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " selle CouchNight rakenduses uuesti lisama."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei saa seda kinnitust kasutada, et kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontole sisse logida."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Seadmed ja rakendused, mis logivad kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontole sisse CouchNight rakendusega, ilma paroolita."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Selle konto ükski seade ei kasuta CouchNight rakendust."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Seadmete laadimine ebaõnnestus."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendusega sisselogimine on selles serveris välja lülitatud, seega ei saa need seadmed sisse logida. Saate need siiski eemaldada."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Teise administraatori või omaniku seadmeid saab muuta ainult serveri omanik."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendus kasutab seda võtit kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " uute seadmete lisamiseks. Seadistatud: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Kontovõti puudub. Kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight rakendus seadistab selle, kui ta järgmine kord sisselogituna seadme lisab."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Eemalda kontovõti"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Kontovõti eemaldatud"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Sisselogimised, mille kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kinnitas seadmele, mis pole veel ühendust loonud."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Administraatori konto uus seade ootab, kuni kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " selle kinnitab seadmest, millesse ta on sisse logitud. Siin saate selle tagasi lükata."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Ootab kinnitust"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -90675,6 +91398,12 @@
       "value": "Konto on jõudnud profiilide limiidini"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Siin muudetud"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -90876,6 +91605,660 @@
     {
       "type": 0,
       "value": "Salvesta PIN-kood"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Luba uuesti"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Luba profiilil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " selles serveris tagasi tulla"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Tema rakendus saab profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " järgmisel sünkroonimisel tagasi lisada uue profiilina, ilma selle ajaloota selles serveris, kui rakenduse profiilide hulgas on endiselt profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ja sellel kontol on ruumi veel ühe profiili jaoks."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Kas lubada profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " uuesti?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "See muudatus on juba lähtestatud või muutis kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " seda uuesti. Loend on ajakohane."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Muutja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Seda muudatust uuendati pärast selle avamist, seega midagi ei lähtestatud. Lugege see loendis uuesti läbi ja lähtestage see siis, kui soovite seda endiselt teha."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Profiilid muutusid toimingu ajal, seega midagi ei muudetud. Loend on ajakohane; proovige uuesti, kui soovite seda endiselt teha."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Lähtesta"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Lähtesta ja eemalda PIN-kood"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Lähtesta muudatus väljal "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " profiilis "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Muudatuse lähtestamine ebaõnnestus."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " väli "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " saab tagasi väärtuse, mille profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " praegu pärib, nagu tema rakendus seda palub. Tema rakenduse muudatused kehtivad sellele taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "Väli "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " jääb samaks, kuni tema rakendus selle järgmine kord saadab. Pärast seda kehtivad tema rakenduse muudatused sellele taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "Profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " saab kohe tagasi tema rakenduse väärtuse ja tema rakenduse muudatused kehtivad sellele taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " väli "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " saab kohe tagasi väärtuse "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", mis pärineb tema rakendusest. Tema rakenduse muudatused kehtivad sellele taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "Profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " säilitab teie määratud PIN-koodi, kuni tema rakendus järgmine kord PIN-koodi saadab. Pärast seda kehtivad tema rakenduse muudatused sellele taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Tema rakendus saadab profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ilma PIN-koodita, seega eemaldab lähtestamine teie määratud PIN-koodi kohe. Seejärel saab igaüks, kes seda kontot kasutab, avada profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ilma PIN-koodita."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Kas lähtestada muudatus väljal "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " profiilis "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "kustutatud konto"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Need profiilid pärinevad kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " rakendusest. Siin tehtud muudatus jääb sellesse serverisse, kuni te selle lähtestate. See ei ole lukk: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " saab sama asja ka siin muuta."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Peida"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Peida märkus välja "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " kohta profiilis "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Märkuse peitmine ebaõnnestus."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Lasteprofiil"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Vanusepiir"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Vanuseklassifikatsiooni piir"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Nimi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Pilt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Taotlused"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Nõua vanuseklassifikatsiooni"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Eemaldatud selles serveris ("
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "). Tema rakendus ei lisa seda tagasi enne, kui te selle lubate."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Selles serveris tehtud muudatuste laadimine ebaõnnestus."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ei saa tagasi tema rakenduse nime "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", sest teisel siinsel profiilil on see nimi. Nimetage esmalt see profiil ümber ja seejärel lähtestage see muudatus uuesti."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "Profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " võib tagasi tulla, kui kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " rakendus järgmine kord sünkroonib ja selle profiilide hulgas on see endiselt olemas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "Profiil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " võib tagasi tulla tema rakenduse järgmisel sünkroonimisel, kui selle profiilide hulgas on see endiselt olemas. Kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telefonil paluti sünkroonida."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Lähtestatud. Muudatus jõuab kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " rakendusse selle järgmisel sünkroonimisel."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Lähtestatud. Kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telefonil paluti sünkroonida."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Eemaldaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "See asendas teie määratud väärtuse."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Määraja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " muutis seda ("
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "); teie määratud väärtus enam ei kehti."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Selles serveris muudetud"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (päritud)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Pilt puudub"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Puudub"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Väljas"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Sees"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Kohandatud pilt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "PIN-kood puudub"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN-kood määratud"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Lubatud"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Blokeeritud"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -91486,7 +92869,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Hallake Silo kasutajate juurdepääsu, vaikeväärtusi ja kutsumist."
+      "value": "Hallake CouchNight kasutajate juurdepääsu, vaikeväärtusi ja kutsumist."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -91854,7 +93237,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Lähtestuslinkide loomiseks määrake Silo avalik URL. "
+      "value": "Lähtestuslinkide loomiseks määrake CouchNight avalik URL. "
     },
     {
       "type": 8,
@@ -92012,7 +93395,7 @@
     },
     {
       "type": 0,
-      "value": " ei saa praegu Silo parooliga sisse logida. Parooli määramine lülitab selle konto jaoks parooliga sisselogimise uuesti sisse. Ühendatud sisselogimise teenusepakkuja töötab edasi."
+      "value": " ei saa praegu CouchNight parooliga sisse logida. Parooli määramine lülitab selle konto jaoks parooliga sisselogimise uuesti sisse. Ühendatud sisselogimise teenusepakkuja töötab edasi."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -92026,7 +93409,7 @@
     },
     {
       "type": 0,
-      "value": " ei saa praegu Silo parooliga sisse logida. Parooli määramine lülitab selle konto jaoks parooliga sisselogimise uuesti sisse. Ühendatud sisselogimise teenusepakkuja töötab edasi. Parooliga sisselogimine on serveris välja lülitatud, seega töötab parool alles siis, kui see on jaotises Seaded → Sisselogimine uuesti sisse lülitatud."
+      "value": " ei saa praegu CouchNight parooliga sisse logida. Parooli määramine lülitab selle konto jaoks parooliga sisselogimise uuesti sisse. Ühendatud sisselogimise teenusepakkuja töötab edasi. Parooliga sisselogimine on serveris välja lülitatud, seega töötab parool alles siis, kui see on jaotises Seaded → Sisselogimine uuesti sisse lülitatud."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -92147,6 +93530,148 @@
     {
       "type": 0,
       "value": "Parooli määramine"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Loo sisselogimislink"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Kõik seadmed kadunud"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Ühekordne link kasutajale "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", kui ta on kaotanud kõik oma seadmed. See avab lehe, mis annab talle CouchNight rakenduse jaoks koodi või laseb tal valida parooli. Link kehtib 24 tundi ja uus link asendab eelmise."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Saada e-postiga"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Looge link, et see kopeerida ja ise saata, või saatke see e-postiga aadressile "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Looge link, seejärel kopeerige see ja saatke ise. Sellel kontol pole e-posti aadressi, kuhu seda saata."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Looge link, seejärel kopeerige see ja saatke ise. Siit saatmiseks seadistage e-post jaotises „Seaded“."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Link saadeti aadressile "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". See aegub: "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Meiliserver ei kinnitanud kohaletoimetamist. Allolev link töötab endiselt: kopeerige see ja saatke see muul viisil."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Sisselogimislingi loomine ebaõnnestus."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Saatke see link ainult kasutajale "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Igaüks, kellel see on, saab sellele kontole sisse logida, kuni link on kasutatud või aegub ("
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Kohalik parooliga sisselogimine on selles serveris välja lülitatud, seega jätaks sisselogimislink vahele serveri sisselogimise teenusepakkuja. Paluge kasutajal "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " logida teenusepakkujaga sisse selle serveri saidil ja seejärel kasutada oma konto seadetes valikut „Ava CouchNightis“."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " sisselogimislink"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -93134,7 +94659,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Salvestatud teie profiilile kõigi Silo rakenduste jaoks"
+      "value": "Salvestatud teie profiilile kõigi CouchNight rakenduste jaoks"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -93664,7 +95189,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "See taotlus pärineb Silo rakendusest, mis saatis esituse sellesse telerisse. Kinnitage see selles rakenduses."
+      "value": "See taotlus pärineb CouchNight rakendusest, mis saatis esituse sellesse telerisse. Kinnitage see selles rakenduses."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -93802,13 +95327,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "See taotlus kinnitati Silo rakenduses."
+      "value": "See taotlus kinnitati CouchNight rakenduses."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "Teler lõpetas ootamise. Saatke esitus Silo rakendusest uuesti."
+      "value": "Teler lõpetas ootamise. Saatke esitus CouchNight rakendusest uuesti."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -93820,7 +95345,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "See taotlus aegus. Saatke esitus Silo rakendusest uuesti."
+      "value": "See taotlus aegus. Saatke esitus CouchNight rakendusest uuesti."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -93929,6 +95454,120 @@
     {
       "type": 0,
       "value": "Kinnita sisselogimine"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kood"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Kood on kopeeritud"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kopeeri kood"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Koodi ei õnnestunud kopeerida. Valige see ja kopeerige käsitsi."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "See kood on aegunud."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight ei saanud koodi luua. Proovige uuesti."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Vajutage nuppu „Ava CouchNight“, et jätkata selles seadmes CouchNight rakenduses. Kui rakendus pole installitud, installige see, naaske sellele vahelehele ja vajutage uuesti nuppu „Ava CouchNight“."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Selle serveri aadress on skannimiskoodi jaoks liiga pikk. Sisestage serveri aadress ja kood CouchNight rakenduses või kopeerige kood ja kleepige see sinna."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Ava CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Hangi uus kood"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Skannimiskood CouchNight rakenduse jaoks"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Selle serveri jaoks ei saa skannimiskoodi näidata. Sisestage serveri aadress ja kood CouchNight rakenduses või kopeerige kood ja kleepige see sinna."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Skannige see CouchNight rakenduse skanneriga või sisestage või kopeerige allolev serveri aadress ja kood."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Serveri aadress"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "See kood töötab ühe korra ja aegub mõne minuti pärast."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Ava CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "Lisage oma telefoni või tahvelarvuti CouchNight rakenduses see server aadressi järgi ja sisestage see kood, et oma konto luua. Igaüks, kellel on see kood, saab teie asemel liituda, seega ärge seda jagage."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Liitu selle koodiga"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Ava hoopis siloserver.org lingiga"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -94133,10 +95772,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Teie konto kasutab aadressi "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Jätka"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Kui lisate e-posti aadressi, saab see server saata teile sisselogimislingi, kui kaotate oma seadmed."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Midagi ei juhtu? Rakendus pole installitud – jätkake lihtsalt allpool."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " lisab kasutajaid oma sisselogimise teenusepakkuja kaudu. Logige selle kaudu sellel saidil sisse ja avage seejärel CouchNight oma konto seadetest."
     }
   ],
   "web.auth.invite.created": [
@@ -94165,6 +95840,18 @@
       "value": "Sisestage oma e-posti aadress ja valige parool. Sisselogimiseks kasutate oma e-posti aadressi."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Liituge oma telefoni või tahvelarvuti CouchNight rakendusega või valige sisselogimiseks parool."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-post (valikuline)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -94185,6 +95872,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Liitu CouchNight rakendusega"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Liitu hoopis CouchNight rakendusega"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -94285,6 +95984,30 @@
     {
       "type": 0,
       "value": "Kutse pole saadaval"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Kasuta hoopis parooli"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "@-märgiga kasutajanimi peab olema allpool sisestatav e-posti aadress."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Valige kasutajanimi."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "See kasutajanimi on juba kasutusel. Valige mõni muu."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -94536,7 +96259,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automaatne: Silo parooliga kontod logivad sisse selle parooliga, kõik teised kataloogiteenusega."
+      "value": "Automaatne: CouchNight parooliga kontod logivad sisse selle parooliga, kõik teised kataloogiteenusega."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -94874,7 +96597,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Ava Silo rakenduses"
+      "value": "Ava CouchNight rakenduses"
     }
   ],
   "web.auth.password": [
@@ -95241,6 +96964,126 @@
     {
       "type": 0,
       "value": "Logi sisse"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Tagasi koodi juurde"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Uue koodi saamiseks küsige selle serveri administraatorilt uut linki."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Sisselogimislink"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight ei saanud seda linki avada. Proovige uuesti."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Link töötab ühe korra ja kood kehtib mõne minuti. Installige esmalt CouchNight rakendus oma telefoni või tahvelarvutisse ja vajutage seejärel nuppu „Jätka“."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Administraator saatis teile selle lingi, et saaksite uuesti sisse logida. Jätkake, et saada CouchNight rakenduse jaoks kood või valida parool."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Hoidke see leht avatuna, kuni olete lõpetanud. Link on ära kasutatud, seega kaotate lehte uuesti laadides või sellelt lahkudes kõik, mis link teile andis."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Lahku"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Link on ära kasutatud. Kui lahkute, kaovad CouchNight rakenduse kood ja võimalus parool määrata ning teil on vaja uut linki."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Kas lahkuda sellelt lehelt?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "See on administraatori konto, seega saab selle lingiga ainult parooli määrata. Määrake parool, logige sisse selle serveri saidil ja avage seal oma konto seadetest CouchNight rakendus."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendus ei saa praegu selles serveris sisse logida, seega saab selle lingiga ainult parooli määrata."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Salvestamisel logitakse see konto kõigis seadmetes välja. CouchNight rakendusega sisse logitud seadmed logivad ise uuesti sisse."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Teie parool on salvestatud. Logige sellega sisse."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Kaotatud seadmed, mis kasutasid CouchNight rakendust, saavad endiselt sisse logida, kuni te need eemaldate. Pärast sisselogimist eemaldage need konto seadetes oma seadmete hulgast."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Valige parool"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "See server logib kasutajad sisse oma sisselogimise teenusepakkuja kaudu, seega see link ei tööta. Logige selle asemel sisse teenusepakkuja kaudu."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Määra hoopis parool"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Pääsege tagasi oma kontole"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "See link on juba kasutatud, asendatud uuemaga või aegunud. Küsige selle serveri administraatorilt uut linki."
     }
   ],
   "web.auth.signup.closed": [
@@ -109101,7 +110944,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo allkirjastab webhooke selle saladusega, et teie teenus saaks neid kontrollida. Salvestage see kohe – seda näidatakse ainult üks kord, kuid kadumise korral saate selle välja vahetada."
+      "value": "CouchNight allkirjastab webhooke selle saladusega, et teie teenus saaks neid kontrollida. Salvestage see kohe – seda näidatakse ainult üks kord, kuid kadumise korral saate selle välja vahetada."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -116145,7 +117988,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silo soovitused"
+      "value": "CouchNight soovitused"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -116599,7 +118442,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Laadige paigutus, mis on eksporditud teisest profiilist või teisest Silo serverist. Enne salvestamist näete, mis muutub."
+      "value": "Laadige paigutus, mis on eksporditud teisest profiilist või teisest CouchNight serverist. Enne salvestamist näete, mis muutub."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -116901,7 +118744,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "See eksport pärineb Silo uuemast versioonist."
+      "value": "See eksport pärineb CouchNight uuemast versioonist."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -116913,7 +118756,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "See ei ole Silo avalehe paigutuse eksport."
+      "value": "See ei ole CouchNight avalehe paigutuse eksport."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -117265,7 +119108,7 @@
     },
     {
       "type": 0,
-      "value": " kõigi jaoks. Kui Silo lõi kollektsiooni ainult selle rea jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
+      "value": " kõigi jaoks. Kui CouchNight lõi kollektsiooni ainult selle rea jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -117331,7 +119174,7 @@
             },
             {
               "type": 0,
-              "value": " kõigi jaoks. Kui Silo lõi kollektsiooni ainult selle rea jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
+              "value": " kõigi jaoks. Kui CouchNight lõi kollektsiooni ainult selle rea jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
             }
           ]
         },
@@ -117347,7 +119190,7 @@
             },
             {
               "type": 0,
-              "value": " kõigi jaoks. Kui Silo lõi kollektsiooni ainult ühe neist jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
+              "value": " kõigi jaoks. Kui CouchNight lõi kollektsiooni ainult ühe neist jaoks, eemaldab see ka selle kollektsiooni, kui miski muu seda ei kasuta."
             }
           ]
         }
@@ -120624,7 +122467,7 @@
     },
     {
       "type": 0,
-      "value": ") taastatakse Silo vaikeread ja nende kollektsioonide read eemaldatakse."
+      "value": ") taastatakse CouchNight vaikeread ja nende kollektsioonide read eemaldatakse."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -120638,7 +122481,7 @@
     },
     {
       "type": 0,
-      "value": ") taastatakse Silo vaikeread ja nende kollektsioonide read eemaldatakse. Avaleht ei muutu."
+      "value": ") taastatakse CouchNight vaikeread ja nende kollektsioonide read eemaldatakse. Avaleht ei muutu."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -120658,7 +122501,7 @@
     },
     {
       "type": 0,
-      "value": " lehtedele taastatakse Silo vaikeread."
+      "value": " lehtedele taastatakse CouchNight vaikeread."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -120716,7 +122559,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Avalehele taastatakse read, millega Silo alustab."
+              "value": "Avalehele taastatakse read, millega CouchNight alustab."
             }
           ]
         },
@@ -120732,7 +122575,7 @@
             },
             {
               "type": 0,
-              "value": " lehele taastatakse read, millega Silo alustab."
+              "value": " lehele taastatakse read, millega CouchNight alustab."
             }
           ]
         },
@@ -120740,7 +122583,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Avalehele ja kõigile meediakogude lehtedele taastatakse read, millega Silo alustab."
+              "value": "Avalehele ja kõigile meediakogude lehtedele taastatakse read, millega CouchNight alustab."
             }
           ]
         },
@@ -120748,7 +122591,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Kõigile meediakogude lehtedele taastatakse read, millega Silo alustab."
+              "value": "Kõigile meediakogude lehtedele taastatakse read, millega CouchNight alustab."
             }
           ]
         }
@@ -121011,7 +122854,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rida asendatakse Silo vaikeridadega."
+                      "value": " rida asendatakse CouchNight vaikeridadega."
                     }
                   ]
                 },
@@ -121026,7 +122869,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rida asendatakse Silo vaikeridadega."
+                      "value": " rida asendatakse CouchNight vaikeridadega."
                     }
                   ]
                 }
@@ -121061,7 +122904,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rida asendatakse Silo vaikeridadega."
+                      "value": " rida asendatakse CouchNight vaikeridadega."
                     }
                   ]
                 },
@@ -121084,7 +122927,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rida asendatakse Silo vaikeridadega."
+                      "value": " rida asendatakse CouchNight vaikeridadega."
                     }
                   ]
                 }
@@ -121106,7 +122949,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Avalehele lisatakse Silo vaikeread."
+              "value": "Avalehele lisatakse CouchNight vaikeread."
             }
           ]
         },
@@ -121122,7 +122965,7 @@
             },
             {
               "type": 0,
-              "value": " lehele lisatakse Silo vaikeread."
+              "value": " lehele lisatakse CouchNight vaikeread."
             }
           ]
         }
@@ -127826,7 +129669,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo ei saa seda faili teisendada vormingusse, mida see seade suudab esitada."
+      "value": "CouchNight ei saa seda faili teisendada vormingusse, mida see seade suudab esitada."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -127922,7 +129765,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo ei leidnud viisi selle faili esitamiseks selles seadmes. Proovige mõnda teist versiooni, kui see on saadaval."
+      "value": "CouchNight ei leidnud viisi selle faili esitamiseks selles seadmes. Proovige mõnda teist versiooni, kui see on saadaval."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -128010,13 +129853,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo ei saanud praegu esitust alustada. Proovige uuesti."
+      "value": "CouchNight ei saanud praegu esitust alustada. Proovige uuesti."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo ei saanud praegu esitust uuendada. Proovige uuesti."
+      "value": "CouchNight ei saanud praegu esitust uuendada. Proovige uuesti."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -128040,7 +129883,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo ei tea sellest failist veel piisavalt, et esitust planeerida. Proovige uuesti, kui skannimine on lõppenud."
+      "value": "CouchNight ei tea sellest failist veel piisavalt, et esitust planeerida. Proovige uuesti, kui skannimine on lõppenud."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -128064,7 +129907,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo ei suutnud seda faili lugeda. See näib olevat tühi või kahjustatud. Asendage fail ja skannige seejärel meediakogu uuesti."
+      "value": "CouchNight ei suutnud seda faili lugeda. See näib olevat tühi või kahjustatud. Asendage fail ja skannige seejärel meediakogu uuesti."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -128088,7 +129931,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo ei suutnud valitud subtiitreid selle seadme jaoks ette valmistada. Proovige mõnda teist rada."
+      "value": "CouchNight ei suutnud valitud subtiitreid selle seadme jaoks ette valmistada. Proovige mõnda teist rada."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -129542,7 +131385,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo ei saanud seda faili lugeda. See näib olevat tühi või kahjustatud."
+      "value": "CouchNight ei saanud seda faili lugeda. See näib olevat tühi või kahjustatud."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -129826,7 +131669,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo ei saanud esitust alustada."
+      "value": "CouchNight ei saanud esitust alustada."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -133158,7 +135001,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silos või allalaadimisautomaatikas tekkis tõrge. Kui midagi ei edastatud, saate selle eemaldada."
+      "value": "CouchNightis või allalaadimisautomaatikas tekkis tõrge. Kui midagi ei edastatud, saate selle eemaldada."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -134632,7 +136475,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Teised brauserid ja rakendused peavad uue parooliga uuesti sisse logima. See brauser jääb sisselogituks ja API-võtmed töötavad edasi."
+      "value": "Teised brauserid ja rakendused logitakse välja. See brauser jääb sisselogituks ja API-võtmed töötavad edasi."
     }
   ],
   "web.settings.account.password.title": [
@@ -134734,7 +136577,7 @@
     },
     {
       "type": 0,
-      "value": " kaudu sisse logida. Edaspidi logige sisse oma Silo parooliga. Server lubab seda ainult siis, kui teie kontole saab veel muul viisil sisse logida."
+      "value": " kaudu sisse logida. Edaspidi logige sisse oma CouchNight parooliga. Server lubab seda ainult siis, kui teie kontole saab veel muul viisil sisse logida."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -134816,7 +136659,7 @@
     },
     {
       "type": 0,
-      "value": " on ainus viis teie kontole sisse logida, seega ei saa selle ühendust katkestada. Paluge esmalt administraatoril teile Silo parool määrata."
+      "value": " on ainus viis teie kontole sisse logida, seega ei saa selle ühendust katkestada. Paluge esmalt administraatoril teile CouchNight parool määrata."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -134844,7 +136687,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Teie kontol pole Silo parooli, millega seda kinnitada. Paluge administraatoril teenusepakkuja teie eest ühendada."
+      "value": "Teie kontol pole CouchNight parooli, millega seda kinnitada. Paluge administraatoril teenusepakkuja teie eest ühendada."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -134908,7 +136751,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "See pole teie praegune Silo parool."
+      "value": "See pole teie praegune CouchNight parool."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -134956,7 +136799,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Kinnitage oma Silo parool ja sisestage seejärel oma teenuse "
+      "value": "Kinnitage oma CouchNight parool ja sisestage seejärel oma teenuse "
     },
     {
       "type": 1,
@@ -134972,13 +136815,13 @@
     },
     {
       "type": 0,
-      "value": " kaudu, mitte Silo parooliga."
+      "value": " kaudu, mitte CouchNight parooliga."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Kinnitage oma Silo parool, et ühendada selles seadmes kasutatav teenuse "
+      "value": "Kinnitage oma CouchNight parool, et ühendada selles seadmes kasutatav teenuse "
     },
     {
       "type": 1,
@@ -134994,13 +136837,13 @@
     },
     {
       "type": 0,
-      "value": " kaudu, mitte Silo parooliga."
+      "value": " kaudu, mitte CouchNight parooliga."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Kinnitage oma Silo parool, et ühendada selles seadmes kasutaja "
+      "value": "Kinnitage oma CouchNight parool, et ühendada selles seadmes kasutaja "
     },
     {
       "type": 1,
@@ -135024,13 +136867,13 @@
     },
     {
       "type": 0,
-      "value": " kaudu, mitte Silo parooliga."
+      "value": " kaudu, mitte CouchNight parooliga."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Kinnitage oma Silo parool ja logige seejärel sisse teenuses "
+      "value": "Kinnitage oma CouchNight parool ja logige seejärel sisse teenuses "
     },
     {
       "type": 1,
@@ -135046,7 +136889,7 @@
     },
     {
       "type": 0,
-      "value": " kaudu, mitte Silo parooliga."
+      "value": " kaudu, mitte CouchNight parooliga."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -135110,7 +136953,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo parool"
+      "value": "CouchNight parool"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -135448,7 +137291,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Võtmed lubavad skriptidel ja rakendustel teie Silo andmeid ilma paroolita lugeda ja värskendada."
+      "value": "Võtmed lubavad skriptidel ja rakendustel teie CouchNight andmeid ilma paroolita lugeda ja värskendada."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -135509,6 +137352,520 @@
     {
       "type": 0,
       "value": "Kuidas seda võtit kasutada"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Muudatuse tegemine ebaõnnestus. Proovige uuesti."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Seadet saab kinnitada ainult leibkonna põhiprofiil. Kinnitamiseks lülituge sellele profiilile."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " on kinnitatud"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Kinnita seade"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " saab teie kontole CouchNight rakendusega sisse logida, kuni selle eemaldate. Kinnitage see ainult siis, kui just seadistasite selle."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Kas kinnitada seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Lükka seade tagasi"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei saa teie kontole sisse logida. Kui see oli teie seade, lisage see CouchNight rakenduses uuesti."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Kas lükata seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tagasi?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Eemalda seade"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Seadme "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eemaldamine logib selle kohe välja ja lõpetab selle võtme kehtivuse: seade ei saa sellega enam sisse logida. Seadme uuesti kasutamiseks lisage see CouchNight rakenduses uuesti."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Kas eemaldada seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Võta kinnitus tagasi"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei saa seda kinnitust kasutada, et teie kontole sisse logida."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Kas võtta seadme "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " kinnitus tagasi?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Salvestamine…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " on tagasi lükatud"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Seadmed ja rakendused, mis logivad teie kontole sisse CouchNight rakendusega ilma paroolita."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Seadmed"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Teie kontol ei kasuta ükski seade CouchNight rakendust."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Seadme eemaldamine logib selle välja ja lõpetab selle võtme kehtivuse. Seansi väljalogimine seadet ei eemalda: seade logib oma võtmega uuesti sisse."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Teie seadmete laadimine ebaõnnestus."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Seadmete laadimine…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendusega sisselogimine on selles serveris välja lülitatud, seega need seadmed ei saa sisse logida ja ootel seadmeid ei saa kinnitada. Saate need siiski eemaldada."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Teie CouchNight rakendus kasutab seda võtit teie uute seadmete lisamiseks. Seadistatud "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Konto võti puudub. Teie CouchNight rakendus seadistab selle järgmisel korral, kui lisate sisselogituna seadme."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Konto võti"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Selle seadme kinnitamiseks sisestage põhiprofiili PIN."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Sisselogimised, mille kinnitasite seadmele, mis pole veel ühendust loonud."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Eelnevalt kinnitatud sisselogimiste laadimine ebaõnnestus."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Eelnevalt kinnitatud"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Värskenda CouchNight rakenduse seadmeid"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " on eemaldatud"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Lubas kasutaja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Kinnita"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Kinnita seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Lükka tagasi"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Lükka seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tagasi"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Aadressilt "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Sisselogimine pole võimalik: selle sisselogimise teenusepakkuja konto pole enam seotud"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Muu rakendus"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendus"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Viimati sisse logitud "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Pole veel oma võtmega sisse loginud"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Eelnevalt kinnitatud · aegub "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Kontrollitud sisselogimise teenusepakkuja kaudu"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Eemalda"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Eemalda seade "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Lisatud ühekordse koodiga serveri veebilehelt"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Lisatud teise seadme CouchNight rakendusega"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Lisatud sisselogituna"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Ootab kinnitust kuni "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Võta tagasi"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Võta seadme "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " kinnitus tagasi"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendusega sisse logitud seadmed logivad ise uuesti sisse. Selle peatamiseks "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "eemaldage seade"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "CouchNight rakenduse seadmed"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendusega sisselogimine pole selles serveris saadaval, seega need seadmed ei saa sisse logida. Saate need siiski eemaldada."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Uus seade palus teie kontole CouchNight rakendusega sisse logida. Kinnitage see ainult siis, kui just seadistasite selle."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Ootab teie kinnitust"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Kinnitus on tagasi võetud"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -135712,7 +138069,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo rakendus või veebisait"
+      "value": "CouchNight rakendus või veebisait"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -135806,7 +138163,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Jellyfini rakendustes on ainult kaks välja ja need ei küsi kunagi profiili, seetõttu lisatakse siin profiili nimi ja PIN. Silo sisselogimiskuval seda vormingut ei aktsepteerita."
+      "value": "Jellyfini rakendustes on ainult kaks välja ja need ei küsi kunagi profiili, seetõttu lisatakse siin profiili nimi ja PIN. CouchNight sisselogimiskuval seda vormingut ei aktsepteerita."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -135840,19 +138197,19 @@
     },
     {
       "type": 0,
-      "value": " kaudu ja valige sisselogimiskuval „Jätka kasutajana“. Silo parooli pole vaja sisestada."
+      "value": " kaudu ja valige sisselogimiskuval „Jätka kasutajana“. CouchNight parooli pole vaja sisestada."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "See konto logib sisse välise teenusepakkuja kaudu, mitte Silo parooliga, ja ühilduvus-API aktsepteerib ainult Silo paroole. Kasutage Silo rakendust või küsige administraatorilt parooliga sisselogimisega kontot."
+      "value": "See konto logib sisse välise teenusepakkuja kaudu, mitte CouchNight parooliga, ja ühilduvus-API aktsepteerib ainult CouchNight paroole. Kasutage CouchNight rakendust või küsige administraatorilt parooliga sisselogimisega kontot."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Administraator on selles serveris parooliga sisselogimise välja lülitanud ja ühilduvus-API aktsepteerib ainult Silo paroole. Kasutage selle asemel Silo rakendust."
+      "value": "Administraator on selles serveris parooliga sisselogimise välja lülitanud ja ühilduvus-API aktsepteerib ainult CouchNight paroole. Kasutage selle asemel CouchNight rakendust."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -135864,13 +138221,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Silo sisselogimiskuvad ei paku sellele kontole sobivat parooliga sisselogimist ja konto pole ühendatud ühegi sisselogimise teenusepakkujaga. Ühendage see jaotises „Seaded → Konto“ või pöörduge administraatori poole."
+      "value": "CouchNight sisselogimiskuvad ei paku sellele kontole sobivat parooliga sisselogimist ja konto pole ühendatud ühegi sisselogimise teenusepakkujaga. Ühendage see jaotises „Seaded → Konto“ või pöörduge administraatori poole."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Selles serveris on parooliga sisselogimine välja lülitatud, seega peidavad Silo rakendused ja telerid paroolivormi. Taastekontona saab see konto siiski kasutada oma parooli sellel veebisaidil aadressil "
+      "value": "Selles serveris on parooliga sisselogimine välja lülitatud, seega peidavad CouchNight rakendused ja telerid paroolivormi. Taastekontona saab see konto siiski kasutada oma parooli sellel veebisaidil aadressil "
     },
     {
       "type": 8,
@@ -135904,7 +138261,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Silo telefonirakendused ei paku sellele kontole sisselogimisvõimalust"
+      "value": "CouchNight telefonirakendused ei paku sellele kontole sisselogimisvõimalust"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -135924,7 +138281,7 @@
     },
     {
       "type": 0,
-      "value": ", mitte Silo parool. Profiili PIN-i küsitakse eraldi rakenduses."
+      "value": ", mitte CouchNight parool. Profiili PIN-i küsitakse eraldi rakenduses."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -136002,7 +138359,7 @@
     },
     {
       "type": 0,
-      "value": " ja logige seal sisse. Silo parooli pole vaja sisestada."
+      "value": " ja logige seal sisse. CouchNight parooli pole vaja sisestada."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -136042,7 +138399,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Need mandaadid ei tööta Silo sisselogimiskuval."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Need mandaadid ei tööta CouchNight sisselogimiskuval."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -136054,19 +138411,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo iPhone’i, Apple TV, Androidi ja Android TV jaoks ning see veebisait."
+      "value": "CouchNight iPhone’i, Apple TV, Androidi ja Android TV jaoks ning see veebisait."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo iPhone’i, Apple TV, Androidi ja Android TV jaoks ning see veebisait. Ärge lisage siin kummassegi välja märki #."
+      "value": "CouchNight iPhone’i, Apple TV, Androidi ja Android TV jaoks ning see veebisait. Ärge lisage siin kummassegi välja märki #."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Silo enda rakendustele"
+      "value": "CouchNight enda rakendustele"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -136114,7 +138471,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Sisestage see täielikult ja lisage ikkagi #PIN. Silo jagab teksti ainult viimase märgi # kohalt."
+      "value": "Sisestage see täielikult ja lisage ikkagi #PIN. CouchNight jagab teksti ainult viimase märgi # kohalt."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -136176,7 +138533,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Kasutasite Silo rakenduse aadressi"
+      "value": "Kasutasite CouchNight rakenduse aadressi"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -136288,7 +138645,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Seadme juhtelemendid pole saadaval, kuni Silo on kinnitanud, milliseid seadistusi see server toetab."
+      "value": "Seadme juhtelemendid pole saadaval, kuni CouchNight on kinnitanud, milliseid seadistusi see server toetab."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -136476,7 +138833,7 @@
     },
     {
       "type": 0,
-      "value": " See leht näitab, kuidas Silo on igas seadmes seadistatud – mitte seda, mida keegi vaatas. Vaatamisajalugu jääb iga profiili jaoks privaatseks."
+      "value": " See leht näitab, kuidas CouchNight on igas seadmes seadistatud – mitte seda, mida keegi vaatas. Vaatamisajalugu jääb iga profiili jaoks privaatseks."
     }
   ],
   "web.settings.device.rename": [
@@ -137974,7 +140331,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Importige vaatamisajalugu välisest meediaserverist Silo profiili."
+      "value": "Importige vaatamisajalugu välisest meediaserverist CouchNight profiili."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -138530,7 +140887,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Plakatite suurust ja menüüd saab muuta, kui teie server kasutab Silo uuemat versiooni."
+      "value": "Plakatite suurust ja menüüd saab muuta, kui teie server kasutab CouchNight uuemat versiooni."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -138990,7 +141347,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Sisselogimisandmed Silo rakenduste ja Jellyfiniga ühilduvate rakenduste jaoks."
+      "value": "Sisselogimisandmed CouchNight rakenduste ja Jellyfiniga ühilduvate rakenduste jaoks."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -139618,7 +141975,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Kogu kontole: Silo bot saadab otsesõnumeid, mis hõlmavad kõiki selle konto profiile. Teil peab olema botiga ühine Discordi server."
+      "value": "Kogu kontole: CouchNight bot saadab otsesõnumeid, mis hõlmavad kõiki selle konto profiile. Teil peab olema botiga ühine Discordi server."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -140569,6 +142926,54 @@
     {
       "type": 0,
       "value": "Olete võrguühenduseta, seega seda muudatust ei salvestatud"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Hangi CouchNight rakenduse kood"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Lisage oma telefoni või tahvelarvuti CouchNight rakenduses see server selle aadressi järgi ja sisestage see kood. Igaüks, kellel on see kood, saab sellele kontole sisse logida, seega ärge jagage seda."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "CouchNight rakenduse kood"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Logige oma telefoni või tahvelarvuti CouchNight rakendus sellele kontole sisse ilma paroolita."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Ei õnnestunud kontrollida, kas see brauser saab CouchNight rakenduse koodi hankida."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "CouchNight rakenduse koodi saab hankida ainult leibkonna põhiprofiil. Lülituge sellele profiilile ja proovige uuesti."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "CouchNight rakenduse koodi hankimiseks sisestage põhiprofiili PIN."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight rakendus"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -141976,7 +144381,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Piirake, kui palju ribalaiust esitus kasutada tohib. Valiku „Piiranguta“ korral valib Silo bitikiiruse valitud eraldusvõime järgi."
+      "value": "Piirake, kui palju ribalaiust esitus kasutada tohib. Valiku „Piiranguta“ korral valib CouchNight bitikiiruse valitud eraldusvõime järgi."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -142090,7 +144495,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Kui kaugele tagasi- ja edasikerimine hüppab. Need kuuluvad aktiivsele profiilile ja järgivad seda toetatud Silo rakendustes."
+      "value": "Kui kaugele tagasi- ja edasikerimine hüppab. Need kuuluvad aktiivsele profiilile ja järgivad seda toetatud CouchNight rakendustes."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -142220,13 +144625,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Saadaval, kui Silo on kontrollinud, mida see server toetab."
+      "value": "Saadaval, kui CouchNight on kontrollinud, mida see server toetab."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Jätab „Eelmises osas…“ kokkuvõtted automaatselt vahele, kui Silo suudab need tuvastada."
+      "value": "Jätab „Eelmises osas…“ kokkuvõtted automaatselt vahele, kui CouchNight suudab need tuvastada."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -143547,6 +145952,12 @@
       "value": "Sisse logitud"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "See seade logib ise uuesti sisse"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -143629,6 +146040,24 @@
     {
       "type": 0,
       "value": "Seaded"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Logi uuesti sisse"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Seadmete haldamiseks logige uuesti sisse"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Hallake oma seadmeid CouchNight rakenduses."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -143820,7 +146249,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Milliseid subtiitreid Silo selle profiili jaoks valib."
+      "value": "Milliseid subtiitreid CouchNight selle profiili jaoks valib."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -145326,7 +147755,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Järjestab teie Silo vaatamisloendi teenuse "
+      "value": "Järjestab teie CouchNight vaatamisloendi teenuse "
     },
     {
       "type": 1,
@@ -145388,7 +147817,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Looge teenusepakkujapõhine webhooki lõpp-punkt ja valige Silo vaikeprofiil."
+      "value": "Looge teenusepakkujapõhine webhooki lõpp-punkt ja valige CouchNight vaikeprofiil."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -145872,7 +148301,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Vastendage iga väline kasutaja Silo profiiliga. Vastendamata kasutajaid eiratakse."
+      "value": "Vastendage iga väline kasutaja CouchNight profiiliga. Vastendamata kasutajaid eiratakse."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -146120,7 +148549,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Sünkroonib lemmikud vastendatud Silo profiili."
+      "value": "Sünkroonib lemmikud vastendatud CouchNight profiili."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -146132,7 +148561,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo salvestab ainult vaatamise lõpetamise, mitte pooleliolevat olekut."
+      "value": "CouchNight salvestab ainult vaatamise lõpetamise, mitte pooleliolevat olekut."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -146406,7 +148835,7 @@
     },
     {
       "type": 0,
-      "value": ". User Data Saved käivitub ka esituse ajal; Silo eirab neid saadetisi. Jätke "
+      "value": ". User Data Saved käivitub ka esituse ajal; CouchNight eirab neid saadetisi. Jätke "
     },
     {
       "type": 8,
@@ -146420,7 +148849,7 @@
     },
     {
       "type": 0,
-      "value": " välja lülitatuks – Silo eirab seda ja see tekitab palju liiklust."
+      "value": " välja lülitatuks – CouchNight eirab seda ja see tekitab palju liiklust."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -146498,7 +148927,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex ei saada webhooki, kui keegi märgib üksuse käsitsi vaadatuks või vaatamata, seega jõuab Silosse ainult esitus."
+      "value": "Plex ei saada webhooki, kui keegi märgib üksuse käsitsi vaadatuks või vaatamata, seega jõuab CouchNightisse ainult esitus."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -146594,7 +149023,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "See fail ei ole Silo profiili eksport või on see pärit Silo uuemast versioonist."
+      "value": "See fail ei ole CouchNight profiili eksport või on see pärit CouchNight uuemast versioonist."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -146814,13 +149243,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Silo enda rakendused iOS-ile, Androidile ja telerile töötavad kohe. Silo saab vastata ka Jellyfini jaoks loodud rakendustele."
+      "value": "CouchNight enda rakendused iOS-ile, Androidile ja telerile töötavad kohe. CouchNight saab vastata ka Jellyfini jaoks loodud rakendustele."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin ja teised logivad sisse ning esitavad sisu Silo ühilduvus-API kaudu."
+      "value": "Infuse, Findroid, VidHub, Swiftfin ja teised logivad sisse ning esitavad sisu CouchNight ühilduvus-API kaudu."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -146838,7 +149267,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Ainult Silo rakendused"
+      "value": "Ainult CouchNight rakendused"
     }
   ],
   "web.setup.connect.title": [
@@ -146856,7 +149285,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Kui olete valmis, lisage haldusalas meediakogu ja Silo alustab skannimist."
+      "value": "Kui olete valmis, lisage haldusalas meediakogu ja CouchNight alustab skannimist."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -146892,7 +149321,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Alusta Silo kasutamist"
+      "value": "Alusta CouchNight kasutamist"
     }
   ],
   "web.setup.done.starting": [
@@ -146904,7 +149333,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo on valmis"
+      "value": "CouchNight on valmis"
     }
   ],
   "web.setup.features.downloads": [
@@ -147072,7 +149501,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo salvestab lubatud teenusepakkujate, näiteks TheIntroDB, markerid. Ülesanne „Sünkrooni veebimarkerid“ toob vaikimisi iga päev kell 03:00 (serveri aja järgi) puuduvad markerid ja värskendab salvestatud markereid."
+      "value": "CouchNight salvestab lubatud teenusepakkujate, näiteks TheIntroDB, markerid. Ülesanne „Sünkrooni veebimarkerid“ toob vaikimisi iga päev kell 03:00 (serveri aja järgi) puuduvad markerid ja värskendab salvestatud markereid."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -147138,7 +149567,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Eemaldab meediakogu ja kõik, mida Silo selle kohta teada sai. Teie kettal olevaid faile ei puudutata."
+      "value": "Eemaldab meediakogu ja kõik, mida CouchNight selle kohta teada sai. Teie kettal olevaid faile ei puudutata."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -147202,7 +149631,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Suunake Silo kaustadesse, kus teie failid asuvad. Iga meediakogu sisaldab üht tüüpi meediat ja seda skannitakse oma ajakava järgi."
+      "value": "Suunake CouchNight kaustadesse, kus teie failid asuvad. Iga meediakogu sisaldab üht tüüpi meediat ja seda skannitakse oma ajakava järgi."
     }
   ],
   "web.setup.library.listTitle": [
@@ -147384,7 +149813,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Kui seade ei saa faili sellisena esitada, teisendab Silo selle jooksvalt. GPU teeb selle odavaks; ilma selleta töötab see CPU-l."
+      "value": "Kui seade ei saa faili sellisena esitada, teisendab CouchNight selle jooksvalt. GPU teeb selle odavaks; ilma selleta töötab see CPU-l."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -147420,7 +149849,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Teisendab HDR-video SDR-iks ekraanidele, mis HDR-i näidata ei saa. Iga viis tuleb lubada, enne kui Silo seda kasutab."
+      "value": "Teisendab HDR-video SDR-iks ekraanidele, mis HDR-i näidata ei saa. Iga viis tuleb lubada, enne kui CouchNight seda kasutab."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -147452,7 +149881,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Väärtusega „Väljas“ videot kunagi ümber ei kodeerita. Silo pakib failid siiski ümber ja teisendab heli seadmete jaoks, mis seda vajavad."
+      "value": "Väärtusega „Väljas“ videot kunagi ümber ei kodeerita. CouchNight pakib failid siiski ümber ja teisendab heli seadmete jaoks, mis seda vajavad."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -147578,7 +150007,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo loeb kliendi tegeliku aadressi nendest puhverserverite vahemikest. Jätke tühjaks, et usaldada ainult privaatvõrke."
+      "value": "CouchNight loeb kliendi tegeliku aadressi nendest puhverserverite vahemikest. Jätke tühjaks, et usaldada ainult privaatvõrke."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -147596,7 +150025,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo taaskäivitub, et kasutada uut salvestusruumi. Seadistamine jätkub, kui Silo on taas töös."
+      "value": "CouchNight taaskäivitub, et kasutada uut salvestusruumi. Seadistamine jätkub, kui CouchNight on taas töös."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -147632,7 +150061,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Koht, kus Silo hoiab pildimaterjali, subtiitreid ja muid meediakogu faile."
+      "value": "Koht, kus CouchNight hoiab pildimaterjali, subtiitreid ja muid meediakogu faile."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -147788,7 +150217,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Lukustatud: Silo registreerib seadistatud privaatse bucketi käivitamisel, isegi kui see on tühi. Ka salvestatud meediakogu failid lukustavad selle asukoha. Muutke seda jaotises Haldus › Server › Salvestusruum."
+      "value": "Lukustatud: CouchNight registreerib seadistatud privaatse bucketi käivitamisel, isegi kui see on tühi. Ka salvestatud meediakogu failid lukustavad selle asukoha. Muutke seda jaotises Haldus › Server › Salvestusruum."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -147884,13 +150313,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo käivitub ise uuesti ainult siis, kui Docker, Kubernetes või systemd on seadistatud seda taaskäivitama. Vastasel juhul käivitage Silo ise uuesti. Seadistamine jätkub, kui Silo on taas töös."
+      "value": "CouchNight käivitub ise uuesti ainult siis, kui Docker, Kubernetes või systemd on seadistatud seda taaskäivitama. Vastasel juhul käivitage CouchNight ise uuesti. Seadistamine jätkub, kui CouchNight on taas töös."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo pole veel taaskäivitunud"
+      "value": "CouchNight pole veel taaskäivitunud"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -148014,7 +150443,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Kui failil pole subtiitreid soovitud keeles, saab Silo need hankida. Iga allikas vajab oma tasuta kontot või API-võtit."
+      "value": "Kui failil pole subtiitreid soovitud keeles, saab CouchNight need hankida. Iga allikas vajab oma tasuta kontot või API-võtit."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -148954,7 +151383,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Selles videos pole heli, mida Silo saaks lugeda."
+      "value": "Selles videos pole heli, mida CouchNight saaks lugeda."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -151340,7 +153769,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Avage see kutse Silo rakenduses või jätkake brauseris."
+      "value": "Avage see kutse CouchNight rakenduses või jätkake brauseris."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -151364,7 +153793,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Ava Silo rakenduses"
+      "value": "Ava CouchNight rakenduses"
     }
   ],
   "web.watchTogether.invite.title": [

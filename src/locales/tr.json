@@ -215,6 +215,12 @@
       "value": "Bu, zaten bu hesaba bağlı."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Bu kod bilinmiyor, kullanılmış ya da süresi dolmuş. Sunucunun sayfasından yeni bir kod alın."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Bu değerin türü yanlış."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Bu anahtar bu sunucuda zaten kullanılıyor."
     }
   ],
   "error.field.malformed_form": [
@@ -2541,6 +2553,30 @@
     {
       "type": 0,
       "value": "Otomatik"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "“Yalnızca doğrudan” seçeneği, kullanılabilir olduğunda yerel ağ bağlantısını yine de kullanır."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Bağlantı yolu"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Otomatik"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Yalnızca doğrudan"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5288,7 +5324,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Bu kurallar her Silo sürümüyle birlikte gelir ve her zaman geçerlidir — Silo’yu yükseltmek, geçersiz kılmalarınıza dokunmadan bunları günceller. Aşağıda özetler yer alır; her kartın altındaki Rego kaynağı esas alınan sürümdür."
+      "value": "Bu kurallar her CouchNight sürümüyle birlikte gelir ve her zaman geçerlidir — CouchNight’ı yükseltmek, geçersiz kılmalarınıza dokunmadan bunları günceller. Aşağıda özetler yer alır; her kartın altındaki Rego kaynağı esas alınan sürümdür."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5832,7 +5868,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Bu geçersiz kılma devre dışı: geçersiz kılmalar listesinden yeniden etkinleştirilene kadar Silo temel kuralları değişmeden uygulanır."
+      "value": "Bu geçersiz kılma devre dışı: geçersiz kılmalar listesinden yeniden etkinleştirilene kadar CouchNight temel kuralları değişmeden uygulanır."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6430,7 +6466,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Temeli Silo belirler"
+      "value": "Temeli CouchNight belirler"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6702,7 +6738,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Hane erişim kuralları: Silo’nun varsayılan olarak izin verdikleri ve bunları nerede sıkılaştırdığınız."
+      "value": "Hane erişim kuralları: CouchNight’ın varsayılan olarak izin verdikleri ve bunları nerede sıkılaştırdığınız."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9482,7 +9518,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Bu yolu içeren bir Silo kitaplık klasörü yok. Bu kaynak için bir yol eşlemesi ekleyin veya kitaplık klasörlerini kontrol edin."
+      "value": "Bu yolu içeren bir CouchNight kitaplık klasörü yok. Bu kaynak için bir yol eşlemesi ekleyin veya kitaplık klasörlerini kontrol edin."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9506,7 +9542,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo bu yolu inceleyemedi."
+      "value": "CouchNight bu yolu inceleyemedi."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9518,7 +9554,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo’nun bu yolu okuma izni yok."
+      "value": "CouchNight’ın bu yolu okuma izni yok."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10348,7 +10384,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo bu kimlik bilgilerine zaten sahip — yeniden girmenize gerek yok."
+      "value": "CouchNight bu kimlik bilgilerine zaten sahip — yeniden girmenize gerek yok."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10400,7 +10436,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo, bir sonraki zamanlanmış taramayı beklemek yerine bir şey değiştiği anda kitaplığı yeniden tarar. İzlenmesini istediğiniz her şey için bir kaynak ekleyin."
+      "value": "CouchNight, bir sonraki zamanlanmış taramayı beklemek yerine bir şey değiştiği anda kitaplığı yeniden tarar. İzlenmesini istediğiniz her şey için bir kaynak ekleyin."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10436,7 +10472,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Yalnızca bu kaynak, Silo’nun gördüğü yollardan farklı yollar bildirdiğinde gerekir; örneğin Sonarr başka bir kapsayıcıda çalıştığında. İki taraf eşleşiyorsa boş bırakın."
+      "value": "Yalnızca bu kaynak, CouchNight’ın gördüğü yollardan farklı yollar bildirdiğinde gerekir; örneğin Sonarr başka bir kapsayıcıda çalıştığında. İki taraf eşleşiyorsa boş bırakın."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10510,7 +10546,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Silo’nun kullandığı yol"
+      "value": "CouchNight’ın kullandığı yol"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10530,7 +10566,7 @@
     },
     {
       "type": 0,
-      "value": " yolunu bildirir: indirme istemcisinin çalışma dizinini değil, kendi kök klasörünü. Bu kök, Silo’nun gördüğü yoldan farklıysa burada eşleyin. İki tarafta da yol aynı mı? İki kez girin."
+      "value": " yolunu bildirir: indirme istemcisinin çalışma dizinini değil, kendi kök klasörünü. Bu kök, CouchNight’ın gördüğü yoldan farklıysa burada eşleyin. İki tarafta da yol aynı mı? İki kez girin."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10668,7 +10704,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Silo eşleşmesi yok ("
+      "value": "CouchNight eşleşmesi yok ("
     },
     {
       "type": 1,
@@ -10688,7 +10724,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Silo’nun neyi izlemesini istediğinizi seçin. Her kaynak yalnızca gerçekten ihtiyaç duyduğu bilgileri ister."
+      "value": "CouchNight’ın neyi izlemesini istediğinizi seçin. Her kaynak yalnızca gerçekten ihtiyaç duyduğu bilgileri ister."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10736,13 +10772,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo belirli aralıklarla sorar. Karşı tarafta hiçbir şeyi değiştirmeden çalışır."
+      "value": "CouchNight belirli aralıklarla sorar. Karşı tarafta hiçbir şeyi değiştirmeden çalışır."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo hizmeti denetler"
+      "value": "CouchNight hizmeti denetler"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10754,13 +10790,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Hizmet Silo’ya bildirir"
+      "value": "Hizmet CouchNight’a bildirir"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Silo değişikliklerden nasıl haberdar olsun?"
+      "value": "CouchNight değişikliklerden nasıl haberdar olsun?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10932,7 +10968,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Silo neyi izlesin?"
+      "value": "CouchNight neyi izlesin?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11726,7 +11762,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Diğer tüm tetikleyicileri işaretlemeden bırakın — Silo bunları yok sayar."
+      "value": "Diğer tüm tetikleyicileri işaretlemeden bırakın — CouchNight bunları yok sayar."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11786,7 +11822,7 @@
     },
     {
       "type": 0,
-      "value": " düğmesini kullanabilirsiniz — Silo test yüklerini kabul eder ve teslimi bu kaynakta gösterir."
+      "value": " düğmesini kullanabilirsiniz — CouchNight test yüklerini kabul eder ve teslimi bu kaynakta gösterir."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11844,19 +11880,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Hizmetiniz hangisini sunuyorsa — Silo’nun kaldırdığınız dosyaları çıkarmasını sağlar."
+      "value": "Hizmetiniz hangisini sunuyorsa — CouchNight’ın kaldırdığınız dosyaları çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Hizmetiniz hangisini sunuyorsa — Silo’nun dosyalarıyla birlikte sildiğiniz içerikleri çıkarmasını sağlar."
+      "value": "Hizmetiniz hangisini sunuyorsa — CouchNight’ın dosyalarıyla birlikte sildiğiniz içerikleri çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Silo’nun, geçersiz kayıtlar bırakmak yerine kaldırdığınız bölümleri çıkarmasını sağlar."
+      "value": "CouchNight’ın, geçersiz kayıtlar bırakmak yerine kaldırdığınız bölümleri çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11874,25 +11910,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Silo’nun, dosyalarıyla birlikte sildiğiniz bir filmi çıkarmasını sağlar."
+      "value": "CouchNight’ın, dosyalarıyla birlikte sildiğiniz bir filmi çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Silo’nun, geçersiz kayıtlar bırakmak yerine kaldırdığınız filmleri çıkarmasını sağlar."
+      "value": "CouchNight’ın, geçersiz kayıtlar bırakmak yerine kaldırdığınız filmleri çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Dosyalar yeniden adlandırıldığında çalışır, böylece Silo onların izini kaybetmez."
+      "value": "Dosyalar yeniden adlandırıldığında çalışır, böylece CouchNight onların izini kaybetmez."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Silo’nun, dosyalarıyla birlikte sildiğiniz bir diziyi çıkarmasını sağlar."
+      "value": "CouchNight’ın, dosyalarıyla birlikte sildiğiniz bir diziyi çıkarmasını sağlar."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12042,7 +12078,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Veritabanının tamamını değiştirir; bu nedenle bu komutu çalıştırmadan önce Silo’yu durdurun."
+      "value": "Veritabanının tamamını değiştirir; bu nedenle bu komutu çalıştırmadan önce CouchNight’ı durdurun."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12120,7 +12156,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Her kopyayı büyütür. Bu veriler olmadan Silo, bir sezonun sonraki bölümü geldiğinde o sezonu yeniden analiz eder."
+      "value": "Her kopyayı büyütür. Bu veriler olmadan CouchNight, bir sezonun sonraki bölümü geldiğinde o sezonu yeniden analiz eder."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12624,7 +12660,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Sunucu yanıt vermedi. Silo’nun çalıştığından emin olun, ardından tekrar deneyin."
+      "value": "Sunucu yanıt vermedi. CouchNight’ın çalıştığından emin olun, ardından tekrar deneyin."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12636,7 +12672,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Silo her gece veritabanını ve kullanıcıların yüklediği dosyaları kaydeder."
+      "value": "CouchNight her gece veritabanını ve kullanıcıların yüklediği dosyaları kaydeder."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12716,7 +12752,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Bir yedeği geri yüklemek için bu sunucunun SECRET_KEY anahtarı gerekir. Silo anahtarı hiçbir zaman göstermez ve başka bir yerde kopyasını tutmaz. Anahtar yalnızca bu sunucunun .env dosyasında bulunuyorsa ve disk arızalanırsa bu yedekler geri yüklenemez ve kimse bunları kurtaramaz."
+      "value": "Bir yedeği geri yüklemek için bu sunucunun SECRET_KEY anahtarı gerekir. CouchNight anahtarı hiçbir zaman göstermez ve başka bir yerde kopyasını tutmaz. Anahtar yalnızca bu sunucunun .env dosyasında bulunuyorsa ve disk arızalanırsa bu yedekler geri yüklenemez ve kimse bunları kurtaramaz."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13142,7 +13178,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Silo’nun özel S3 bucket’ını (avatarlar ve tanılama paketleriyle ortak) kullanır; SECRET_KEY anahtarınızla şifrelenir."
+      "value": "CouchNight’ın özel S3 bucket’ını (avatarlar ve tanılama paketleriyle ortak) kullanır; SECRET_KEY anahtarınızla şifrelenir."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13160,7 +13196,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Silo’nun veri klasöründe, veritabanıyla aynı diskte. Hatalı yükseltmelere ve yanlışlıklara karşı korur, disk arızasına karşı korumaz."
+      "value": "CouchNight’ın veri klasöründe, veritabanıyla aynı diskte. Hatalı yükseltmelere ve yanlışlıklara karşı korur, disk arızasına karşı korumaz."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -15024,7 +15060,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Silo, herhangi bir şeyi değiştirmeden önce bu sunucunun şu anki hâlinin bir yedeğini alır. Bu kopya, tam geri yükleme için bir kurtarma noktasıdır."
+      "value": "CouchNight, herhangi bir şeyi değiştirmeden önce bu sunucunun şu anki hâlinin bir yedeğini alır. Bu kopya, tam geri yükleme için bir kurtarma noktasıdır."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15108,7 +15144,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo şunları yapacak"
+      "value": "CouchNight şunları yapacak"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15542,7 +15578,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -17202,19 +17238,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Buradaki birden fazla hesap bunun kullanıcı adı veya e-postasıyla eşleştiği için Silo hangisi olduğunu belirleyemiyor."
+      "value": "Buradaki birden fazla hesap bunun kullanıcı adı veya e-postasıyla eşleştiği için CouchNight hangisi olduğunu belirleyemiyor."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Burada bu ada sahip birden fazla koleksiyon olduğundan Silo hangisine ekleme yapacağını belirleyemiyor."
+      "value": "Burada bu ada sahip birden fazla koleksiyon olduğundan CouchNight hangisine ekleme yapacağını belirleyemiyor."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Buradaki hesapta bu ada sahip birden fazla profil olduğundan Silo hangisi olduğunu belirleyemiyor."
+      "value": "Buradaki hesapta bu ada sahip birden fazla profil olduğundan CouchNight hangisi olduğunu belirleyemiyor."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17540,7 +17576,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo önce bu sunucunun yedeğini kaydedemedi, bu yüzden hiçbir şey geri yüklenmedi."
+      "value": "CouchNight önce bu sunucunun yedeğini kaydedemedi, bu yüzden hiçbir şey geri yüklenmedi."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17600,7 +17636,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Yaklaşık bir dakika sürer. Silo önce bu sunucuyu yedekler."
+      "value": "Yaklaşık bir dakika sürer. CouchNight önce bu sunucuyu yedekler."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -17624,7 +17660,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo geri yüklemeyi başlatmadı. "
+      "value": "CouchNight geri yüklemeyi başlatmadı. "
     },
     {
       "type": 1,
@@ -17652,7 +17688,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo bu yedeğin değişmediğini doğrulayamıyor: farklı bir SECRET_KEY ile yazılmış, bu nedenle depolama alanına yazabilen herkes onu değiştirmiş olabilir."
+      "value": "CouchNight bu yedeğin değişmediğini doğrulayamıyor: farklı bir SECRET_KEY ile yazılmış, bu nedenle depolama alanına yazabilen herkes onu değiştirmiş olabilir."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18064,7 +18100,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo önce bu sunucuyu yedekler."
+      "value": "CouchNight önce bu sunucuyu yedekler."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18372,7 +18408,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo üzerinde çalıştığı öğeden sonra durur. Geri yüklenmiş öğeler öyle kalır ve rapor bunları listeler. Aynı geri yüklemeyi daha sonra yeniden çalıştırmak güvenlidir."
+      "value": "CouchNight üzerinde çalıştığı öğeden sonra durur. Geri yüklenmiş öğeler öyle kalır ve rapor bunları listeler. Aynı geri yüklemeyi daha sonra yeniden çalıştırmak güvenlidir."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -18642,7 +18678,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Bu yedek yüklenmiş, farklı bir SECRET_KEY ile yazılmış ya da denetimi için gerekenleri kaydetmeyen bir Silo sürümü tarafından yazılmış olabilir. Dosyayı değiştirebilen herkes, geri yüklediği içeriği de değiştirmiş olabilir. Yalnızca nereden geldiğine güveniyorsanız açın. Dış hizmetlere bağlanan ayarlar ve eklenti ayarları bu yedekten hiçbir zaman geri yüklenmez."
+      "value": "Bu yedek yüklenmiş, farklı bir SECRET_KEY ile yazılmış ya da denetimi için gerekenleri kaydetmeyen bir CouchNight sürümü tarafından yazılmış olabilir. Dosyayı değiştirebilen herkes, geri yüklediği içeriği de değiştirmiş olabilir. Yalnızca nereden geldiğine güveniyorsanız açın. Dış hizmetlere bağlanan ayarlar ve eklenti ayarları bu yedekten hiçbir zaman geri yüklenmez."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -18926,7 +18962,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo en yeni kopyayı saklar."
+              "value": "CouchNight en yeni kopyayı saklar."
             }
           ]
         },
@@ -18934,7 +18970,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo en yeni "
+              "value": "CouchNight en yeni "
             },
             {
               "type": 1,
@@ -19622,7 +19658,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Yedekleme ayarları okunamadı. Silo’nun çalıştığından emin olun, ardından tekrar deneyin."
+      "value": "Yedekleme ayarları okunamadı. CouchNight’ın çalıştığından emin olun, ardından tekrar deneyin."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -19856,7 +19892,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo sürümü"
+      "value": "CouchNight sürümü"
     }
   ],
   "web.admin.backups.table.size": [
@@ -19984,7 +20020,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Bir geri yükleme seti dosyası kullanın. Bu dosyayı herhangi bir Silo sunucusunun Yedekler sayfasındaki İndir seçeneğinden edinebilirsiniz."
+      "value": "Bir geri yükleme seti dosyası kullanın. Bu dosyayı herhangi bir CouchNight sunucusunun Yedekler sayfasındaki İndir seçeneğinden edinebilirsiniz."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20158,7 +20194,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Sunucu yanıt vermedi. Silo’nun çalıştığından emin olun."
+      "value": "Sunucu yanıt vermedi. CouchNight’ın çalıştığından emin olun."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20214,7 +20250,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20286,13 +20322,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Bu yedek daha yeni bir Silo sürümüne ait"
+      "value": "Bu yedek daha yeni bir CouchNight sürümüne ait"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Bir Silo sunucusunun Yedekler sayfasındaki İndir seçeneğinden alınan restore-set.tar dosyasını kullanın."
+      "value": "Bir CouchNight sunucusunun Yedekler sayfasındaki İndir seçeneğinden alınan restore-set.tar dosyasını kullanın."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20462,7 +20498,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -21870,7 +21906,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo, seçilen seed dosyasını doğrudan yapılandırılmış operasyonel S3 bucket’ından yükler."
+      "value": "CouchNight, seçilen seed dosyasını doğrudan yapılandırılmış operasyonel S3 bucket’ından yükler."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -21960,7 +21996,7 @@
     },
     {
       "type": 0,
-      "value": " katalog seed URL’si yapıştırın. Silo, içe aktarmadan önce dosyayı sunucu tarafında indirir."
+      "value": " katalog seed URL’si yapıştırın. CouchNight, içe aktarmadan önce dosyayı sunucu tarafında indirir."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23212,7 +23248,7 @@
             },
             {
               "type": 0,
-              "value": " kullanıcısı bu sağlayıcı hesabıyla oturum açacak. Acil erişim hesabı olduğu için Silo parolasını korur."
+              "value": " kullanıcısı bu sağlayıcı hesabıyla oturum açacak. Acil erişim hesabı olduğu için CouchNight parolasını korur."
             }
           ]
         },
@@ -23224,7 +23260,7 @@
             },
             {
               "type": 0,
-              "value": " kullanıcısı bu sağlayıcı hesabıyla oturum açacak. Silo parolasını da korur."
+              "value": " kullanıcısı bu sağlayıcı hesabıyla oturum açacak. CouchNight parolasını da korur."
             }
           ]
         },
@@ -23330,7 +23366,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Sağlayıcının kişi için kullandığı, Silo’nun sakladığı biçimdeki tam kimlik. OpenID Connect: | ile birleştirilmiş issuer ve subject (Entra ID: kiracı kimliği ve nesne kimliği). LDAP: dizinin benzersiz kimliği, örneğin entryUUID veya objectGUID. Silo hiçbir zaman ad veya e-posta ile eşleştirme yapmaz."
+      "value": "Sağlayıcının kişi için kullandığı, CouchNight’ın sakladığı biçimdeki tam kimlik. OpenID Connect: | ile birleştirilmiş issuer ve subject (Entra ID: kiracı kimliği ve nesne kimliği). LDAP: dizinin benzersiz kimliği, örneğin entryUUID veya objectGUID. CouchNight hiçbir zaman ad veya e-posta ile eşleştirme yapmaz."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23368,7 +23404,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcısı Silo parolasıyla oturum açamaz."
+      "value": " kullanıcısı CouchNight parolasıyla oturum açamaz."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23382,7 +23418,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcısı Silo parolasıyla oturum açabilir."
+      "value": " kullanıcısı CouchNight parolasıyla oturum açabilir."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23430,7 +23466,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcısı, bu ayar yeniden açılana kadar Silo parolasıyla oturum açamaz."
+      "value": " kullanıcısı, bu ayar yeniden açılana kadar CouchNight parolasıyla oturum açamaz."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23481,6 +23517,87 @@
               "value": " kullanıcısı artık bu sağlayıcı hesabıyla oturum açamaz."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kullanıcısı artık bu sağlayıcı hesabıyla oturum açamaz. Siz bir parola belirleyene veya yeniden bir sağlayıcı bağlayana kadar "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kullanıcısı oturum açamayacak."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kullanıcısı artık bu sağlayıcı hesabıyla oturum açamaz."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kullanıcısının bu sağlayıcı hesabına bağlı CouchNight uygulaması anahtarları kaldırılır ve o cihazlarda oturum kapatılır."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kullanıcısının bu sağlayıcı hesabına bağlı CouchNight uygulaması anahtarları varsa kaldırılır ve o cihazlarda oturum kapatılır."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -23904,7 +24021,7 @@
     },
     {
       "type": 0,
-      "value": " boyutlu vektörleri kaydediyor; Silo 1 ile "
+      "value": " boyutlu vektörleri kaydediyor; CouchNight 1 ile "
     },
     {
       "type": 1,
@@ -23990,7 +24107,7 @@
     },
     {
       "type": 0,
-      "value": " boyut döndürüyor; Silo en fazla "
+      "value": " boyut döndürüyor; CouchNight en fazla "
     },
     {
       "type": 1,
@@ -24058,7 +24175,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Konuşmayı metne dönüştürme modeli zaman damgalı kesitler döndürmüyor; Silo’nun altyazı oluşturmak için bunlara ihtiyacı var. Kesit zaman damgalarını destekleyen bir model seçin, örneğin OpenAI’daki whisper-1."
+      "value": "Konuşmayı metne dönüştürme modeli zaman damgalı kesitler döndürmüyor; CouchNight’ın altyazı oluşturmak için bunlara ihtiyacı var. Kesit zaman damgalarını destekleyen bir model seçin, örneğin OpenAI’daki whisper-1."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24186,13 +24303,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo, metin yapay zekâsı sağlayıcısına ulaşamadı. Sağlayıcının temel URL’sini ve bu sunucunun sağlayıcıya bağlanabildiğini kontrol edin."
+      "value": "CouchNight, metin yapay zekâsı sağlayıcısına ulaşamadı. Sağlayıcının temel URL’sini ve bu sunucunun sağlayıcıya bağlanabildiğini kontrol edin."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Metin modeli Silo’nun kullanamayacağı bir yanıt döndürdü. Başka bir model seçin."
+      "value": "Metin modeli CouchNight’ın kullanamayacağı bir yanıt döndürdü. Başka bir model seçin."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -25729,6 +25846,18 @@
       "value": "Oynatıcıların sarma sırasında gösterdiği küçük resimleri yapılandırılmış genel varlık depolamasında oluşturur. Dosyalar arka planda düşük öncelikle işlenir. Bu seçeneği kapatmak kitaplığın önizlemelerini siler."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Eksik önizlemeleri FFmpeg ile oluştur"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Önce medya dosyalarının yanındaki mevcut .trickplay ve .bif yan dosyaları kullanılır. Yalnızca yan dosyaları içe aktarmak ve FFmpeg ile oluşturmayı atlamak için bunu kapatın."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -25756,7 +25885,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Film serileri, Silo filmlerinizin koleksiyonlarını aradıktan sonra görünür; bu işlem kaydettikten sonra arka planda çalışır."
+      "value": "Film serileri, CouchNight filmlerinizin koleksiyonlarını aradıktan sonra görünür; bu işlem kaydettikten sonra arka planda çalışır."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -26570,7 +26699,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo bu klasörlerde medya arar ve klasörlerdeki değişiklikleri izler."
+      "value": "CouchNight bu klasörlerde medya arar ve klasörlerdeki değişiklikleri izler."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -27948,7 +28077,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo kapanacak. Yalnızca Docker veya systemd gibi bir hizmet yöneticisi yeniden başlatırsa kendiliğinden geri gelir; aksi takdirde kendiniz yeniden başlatın. Etkin akışlar kesintiye uğrar."
+      "value": "CouchNight kapanacak. Yalnızca Docker veya systemd gibi bir hizmet yöneticisi yeniden başlatırsa kendiliğinden geri gelir; aksi takdirde kendiniz yeniden başlatın. Etkin akışlar kesintiye uğrar."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -27966,7 +28095,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo yeniden başlamak için kapanıyor."
+      "value": "CouchNight yeniden başlamak için kapanıyor."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -29711,6 +29840,48 @@
       "value": "Yönetim: Kullanıcılar"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "yan dosya bekleyen "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " dosya"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "yan dosya bekleyen "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " dosya"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -29837,6 +30008,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "yalnızca yan dosyalar"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30001,6 +30178,42 @@
     {
       "type": 0,
       "value": "Oynatıcılar, yenileri hazır olana kadar mevcut önizlemeleri kullanmaya devam eder."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Yan dosya bekleniyor"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Geçersiz yan dosya"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Yan dosya güncel değil"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Oluşturuldu"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Yan dosya (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Yan dosya (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -31828,7 +32041,7 @@
     },
     {
       "type": 0,
-      "value": ". Hesabın diğer cihazlarında oturum açık kalır. İstemci, hesabın parolasıyla tekrar oturum açabilir."
+      "value": ". Hesabın diğer cihazlarında oturum açık kalır. İstemci tekrar oturum açabilir."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -33658,7 +33871,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo işlemi"
+      "value": "CouchNight işlemi"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -36944,7 +37157,7 @@
             },
             {
               "type": 0,
-              "value": " üzerindeki Silo uygulaması, bir sonraki bağlanışında indirmeyi siler."
+              "value": " üzerindeki CouchNight uygulaması, bir sonraki bağlanışında indirmeyi siler."
             }
           ]
         },
@@ -36956,7 +37169,7 @@
             },
             {
               "type": 0,
-              "value": " üzerindeki Silo uygulaması, bir sonraki bağlanışında indirmeleri siler."
+              "value": " üzerindeki CouchNight uygulaması, bir sonraki bağlanışında indirmeleri siler."
             }
           ]
         }
@@ -36986,7 +37199,7 @@
             },
             {
               "type": 0,
-              "value": " üzerindeki Silo uygulaması, bir sonraki bağlanışında indirmeyi siler."
+              "value": " üzerindeki CouchNight uygulaması, bir sonraki bağlanışında indirmeyi siler."
             }
           ]
         },
@@ -37006,7 +37219,7 @@
             },
             {
               "type": 0,
-              "value": " üzerindeki Silo uygulaması, bir sonraki bağlanışında indirmeleri siler."
+              "value": " üzerindeki CouchNight uygulaması, bir sonraki bağlanışında indirmeleri siler."
             }
           ]
         }
@@ -37863,7 +38076,7 @@
     },
     {
       "type": 0,
-      "value": ". Bütçe aşılırsa Silo, önbellekteki dosyaları en uzun süredir kullanılmayandan başlayarak erken siler. Bir cihazın hâlâ beklediği dosyalar kalır."
+      "value": ". Bütçe aşılırsa CouchNight, önbellekteki dosyaları en uzun süredir kullanılmayandan başlayarak erken siler. Bir cihazın hâlâ beklediği dosyalar kalır."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -40941,7 +41154,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Bir cihaz hâlâ bu dosyayı bekliyor. Silerseniz Silo dosyayı bu cihazlar için yeniden hazırlar. Alanı kalıcı olarak boşaltmak için bunun yerine Cihaz kopyaları sekmesinde indirmeleri iptal edin."
+              "value": "Bir cihaz hâlâ bu dosyayı bekliyor. Silerseniz CouchNight dosyayı bu cihazlar için yeniden hazırlar. Alanı kalıcı olarak boşaltmak için bunun yerine Cihaz kopyaları sekmesinde indirmeleri iptal edin."
             }
           ]
         },
@@ -40949,7 +41162,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Cihazlar hâlâ bu dosyaları bekliyor. Silerseniz Silo dosyaları bu cihazlar için yeniden hazırlar. Alanı kalıcı olarak boşaltmak için bunun yerine Cihaz kopyaları sekmesinde indirmeleri iptal edin."
+              "value": "Cihazlar hâlâ bu dosyaları bekliyor. Silerseniz CouchNight dosyaları bu cihazlar için yeniden hazırlar. Alanı kalıcı olarak boşaltmak için bunun yerine Cihaz kopyaları sekmesinde indirmeleri iptal edin."
             }
           ]
         }
@@ -42117,7 +42330,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo’da bu dosyalara ait kayıt yok, bu nedenle temizleme bunları asla kaldırmaz."
+      "value": "CouchNight’ta bu dosyalara ait kayıt yok, bu nedenle temizleme bunları asla kaldırmaz."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -42337,7 +42550,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Silo kayıtlarında "
+      "value": "CouchNight kayıtlarında "
     },
     {
       "type": 1,
@@ -42359,13 +42572,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Diskteki veriler Silo kayıtlarıyla eşleşiyor"
+      "value": "Diskteki veriler CouchNight kayıtlarıyla eşleşiyor"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Diskteki veriler Silo kayıtlarıyla eşleşiyor · ölçüm: "
+      "value": "Diskteki veriler CouchNight kayıtlarıyla eşleşiyor · ölçüm: "
     },
     {
       "type": 1,
@@ -42375,7 +42588,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Silo kayıtlarında "
+      "value": "CouchNight kayıtlarında "
     },
     {
       "type": 1,
@@ -42781,7 +42994,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "Silo kayıtlarında yok"
+      "value": "CouchNight kayıtlarında yok"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -42833,7 +43046,7 @@
             },
             {
               "type": 0,
-              "value": ". Silo önce dizini yeniden listeler ve yalnızca hiçbir hazırlanmış dosya kaydına karşılık gelmeyen ve bir saattir hiçbir şeyin yazmadığı dosyaları siler."
+              "value": ". CouchNight önce dizini yeniden listeler ve yalnızca hiçbir hazırlanmış dosya kaydına karşılık gelmeyen ve bir saattir hiçbir şeyin yazmadığı dosyaları siler."
             }
           ]
         },
@@ -42857,7 +43070,7 @@
             },
             {
               "type": 0,
-              "value": ". Silo önce dizini yeniden listeler ve yalnızca hiçbir hazırlanmış dosya kaydına karşılık gelmeyen ve bir saattir hiçbir şeyin yazmadığı dosyaları siler."
+              "value": ". CouchNight önce dizini yeniden listeler ve yalnızca hiçbir hazırlanmış dosya kaydına karşılık gelmeyen ve bir saattir hiçbir şeyin yazmadığı dosyaları siler."
             }
           ]
         }
@@ -43394,6 +43607,12 @@
       "value": "Profil"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "İlerleme"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -43428,6 +43647,12 @@
     {
       "type": 0,
       "value": "Oturum günlükleri"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Birleşik oynatmaya dön"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -43538,6 +43763,12 @@
       "value": "İzleme süresi"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "İncele"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -43622,6 +43853,12 @@
       "value": "Neden doğrudan oynatılmadı"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Bu oynatmadaki oturumlar"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -43632,6 +43869,94 @@
     {
       "type": 0,
       "value": "Zamanlama ve izleme ilerlemesi"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Bu oynatmadaki "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": " oturumun ilk "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " tanesi gösteriliyor."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Bu oynatmada "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " oturum var. Aşağıdaki akış, cihaz ve rota ayrıntıları bu oturuma aittir."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Bu oynatma "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " oturumu kapsıyor. Aşağıdaki akış, cihaz ve rota ayrıntıları birincil oturuma aittir; tek tek incelemek için aşağıdan herhangi bir oturumu seçin."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Bitiş"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Yöntem"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Başlangıç"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "İzlenen süre"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -43860,6 +44185,12 @@
       "value": "Tüm ağlar"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Tüm medya"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -43896,6 +44227,24 @@
       "value": "Tamamlanan"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Bölümler"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "<30 sn gizle"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "30 saniyeden kısa yarım kalan oturumları gizle"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -43906,6 +44255,12 @@
     {
       "type": 0,
       "value": "Uzak"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filmler"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44094,6 +44449,12 @@
       "value": "Son oynatmalar"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Altyazılar görüntüye işlendi"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -44114,6 +44475,40 @@
     {
       "type": 0,
       "value": "Tahmini (kesin izleme süresi ölçülmeye başlanmadan önce kaydedildi)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " oturumdan birleştirildi"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " oturumdan birleştirildi"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -44146,6 +44541,12 @@
       "value": "Yarım kaldı"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Oynatma ilerlemesi"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -44156,16 +44557,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " hesap"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " hesap"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Tamamlanan"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " tamamlanan · "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": " yarım kalan"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Yarım kalan"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Toplam oynatma"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Toplam oturum"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Benzersiz profiller"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Benzersiz içerikler"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -44184,6 +44661,24 @@
     {
       "type": 0,
       "value": "Oynatma geçmişi"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Geçmiş görünümü"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Oynatmalar"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Tüm oturumlar"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -44265,7 +44760,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcısını bir Silo kullanıcısı ve profiliyle eşleyin:"
+      "value": " kullanıcısını bir CouchNight kullanıcısı ve profiliyle eşleyin:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -44327,7 +44822,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo kullanıcısı"
+      "value": "CouchNight kullanıcısı"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -44495,7 +44990,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo kullanıcısı"
+      "value": "CouchNight kullanıcısı"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -44651,7 +45146,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Harici sunuculardaki izleme geçmişini Silo kullanıcı profillerine aktarın."
+      "value": "Harici sunuculardaki izleme geçmişini CouchNight kullanıcı profillerine aktarın."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -44669,7 +45164,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo bu sunucunun oynatma geçmişini okur; bu geçmiş, her kişinin sonuna kadar oynattığı her içeriği ve ne zaman oynattığını kaydeder. Silo başka hiçbir şeyi göremez, bu nedenle şunlar içe aktarılmaz:"
+      "value": "CouchNight bu sunucunun oynatma geçmişini okur; bu geçmiş, her kişinin sonuna kadar oynattığı her içeriği ve ne zaman oynattığını kaydeder. CouchNight başka hiçbir şeyi göremez, bu nedenle şunlar içe aktarılmaz:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -45535,7 +46030,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Bu anahtar, sunucudaki kullanıcıları keşfetmek ve izleme geçmişlerini Silo’ya aktarmak için kullanılır."
+      "value": "Bu anahtar, sunucudaki kullanıcıları keşfetmek ve izleme geçmişlerini CouchNight’a aktarmak için kullanılır."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -45751,7 +46246,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Bu sayfada Silo’nun başlangıçtaki satırlarını geri getirin."
+      "value": "Bu sayfada CouchNight’ın başlangıçtaki satırlarını geri getirin."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -46081,7 +46576,7 @@
     },
     {
       "type": 0,
-      "value": ": geri yüklenmiş olabilir, ancak Silo bunu doğrulayamadı. Kontrol etmek için sayfayı yeniden yükleyin."
+      "value": ": geri yüklenmiş olabilir, ancak CouchNight bunu doğrulayamadı. Kontrol etmek için sayfayı yeniden yükleyin."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -47625,19 +48120,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo uygulamaları"
+      "value": "CouchNight uygulamaları"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Silo’nun kendi uygulamalarından ve Jellyfin uyumluluğu üzerinden bağlanan uygulamalardan gelen oturumlar"
+      "value": "CouchNight’ın kendi uygulamalarından ve Jellyfin uyumluluğu üzerinden bağlanan uygulamalardan gelen oturumlar"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo uygulamaları ve Jellyfin uygulamaları"
+      "value": "CouchNight uygulamaları ve Jellyfin uygulamaları"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -50657,7 +51152,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo bu öğeyi tekrar eşleştirmeye çalışmayacak. “Yok sayılanlar” görünümünden geri yükleyebilirsiniz."
+      "value": "CouchNight bu öğeyi tekrar eşleştirmeye çalışmayacak. “Yok sayılanlar” görünümünden geri yükleyebilirsiniz."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -50873,7 +51368,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Öğe yeniden eşleşmemiş öğeler listesinde ve Silo onu tekrar eşleştirmeye çalışacak."
+      "value": "Öğe yeniden eşleşmemiş öğeler listesinde ve CouchNight onu tekrar eşleştirmeye çalışacak."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -50979,7 +51474,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Bu öğeyi bilerek eşleştirilmemiş olarak işaretle: Silo eşleştirmeyi denemeyi bırakır ve öğeyi “Yok sayılanlar” görünümüne taşır"
+      "value": "Bu öğeyi bilerek eşleştirilmemiş olarak işaretle: CouchNight eşleştirmeyi denemeyi bırakır ve öğeyi “Yok sayılanlar” görünümüne taşır"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51001,7 +51496,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Silo’nun tekrar eşleştirmeyi denemesi için bu öğeyi eşleşmemiş öğeler listesine geri koy"
+      "value": "CouchNight’ın tekrar eşleştirmeyi denemesi için bu öğeyi eşleşmemiş öğeler listesine geri koy"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -54051,13 +54546,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "Silo süreci RAM"
+      "value": "CouchNight süreci RAM"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Bu Silo işleminin yerleşik belleği; yerel ayırmalar ve paylaşılan eşlemeler dahildir. Alt işlem belleği ayrıdır; Go yığınını çıkarmak tam yerel belleği vermez."
+      "value": "Bu CouchNight işleminin yerleşik belleği; yerel ayırmalar ve paylaşılan eşlemeler dahildir. Alt işlem belleği ayrıdır; Go yığınını çıkarmak tam yerel belleği vermez."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -55068,7 +55563,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Bu eklenti yüklü değil ve Silo, eklentiyi aramak için kataloğu okuyamadı."
+      "value": "Bu eklenti yüklü değil ve CouchNight, eklentiyi aramak için kataloğu okuyamadı."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -55092,7 +55587,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo yüklü eklentileri okuyamadı. Birazdan tekrar deneyin."
+      "value": "CouchNight yüklü eklentileri okuyamadı. Birazdan tekrar deneyin."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -55178,7 +55673,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Bu eklenti yüklü değil ve Silo’nun görebildiği hiçbir katalogda yok."
+      "value": "Bu eklenti yüklü değil ve CouchNight’ın görebildiği hiçbir katalogda yok."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -55218,7 +55713,7 @@
     },
     {
       "type": 0,
-      "value": " Onaylı topluluk eklentileri kapalı olduğundan Silo, "
+      "value": " Onaylı topluluk eklentileri kapalı olduğundan CouchNight, "
     },
     {
       "type": 1,
@@ -55298,7 +55793,7 @@
     },
     {
       "type": 0,
-      "value": " deposu devre dışı olduğundan Silo, "
+      "value": " deposu devre dışı olduğundan CouchNight, "
     },
     {
       "type": 1,
@@ -55370,7 +55865,7 @@
     },
     {
       "type": 0,
-      "value": " Eklentinin deposu devre dışı olduğundan Silo, "
+      "value": " Eklentinin deposu devre dışı olduğundan CouchNight, "
     },
     {
       "type": 1,
@@ -55488,7 +55983,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55518,7 +56013,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55558,7 +56053,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55596,7 +56091,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55644,7 +56139,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55674,7 +56169,7 @@
             },
             {
               "type": 0,
-              "value": " Silo eklentiyi "
+              "value": " CouchNight eklentiyi "
             },
             {
               "type": 1,
@@ -55708,7 +56203,7 @@
     },
     {
       "type": 0,
-      "value": " Silo, eklentiye bir sonraki ihtiyaç duyduğunda tekrar deneyecek."
+      "value": " CouchNight, eklentiye bir sonraki ihtiyaç duyduğunda tekrar deneyecek."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -55744,7 +56239,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo eklentiyi durduracak, ardından kurulumunu, yapılandırmasını ve yüklü dosyalarını kaldıracak. Bu işlem geri alınamaz."
+      "value": "CouchNight eklentiyi durduracak, ardından kurulumunu, yapılandırmasını ve yüklü dosyalarını kaldıracak. Bu işlem geri alınamaz."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -55776,7 +56271,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo, "
+          "value": "CouchNight, "
         },
         {
           "type": 1,
@@ -56312,7 +56807,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo’ya meta veri kaynakları, oynatma işaretçileri, istek yönlendirme ve izleme eşitlemesi ekleyin."
+      "value": "CouchNight’a meta veri kaynakları, oynatma işaretçileri, istek yönlendirme ve izleme eşitlemesi ekleyin."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -56536,7 +57031,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Silo’nun eklentileri bulduğu yer."
+      "value": "CouchNight’ın eklentileri bulduğu yer."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -56824,7 +57319,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Kataloglarınızın hiçbirine bağlı olmadığı için Silo bu eklentiyi doğrulayamaz veya güncellemelerini denetleyemez. Yalnızca kaynağına güveniyorsanız çalıştırın. Güncellemek için yeni sürümü yükleyin."
+      "value": "Kataloglarınızın hiçbirine bağlı olmadığı için CouchNight bu eklentiyi doğrulayamaz veya güncellemelerini denetleyemez. Yalnızca kaynağına güveniyorsanız çalıştırın. Güncellemek için yeni sürümü yükleyin."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -57278,7 +57773,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Silo’nun karşılaştırma yapacağı kitaplık vektörleri olması için önce “Gömmeler” işini çalıştırın."
+      "value": "CouchNight’ın karşılaştırma yapacağı kitaplık vektörleri olması için önce “Gömmeler” işini çalıştırın."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -57720,7 +58215,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo, depolanan tüm gömmelerin uyumlu kalması için kullandığı ilk gömme modeline kilitlenir."
+      "value": "CouchNight, depolanan tüm gömmelerin uyumlu kalması için kullandığı ilk gömme modeline kilitlenir."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -59528,7 +60023,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Bu, varsayılan düzendir; siz değiştirene kadar Silo’nun varsayılanlarını izler."
+      "value": "Bu, varsayılan düzendir; siz değiştirene kadar CouchNight’ın varsayılanlarını izler."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -59610,13 +60105,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Herkesin Keşfet sayfası, Silo’nun başlangıçtaki satırlarına geri döner."
+      "value": "Herkesin Keşfet sayfası, CouchNight’ın başlangıçtaki satırlarına geri döner."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Siz değiştirene kadar sayfa yeniden Silo’nun varsayılanlarını izler."
+      "value": "Siz değiştirene kadar sayfa yeniden CouchNight’ın varsayılanlarını izler."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -60788,7 +61283,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "themoviedb.org sitesinden herkese açık bir liste yapıştırın. Silo listeyi yaklaşık 12 saatte bir yeniden okur."
+      "value": "themoviedb.org sitesinden herkese açık bir liste yapıştırın. CouchNight listeyi yaklaşık 12 saatte bir yeniden okur."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -61522,7 +62017,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Duraklatma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine Silo oturumu kısa süre içinde sonlandıracak."
+      "value": "Duraklatma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine CouchNight oturumu kısa süre içinde sonlandıracak."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -61572,7 +62067,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Önceki duraklatma isteğiniz zaten kabul edildi. Silo oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Duraklat’ı seçin."
+              "value": "Önceki duraklatma isteğiniz zaten kabul edildi. CouchNight oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Duraklat’ı seçin."
             }
           ]
         },
@@ -61580,7 +62075,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Önceki sürdürme isteğiniz zaten kabul edildi. Silo oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Sürdür’ü seçin."
+              "value": "Önceki sürdürme isteğiniz zaten kabul edildi. CouchNight oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Sürdür’ü seçin."
             }
           ]
         },
@@ -61588,7 +62083,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Önceki durdurma isteğiniz zaten kabul edildi. Silo oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Durdur’u seçin."
+              "value": "Önceki durdurma isteğiniz zaten kabul edildi. CouchNight oynatıcıya ulaşamadı ve oturumu sonlandırmak üzere zamanladı. Yeni bir komut göndermek için tekrar Durdur’u seçin."
             }
           ]
         }
@@ -61598,7 +62093,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Sürdürme komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine Silo oturumu kısa süre içinde sonlandıracak."
+      "value": "Sürdürme komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine CouchNight oturumu kısa süre içinde sonlandıracak."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -61610,7 +62105,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Durdurma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine Silo oturumu kısa süre içinde sonlandıracak."
+      "value": "Durdurma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine CouchNight oturumu kısa süre içinde sonlandıracak."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -61622,7 +62117,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Sonlandırma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine Silo oturumu kısa süre içinde sonlandıracak."
+      "value": "Sonlandırma komutu oynatıcıya doğrudan ulaşamadı. Bunun yerine CouchNight oturumu kısa süre içinde sonlandıracak."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -61864,7 +62359,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "On dakika içinde tamamlayın. Silo, bağlanan hesabın kimlik bilgilerini sunucunuzda güvenli bir şekilde saklar."
+      "value": "On dakika içinde tamamlayın. CouchNight, bağlanan hesabın kimlik bilgilerini sunucunuzda güvenli bir şekilde saklar."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -61920,7 +62415,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Silo’dan kaldırıldı ancak ChatGPT bağlantının kesildiğini doğrulayamadı. Erişimi oradan kaldırmak için ChatGPT kullanım ayarlarını kontrol edin."
+      "value": "CouchNight’tan kaldırıldı ancak ChatGPT bağlantının kesildiğini doğrulayamadı. Erişimi oradan kaldırmak için ChatGPT kullanım ayarlarını kontrol edin."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -62012,7 +62507,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "ChatGPT’yi açın ve Silo’nun planınızı kullanmasına izin verin."
+      "value": "ChatGPT’yi açın ve CouchNight’ın planınızı kullanmasına izin verin."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -62052,7 +62547,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Silo’daki uygun metin yapay zekâ istekleri ChatGPT planınızı kullanır. Silo’nun erişimini ve kullanım sınırlarını ChatGPT ayarlarından yönetebilirsiniz."
+      "value": "CouchNight’taki uygun metin yapay zekâ istekleri ChatGPT planınızı kullanır. CouchNight’ın erişimini ve kullanım sınırlarını ChatGPT ayarlarından yönetebilirsiniz."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -62470,7 +62965,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Silo’nun erişebileceği bir URL kullanın. Docker’da localhost, Silo kapsayıcısının kendisini ifade eder."
+      "value": "CouchNight’ın erişebileceği bir URL kullanın. Docker’da localhost, CouchNight kapsayıcısının kendisini ifade eder."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -63526,7 +64021,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Sunucu genelindeki rozet varsayılanlarını Silo’nun yerleşik ayarlarına sıfırlar. Ana rozet anahtarınız değişmeden kalır ve siz kaydedene kadar hiçbir şey uygulanmaz."
+      "value": "Sunucu genelindeki rozet varsayılanlarını CouchNight’ın yerleşik ayarlarına sıfırlar. Ana rozet anahtarınız değişmeden kalır ve siz kaydedene kadar hiçbir şey uygulanmaz."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -63724,7 +64219,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Varsayılan, Silo’nun yönettiği klasördür."
+      "value": "Varsayılan, CouchNight’ın yönettiği klasördür."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -64334,7 +64829,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo davetleri, parola sıfırlamalarını ve bildirim e-postalarını bu sunucu üzerinden gönderir."
+      "value": "CouchNight davetleri, parola sıfırlamalarını ve bildirim e-postalarını bu sunucu üzerinden gönderir."
     }
   ],
   "web.admin.settings.email.password": [
@@ -64502,7 +64997,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Aynı ağdaki Silo uygulamalarının bu sunucuyu otomatik olarak bulmasını sağlar. Multicast ağı gerektirir (Docker’da varsayılan bridge yerine host modunu kullanın)."
+      "value": "Aynı ağdaki CouchNight uygulamalarının bu sunucuyu otomatik olarak bulmasını sağlar. Multicast ağı gerektirir (Docker’da varsayılan bridge yerine host modunu kullanın)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -64526,7 +65021,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "Silo’ya erişmek için kullanılan HTTPS adresi. WebSocket bağlantıları, oturum açma yönlendirmeleri ve e-posta bağlantıları için gereklidir."
+      "value": "CouchNight’a erişmek için kullanılan HTTPS adresi. WebSocket bağlantıları, oturum açma yönlendirmeleri ve e-posta bağlantıları için gereklidir."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -65096,7 +65591,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo bağlantıyı e-postayla gönderir. Siz de kopyalayabilirsiniz."
+      "value": "CouchNight bağlantıyı e-postayla gönderir. Siz de kopyalayabilirsiniz."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -66048,7 +66543,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Sağlayıcıya ulaşılamadı; Silo bir sonraki yenilemede tekrar deneyecek"
+      "value": "Sağlayıcıya ulaşılamadı; CouchNight bir sonraki yenilemede tekrar deneyecek"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -66096,7 +66591,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Bu sağlayıcı hesabı zaten başka bir Silo hesabına bağlı. Önce oradaki bağlantıyı kaldırın."
+      "value": "Bu sağlayıcı hesabı zaten başka bir CouchNight hesabına bağlı. Önce oradaki bağlantıyı kaldırın."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -66238,7 +66733,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Silo’nun aynı anda kaç kapak görselini kodladığı. 0, CPU çekirdeği başına bir tane kullanır."
+      "value": "CouchNight’ın aynı anda kaç kapak görselini kodladığı. 0, CPU çekirdeği başına bir tane kullanır."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -66262,7 +66757,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Silo’nun aynı anda meta veri sağlayıcılarıyla eşleştirdiği öğe sayısı."
+      "value": "CouchNight’ın aynı anda meta veri sağlayıcılarıyla eşleştirdiği öğe sayısı."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -66304,7 +66799,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Silo’nun aynı anda kaç dosya okuduğu."
+      "value": "CouchNight’ın aynı anda kaç dosya okuduğu."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -66644,7 +67139,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo en yüksek güvene sahip işaretçiyi kullanır. İki sağlayıcı eşit güvene sahipse daha düşük numarayı tercih eder."
+      "value": "CouchNight en yüksek güvene sahip işaretçiyi kullanır. İki sağlayıcı eşit güvene sahipse daha düşük numarayı tercih eder."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -67768,7 +68263,7 @@
     },
     {
       "type": 0,
-      "value": " ağınız üzerinden Silo’ya erişin."
+      "value": " ağınız üzerinden CouchNight’a erişin."
     }
   ],
   "web.admin.settings.network.provider.noHosts": [
@@ -67984,7 +68479,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silo varsayılanları"
+      "value": "CouchNight varsayılanları"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -68088,7 +68583,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Silo’nun bildirimleri nereye göndereceğini seçin. Herhangi bir kanalı açmadan önce yapılandırabilirsiniz."
+      "value": "CouchNight’ın bildirimleri nereye göndereceğini seçin. Herhangi bir kanalı açmadan önce yapılandırabilirsiniz."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -68290,7 +68785,7 @@
     },
     {
       "type": 0,
-      "value": " bırakın — Silo hiçbir zaman gateway sunucusuna bağlanmaz; yalnızca DM gönderir."
+      "value": " bırakın — CouchNight hiçbir zaman gateway sunucusuna bağlanmaz; yalnızca DM gönderir."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -68640,7 +69135,7 @@
     },
     {
       "type": 0,
-      "value": " sayfasında kurulum yapana kadar Silo e-posta gönderemez."
+      "value": " sayfasında kurulum yapana kadar CouchNight e-posta gönderemez."
     }
   ],
   "web.admin.settings.notifications.email.mailReady": [
@@ -68828,13 +69323,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Kimlik bilgisinin geçerlilik süresi bilinmiyor. Silo otomatik olarak yeniler."
+      "value": "Kimlik bilgisinin geçerlilik süresi bilinmiyor. CouchNight otomatik olarak yeniler."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Kimlik bilgisinin süresi doldu. Silo bir sonraki anlık bildirimden önce yeniler."
+      "value": "Kimlik bilgisinin süresi doldu. CouchNight bir sonraki anlık bildirimden önce yeniler."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -68848,7 +69343,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo otomatik olarak yeniler."
+      "value": ". CouchNight otomatik olarak yeniler."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -68860,7 +69355,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Henüz kayıtlı değil. Silo ilk anlık bildirimde otomatik olarak kaydolur."
+      "value": "Henüz kayıtlı değil. CouchNight ilk anlık bildirimde otomatik olarak kaydolur."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -69068,7 +69563,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo artık bu kanala sunucu olayları göndermeyecek. Bu işlem geri alınamaz."
+      "value": "CouchNight artık bu kanala sunucu olayları göndermeyecek. Bu işlem geri alınamaz."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -69652,7 +70147,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Bağlı olmayan hesaplarda bunun yerine Silo kullanıcı adı gösterilir."
+      "value": "Bağlı olmayan hesaplarda bunun yerine CouchNight kullanıcı adı gösterilir."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -69870,7 +70365,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "“Otomatik” en iyi cihazı seçer. GPU kod dönüştürme başlatılamazsa Silo, yazılıma geri dönmeden önce CPU kod çözmeyle GPU kodlamayı dener."
+      "value": "“Otomatik” en iyi cihazı seçer. GPU kod dönüştürme başlatılamazsa CouchNight, yazılıma geri dönmeden önce CPU kod çözmeyle GPU kodlamayı dener."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -69952,7 +70447,7 @@
     },
     {
       "type": 0,
-      "value": " için Silo’nun Docker’da değil, doğrudan macOS’ta çalışması gerekir"
+      "value": " için CouchNight’ın Docker’da değil, doğrudan macOS’ta çalışması gerekir"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -70132,7 +70627,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Çevrimiçi işaretçiler önceliklidir — çevrimiçi bir giriş veya jenerik işaretçisi zaten kayıtlıysa Silo yerel algılamayı atlar. Yerel algılama CPU kullanır."
+      "value": "Çevrimiçi işaretçiler önceliklidir — çevrimiçi bir giriş veya jenerik işaretçisi zaten kayıtlıysa CouchNight yerel algılamayı atlar. Yerel algılama CPU kullanır."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -70168,7 +70663,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo, TheIntroDB gibi etkin sağlayıcılardan gelen işaretçileri kaydeder. “Çevrimiçi işaretçileri eşitle” görevi, varsayılan olarak her gün 03:00’te (sunucu saati) eksik işaretçileri alır ve kayıtlı işaretçileri yeniler."
+      "value": "CouchNight, TheIntroDB gibi etkin sağlayıcılardan gelen işaretçileri kaydeder. “Çevrimiçi işaretçileri eşitle” görevi, varsayılan olarak her gün 03:00’te (sunucu saati) eksik işaretçileri alır ve kayıtlı işaretçileri yeniler."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -70204,7 +70699,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Akışları ve kod dönüştürme işlemlerini serbest bırakmak için Silo uygulamalarında duraklatılan video oturumlarını sonlandırır; oynatma aynı yerden devam eder. Birlikte izle, yayınlama veya sesli kitapları etkilemez. 0–1440 (0 bu ayarı kapatır)."
+      "value": "Akışları ve kod dönüştürme işlemlerini serbest bırakmak için CouchNight uygulamalarında duraklatılan video oturumlarını sonlandırır; oynatma aynı yerden devam eder. Birlikte izle, yayınlama veya sesli kitapları etkilemez. 0–1440 (0 bu ayarı kapatır)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -70588,7 +71083,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Kapalıyken Silo videoyu hiçbir zaman yeniden kodlamaz. Bir cihaz gerektirdiğinde dosyaları yine de yeniden paketler ve sesi dönüştürür."
+      "value": "Kapalıyken CouchNight videoyu hiçbir zaman yeniden kodlamaz. Bir cihaz gerektirdiğinde dosyaları yine de yeniden paketler ve sesi dönüştürür."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -70938,7 +71433,7 @@
     },
     {
       "type": 0,
-      "value": " sağlayıcısını kapatır ve kayıtlı kimlik bilgilerini kaldırır. Kaydettikten sonra Silo bu sunucunun değişikliği uygulayıp uygulamadığını gösterir; diğer sunucular hâlâ eski ayarları kullanıyor olabilir."
+      "value": " sağlayıcısını kapatır ve kayıtlı kimlik bilgilerini kaldırır. Kaydettikten sonra CouchNight bu sunucunun değişikliği uygulayıp uygulamadığını gösterir; diğer sunucular hâlâ eski ayarları kullanıyor olabilir."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -71302,7 +71797,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "URL’deki veritabanı numarasının yerine geçer. Redis’i paylaşan her Silo sunucusunun kendi numarası olmalıdır."
+      "value": "URL’deki veritabanı numarasının yerine geçer. Redis’i paylaşan her CouchNight sunucusunun kendi numarası olmalıdır."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -74290,7 +74785,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Silo’nun her istek için sunucuyu nasıl seçeceğini belirleyin. Değişiklikler hemen kaydedilir."
+      "value": "CouchNight’ın her istek için sunucuyu nasıl seçeceğini belirleyin. Değişiklikler hemen kaydedilir."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -74414,7 +74909,7 @@
     },
     {
       "type": 0,
-      "value": " Gelişmiş’e geçene veya bir sunucuyu kaldırana kadar Silo, Gelişmiş kurallarınızı kullanır."
+      "value": " Gelişmiş’e geçene veya bir sunucuyu kaldırana kadar CouchNight, Gelişmiş kurallarınızı kullanır."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -74582,7 +75077,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo bu sunucuya istek göndermeyi bırakır ve bunu paylaşan Autoscan bağlantıları bağlantı bilgilerini kaybeder."
+      "value": "CouchNight bu sunucuya istek göndermeyi bırakır ve bunu paylaşan Autoscan bağlantıları bağlantı bilgilerini kaybeder."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -74594,7 +75089,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem diziler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez."
+              "value": "CouchNight bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem diziler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez."
             }
           ]
         },
@@ -74602,7 +75097,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem filmler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez."
+              "value": "CouchNight bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem filmler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez."
             }
           ]
         }
@@ -74634,7 +75129,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo, yönlendirme ayarlarınıza göre onaylanan istekleri buraya gönderir."
+      "value": "CouchNight, yönlendirme ayarlarınıza göre onaylanan istekleri buraya gönderir."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -76004,7 +76499,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Silo genel URL’si"
+      "value": "CouchNight genel URL’si"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -76226,7 +76721,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Yalnızca Silo sunucuları tek bir Meilisearch örneğini paylaştığında gerekir."
+      "value": "Yalnızca CouchNight sunucuları tek bir Meilisearch örneğini paylaştığında gerekir."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -76274,7 +76769,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Bunu etkinleştirmek dizin biçimini değiştirir. Kaydedip yeniden başlattıktan sonra Silo dizini otomatik olarak yeniden oluşturur. Yeniden oluşturma sırasında anahtar kelime araması kullanılabilir kalır."
+      "value": "Bunu etkinleştirmek dizin biçimini değiştirir. Kaydedip yeniden başlattıktan sonra CouchNight dizini otomatik olarak yeniden oluşturur. Yeniden oluşturma sırasında anahtar kelime araması kullanılabilir kalır."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -77158,7 +77653,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silo parolaları ve kayıtlar, çoklu oturum açma ve ağ üzerinden oturum açma."
+      "value": "CouchNight parolaları ve kayıtlar, çoklu oturum açma ve ağ üzerinden oturum açma."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -77272,7 +77767,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silo parolaları"
+      "value": "CouchNight parolaları"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -78220,7 +78715,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcıları ilk oturum açışlarında bir Silo hesabı alır."
+      "value": " kullanıcıları ilk oturum açışlarında bir CouchNight hesabı alır."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -78282,7 +78777,7 @@
     },
     {
       "type": 0,
-      "value": " izinleriyle rol atayın: Silo yöneticisi için "
+      "value": " izinleriyle rol atayın: CouchNight yöneticisi için "
     },
     {
       "type": 8,
@@ -78310,7 +78805,7 @@
     },
     {
       "type": 0,
-      "value": ". Politikayı düzenleyebilen herkes kendini Silo yöneticisi yapabilir. Bir izni kaldırmak rolleri değiştirmez; bir yöneticinin rolünü düşürmek için "
+      "value": ". Politikayı düzenleyebilen herkes kendini CouchNight yöneticisi yapabilir. Bir izni kaldırmak rolleri değiştirmez; bir yöneticinin rolünü düşürmek için "
     },
     {
       "type": 8,
@@ -78496,7 +78991,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Herkese açık bir demoda tüm ziyaretçilerin oturum açtığı hesap. Demo modu açıkken bu hesabın adları ve Silo parolasıyla yapılan başarısız oturum açma denemeleri, aksi takdirde tüm ziyaretçilerin paylaşacağı ad başına sınıra dahil edilmez. Adres başına istek sınırları değişmez. Hiçbir hesap belirtmemek için boş bırakın."
+      "value": "Herkese açık bir demoda tüm ziyaretçilerin oturum açtığı hesap. Demo modu açıkken bu hesabın adları ve CouchNight parolasıyla yapılan başarısız oturum açma denemeleri, aksi takdirde tüm ziyaretçilerin paylaşacağı ad başına sınıra dahil edilmez. Adres başına istek sınırları değişmez. Hiçbir hesap belirtmemek için boş bırakın."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -78528,7 +79023,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "İlk oturum açmada, sağlayıcı e-postayı doğrulanmış olarak işaretlediğinde aynı e-postaya sahip mevcut Silo hesabına bağlanır. Yönetici, sahip ve acil durum hesapları hiçbir zaman eşleştirilmez."
+      "value": "İlk oturum açmada, sağlayıcı e-postayı doğrulanmış olarak işaretlediğinde aynı e-postaya sahip mevcut CouchNight hesabına bağlanır. Yönetici, sahip ve acil durum hesapları hiçbir zaman eşleştirilmez."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -78540,13 +79035,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Sağlayıcınızda bir e-postayı kontrol eden herkes, o adresi ilk kaydeden veya ayarlayan Silo hesabını devralabilir (Silo e-postaları doğrulamaz). Eşleştirme, o hesabın her yerdeki oturumunu kapatır ve API anahtarlarını siler. Bunu yalnızca sağlayıcınız her e-postayı doğruluyorsa ve kişiler kendi e-postalarını değiştiremiyorsa açın."
+      "value": "Sağlayıcınızda bir e-postayı kontrol eden herkes, o adresi ilk kaydeden veya ayarlayan CouchNight hesabını devralabilir (CouchNight e-postaları doğrulamaz). Eşleştirme, o hesabın her yerdeki oturumunu kapatır ve API anahtarlarını siler. Bunu yalnızca sağlayıcınız her e-postayı doğruluyorsa ve kişiler kendi e-postalarını değiştiremiyorsa açın."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Bu sunucuda harici oturum açma kullanılamıyor. Kişiler yalnızca Silo parolalarıyla oturum açabilir."
+      "value": "Bu sunucuda harici oturum açma kullanılamıyor. Kişiler yalnızca CouchNight parolalarıyla oturum açabilir."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -78692,7 +79187,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo parolaları"
+      "value": "CouchNight parolaları"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -78832,7 +79327,7 @@
     },
     {
       "type": 0,
-      "value": " sağlayıcısı oturum açma sırasında bu e-posta adreslerinden birini doğruladığında Silo o kişiyi kendi hesabına bağlar."
+      "value": " sağlayıcısı oturum açma sırasında bu e-posta adreslerinden birini doğruladığında CouchNight o kişiyi kendi hesabına bağlar."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -78982,7 +79477,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Bir kişi sağlayıcınız üzerinden ilk kez oturum açtığında otomatik olarak bir Silo hesabı oluşturur. Kapalıyken yalnızca zaten bağlı olan Silo hesapları oturum açabilir."
+      "value": "Bir kişi sağlayıcınız üzerinden ilk kez oturum açtığında otomatik olarak bir CouchNight hesabı oluşturur. Kapalıyken yalnızca zaten bağlı olan CouchNight hesapları oturum açabilir."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -79036,7 +79531,7 @@
     },
     {
       "type": 0,
-      "value": " kullanan kişiler, sağlayıcıyı yeniden açana kadar oturum açamaz. Silo hesapları ve "
+      "value": " kullanan kişiler, sağlayıcıyı yeniden açana kadar oturum açamaz. CouchNight hesapları ve "
     },
     {
       "type": 1,
@@ -79058,7 +79553,7 @@
     },
     {
       "type": 0,
-      "value": " yeniden açılana kadar yalnızca acil durum yöneticileri oturum açabilir. Silo hesapları ve "
+      "value": " yeniden açılana kadar yalnızca acil durum yöneticileri oturum açabilir. CouchNight hesapları ve "
     },
     {
       "type": 1,
@@ -79086,7 +79581,7 @@
     },
     {
       "type": 0,
-      "value": " kapalı. Kişiler yalnızca Silo parolalarıyla oturum açabilir."
+      "value": " kapalı. Kişiler yalnızca CouchNight parolalarıyla oturum açabilir."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -79312,13 +79807,13 @@
     },
     {
       "type": 0,
-      "value": " açık. Yalnızca Silo parolalarıyla oturum açmak için kapatın."
+      "value": " açık. Yalnızca CouchNight parolalarıyla oturum açmak için kapatın."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Hiçbir oturum açma sağlayıcısı açık değil; bu nedenle kişiler Silo parolalarıyla oturum açar. Kurmak için yukarıdan bir sağlayıcı seçin."
+      "value": "Hiçbir oturum açma sağlayıcısı açık değil; bu nedenle kişiler CouchNight parolalarıyla oturum açar. Kurmak için yukarıdan bir sağlayıcı seçin."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -79334,7 +79829,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Silo için gizli bir istemci oluşturun ve bu yönlendirme URI’sini istemciye ekleyin."
+      "value": "CouchNight için gizli bir istemci oluşturun ve bu yönlendirme URI’sini istemciye ekleyin."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -79396,7 +79891,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Silo’yu sağlayıcınıza kaydedin"
+      "value": "CouchNight’ı sağlayıcınıza kaydedin"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -79456,7 +79951,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Yalnızca Silo parolaları."
+      "value": "Yalnızca CouchNight parolaları."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -79578,7 +80073,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Bir kişinin gruplarını ve Silo rolünü önizlemek için kullanıcı adını girin. Parola gerekmez."
+      "value": "Bir kişinin gruplarını ve CouchNight rolünü önizlemek için kullanıcı adını girin. Parola gerekmez."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -79782,7 +80277,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Silo’nun görselleri, altyazıları ve diğer kitaplık dosyalarını sakladığı yer."
+      "value": "CouchNight’ın görselleri, altyazıları ve diğer kitaplık dosyalarını sakladığı yer."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -79842,7 +80337,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo, geçiş yapmadan önce seçtiğiniz dosyaları doğrular ve kopyalar. Genel depolama değişirse kitaplık görsel bağlantıları yeniden başlatmanın ardından arka planda güncellenir. Eski depolamanız hiçbir zaman otomatik olarak silinmez."
+      "value": "CouchNight, geçiş yapmadan önce seçtiğiniz dosyaları doğrular ve kopyalar. Genel depolama değişirse kitaplık görsel bağlantıları yeniden başlatmanın ardından arka planda güncellenir. Eski depolamanız hiçbir zaman otomatik olarak silinmez."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -80074,7 +80569,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Yeni depolama ayarlarınız kaydedildi, ancak Silo otomatik olarak yeniden başlatılamadı. Yeni depolamayı kullanmak için sunucuyu yeniden başlatın."
+      "value": "Yeni depolama ayarlarınız kaydedildi, ancak CouchNight otomatik olarak yeniden başlatılamadı. Yeni depolamayı kullanmak için sunucuyu yeniden başlatın."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -80452,25 +80947,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Kaydettiğinizde bir depolama geçişi açılır. Sıfırdan başlayabilir veya profil avatarlarını, tanılama paketlerini ve katalog işi dosyalarını kopyalayabilirsiniz; Silo geçiş yapmadan önce her iki konumu da doğrular."
+      "value": "Kaydettiğinizde bir depolama geçişi açılır. Sıfırdan başlayabilir veya profil avatarlarını, tanılama paketlerini ve katalog işi dosyalarını kopyalayabilirsiniz; CouchNight geçiş yapmadan önce her iki konumu da doğrular."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Kaydettiğinizde bir depolama geçişi açılır. Sıfırdan başlayabilir veya mevcut S3 konumunuzdaki dosyaları kopyalayabilirsiniz; Silo geçiş yapmadan önce her iki konumu da doğrular."
+      "value": "Kaydettiğinizde bir depolama geçişi açılır. Sıfırdan başlayabilir veya mevcut S3 konumunuzdaki dosyaları kopyalayabilirsiniz; CouchNight geçiş yapmadan önce her iki konumu da doğrular."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo, yapılandırılmış bir özel bucket’ı başlangıçta kilitler. Profil avatarlarını, tanılama paketlerini veya katalog işi dosyalarını depolamadan önce bunu seçin; daha sonra değiştirmek bir depolama geçişi gerektirir."
+      "value": "CouchNight, yapılandırılmış bir özel bucket’ı başlangıçta kilitler. Profil avatarlarını, tanılama paketlerini veya katalog işi dosyalarını depolamadan önce bunu seçin; daha sonra değiştirmek bir depolama geçişi gerektirir."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Silo ilk görseli depoladığında bu konum kilitlenir. Yüklenen posterler, koleksiyon görselleri ve marka görselleri yeniden indirilemez; bu nedenle taramadan önce bucket’ınızı seçin."
+      "value": "CouchNight ilk görseli depoladığında bu konum kilitlenir. Yüklenen posterler, koleksiyon görselleri ve marka görselleri yeniden indirilemez; bu nedenle taramadan önce bucket’ınızı seçin."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -82680,7 +83175,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Silo gömülü yazı tiplerini bit hızına katmamaya başlamadan önce taranmış, ASS altyazılı MKV dosyalarının üst bilgisini yeniden okur; böylece bu dosyaların kodu, akışta kullanılmayan bir bit hızı yüzünden dönüştürülmez."
+      "value": "CouchNight gömülü yazı tiplerini bit hızına katmamaya başlamadan önce taranmış, ASS altyazılı MKV dosyalarının üst bilgisini yeniden okur; böylece bu dosyaların kodu, akışta kullanılmayan bir bit hızı yüzünden dönüştürülmez."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -82704,7 +83199,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Silo HDR10+ algılamaya başlamadan önce taranmış HDR videoların ilk karesini dosya başına bir kez okur; böylece HDR10+ dosyalar HDR10 yerine HDR10+ olarak etiketlenir."
+      "value": "CouchNight HDR10+ algılamaya başlamadan önce taranmış HDR videoların ilk karesini dosya başına bir kez okur; böylece HDR10+ dosyalar HDR10 yerine HDR10+ olarak etiketlenir."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -82716,7 +83211,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Silo altyazı parça numaralarını kaydetmeye başlamadan önce taranmış, metin altyazılı MKV dosyalarının parça listesini dosya başına bir kez okur; böylece uygulamalar gömülü altyazıları sunucuda ayıklama yapmadan gösterebilir."
+      "value": "CouchNight altyazı parça numaralarını kaydetmeye başlamadan önce taranmış, metin altyazılı MKV dosyalarının parça listesini dosya başına bir kez okur; böylece uygulamalar gömülü altyazıları sunucuda ayıklama yapmadan gösterebilir."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -83124,7 +83619,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Onaylanmış ve etkin medya isteklerini Radarr, Sonarr ve Silo kataloğuyla karşılaştırır"
+      "value": "Onaylanmış ve etkin medya isteklerini Radarr, Sonarr ve CouchNight kataloğuyla karşılaştırır"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -85845,6 +86340,210 @@
     {
       "type": 0,
       "value": ")"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının hesabında oturum açamayacak. Cihaz bu kişiye aitse kişi onu CouchNight uygulamasında yeniden ekleyebilir."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Anahtarı kaldır"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Zaten oturum açmış cihazlar, siz onları kaldırana kadar çalışmaya devam eder. Bu anahtarla yeni cihaz eklenemez ve bu anahtarın eklediği, hâlâ bekleyen cihazlar reddedilir. "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının CouchNight uygulaması, kişi oturum açıkken bir sonraki cihaz eklediğinde yeni bir anahtar oluşturur."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının hesap anahtarı kaldırılsın mı?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazını kaldırmak, cihazın "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının hesabındaki oturumunu hemen kapatır ve anahtarını devre dışı bırakır: cihaz bu anahtarla bir daha oturum açamaz. Cihazı yeniden kullanmak için "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısı onu CouchNight uygulamasında yeniden ekler."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı, bu onayı kullanarak "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının hesabında oturum açamayacak."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının hesabında parola olmadan, CouchNight uygulamasıyla oturum açan cihazlar ve uygulamalar."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Bu hesapta CouchNight uygulamasını kullanan cihaz yok."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Cihazlar yüklenemedi."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Bu sunucuda CouchNight uygulamasıyla oturum açma kapalı, bu nedenle bu cihazlar oturum açamaz. Yine de cihazları kaldırabilirsiniz."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Başka bir yöneticinin veya sunucu sahibinin cihazlarını yalnızca sunucu sahibi değiştirebilir."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının yeni cihazlarını eklemek için bu anahtarı kullanır. Oluşturulma: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Hesap anahtarı yok. "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının CouchNight uygulaması, kişi oturum açıkken bir sonraki cihaz eklediğinde bir anahtar oluşturur."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Hesap anahtarını kaldır"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Hesap anahtarı kaldırıldı"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının henüz bağlanmamış bir cihaz için onayladığı oturum açma işlemleri."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Bir yönetici hesabındaki yeni cihaz, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısı onu oturum açtığı bir cihazdan onaylayana kadar bekler. Cihazı buradan reddedebilirsiniz."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Onay bekleniyor"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -89351,6 +90050,12 @@
       "value": "Hesap, profil sınırına ulaştı"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Burada değiştirildi"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -89540,6 +90245,608 @@
     {
       "type": 0,
       "value": "PIN’i kaydet"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Yeniden izin ver"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilin bu sunucuya geri dönmesine izin ver"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Kişinin uygulaması, profilleri arasında hâlâ "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " varsa ve bu hesapta başka bir profile yer varsa, bir sonraki eşitlemede "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profili bu sunucudaki geçmişi olmadan yeni bir profil olarak geri ekleyebilir."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profile yeniden izin verilsin mi?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Bu değişiklik zaten temizlenmiş ya da "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tarafından yeniden değiştirilmiş. Liste güncel."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tarafından "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " tarihinde değiştirildi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Bu değişiklik siz açtıktan sonra güncellendi, bu nedenle hiçbir şey temizlenmedi. Değişikliği listede yeniden okuyun, hâlâ istiyorsanız ardından temizleyin."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Bu işlem çalışırken profiller değişti, bu nedenle hiçbir şey değiştirilmedi. Liste güncel; hâlâ istiyorsanız tekrar deneyin."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Temizle"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Temizle ve PIN’i kaldır"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilde "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanındaki değişikliği temizle"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Değişiklik temizlenemedi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilde "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanı, kişinin uygulamasının istediği gibi, profilin şu anda devraldığı değere döner. Uygulamadan gelen değişiklikler yeniden bu alana uygulanır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanı, kişinin uygulaması onu bir sonraki kez gönderene kadar olduğu gibi kalır. Bundan sonra uygulamadan gelen değişiklikler yeniden bu alana uygulanır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profil şimdi kişinin uygulamasındaki değere döner ve uygulamadan gelen değişiklikler yeniden uygulanır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilde "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanı şimdi kişinin uygulamasındaki değere döner: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ". Uygulamadan gelen değişiklikler yeniden bu alana uygulanır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profil, kişinin uygulaması bir sonraki PIN’i gönderene kadar sizin belirlediğiniz PIN’i korur. Bundan sonra uygulamadan gelen değişiklikler yeniden uygulanır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Kişinin uygulaması "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profili PIN olmadan gönderiyor, bu nedenle temizlemek, belirlediğiniz PIN’i hemen kaldırır. Bundan sonra bu hesabı kullanan herkes "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profili PIN olmadan açabilir."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilde "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanındaki değişiklik temizlensin mi?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "silinmiş bir hesap"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Bu profiller "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının uygulamasından geliyor. Burada yaptığınız bir değişiklik, siz temizleyene kadar bu sunucuda kalır. Bu bir kilit değildir: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısı da aynı şeyi burada değiştirebilir."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Kapat"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profilde "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " alanıyla ilgili notu kapat"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Not kapatılamadı."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Çocuk profili"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Yaş sınırı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "İçerik derecelendirme sınırı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Ad"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Resim"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "İstekler"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Yaş sınırı bilgisi zorunlu"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tarafından "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " tarihinde bu sunucuda kaldırıldı. Siz izin verene kadar kişinin uygulaması onu geri eklemez."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Bu sunucuda yapılan değişiklikler yüklenemedi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Buradaki başka bir profil aynı adı kullandığı için "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profil, kişinin uygulamasındaki ada geri dönemez: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ". Önce o profili yeniden adlandırın, ardından bunu yeniden temizleyin."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profil, "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının uygulaması bir sonraki kez eşitlendiğinde, uygulamanın profilleri arasında hâlâ yer alıyorsa geri gelebilir."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " adlı profil, kişinin uygulaması bir sonraki kez eşitlendiğinde, uygulamanın profilleri arasında hâlâ yer alıyorsa geri gelebilir. "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının telefonundan eşitleme yapması istendi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Temizlendi. Değişiklik, "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının uygulaması bir sonraki kez eşitlendiğinde uygulamaya ulaşır."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Temizlendi. "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısının telefonundan eşitleme yapması istendi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tarafından "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " tarihinde kaldırıldı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Bu, sizin belirlediğiniz değerin yerini aldı."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tarafından "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " tarihinde ayarlandı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " bunu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " tarihinde değiştirdi; sizin belirlediğiniz değer artık geçerli değil."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Bu sunucuda değiştirildi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (devralındı)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Resim yok"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Yok"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Kapalı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Açık"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Özel resim"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "PIN yok"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN ayarlı"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "İzin verildi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Engellendi"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -90142,7 +91449,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Silo’yu kullanan kişiler için erişimi, varsayılanları ve davet akışını yönetin."
+      "value": "CouchNight’ı kullanan kişiler için erişimi, varsayılanları ve davet akışını yönetin."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -90490,7 +91797,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Sıfırlama bağlantıları oluşturmak için Silo genel URL’sini ayarlayın. "
+      "value": "Sıfırlama bağlantıları oluşturmak için CouchNight genel URL’sini ayarlayın. "
     },
     {
       "type": 8,
@@ -90640,7 +91947,7 @@
     },
     {
       "type": 0,
-      "value": " şu anda Silo parolasıyla oturum açamıyor. Parola belirlemek, bu hesap için parolayla oturum açmayı yeniden etkinleştirir. Bağlı bir oturum açma sağlayıcısı çalışmaya devam eder."
+      "value": " şu anda CouchNight parolasıyla oturum açamıyor. Parola belirlemek, bu hesap için parolayla oturum açmayı yeniden etkinleştirir. Bağlı bir oturum açma sağlayıcısı çalışmaya devam eder."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -90650,7 +91957,7 @@
     },
     {
       "type": 0,
-      "value": " şu anda Silo parolasıyla oturum açamıyor. Parola belirlemek, bu hesap için parolayla oturum açmayı yeniden etkinleştirir. Bağlı bir oturum açma sağlayıcısı çalışmaya devam eder. Parolayla oturum açma sunucu genelinde kapalı olduğundan parola, yalnızca Ayarlar → Oturum açma kısmında yeniden açıldığında çalışır."
+      "value": " şu anda CouchNight parolasıyla oturum açamıyor. Parola belirlemek, bu hesap için parolayla oturum açmayı yeniden etkinleştirir. Bağlı bir oturum açma sağlayıcısı çalışmaya devam eder. Parolayla oturum açma sunucu genelinde kapalı olduğundan parola, yalnızca Ayarlar → Oturum açma kısmında yeniden açıldığında çalışır."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -90763,6 +92070,140 @@
     {
       "type": 0,
       "value": "Parola belirleyin"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Oturum açma bağlantısı oluştur"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Tüm cihazlarını kaybetti"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısı tüm cihazlarını kaybettiyse kullanabileceği tek kullanımlık bir bağlantı. Bağlantı, kişiye CouchNight uygulaması için bir kod veren ya da parola belirlemesini sağlayan bir sayfa açar. 24 saat geçerlidir ve yeni bir bağlantı öncekinin yerini alır."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "E-postayla gönder"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Kopyalayıp kendiniz göndermek için bağlantıyı oluşturun ya da şu adrese e-postayla gönderin: "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Bağlantıyı oluşturun, ardından kopyalayıp kendiniz gönderin. Bu hesabın gönderilebilecek bir e-posta adresi yok."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Bağlantıyı oluşturun, ardından kopyalayıp kendiniz gönderin. Buradan göndermek için Ayarlar’da e-postayı ayarlayın."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Bağlantı şu adrese gönderildi: "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Son geçerlilik: "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "E-posta sunucusu teslimatı doğrulamadı. Aşağıdaki bağlantı hâlâ çalışıyor: kopyalayıp başka bir yolla gönderin."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Oturum açma bağlantısı oluşturulamadı."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Bu bağlantıyı yalnızca "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısına gönderin. Bağlantıya sahip olan herkes, bağlantı kullanılana veya süresi dolana kadar bu hesapta oturum açabilir. Son geçerlilik: "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Bu sunucuda yerel parolayla oturum açma kapalı, bu nedenle bir oturum açma bağlantısı sunucunun oturum açma sağlayıcısını atlamış olur. "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kullanıcısından bu sunucunun sitesinde sağlayıcıyla oturum açmasını, ardından hesap ayarlarında “CouchNight’ta aç” seçeneğini kullanmasını isteyin."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Oturum açma bağlantısı: "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -91758,7 +93199,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Tüm Silo uygulamaları için profilinize kaydedildi"
+      "value": "Tüm CouchNight uygulamaları için profilinize kaydedildi"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -92288,7 +93729,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Bu istek, oynatmayı bu TV’ye gönderen Silo uygulamasından geliyor. İsteği o uygulamada onaylayın."
+      "value": "Bu istek, oynatmayı bu TV’ye gönderen CouchNight uygulamasından geliyor. İsteği o uygulamada onaylayın."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -92426,13 +93867,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Bu istek Silo uygulamasında onaylandı."
+      "value": "Bu istek CouchNight uygulamasında onaylandı."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "TV beklemeyi bıraktı. Oynatmayı Silo uygulamasından yeniden gönderin."
+      "value": "TV beklemeyi bıraktı. Oynatmayı CouchNight uygulamasından yeniden gönderin."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -92444,7 +93885,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Bu isteğin süresi doldu. Oynatmayı Silo uygulamasından yeniden gönderin."
+      "value": "Bu isteğin süresi doldu. Oynatmayı CouchNight uygulamasından yeniden gönderin."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -92549,6 +93990,120 @@
     {
       "type": 0,
       "value": "Oturum açmayı onayla"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kod"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Kod kopyalandı"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kodu kopyala"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Kod kopyalanamadı. Kodu seçip elle kopyalayın."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Bu kodun süresi doldu."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight kod oluşturamadı. Tekrar deneyin."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Bu cihazdaki CouchNight uygulamasında devam etmek için “CouchNight’ı aç” düğmesine basın. Uygulama yüklü değilse yükleyin, bu sekmeye geri dönün ve “CouchNight’ı aç” düğmesine yeniden basın."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Bu sunucunun adresi tarama kodu için çok uzun. Sunucu adresini ve kodu CouchNight uygulamasına yazın ya da kodu kopyalayıp oraya yapıştırın."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "CouchNight’ı aç"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Yeni kod al"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması için tarama kodu"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Bu sunucu için tarama kodu gösterilemiyor. Sunucu adresini ve kodu CouchNight uygulamasına yazın ya da kodu kopyalayıp oraya yapıştırın."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Bunu CouchNight uygulamasındaki tarayıcıyla tarayın ya da aşağıdaki sunucu adresini ve kodu yazın veya kopyalayın."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Sunucu adresi"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Bu kod yalnızca bir kez çalışır ve birkaç dakika sonra geçerliliğini yitirir."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "CouchNight’ı aç"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "Telefonunuzdaki veya tabletinizdeki CouchNight uygulamasında bu sunucuyu adresiyle ekleyin ve hesabınızı oluşturmak için bu kodu yazın. Kodu bilen herkes sizin yerinize katılabilir, bu yüzden kodu paylaşmayın."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Bu kodla katılın"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Bunun yerine siloserver.org bağlantısıyla aç"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -92749,10 +94304,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Hesabınız "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": " adresini kullanacak."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Devam"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Bir e-posta adresi verirseniz, cihazlarınızı kaybettiğinizde bu sunucu size bir oturum açma bağlantısı gönderebilir."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Bir şey olmuyor mu? Uygulama yüklü değil — aşağıdan devam edin."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " sunucusu kişileri kendi oturum açma sağlayıcısı üzerinden ekler. Bu sitede sağlayıcıyla oturum açın, ardından hesap ayarlarınızdan CouchNight’ı açın."
     }
   ],
   "web.auth.invite.created": [
@@ -92781,6 +94372,18 @@
       "value": "E-posta adresinizi girin ve bir parola seçin. E-posta adresinizle oturum açacaksınız."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Telefonunuzdaki veya tabletinizdeki CouchNight uygulamasıyla katılın ya da oturum açmak için bir parola seçin."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-posta (isteğe bağlı)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -92801,6 +94404,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamasıyla katıl"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Bunun yerine CouchNight uygulamasıyla katıl"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -92901,6 +94516,30 @@
     {
       "type": 0,
       "value": "Davet kullanılamıyor"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Bunun yerine parola kullan"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "@ içeren bir kullanıcı adı, aşağıya girdiğiniz e-posta adresi olmalıdır."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Bir kullanıcı adı seçin."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Bu kullanıcı adı zaten kullanılıyor. Başka bir ad seçin."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -93148,7 +94787,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Otomatik: Silo parolası olan hesaplar bu parolayla, diğer herkes dizinle oturum açar."
+      "value": "Otomatik: CouchNight parolası olan hesaplar bu parolayla, diğer herkes dizinle oturum açar."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -93478,7 +95117,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Silo uygulamasında aç"
+      "value": "CouchNight uygulamasında aç"
     }
   ],
   "web.auth.password": [
@@ -93833,6 +95472,126 @@
     {
       "type": 0,
       "value": "Oturum aç"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Koda geri dön"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Başka bir kod almak için bu sunucunun bir yöneticisinden yeni bir bağlantı isteyin."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Oturum açma bağlantısı"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight bu bağlantıyı açamadı. Tekrar deneyin."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Bağlantı yalnızca bir kez çalışır ve kod birkaç dakika geçerlidir. Önce telefonunuza veya tabletinize CouchNight uygulamasını yükleyin, ardından Devam düğmesine basın."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Yeniden oturum açabilmeniz için bir yönetici size bu bağlantıyı gönderdi. CouchNight uygulaması için kod almak veya parola seçmek için devam edin."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "İşiniz bitene kadar bu sayfayı açık tutun. Bağlantı kullanıldı; sayfayı yenilerseniz veya sayfadan ayrılırsanız bağlantının size sağladıklarını kaybedersiniz."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Ayrıl"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Bağlantı kullanıldı. Ayrılırsanız CouchNight uygulaması için verilen kod ve parola belirleme imkânı kaybolur; yeni bir bağlantıya ihtiyacınız olur."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Bu sayfadan ayrılmak istiyor musunuz?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Bu bir yönetici hesabı olduğundan bu bağlantı yalnızca parola belirler. Bir parola belirleyin, bu sunucunun sitesinde oturum açın, ardından oradaki hesap ayarlarınızdan CouchNight uygulamasını açın."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması şu anda bu sunucuda oturum açamıyor, bu nedenle bu bağlantı yalnızca parola belirler."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Kaydettiğinizde bu hesabın tüm cihazlardaki oturumu kapatılır. CouchNight uygulamasıyla oturum açmış cihazlar kendiliğinden yeniden oturum açar."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Parolanız kaydedildi. Bu parolayla oturum açın."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamasını kullanan kayıp cihazlar, siz kaldırana kadar oturum açmaya devam edebilir. Oturum açtıktan sonra bu cihazları hesap ayarlarınızdaki cihazlarınız listesinden kaldırın."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Bir parola seçin"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Bu sunucu, kişilerin oturumunu kendi oturum açma sağlayıcısı üzerinden açar, bu nedenle bu bağlantı çalışmaz. Bunun yerine sağlayıcıyla oturum açın."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Bunun yerine parola belirle"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Hesabınıza yeniden erişin"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Bu bağlantı zaten kullanılmış, daha yeni bir bağlantıyla değiştirilmiş veya süresi dolmuş. Bu sunucunun bir yöneticisinden yeni bir bağlantı isteyin."
     }
   ],
   "web.auth.signup.closed": [
@@ -107347,7 +109106,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo, hizmetinizin doğrulayabilmesi için webhook’ları bu anahtarla imzalar. Şimdi kaydedin — yalnızca bir kez gösterilir, ancak kaybederseniz yenileyebilirsiniz."
+      "value": "CouchNight, hizmetinizin doğrulayabilmesi için webhook’ları bu anahtarla imzalar. Şimdi kaydedin — yalnızca bir kez gösterilir, ancak kaybederseniz yenileyebilirsiniz."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -114247,7 +116006,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silo önerileri"
+      "value": "CouchNight önerileri"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -114693,7 +116452,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Başka bir profilden veya başka bir Silo sunucusundan dışa aktarılmış bir düzeni yükleyin. Herhangi bir şey kaydedilmeden önce nelerin değişeceğini görürsünüz."
+      "value": "Başka bir profilden veya başka bir CouchNight sunucusundan dışa aktarılmış bir düzeni yükleyin. Herhangi bir şey kaydedilmeden önce nelerin değişeceğini görürsünüz."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -115003,7 +116762,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Bu dışa aktarım Silo’nun daha yeni bir sürümünden geliyor."
+      "value": "Bu dışa aktarım CouchNight’ın daha yeni bir sürümünden geliyor."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -115015,7 +116774,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Bu bir Silo Ana sayfa düzeni dışa aktarımı değil."
+      "value": "Bu bir CouchNight Ana sayfa düzeni dışa aktarımı değil."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -115351,7 +117110,7 @@
     },
     {
       "type": 0,
-      "value": " sayfasından herkes için kaldırılır. Silo bu satır için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
+      "value": " sayfasından herkes için kaldırılır. CouchNight bu satır için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -115409,7 +117168,7 @@
             },
             {
               "type": 0,
-              "value": " sayfasından herkes için kaldırılır. Silo bu satır için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
+              "value": " sayfasından herkes için kaldırılır. CouchNight bu satır için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
             }
           ]
         },
@@ -115425,7 +117184,7 @@
             },
             {
               "type": 0,
-              "value": " sayfasından herkes için kaldırılır. Silo bunlardan biri için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
+              "value": " sayfasından herkes için kaldırılır. CouchNight bunlardan biri için özel bir koleksiyon oluşturduysa ve başka hiçbir şey onu kullanmıyorsa o koleksiyonu da kaldırır."
             }
           ]
         }
@@ -118586,7 +120345,7 @@
     },
     {
       "type": 0,
-      "value": ") da Silo’nun varsayılan satırlarına döner ve bu sayfaların koleksiyon satırları kaldırılır."
+      "value": ") da CouchNight’ın varsayılan satırlarına döner ve bu sayfaların koleksiyon satırları kaldırılır."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -118600,7 +120359,7 @@
     },
     {
       "type": 0,
-      "value": ") da Silo’nun varsayılan satırlarına döner ve bu sayfaların koleksiyon satırları kaldırılır. Ana sayfa değişmez."
+      "value": ") da CouchNight’ın varsayılan satırlarına döner ve bu sayfaların koleksiyon satırları kaldırılır. Ana sayfa değişmez."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -118612,7 +120371,7 @@
   "web.home.rows.restore.alsoHelp": [
     {
       "type": 0,
-      "value": "Şu kitaplıklar da Silo’nun varsayılan satırlarına döner: "
+      "value": "Şu kitaplıklar da CouchNight’ın varsayılan satırlarına döner: "
     },
     {
       "type": 1,
@@ -118670,7 +120429,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ana sayfa, Silo’nun başlangıçtaki satırlarına döner."
+              "value": "Ana sayfa, CouchNight’ın başlangıçtaki satırlarına döner."
             }
           ]
         },
@@ -118682,7 +120441,7 @@
             },
             {
               "type": 0,
-              "value": " sayfası, Silo’nun başlangıçtaki satırlarına döner."
+              "value": " sayfası, CouchNight’ın başlangıçtaki satırlarına döner."
             }
           ]
         },
@@ -118690,7 +120449,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ana sayfa ve tüm kitaplık sayfaları, Silo’nun başlangıçtaki satırlarına döner."
+              "value": "Ana sayfa ve tüm kitaplık sayfaları, CouchNight’ın başlangıçtaki satırlarına döner."
             }
           ]
         },
@@ -118698,7 +120457,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Tüm kitaplık sayfaları, Silo’nun başlangıçtaki satırlarına döner."
+              "value": "Tüm kitaplık sayfaları, CouchNight’ın başlangıçtaki satırlarına döner."
             }
           ]
         }
@@ -118961,7 +120720,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " satırın yerini Silo’nun varsayılan satırları alır."
+                      "value": " satırın yerini CouchNight’ın varsayılan satırları alır."
                     }
                   ]
                 },
@@ -118976,7 +120735,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " satırın yerini Silo’nun varsayılan satırları alır."
+                      "value": " satırın yerini CouchNight’ın varsayılan satırları alır."
                     }
                   ]
                 }
@@ -119007,7 +120766,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " satırın yerini Silo’nun varsayılan satırları alır."
+                      "value": " satırın yerini CouchNight’ın varsayılan satırları alır."
                     }
                   ]
                 },
@@ -119026,7 +120785,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " satırın yerini Silo’nun varsayılan satırları alır."
+                      "value": " satırın yerini CouchNight’ın varsayılan satırları alır."
                     }
                   ]
                 }
@@ -119048,7 +120807,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ana sayfa, Silo’nun varsayılan satırlarını alır."
+              "value": "Ana sayfa, CouchNight’ın varsayılan satırlarını alır."
             }
           ]
         },
@@ -119060,7 +120819,7 @@
             },
             {
               "type": 0,
-              "value": " sayfası, Silo’nun varsayılan satırlarını alır."
+              "value": " sayfası, CouchNight’ın varsayılan satırlarını alır."
             }
           ]
         }
@@ -125624,7 +127383,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "CouchNight’nun sunucuyla bağlantısı kesildi ve yeniden bağlanılamadı. Bağlantınızı kontrol edin, ardından kaldığınız yerden devam etmek için tekrar deneyin."
+      "value": "CouchNight’ın sunucuyla bağlantısı kesildi ve yeniden bağlanılamadı. Bağlantınızı kontrol edin, ardından kaldığınız yerden devam etmek için tekrar deneyin."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -125636,7 +127395,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo bu dosyayı bu cihazın oynatabileceği bir biçime dönüştüremiyor."
+      "value": "CouchNight bu dosyayı bu cihazın oynatabileceği bir biçime dönüştüremiyor."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -125732,7 +127491,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo bu dosyayı bu cihazda oynatmanın bir yolunu bulamadı. Varsa başka bir sürüm deneyin."
+      "value": "CouchNight bu dosyayı bu cihazda oynatmanın bir yolunu bulamadı. Varsa başka bir sürüm deneyin."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -125820,13 +127579,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo şu anda oynatmayı başlatamadı. Lütfen tekrar deneyin."
+      "value": "CouchNight şu anda oynatmayı başlatamadı. Lütfen tekrar deneyin."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo şu anda oynatmayı güncelleyemedi. Lütfen tekrar deneyin."
+      "value": "CouchNight şu anda oynatmayı güncelleyemedi. Lütfen tekrar deneyin."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -125850,7 +127609,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo oynatmayı planlamak için bu dosya hakkında henüz yeterli bilgiye sahip değil. Tarama bittikten sonra tekrar deneyin."
+      "value": "CouchNight oynatmayı planlamak için bu dosya hakkında henüz yeterli bilgiye sahip değil. Tarama bittikten sonra tekrar deneyin."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -125874,7 +127633,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo bu dosyayı okuyamadı. Dosya boş veya hasarlı görünüyor. Dosyayı değiştirin, ardından kitaplığı yeniden tarayın."
+      "value": "CouchNight bu dosyayı okuyamadı. Dosya boş veya hasarlı görünüyor. Dosyayı değiştirin, ardından kitaplığı yeniden tarayın."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -125898,7 +127657,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo seçilen altyazıları bu cihaz için hazırlayamadı. Farklı bir parça deneyin."
+      "value": "CouchNight seçilen altyazıları bu cihaz için hazırlayamadı. Farklı bir parça deneyin."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -127336,7 +129095,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo bu dosyayı okuyamadı. Dosya boş ya da hasarlı görünüyor."
+      "value": "CouchNight bu dosyayı okuyamadı. Dosya boş ya da hasarlı görünüyor."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -127604,7 +129363,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo oynatmayı başlatamadı."
+      "value": "CouchNight oynatmayı başlatamadı."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -130916,7 +132675,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo’da veya indirme otomasyonunda bir hata oluştu. Hiçbir şey teslim edilmediyse kaldırabilirsiniz."
+      "value": "CouchNight’ta veya indirme otomasyonunda bir hata oluştu. Hiçbir şey teslim edilmediyse kaldırabilirsiniz."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -132382,7 +134141,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Diğer tarayıcılar ve uygulamalar yeni parolayla yeniden oturum açmalıdır. Bu tarayıcıda oturum açık kalır ve API anahtarları çalışmaya devam eder."
+      "value": "Diğer tarayıcılarda ve uygulamalarda oturum kapatılır. Bu tarayıcıda oturum açık kalır ve API anahtarları çalışmaya devam eder."
     }
   ],
   "web.settings.account.password.title": [
@@ -132480,7 +134239,7 @@
     },
     {
       "type": 0,
-      "value": " ile oturum açamayacaksınız. Bundan sonra Silo parolanızla oturum açın. Sunucu buna yalnızca hesabınız başka bir yolla da oturum açabiliyorsa izin verir."
+      "value": " ile oturum açamayacaksınız. Bundan sonra CouchNight parolanızla oturum açın. Sunucu buna yalnızca hesabınız başka bir yolla da oturum açabiliyorsa izin verir."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -132542,7 +134301,7 @@
     },
     {
       "type": 0,
-      "value": ", hesabınızda oturum açmanın tek yolu olduğundan bağlantısı kesilemez. Önce bir yöneticiden sizin için bir Silo parolası belirlemesini isteyin."
+      "value": ", hesabınızda oturum açmanın tek yolu olduğundan bağlantısı kesilemez. Önce bir yöneticiden sizin için bir CouchNight parolası belirlemesini isteyin."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -132566,7 +134325,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Hesabınızın bunu onaylayacak bir Silo parolası yok. Sağlayıcıyı sizin için bağlamasını bir yöneticiden isteyin."
+      "value": "Hesabınızın bunu onaylayacak bir CouchNight parolası yok. Sağlayıcıyı sizin için bağlamasını bir yöneticiden isteyin."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -132622,7 +134381,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Bu, geçerli Silo parolanız değil."
+      "value": "Bu, geçerli CouchNight parolanız değil."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -132670,7 +134429,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Silo parolanızı onaylayın, ardından "
+      "value": "CouchNight parolanızı onaylayın, ardından "
     },
     {
       "type": 1,
@@ -132678,7 +134437,7 @@
     },
     {
       "type": 0,
-      "value": " kullanıcı adınızı ve parolanızı girin. Bundan sonra Silo parolanız yerine "
+      "value": " kullanıcı adınızı ve parolanızı girin. Bundan sonra CouchNight parolanız yerine "
     },
     {
       "type": 1,
@@ -132700,7 +134459,7 @@
     },
     {
       "type": 0,
-      "value": " hesabını bağlamak için Silo parolanızı onaylayın. Bundan sonra Silo parolanız yerine "
+      "value": " hesabını bağlamak için CouchNight parolanızı onaylayın. Bundan sonra CouchNight parolanız yerine "
     },
     {
       "type": 1,
@@ -132730,7 +134489,7 @@
     },
     {
       "type": 0,
-      "value": " hesabını bağlamak için Silo parolanızı onaylayın. Bundan sonra Silo parolanız yerine "
+      "value": " hesabını bağlamak için CouchNight parolanızı onaylayın. Bundan sonra CouchNight parolanız yerine "
     },
     {
       "type": 1,
@@ -132744,7 +134503,7 @@
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Silo parolanızı onaylayın, ardından "
+      "value": "CouchNight parolanızı onaylayın, ardından "
     },
     {
       "type": 1,
@@ -132752,7 +134511,7 @@
     },
     {
       "type": 0,
-      "value": " sayfasında oturum açın. Bundan sonra Silo parolanız yerine "
+      "value": " sayfasında oturum açın. Bundan sonra CouchNight parolanız yerine "
     },
     {
       "type": 1,
@@ -132816,7 +134575,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo parolası"
+      "value": "CouchNight parolası"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -133146,7 +134905,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Anahtarlar, betiklerin ve uygulamaların parolanız olmadan Silo verilerinizi okumasını ve güncellemesini sağlar."
+      "value": "Anahtarlar, betiklerin ve uygulamaların parolanız olmadan CouchNight verilerinizi okumasını ve güncellemesini sağlar."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -133207,6 +134966,468 @@
     {
       "type": 0,
       "value": "Bu anahtarı kullanma"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Değişiklik yapılamadı. Tekrar deneyin."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Bir cihazı yalnızca hanenin ana profili onaylayabilir. Onaylamak için ana profile geçin."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " onaylandı"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Cihazı onayla"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı, siz kaldırana kadar CouchNight uygulamasıyla hesabınızda oturum açabilecek. Yalnızca az önce kurduysanız onaylayın."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı onaylansın mı?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Cihazı reddet"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı hesabınızda oturum açamayacak. Sizin cihazınızsa CouchNight uygulamasında yeniden ekleyin."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı reddedilsin mi?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Cihazı kaldır"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazını kaldırmak, oturumunu hemen kapatır ve anahtarını devre dışı bırakır: bu anahtarla bir daha oturum açamaz. Yeniden kullanmak için CouchNight uygulamasında tekrar ekleyin."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı kaldırılsın mı?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Onayı geri çek"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı bu onayı kullanarak hesabınızda oturum açamayacak."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı için verilen onay geri çekilsin mi?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Kaydediliyor…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " reddedildi"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamasıyla hesabınızda parola olmadan oturum açan cihazlar ve uygulamalar."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Cihazlar"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Hesabınızda CouchNight uygulamasını kullanan cihaz yok."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Bir cihazı kaldırmak, oturumunu kapatır ve anahtarını devre dışı bırakır. Bir oturumu kapatmak cihazı kaldırmaz: cihaz anahtarıyla yeniden oturum açar."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Cihazlarınız yüklenemedi."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Cihazlar yükleniyor…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Bu sunucuda CouchNight uygulamasıyla oturum açma kapalı; bu nedenle bu cihazlar oturum açamaz ve bekleyen cihazlar onaylanamaz. Yine de bunları kaldırabilirsiniz."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamanız yeni cihazlarınızı eklemek için bu anahtarı kullanır. Kurulum: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Hesap anahtarı yok. CouchNight uygulamanız, oturum açıkken bir sonraki cihaz eklediğinizde bir anahtar oluşturur."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Hesap anahtarı"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Bu cihazı onaylamak için ana profilin PIN’ini girin."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Henüz bağlanmamış bir cihaz için onayladığınız oturum açma işlemleri."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Önceden onaylanan oturum açma işlemleri yüklenemedi."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Önceden onaylananlar"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması cihazlarını yenile"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " kaldırıldı"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "İzin veren: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Onayla"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazını onayla"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Reddet"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazını reddet"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Eklendiği adres: "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Oturum açamaz: oturum açma sağlayıcısı hesabının bağlantısı kaldırıldı"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Diğer uygulama"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Son oturum açma: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Henüz anahtarıyla oturum açmadı"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Önceden onaylandı · sona erme: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Oturum açma sağlayıcısıyla doğrulandı"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Kaldır"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazını kaldır"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Sunucunun web sayfasından alınan tek kullanımlık kodla eklendi"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Başka bir cihazdaki CouchNight uygulaması tarafından eklendi"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Oturum açıkken eklendi"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Onay bekliyor · son tarih: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Geri çek"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " cihazı için verilen onayı geri çek"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamasıyla oturum açmış cihazlar kendiliğinden yeniden oturum açar. Bunu durdurmak için "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "cihazı kaldırın"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması cihazları"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulamasıyla oturum açma bu sunucuda kullanılamıyor; bu nedenle bu cihazlar oturum açamaz. Yine de bunları kaldırabilirsiniz."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Yeni bir cihaz, CouchNight uygulamasıyla hesabınızda oturum açmak istedi. Yalnızca az önce kurduysanız onaylayın."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Onayınızı bekleyenler"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Onay geri çekildi"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -133410,7 +135631,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo uygulaması veya web sitesi"
+      "value": "CouchNight uygulaması veya web sitesi"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -133504,7 +135725,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Jellyfin uygulamaları yalnızca iki kutu sunar ve hiçbir zaman profil sormaz; bu nedenle profil adı ve PIN buraya eklenir. Bu biçim Silo oturum açma ekranında reddedilir."
+      "value": "Jellyfin uygulamaları yalnızca iki kutu sunar ve hiçbir zaman profil sormaz; bu nedenle profil adı ve PIN buraya eklenir. Bu biçim CouchNight oturum açma ekranında reddedilir."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -133534,19 +135755,19 @@
     },
     {
       "type": 0,
-      "value": " üzerinden açın ve oturum açma ekranında “… olarak devam et” düğmesini seçin. Yazılacak bir Silo parolası yoktur."
+      "value": " üzerinden açın ve oturum açma ekranında “… olarak devam et” düğmesini seçin. Yazılacak bir CouchNight parolası yoktur."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Bu hesap Silo parolası yerine harici bir sağlayıcı üzerinden oturum açar ve uyumluluk API’si yalnızca Silo parolalarını kabul eder. Bir Silo uygulaması kullanın veya parolayla oturum açan bir hesap için bir yöneticiye danışın."
+      "value": "Bu hesap CouchNight parolası yerine harici bir sağlayıcı üzerinden oturum açar ve uyumluluk API’si yalnızca CouchNight parolalarını kabul eder. Bir CouchNight uygulaması kullanın veya parolayla oturum açan bir hesap için bir yöneticiye danışın."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Bir yönetici bu sunucuda parolayla oturum açmayı kapattı ve uyumluluk API’si yalnızca Silo parolalarını kabul eder. Bunun yerine bir Silo uygulaması kullanın."
+      "value": "Bir yönetici bu sunucuda parolayla oturum açmayı kapattı ve uyumluluk API’si yalnızca CouchNight parolalarını kabul eder. Bunun yerine bir CouchNight uygulaması kullanın."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -133558,13 +135779,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Silo’nun oturum açma ekranları bu hesabın kullanabileceği bir parolayla oturum açma seçeneği sunmuyor ve hesap bir oturum açma sağlayıcısına bağlı değil. Ayarlar → Hesap kısmında bir sağlayıcı bağlayın veya bir yöneticiye danışın."
+      "value": "CouchNight’ın oturum açma ekranları bu hesabın kullanabileceği bir parolayla oturum açma seçeneği sunmuyor ve hesap bir oturum açma sağlayıcısına bağlı değil. Ayarlar → Hesap kısmında bir sağlayıcı bağlayın veya bir yöneticiye danışın."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Bu sunucuda parolayla oturum açma kapalı olduğundan Silo’nun uygulamaları ve TV’leri parola formunu gizler. Kurtarma hesabı olarak bu hesap, parolasını bu web sitesinde "
+      "value": "Bu sunucuda parolayla oturum açma kapalı olduğundan CouchNight’ın uygulamaları ve TV’leri parola formunu gizler. Kurtarma hesabı olarak bu hesap, parolasını bu web sitesinde "
     },
     {
       "type": 8,
@@ -133598,7 +135819,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Silo’nun telefon uygulamaları bu hesaba oturum açma yolu sunmuyor"
+      "value": "CouchNight’ın telefon uygulamaları bu hesaba oturum açma yolu sunmuyor"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -133610,7 +135831,7 @@
   "web.settings.connectApps.password.directoryHint": [
     {
       "type": 0,
-      "value": "Silo parolanız değil, "
+      "value": "CouchNight parolanız değil, "
     },
     {
       "type": 1,
@@ -133688,7 +135909,7 @@
     },
     {
       "type": 0,
-      "value": " seçeneğini seçin ve orada oturum açın. Yazılacak bir Silo parolası yoktur."
+      "value": " seçeneğini seçin ve orada oturum açın. Yazılacak bir CouchNight parolası yoktur."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -133728,7 +135949,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Bu kimlik bilgileri Silo oturum açma ekranında çalışmaz."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Bu kimlik bilgileri CouchNight oturum açma ekranında çalışmaz."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -133740,19 +135961,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "iPhone, Apple TV, Android ve Android TV için Silo ile bu web sitesi."
+      "value": "iPhone, Apple TV, Android ve Android TV için CouchNight ile bu web sitesi."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "iPhone, Apple TV, Android ve Android TV için Silo ile bu web sitesi. Buradaki alanların hiçbirine # eklemeyin."
+      "value": "iPhone, Apple TV, Android ve Android TV için CouchNight ile bu web sitesi. Buradaki alanların hiçbirine # eklemeyin."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Silo’nun kendi uygulamaları için"
+      "value": "CouchNight’ın kendi uygulamaları için"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -133800,7 +136021,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Parolayı eksiksiz yazın ve yine de sonuna #PIN ekleyin. Silo yalnızca son # işaretinden böler."
+      "value": "Parolayı eksiksiz yazın ve yine de sonuna #PIN ekleyin. CouchNight yalnızca son # işaretinden böler."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -133862,7 +136083,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Silo uygulamasının adresini kullandınız"
+      "value": "CouchNight uygulamasının adresini kullandınız"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -133966,7 +136187,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Silo bu sunucunun hangi ayarları desteklediğini doğrulayana kadar cihaz denetimleri kullanılamaz."
+      "value": "CouchNight bu sunucunun hangi ayarları desteklediğini doğrulayana kadar cihaz denetimleri kullanılamaz."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -134150,7 +136371,7 @@
     },
     {
       "type": 0,
-      "value": " Bu sayfa, Silo’nun her cihazda nasıl ayarlandığını gösterir — kimin ne izlediğini değil. İzleme geçmişi her profile özel kalır."
+      "value": " Bu sayfa, CouchNight’ın her cihazda nasıl ayarlandığını gösterir — kimin ne izlediğini değil. İzleme geçmişi her profile özel kalır."
     }
   ],
   "web.settings.device.rename": [
@@ -135624,7 +137845,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Harici bir medya sunucusundaki izleme geçmişini bir Silo profiline aktarın."
+      "value": "Harici bir medya sunucusundaki izleme geçmişini bir CouchNight profiline aktarın."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -135950,7 +138171,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Web tarayıcılarınızda CouchNight’nun üst kısmında yer alan bağlantılar. Arama ve profiliniz her zaman oradadır."
+      "value": "Web tarayıcılarınızda CouchNight’ın üst kısmında yer alan bağlantılar. Arama ve profiliniz her zaman oradadır."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -136168,7 +138389,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Sunucunuz Silo’nun daha yeni bir sürümünü çalıştırdığında poster boyutu ve menü değiştirilebilir."
+      "value": "Sunucunuz CouchNight’ın daha yeni bir sürümünü çalıştırdığında poster boyutu ve menü değiştirilebilir."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -136222,7 +138443,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "CouchNight’yu istediğiniz gibi çalışacak şekilde ayarlayın."
+      "value": "CouchNight’ı istediğiniz gibi çalışacak şekilde ayarlayın."
     }
   ],
   "web.settings.layout.title": [
@@ -136620,7 +138841,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Silo ve Jellyfin uyumlu uygulamalar için oturum açma bilgileri."
+      "value": "CouchNight ve Jellyfin uyumlu uygulamalar için oturum açma bilgileri."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -137240,7 +139461,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Hesap genelinde: Silo botu, bu hesaptaki tüm profilleri kapsayan doğrudan mesajlar gönderir. Bot ile ortak bir Discord sunucusunda olmanız gerekir."
+      "value": "Hesap genelinde: CouchNight botu, bu hesaptaki tüm profilleri kapsayan doğrudan mesajlar gönderir. Bot ile ortak bir Discord sunucusunda olmanız gerekir."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -138179,6 +140400,54 @@
     {
       "type": 0,
       "value": "Çevrimdışı olduğunuz için bu değişiklik kaydedilmedi"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması için kod al"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Telefonunuzdaki veya tabletinizdeki CouchNight uygulamasında bu sunucuyu adresiyle ekleyin ve bu kodu yazın. Kodu bilen herkes bu hesapta oturum açabilir; bu yüzden kodu paylaşmayın."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması için kod"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Telefonunuzdaki veya tabletinizdeki CouchNight uygulamasında parola olmadan bu hesapla oturum açın."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Bu tarayıcının CouchNight uygulaması için kod alıp alamayacağı denetlenemedi."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması için yalnızca hanenin ana profili kod alabilir. Ana profile geçip tekrar deneyin."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması için kod almak üzere ana profilin PIN’ini girin."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight uygulaması"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -139558,7 +141827,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Oynatmanın kullanabileceği bant genişliğini sınırlayın. “Sınır yok” seçildiğinde Silo, seçilen çözünürlüğe göre belirler."
+      "value": "Oynatmanın kullanabileceği bant genişliğini sınırlayın. “Sınır yok” seçildiğinde CouchNight, seçilen çözünürlüğe göre belirler."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -139672,7 +141941,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Geri ve ileri sarmanın ne kadar atlayacağı. Bu değerler etkin profile aittir ve desteklenen Silo uygulamalarında profille birlikte gelir."
+      "value": "Geri ve ileri sarmanın ne kadar atlayacağı. Bu değerler etkin profile aittir ve desteklenen CouchNight uygulamalarında profille birlikte gelir."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -139802,13 +142071,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Silo bu sunucunun neleri desteklediğini denetledikten sonra kullanılabilir."
+      "value": "CouchNight bu sunucunun neleri desteklediğini denetledikten sonra kullanılabilir."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Silo algılayabildiğinde “önceki bölümlerde…” özetlerini otomatik olarak atlar."
+      "value": "CouchNight algılayabildiğinde “önceki bölümlerde…” özetlerini otomatik olarak atlar."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -141081,6 +143350,12 @@
       "value": "Oturum açılma zamanı"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Bu cihaz kendiliğinden yeniden oturum açar"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -141163,6 +143438,24 @@
     {
       "type": 0,
       "value": "Ayarlar"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Yeniden oturum aç"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Cihazlarınızı yönetmek için yeniden oturum açın"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Cihazlarınızı CouchNight uygulamasında yönetin."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -141354,7 +143647,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Silo’nun bu profil için seçeceği altyazılar."
+      "value": "CouchNight’ın bu profil için seçeceği altyazılar."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -142828,7 +145121,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Silo izleme listenizi "
+      "value": "CouchNight izleme listenizi "
     },
     {
       "type": 1,
@@ -142890,7 +145183,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Sağlayıcıya özel bir webhook uç noktası oluşturun ve varsayılan Silo profilini seçin."
+      "value": "Sağlayıcıya özel bir webhook uç noktası oluşturun ve varsayılan CouchNight profilini seçin."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -143370,7 +145663,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Her harici kullanıcıyı bir Silo profiliyle eşleyin. Eşlenmemiş kullanıcılar yok sayılır."
+      "value": "Her harici kullanıcıyı bir CouchNight profiliyle eşleyin. Eşlenmemiş kullanıcılar yok sayılır."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -143618,7 +145911,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Favorileri eşlenen Silo profiliyle eşitler."
+      "value": "Favorileri eşlenen CouchNight profiliyle eşitler."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -143630,7 +145923,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo yalnızca tamamlanmayı kaydeder, devam eden durumu kaydetmez."
+      "value": "CouchNight yalnızca tamamlanmayı kaydeder, devam eden durumu kaydetmez."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -143896,7 +146189,7 @@
     },
     {
       "type": 0,
-      "value": " seçeneğini etkinleştirin. User Data Saved oynatma sırasında da tetiklenir; Silo bu gönderimleri yok sayar. "
+      "value": " seçeneğini etkinleştirin. User Data Saved oynatma sırasında da tetiklenir; CouchNight bu gönderimleri yok sayar. "
     },
     {
       "type": 8,
@@ -143910,7 +146203,7 @@
     },
     {
       "type": 0,
-      "value": " seçeneğini kapalı bırakın — Silo bunu yok sayar ve yoğun trafik oluşturur."
+      "value": " seçeneğini kapalı bırakın — CouchNight bunu yok sayar ve yoğun trafik oluşturur."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -143984,7 +146277,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Biri bir öğeyi elle izlendi veya izlenmedi olarak işaretlediğinde Plex webhook göndermez; bu nedenle Silo’ya yalnızca oynatma bilgisi ulaşır."
+      "value": "Biri bir öğeyi elle izlendi veya izlenmedi olarak işaretlediğinde Plex webhook göndermez; bu nedenle CouchNight’a yalnızca oynatma bilgisi ulaşır."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -144080,7 +146373,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Bu dosya Silo’dan alınmış bir profil dışa aktarma dosyası değil veya Silo’nun daha yeni bir sürümünden alınmış."
+      "value": "Bu dosya CouchNight’tan alınmış bir profil dışa aktarma dosyası değil veya CouchNight’ın daha yeni bir sürümünden alınmış."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -144300,13 +146593,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Silo’nun iOS, Android ve TV için kendi uygulamaları kutudan çıktığı gibi çalışır. Silo, Jellyfin için geliştirilmiş uygulamalara da yanıt verebilir."
+      "value": "CouchNight’ın iOS, Android ve TV için kendi uygulamaları kutudan çıktığı gibi çalışır. CouchNight, Jellyfin için geliştirilmiş uygulamalara da yanıt verebilir."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin ve diğerleri Silo’nun uyumluluk API’si üzerinden oturum açar ve oynatır."
+      "value": "Infuse, Findroid, VidHub, Swiftfin ve diğerleri CouchNight’ın uyumluluk API’si üzerinden oturum açar ve oynatır."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -144324,7 +146617,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Yalnızca Silo uygulamaları"
+      "value": "Yalnızca CouchNight uygulamaları"
     }
   ],
   "web.setup.connect.title": [
@@ -144342,7 +146635,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Hazır olduğunuzda yönetici alanından bir kitaplık ekleyin; Silo taramaya başlayacaktır."
+      "value": "Hazır olduğunuzda yönetici alanından bir kitaplık ekleyin; CouchNight taramaya başlayacaktır."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -144378,7 +146671,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Silo’yu kullanmaya başla"
+      "value": "CouchNight’ı kullanmaya başla"
     }
   ],
   "web.setup.done.starting": [
@@ -144390,7 +146683,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo hazır"
+      "value": "CouchNight hazır"
     }
   ],
   "web.setup.features.downloads": [
@@ -144558,7 +146851,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo, TheIntroDB gibi etkin sağlayıcılardan gelen işaretçileri kaydeder. “Çevrimiçi işaretçileri eşitle” görevi, varsayılan olarak her gün 03:00’te (sunucu saati) eksik işaretçileri getirir ve kayıtlı işaretçileri yeniler."
+      "value": "CouchNight, TheIntroDB gibi etkin sağlayıcılardan gelen işaretçileri kaydeder. “Çevrimiçi işaretçileri eşitle” görevi, varsayılan olarak her gün 03:00’te (sunucu saati) eksik işaretçileri getirir ve kayıtlı işaretçileri yeniler."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -144624,7 +146917,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Kitaplığı ve Silo’nun onunla ilgili öğrendiği her şeyi kaldırır. Diskteki dosyalarınıza dokunulmaz."
+      "value": "Kitaplığı ve CouchNight’ın onunla ilgili öğrendiği her şeyi kaldırır. Diskteki dosyalarınıza dokunulmaz."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -144684,7 +146977,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Silo’yu dosyalarınızın bulunduğu klasörlere yönlendirin. Her kitaplık tek bir medya türü içerir ve kendi zamanlamasıyla taranır."
+      "value": "CouchNight’ı dosyalarınızın bulunduğu klasörlere yönlendirin. Her kitaplık tek bir medya türü içerir ve kendi zamanlamasıyla taranır."
     }
   ],
   "web.setup.library.listTitle": [
@@ -144866,7 +147159,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Bir cihaz bir dosyayı olduğu gibi oynatamadığında Silo onu anında dönüştürür. GPU ile bu işlem az kaynak harcar; GPU yoksa CPU’da çalışır."
+      "value": "Bir cihaz bir dosyayı olduğu gibi oynatamadığında CouchNight onu anında dönüştürür. GPU ile bu işlem az kaynak harcar; GPU yoksa CPU’da çalışır."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -144902,7 +147195,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "HDR videoyu HDR gösteremeyen ekranlar için SDR’ye dönüştürür. Silo’nun bir yöntemi kullanabilmesi için önce o yönteme izin verilmelidir."
+      "value": "HDR videoyu HDR gösteremeyen ekranlar için SDR’ye dönüştürür. CouchNight’ın bir yöntemi kullanabilmesi için önce o yönteme izin verilmelidir."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -144934,7 +147227,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "“Kapalı” seçiliyken video asla yeniden kodlanmaz. Silo, gereken cihazlar için dosyaları yine de yeniden paketler ve sesi dönüştürür."
+      "value": "“Kapalı” seçiliyken video asla yeniden kodlanmaz. CouchNight, gereken cihazlar için dosyaları yine de yeniden paketler ve sesi dönüştürür."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -145060,7 +147353,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo, gerçek istemci adresini bu proxy aralıklarından okur. Yalnızca özel ağlara güvenmek için boş bırakın."
+      "value": "CouchNight, gerçek istemci adresini bu proxy aralıklarından okur. Yalnızca özel ağlara güvenmek için boş bırakın."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -145078,7 +147371,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo, yeni depolamayı kullanmak için yeniden başlıyor. Silo yeniden açıldığında kurulum devam eder."
+      "value": "CouchNight, yeni depolamayı kullanmak için yeniden başlıyor. CouchNight yeniden açıldığında kurulum devam eder."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -145114,7 +147407,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Silo’nun görselleri, altyazıları ve diğer kitaplık varlıklarını sakladığı yer."
+      "value": "CouchNight’ın görselleri, altyazıları ve diğer kitaplık varlıklarını sakladığı yer."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -145270,7 +147563,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Kilitli: Silo, yapılandırılmış bir özel bucket’ı boş olsa bile başlangıçta kaydeder. Depolanan kitaplık varlıkları da bu konumu kilitler. Bunu Yönetim › Sunucu › Depolama kısmından değiştirin."
+      "value": "Kilitli: CouchNight, yapılandırılmış bir özel bucket’ı boş olsa bile başlangıçta kaydeder. Depolanan kitaplık varlıkları da bu konumu kilitler. Bunu Yönetim › Sunucu › Depolama kısmından değiştirin."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -145366,13 +147659,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo, yalnızca Docker, Kubernetes veya systemd onu yeniden başlatacak şekilde ayarlanmışsa kendiliğinden yeniden açılır. Aksi takdirde Silo’yu kendiniz yeniden başlatın. Silo yeniden açıldığında kurulum devam eder."
+      "value": "CouchNight, yalnızca Docker, Kubernetes veya systemd onu yeniden başlatacak şekilde ayarlanmışsa kendiliğinden yeniden açılır. Aksi takdirde CouchNight’ı kendiniz yeniden başlatın. CouchNight yeniden açıldığında kurulum devam eder."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo henüz yeniden başlamadı"
+      "value": "CouchNight henüz yeniden başlamadı"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -145496,7 +147789,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Bir dosyada istenen dilde altyazı yoksa Silo altyazıyı getirebilir. Her kaynak için ayrı bir ücretsiz hesap veya API anahtarı gerekir."
+      "value": "Bir dosyada istenen dilde altyazı yoksa CouchNight altyazıyı getirebilir. Her kaynak için ayrı bir ücretsiz hesap veya API anahtarı gerekir."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -146436,7 +148729,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Bu videoda Silo’nun okuyabileceği bir ses yok."
+      "value": "Bu videoda CouchNight’ın okuyabileceği bir ses yok."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -148806,7 +151099,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Bu daveti Silo uygulamasında açın ya da tarayıcıda devam edin."
+      "value": "Bu daveti CouchNight uygulamasında açın ya da tarayıcıda devam edin."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -148830,7 +151123,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Silo uygulamasında aç"
+      "value": "CouchNight uygulamasında aç"
     }
   ],
   "web.watchTogether.invite.title": [

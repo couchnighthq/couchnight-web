@@ -215,6 +215,12 @@
       "value": "Itu sudah dipautkan ke akaun ini."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Kod ini tidak dikenali, sudah digunakan atau telah tamat tempoh. Dapatkan kod baharu daripada halaman pelayan."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Jenis nilai ini salah."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Kunci ini sudah digunakan pada pelayan ini."
     }
   ],
   "error.field.malformed_form": [
@@ -2488,6 +2500,30 @@
     {
       "type": 0,
       "value": "Auto"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Terus sahaja masih menggunakan sambungan rangkaian setempat apabila sambungan itu tersedia."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Laluan sambungan"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automatik"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Terus sahaja"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5099,7 +5135,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Peraturan ini disertakan dengan setiap keluaran Silo dan sentiasa terpakai — menaik taraf Silo mengemas kini peraturan ini tanpa menyentuh penggantian anda. Ringkasan di bawah; sumber Rego di bawah setiap kad ialah versi yang sah."
+      "value": "Peraturan ini disertakan dengan setiap keluaran CouchNight dan sentiasa terpakai — menaik taraf CouchNight mengemas kini peraturan ini tanpa menyentuh penggantian anda. Ringkasan di bawah; sumber Rego di bawah setiap kad ialah versi yang sah."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5639,7 +5675,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Pengatasan ini dilumpuhkan: garis asas Silo terpakai tanpa perubahan sehingga ia didayakan semula daripada senarai pengatasan."
+      "value": "Pengatasan ini dilumpuhkan: garis asas CouchNight terpakai tanpa perubahan sehingga ia didayakan semula daripada senarai pengatasan."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6233,7 +6269,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo menentukan garis dasar"
+      "value": "CouchNight menentukan garis dasar"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6505,7 +6541,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Peraturan akses isi rumah: perkara yang dibenarkan oleh Silo secara lalai, dan tempat anda mengetatkannya."
+      "value": "Peraturan akses isi rumah: perkara yang dibenarkan oleh CouchNight secara lalai, dan tempat anda mengetatkannya."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9101,7 +9137,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Tiada folder pustaka Silo yang mengandungi laluan ini. Tambah pemetaan laluan untuk sumber ini atau semak folder pustaka."
+      "value": "Tiada folder pustaka CouchNight yang mengandungi laluan ini. Tambah pemetaan laluan untuk sumber ini atau semak folder pustaka."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9125,7 +9161,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo tidak dapat memeriksa laluan ini."
+      "value": "CouchNight tidak dapat memeriksa laluan ini."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9137,7 +9173,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo tidak dibenarkan membaca laluan ini."
+      "value": "CouchNight tidak dibenarkan membaca laluan ini."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -9855,7 +9891,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo sudah mempunyai kelayakan ini — tidak perlu memasukkannya lagi."
+      "value": "CouchNight sudah mempunyai kelayakan ini — tidak perlu memasukkannya lagi."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -9907,7 +9943,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo mengimbas semula pustaka sebaik sahaja sesuatu berubah, tanpa menunggu imbasan berjadual seterusnya. Tambah sumber bagi setiap perkara yang anda mahu dipantau."
+      "value": "CouchNight mengimbas semula pustaka sebaik sahaja sesuatu berubah, tanpa menunggu imbasan berjadual seterusnya. Tambah sumber bagi setiap perkara yang anda mahu dipantau."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -9943,7 +9979,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Hanya diperlukan apabila sumber ini melaporkan laluan yang berbeza daripada laluan yang dilihat oleh Silo, contohnya apabila Sonarr berjalan dalam bekas lain. Biarkan kosong jika kedua-dua belah sepadan."
+      "value": "Hanya diperlukan apabila sumber ini melaporkan laluan yang berbeza daripada laluan yang dilihat oleh CouchNight, contohnya apabila Sonarr berjalan dalam bekas lain. Biarkan kosong jika kedua-dua belah sepadan."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10002,7 +10038,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Laluan yang digunakan Silo"
+      "value": "Laluan yang digunakan CouchNight"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10022,7 +10058,7 @@
     },
     {
       "type": 0,
-      "value": " — folder akar mereka, bukan direktori kerja klien muat turun. Jika folder akar itu berbeza daripada laluan yang dilihat Silo, petakan di sini. Laluan yang sama di kedua-dua belah? Masukkan laluan itu dua kali."
+      "value": " — folder akar mereka, bukan direktori kerja klien muat turun. Jika folder akar itu berbeza daripada laluan yang dilihat CouchNight, petakan di sini. Laluan yang sama di kedua-dua belah? Masukkan laluan itu dua kali."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10149,7 +10185,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Tiada padanan Silo ("
+      "value": "Tiada padanan CouchNight ("
     },
     {
       "type": 1,
@@ -10169,7 +10205,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Pilih perkara yang anda mahu Silo pantau. Setiap sumber hanya meminta apa yang benar-benar diperlukan."
+      "value": "Pilih perkara yang anda mahu CouchNight pantau. Setiap sumber hanya meminta apa yang benar-benar diperlukan."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10217,13 +10253,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo bertanya mengikut jadual. Berfungsi tanpa mengubah apa-apa di hulu."
+      "value": "CouchNight bertanya mengikut jadual. Berfungsi tanpa mengubah apa-apa di hulu."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo menyemak perkhidmatan"
+      "value": "CouchNight menyemak perkhidmatan"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10235,13 +10271,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Perkhidmatan memberitahu Silo"
+      "value": "Perkhidmatan memberitahu CouchNight"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Bagaimanakah Silo patut mengetahui tentang perubahan?"
+      "value": "Bagaimanakah CouchNight patut mengetahui tentang perubahan?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10413,7 +10449,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Apakah yang patut dipantau oleh Silo?"
+      "value": "Apakah yang patut dipantau oleh CouchNight?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11199,7 +11235,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Biarkan semua pencetus lain tidak ditandakan — Silo mengabaikannya."
+      "value": "Biarkan semua pencetus lain tidak ditandakan — CouchNight mengabaikannya."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11259,7 +11295,7 @@
     },
     {
       "type": 0,
-      "value": " di situ — Silo menerima muatan ujian dan akan memaparkan penghantaran pada sumber ini."
+      "value": " di situ — CouchNight menerima muatan ujian dan akan memaparkan penghantaran pada sumber ini."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11321,19 +11357,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Mana-mana yang ditawarkan oleh perkhidmatan anda — membolehkan Silo menggugurkan fail yang anda alih keluar."
+      "value": "Mana-mana yang ditawarkan oleh perkhidmatan anda — membolehkan CouchNight menggugurkan fail yang anda alih keluar."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Mana-mana yang ditawarkan oleh perkhidmatan anda — membolehkan Silo menggugurkan judul yang anda padam bersama failnya."
+      "value": "Mana-mana yang ditawarkan oleh perkhidmatan anda — membolehkan CouchNight menggugurkan judul yang anda padam bersama failnya."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Membolehkan Silo menggugurkan episod yang anda alih keluar, dan bukannya meninggalkan entri mati."
+      "value": "Membolehkan CouchNight menggugurkan episod yang anda alih keluar, dan bukannya meninggalkan entri mati."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11351,25 +11387,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Membolehkan Silo menggugurkan filem yang anda padam bersama failnya."
+      "value": "Membolehkan CouchNight menggugurkan filem yang anda padam bersama failnya."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Membolehkan Silo menggugurkan filem yang anda alih keluar, dan bukannya meninggalkan entri mati."
+      "value": "Membolehkan CouchNight menggugurkan filem yang anda alih keluar, dan bukannya meninggalkan entri mati."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Dicetuskan apabila fail dinamakan semula, supaya Silo tidak kehilangan jejak fail itu."
+      "value": "Dicetuskan apabila fail dinamakan semula, supaya CouchNight tidak kehilangan jejak fail itu."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Membolehkan Silo menggugurkan siri yang anda padam bersama failnya."
+      "value": "Membolehkan CouchNight menggugurkan siri yang anda padam bersama failnya."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -11519,7 +11555,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Menggantikan seluruh pangkalan data, jadi hentikan Silo sebelum menjalankan arahan ini."
+      "value": "Menggantikan seluruh pangkalan data, jadi hentikan CouchNight sebelum menjalankan arahan ini."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -11597,7 +11633,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Menjadikan setiap salinan lebih besar. Tanpanya, Silo menganalisis semula musim apabila episod seterusnya bagi musim itu tiba."
+      "value": "Menjadikan setiap salinan lebih besar. Tanpanya, CouchNight menganalisis semula musim apabila episod seterusnya bagi musim itu tiba."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12013,7 +12049,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Pelayan tidak menjawab. Pastikan Silo sedang berjalan, kemudian cuba lagi."
+      "value": "Pelayan tidak menjawab. Pastikan CouchNight sedang berjalan, kemudian cuba lagi."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12025,7 +12061,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Setiap malam Silo menyimpan pangkalan data dan fail yang dimuat naik oleh pengguna."
+      "value": "Setiap malam CouchNight menyimpan pangkalan data dan fail yang dimuat naik oleh pengguna."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12105,7 +12141,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Memulihkan sandaran memerlukan SECRET_KEY pelayan ini. Silo tidak pernah menunjukkan kunci itu dan tidak menyimpan salinannya di tempat lain. Jika kunci itu hanya wujud dalam fail .env pelayan ini dan cakera rosak, sandaran ini tidak dapat dipulihkan dan tiada sesiapa dapat mendapatkannya semula."
+      "value": "Memulihkan sandaran memerlukan SECRET_KEY pelayan ini. CouchNight tidak pernah menunjukkan kunci itu dan tidak menyimpan salinannya di tempat lain. Jika kunci itu hanya wujud dalam fail .env pelayan ini dan cakera rosak, sandaran ini tidak dapat dipulihkan dan tiada sesiapa dapat mendapatkannya semula."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -12547,7 +12583,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Menggunakan bucket S3 peribadi Silo (dikongsi dengan avatar dan berkas diagnostik), disulitkan dengan SECRET_KEY anda."
+      "value": "Menggunakan bucket S3 peribadi CouchNight (dikongsi dengan avatar dan berkas diagnostik), disulitkan dengan SECRET_KEY anda."
     }
   ],
   "web.admin.backups.location.change": [
@@ -12565,7 +12601,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Dalam folder data Silo, pada cakera yang sama dengan pangkalan data. Melindungi daripada naik taraf yang bermasalah dan kesilapan, bukan daripada cakera yang rosak."
+      "value": "Dalam folder data CouchNight, pada cakera yang sama dengan pangkalan data. Melindungi daripada naik taraf yang bermasalah dan kesilapan, bukan daripada cakera yang rosak."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -13869,7 +13905,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Sebelum mengubah apa-apa, Silo menyimpan sandaran pelayan ini seperti keadaannya sekarang. Salinan itu menjadi titik pemulihan untuk pemulihan penuh."
+      "value": "Sebelum mengubah apa-apa, CouchNight menyimpan sandaran pelayan ini seperti keadaannya sekarang. Salinan itu menjadi titik pemulihan untuk pemulihan penuh."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -13941,7 +13977,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo akan"
+      "value": "CouchNight akan"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -14271,7 +14307,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "dengan Silo "
+      "value": "dengan CouchNight "
     },
     {
       "type": 1,
@@ -15719,19 +15755,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Lebih daripada satu akaun di sini sepadan dengan nama pengguna atau e-mel akaun ini, jadi Silo tidak dapat menentukan akaun yang mana satu."
+      "value": "Lebih daripada satu akaun di sini sepadan dengan nama pengguna atau e-mel akaun ini, jadi CouchNight tidak dapat menentukan akaun yang mana satu."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Lebih daripada satu koleksi di sini mempunyai nama ini, jadi Silo tidak dapat menentukan koleksi yang mana satu untuk ditambah."
+      "value": "Lebih daripada satu koleksi di sini mempunyai nama ini, jadi CouchNight tidak dapat menentukan koleksi yang mana satu untuk ditambah."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Lebih daripada satu profil pada akaun di sini mempunyai nama ini, jadi Silo tidak dapat menentukan profil yang mana satu."
+      "value": "Lebih daripada satu profil pada akaun di sini mempunyai nama ini, jadi CouchNight tidak dapat menentukan profil yang mana satu."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -16009,7 +16045,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo tidak dapat menyimpan sandaran pelayan ini terlebih dahulu, jadi tiada yang dipulihkan."
+      "value": "CouchNight tidak dapat menyimpan sandaran pelayan ini terlebih dahulu, jadi tiada yang dipulihkan."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -16069,7 +16105,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Mengambil masa kira-kira seminit. Silo membuat sandaran pelayan ini terlebih dahulu."
+      "value": "Mengambil masa kira-kira seminit. CouchNight membuat sandaran pelayan ini terlebih dahulu."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -16093,7 +16129,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo tidak memulakan pemulihan. "
+      "value": "CouchNight tidak memulakan pemulihan. "
     },
     {
       "type": 1,
@@ -16121,7 +16157,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo tidak dapat mengesahkan bahawa sandaran ini tidak berubah: ia ditulis dengan SECRET_KEY yang berbeza, jadi sesiapa yang boleh menulis ke storannya mungkin telah mengubahnya."
+      "value": "CouchNight tidak dapat mengesahkan bahawa sandaran ini tidak berubah: ia ditulis dengan SECRET_KEY yang berbeza, jadi sesiapa yang boleh menulis ke storannya mungkin telah mengubahnya."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -16469,7 +16505,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo membuat sandaran pelayan ini terlebih dahulu."
+      "value": "CouchNight membuat sandaran pelayan ini terlebih dahulu."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -16737,7 +16773,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo berhenti selepas item yang sedang diproses. Item yang sudah dipulihkan kekal dipulihkan, dan laporan menyenaraikannya. Menjalankan pemulihan yang sama sekali lagi kemudian adalah selamat."
+      "value": "CouchNight berhenti selepas item yang sedang diproses. Item yang sudah dipulihkan kekal dipulihkan, dan laporan menyenaraikannya. Menjalankan pemulihan yang sama sekali lagi kemudian adalah selamat."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -17007,7 +17043,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Sandaran ini dimuat naik, atau ditulis dengan SECRET_KEY yang berbeza, atau oleh versi Silo yang tidak merekodkan semakan yang diperlukannya. Sesiapa yang boleh mengubah fail itu mungkin telah mengubah perkara yang dipulihkannya. Buka sandaran ini hanya jika anda mempercayai sumbernya. Tetapan yang menyambung ke perkhidmatan luar dan tetapan pemalam tidak pernah dipulihkan daripadanya."
+      "value": "Sandaran ini dimuat naik, atau ditulis dengan SECRET_KEY yang berbeza, atau oleh versi CouchNight yang tidak merekodkan semakan yang diperlukannya. Sesiapa yang boleh mengubah fail itu mungkin telah mengubah perkara yang dipulihkannya. Buka sandaran ini hanya jika anda mempercayai sumbernya. Tetapan yang menyambung ke perkhidmatan luar dan tetapan pemalam tidak pernah dipulihkan daripadanya."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -17243,7 +17279,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo menyimpan "
+              "value": "CouchNight menyimpan "
             },
             {
               "type": 1,
@@ -17889,7 +17925,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Tidak dapat membaca tetapan sandaran. Pastikan Silo sedang berjalan, kemudian cuba lagi."
+      "value": "Tidak dapat membaca tetapan sandaran. Pastikan CouchNight sedang berjalan, kemudian cuba lagi."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -18099,7 +18135,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Versi Silo"
+      "value": "Versi CouchNight"
     }
   ],
   "web.admin.backups.table.size": [
@@ -18231,7 +18267,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Gunakan fail set pemulihan. Dapatkannya melalui Muat turun pada halaman Sandaran mana-mana pelayan Silo."
+      "value": "Gunakan fail set pemulihan. Dapatkannya melalui Muat turun pada halaman Sandaran mana-mana pelayan CouchNight."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -18385,7 +18421,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Pelayan tidak menjawab. Pastikan Silo sedang berjalan."
+      "value": "Pelayan tidak menjawab. Pastikan CouchNight sedang berjalan."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -18441,7 +18477,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -18513,13 +18549,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Sandaran ini daripada versi Silo yang lebih baharu"
+      "value": "Sandaran ini daripada versi CouchNight yang lebih baharu"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Gunakan fail restore-set.tar daripada Muat turun pada halaman Sandaran pelayan Silo."
+      "value": "Gunakan fail restore-set.tar daripada Muat turun pada halaman Sandaran pelayan CouchNight."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -18689,7 +18725,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -19781,7 +19817,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo akan memuatkan seed yang dipilih terus daripada bucket S3 operasi yang dikonfigurasikan."
+      "value": "CouchNight akan memuatkan seed yang dipilih terus daripada bucket S3 operasi yang dikonfigurasikan."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -19871,7 +19907,7 @@
     },
     {
       "type": 0,
-      "value": " awam. Silo akan memuat turunnya di sisi pelayan sebelum mengimport."
+      "value": " awam. CouchNight akan memuat turunnya di sisi pelayan sebelum mengimport."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -21031,7 +21067,7 @@
             },
             {
               "type": 0,
-              "value": " akan log masuk dengan akaun pembekal ini. Sebagai akaun kecemasan, akaun ini mengekalkan kata laluan Silo."
+              "value": " akan log masuk dengan akaun pembekal ini. Sebagai akaun kecemasan, akaun ini mengekalkan kata laluan CouchNight."
             }
           ]
         },
@@ -21043,7 +21079,7 @@
             },
             {
               "type": 0,
-              "value": " akan log masuk dengan akaun pembekal ini. Kata laluan Silo akaun ini juga dikekalkan."
+              "value": " akan log masuk dengan akaun pembekal ini. Kata laluan CouchNight akaun ini juga dikekalkan."
             }
           ]
         },
@@ -21149,7 +21185,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "ID tepat pembekal untuk orang itu, seperti yang disimpan oleh Silo. OpenID Connect: pengeluar dan subjek yang digabungkan dengan | (Entra ID: ID penyewa dan ID objek). LDAP: ID unik direktori, seperti entryUUID atau objectGUID. Silo tidak pernah memadankan berdasarkan nama atau e-mel."
+      "value": "ID tepat pembekal untuk orang itu, seperti yang disimpan oleh CouchNight. OpenID Connect: pengeluar dan subjek yang digabungkan dengan | (Entra ID: ID penyewa dan ID objek). LDAP: ID unik direktori, seperti entryUUID atau objectGUID. CouchNight tidak pernah memadankan berdasarkan nama atau e-mel."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -21187,7 +21223,7 @@
     },
     {
       "type": 0,
-      "value": " tidak boleh log masuk dengan kata laluan Silo."
+      "value": " tidak boleh log masuk dengan kata laluan CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -21201,7 +21237,7 @@
     },
     {
       "type": 0,
-      "value": " boleh log masuk dengan kata laluan Silo."
+      "value": " boleh log masuk dengan kata laluan CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -21253,7 +21289,7 @@
     },
     {
       "type": 0,
-      "value": " tidak boleh log masuk dengan kata laluan Silo sehingga ia dihidupkan semula."
+      "value": " tidak boleh log masuk dengan kata laluan CouchNight sehingga ia dihidupkan semula."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -21304,6 +21340,87 @@
               "value": " tidak lagi boleh log masuk dengan akaun pembekal ini."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " tidak lagi boleh log masuk dengan akaun pembekal ini. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " tidak akan dapat log masuk sehingga anda menetapkan kata laluan atau menyambungkan pembekal semula."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " tidak lagi boleh log masuk dengan akaun pembekal ini."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Kunci apl CouchNight milik "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " yang terikat pada akaun pembekal ini dialih keluar, dan peranti tersebut dilog keluar."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Sebarang kunci apl CouchNight milik "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " yang terikat pada akaun pembekal ini dialih keluar, dan peranti tersebut dilog keluar."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -21743,7 +21860,7 @@
     },
     {
       "type": 0,
-      "value": " dimensi; Silo menyimpan 1 hingga "
+      "value": " dimensi; CouchNight menyimpan 1 hingga "
     },
     {
       "type": 1,
@@ -21829,7 +21946,7 @@
     },
     {
       "type": 0,
-      "value": " dimensi; Silo menyimpan paling banyak "
+      "value": " dimensi; CouchNight menyimpan paling banyak "
     },
     {
       "type": 1,
@@ -21897,7 +22014,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Model pertuturan ke teks tidak mengembalikan segmen bercap masa, yang diperlukan oleh Silo untuk membuat sari kata. Pilih model yang menyokong cap masa segmen, seperti whisper-1 di OpenAI."
+      "value": "Model pertuturan ke teks tidak mengembalikan segmen bercap masa, yang diperlukan oleh CouchNight untuk membuat sari kata. Pilih model yang menyokong cap masa segmen, seperti whisper-1 di OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -22025,13 +22142,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo tidak dapat mencapai pembekal AI teks. Semak URL asas pembekal dan pastikan pelayan ini boleh menyambung kepadanya."
+      "value": "CouchNight tidak dapat mencapai pembekal AI teks. Semak URL asas pembekal dan pastikan pelayan ini boleh menyambung kepadanya."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Model teks mengembalikan respons yang tidak boleh digunakan oleh Silo. Pilih model lain."
+      "value": "Model teks mengembalikan respons yang tidak boleh digunakan oleh CouchNight. Pilih model lain."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -23406,6 +23523,18 @@
       "value": "Menghasilkan lakaran kecil yang dipaparkan oleh pemain semasa melompat, dalam storan aset awam yang dikonfigurasikan. Fail diproses di latar belakang pada keutamaan rendah. Mematikan pilihan ini memadamkan pratonton pustaka ini."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Penjanaan pratonton yang tiada dengan FFmpeg"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Fail sampingan .trickplay dan .bif sedia ada di sebelah fail media digunakan dahulu. Matikan pilihan ini untuk mengimport fail sampingan sahaja dan melangkau penjanaan FFmpeg."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -23433,7 +23562,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Siri filem muncul setelah Silo mencari koleksi filem anda, yang berjalan di latar belakang selepas anda menyimpan."
+      "value": "Siri filem muncul setelah CouchNight mencari koleksi filem anda, yang berjalan di latar belakang selepas anda menyimpan."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -24227,7 +24356,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo mengimbas folder ini untuk mencari media dan memantaunya untuk sebarang perubahan."
+      "value": "CouchNight mengimbas folder ini untuk mencari media dan memantaunya untuk sebarang perubahan."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -25445,7 +25574,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo akan ditutup. Silo hanya akan hidup semula dengan sendirinya jika pengurus perkhidmatan seperti Docker atau systemd memulakannya semula; jika tidak, mulakan semula sendiri. Strim aktif akan terganggu."
+      "value": "CouchNight akan ditutup. CouchNight hanya akan hidup semula dengan sendirinya jika pengurus perkhidmatan seperti Docker atau systemd memulakannya semula; jika tidak, mulakan semula sendiri. Strim aktif akan terganggu."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -25463,7 +25592,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo sedang ditutup untuk dimulakan semula."
+      "value": "CouchNight sedang ditutup untuk dimulakan semula."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -27006,6 +27135,28 @@
       "value": "Pengguna Pentadbir"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " menunggu fail sampingan"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -27100,6 +27251,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "fail sampingan sahaja"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -27240,6 +27397,42 @@
     {
       "type": 0,
       "value": "Pemain mengekalkan pratonton semasa sehingga pratonton baharu sedia."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Menunggu fail sampingan"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Fail sampingan tidak sah"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Fail sampingan lapuk"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Dijana"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Fail sampingan (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Fail sampingan (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -28882,7 +29075,7 @@
     },
     {
       "type": 0,
-      "value": ". Peranti lain milik pengguna itu kekal log masuk. Klien boleh log masuk semula dengan kata laluan akaun itu."
+      "value": ". Peranti lain milik pengguna itu kekal log masuk. Klien boleh log masuk semula."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -30553,7 +30746,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Proses Silo"
+      "value": "Proses CouchNight"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -33372,7 +33565,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Apl Silo di "
+              "value": "Apl CouchNight di "
             },
             {
               "type": 1,
@@ -33398,7 +33591,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Apl Silo di "
+              "value": "Apl CouchNight di "
             },
             {
               "type": 1,
@@ -34140,7 +34333,7 @@
     },
     {
       "type": 0,
-      "value": " disimpan sekarang. Apabila melebihi bajet, Silo memadam fail cache lebih awal, bermula dengan fail yang paling lama tidak digunakan. Fail yang masih ditunggu oleh peranti dikekalkan."
+      "value": " disimpan sekarang. Apabila melebihi bajet, CouchNight memadam fail cache lebih awal, bermula dengan fail yang paling lama tidak digunakan. Fail yang masih ditunggu oleh peranti dikekalkan."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -36705,7 +36898,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Masih ada peranti yang menunggu fail ini. Jika anda memadamnya, Silo akan menyediakannya semula untuk peranti tersebut. Untuk mengosongkan ruang secara kekal, tarik balik muat turun di tab Salinan peranti."
+              "value": "Masih ada peranti yang menunggu fail ini. Jika anda memadamnya, CouchNight akan menyediakannya semula untuk peranti tersebut. Untuk mengosongkan ruang secara kekal, tarik balik muat turun di tab Salinan peranti."
             }
           ]
         }
@@ -37641,7 +37834,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo tidak mempunyai rekod fail ini, jadi pembersihan tidak akan mengalih keluar fail itu."
+      "value": "CouchNight tidak mempunyai rekod fail ini, jadi pembersihan tidak akan mengalih keluar fail itu."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -37849,7 +38042,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Rekod Silo menunjukkan "
+      "value": "Rekod CouchNight menunjukkan "
     },
     {
       "type": 1,
@@ -37871,13 +38064,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Kandungan cakera sepadan dengan rekod Silo"
+      "value": "Kandungan cakera sepadan dengan rekod CouchNight"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Kandungan cakera sepadan dengan rekod Silo · diukur "
+      "value": "Kandungan cakera sepadan dengan rekod CouchNight · diukur "
     },
     {
       "type": 1,
@@ -37887,7 +38080,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Rekod Silo menunjukkan "
+      "value": "Rekod CouchNight menunjukkan "
     },
     {
       "type": 1,
@@ -38221,7 +38414,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "tiada dalam rekod Silo"
+      "value": "tiada dalam rekod CouchNight"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -38269,7 +38462,7 @@
             },
             {
               "type": 0,
-              "value": " fail semasa semakan terakhir. Silo menyenaraikan direktori itu semula dahulu dan hanya memadam fail yang tidak diambil kira oleh mana-mana rekod fail disediakan dan tidak ditulis oleh apa-apa selama sejam."
+              "value": " fail semasa semakan terakhir. CouchNight menyenaraikan direktori itu semula dahulu dan hanya memadam fail yang tidak diambil kira oleh mana-mana rekod fail disediakan dan tidak ditulis oleh apa-apa selama sejam."
             }
           ]
         }
@@ -38767,6 +38960,12 @@
       "value": "Profil"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Kemajuan"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -38801,6 +39000,12 @@
     {
       "type": 0,
       "value": "Log sesi"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Kembali ke tontonan gabungan"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -38911,6 +39116,12 @@
       "value": "Masa tontonan"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Periksa"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -38995,6 +39206,12 @@
       "value": "Sebab tidak main terus"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Sesi dalam tontonan ini"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -39005,6 +39222,78 @@
     {
       "type": 0,
       "value": "Masa & kemajuan tontonan"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Menunjukkan "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " sesi pertama daripada "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": " sesi dalam tontonan ini."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Tontonan ini merangkumi "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesi. Butiran strim, peranti dan laluan di bawah mencerminkan sesi utamanya; pilih mana-mana sesi di bawah untuk memeriksanya secara individu."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Tamat"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Kaedah"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Dimulakan"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Ditonton"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -39233,6 +39522,12 @@
       "value": "Semua rangkaian"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Semua media"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -39269,6 +39564,24 @@
       "value": "Selesai"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Episod"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Sembunyikan <30 saat"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Sembunyikan sesi tidak selesai di bawah 30 saat"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -39279,6 +39592,12 @@
     {
       "type": 0,
       "value": "Jauh"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filem"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -39448,6 +39767,12 @@
       "value": "Main balik terkini"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Sari kata dibakar ke dalam video"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -39468,6 +39793,32 @@
     {
       "type": 0,
       "value": "Anggaran (direkodkan sebelum masa tontonan tepat dijejaki)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Digabungkan daripada "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesi"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -39500,6 +39851,12 @@
       "value": "Separa"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Kemajuan main balik"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -39510,16 +39867,80 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " akaun"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Selesai"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " selesai · "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": " separa"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Separa"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Jumlah tontonan"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Jumlah sesi"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Profil unik"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Tajuk unik"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -39538,6 +39959,24 @@
     {
       "type": 0,
       "value": "Sejarah main balik"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Paparan sejarah"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Tontonan"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Semua sesi"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -39623,7 +40062,7 @@
     },
     {
       "type": 0,
-      "value": " kepada pengguna dan profil Silo:"
+      "value": " kepada pengguna dan profil CouchNight:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -39685,7 +40124,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Pengguna Silo"
+      "value": "Pengguna CouchNight"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -39841,7 +40280,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Pengguna Silo"
+      "value": "Pengguna CouchNight"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -39997,7 +40436,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Import sejarah tontonan daripada pelayan luaran ke dalam profil pengguna Silo."
+      "value": "Import sejarah tontonan daripada pelayan luaran ke dalam profil pengguna CouchNight."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -40015,7 +40454,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo membaca sejarah tayangan pelayan ini, yang merekodkan setiap tajuk yang dimainkan hingga selesai oleh seseorang, dan bilakah. Silo tidak dapat melihat apa-apa lagi, jadi perkara berikut tidak diimport:"
+      "value": "CouchNight membaca sejarah tayangan pelayan ini, yang merekodkan setiap tajuk yang dimainkan hingga selesai oleh seseorang, dan bilakah. CouchNight tidak dapat melihat apa-apa lagi, jadi perkara berikut tidak diimport:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -40809,7 +41248,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Kunci ini digunakan untuk menemui pengguna di pelayan dan mengimport sejarah tontonan mereka ke Silo."
+      "value": "Kunci ini digunakan untuk menemui pengguna di pelayan dan mengimport sejarah tontonan mereka ke CouchNight."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -41007,7 +41446,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Pulihkan baris asal Silo di halaman ini."
+      "value": "Pulihkan baris asal CouchNight di halaman ini."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -41247,7 +41686,7 @@
     },
     {
       "type": 0,
-      "value": ": mungkin telah dipulihkan, tetapi Silo tidak dapat mengesahkannya. Muat semula untuk menyemak."
+      "value": ": mungkin telah dipulihkan, tetapi CouchNight tidak dapat mengesahkannya. Muat semula untuk menyemak."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -42570,19 +43009,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Aplikasi Silo"
+      "value": "Aplikasi CouchNight"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Sesi daripada aplikasi Silo sendiri dan daripada aplikasi yang menyambung melalui keserasian Jellyfin"
+      "value": "Sesi daripada aplikasi CouchNight sendiri dan daripada aplikasi yang menyambung melalui keserasian Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Aplikasi Silo berbanding aplikasi Jellyfin"
+      "value": "Aplikasi CouchNight berbanding aplikasi Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -45218,7 +45657,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo tidak akan cuba memadankannya lagi. Anda boleh memulihkannya daripada paparan Diabaikan."
+      "value": "CouchNight tidak akan cuba memadankannya lagi. Anda boleh memulihkannya daripada paparan Diabaikan."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -45410,7 +45849,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Item ini kembali dalam senarai tidak dipadankan, dan Silo akan cuba memadankannya lagi."
+      "value": "Item ini kembali dalam senarai tidak dipadankan, dan CouchNight akan cuba memadankannya lagi."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -45516,7 +45955,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Tandakan item ini sebagai sengaja tidak dipadankan: Silo berhenti cuba memadankannya dan memindahkannya ke paparan Diabaikan"
+      "value": "Tandakan item ini sebagai sengaja tidak dipadankan: CouchNight berhenti cuba memadankannya dan memindahkannya ke paparan Diabaikan"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -45538,7 +45977,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Kembalikan item ini ke senarai tidak dipadankan supaya Silo cuba memadankannya lagi"
+      "value": "Kembalikan item ini ke senarai tidak dipadankan supaya CouchNight cuba memadankannya lagi"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -48447,13 +48886,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "RAM proses Silo"
+      "value": "RAM proses CouchNight"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Memori residen proses Silo ini, termasuk peruntukan natif dan pemetaan kongsi. Memori proses anak adalah berasingan; menolak heap Go tidak memberikan memori natif yang tepat."
+      "value": "Memori residen proses CouchNight ini, termasuk peruntukan natif dan pemetaan kongsi. Memori proses anak adalah berasingan; menolak heap Go tidak memberikan memori natif yang tepat."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -49417,7 +49856,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Pemalam ini tidak dipasang dan Silo tidak dapat membaca katalog untuk mencarinya."
+      "value": "Pemalam ini tidak dipasang dan CouchNight tidak dapat membaca katalog untuk mencarinya."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -49441,7 +49880,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo tidak dapat membaca pemalam yang dipasang. Cuba lagi sebentar nanti."
+      "value": "CouchNight tidak dapat membaca pemalam yang dipasang. Cuba lagi sebentar nanti."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -49531,7 +49970,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Pemalam ini tidak dipasang dan tiada dalam mana-mana katalog yang boleh dilihat oleh Silo."
+      "value": "Pemalam ini tidak dipasang dan tiada dalam mana-mana katalog yang boleh dilihat oleh CouchNight."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -49571,7 +50010,7 @@
     },
     {
       "type": 0,
-      "value": " Pemalam komuniti yang diluluskan dimatikan, jadi Silo tidak mencari versi baharu "
+      "value": " Pemalam komuniti yang diluluskan dimatikan, jadi CouchNight tidak mencari versi baharu "
     },
     {
       "type": 1,
@@ -49651,7 +50090,7 @@
     },
     {
       "type": 0,
-      "value": ", dilumpuhkan, jadi Silo tidak mencari versi baharu "
+      "value": ", dilumpuhkan, jadi CouchNight tidak mencari versi baharu "
     },
     {
       "type": 1,
@@ -49723,7 +50162,7 @@
     },
     {
       "type": 0,
-      "value": " Repositori pemalam ini dilumpuhkan, jadi Silo tidak mencari versi baharu "
+      "value": " Repositori pemalam ini dilumpuhkan, jadi CouchNight tidak mencari versi baharu "
     },
     {
       "type": 1,
@@ -49841,7 +50280,7 @@
             },
             {
               "type": 0,
-              "value": " Silo telah memulakannya semula "
+              "value": " CouchNight telah memulakannya semula "
             },
             {
               "type": 1,
@@ -49881,7 +50320,7 @@
             },
             {
               "type": 0,
-              "value": " Silo telah memulakannya semula "
+              "value": " CouchNight telah memulakannya semula "
             },
             {
               "type": 1,
@@ -49929,7 +50368,7 @@
             },
             {
               "type": 0,
-              "value": " Silo telah memulakannya semula "
+              "value": " CouchNight telah memulakannya semula "
             },
             {
               "type": 1,
@@ -49963,7 +50402,7 @@
     },
     {
       "type": 0,
-      "value": " Silo akan mencuba lagi pada kali seterusnya pemalam ini diperlukan."
+      "value": " CouchNight akan mencuba lagi pada kali seterusnya pemalam ini diperlukan."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -49999,7 +50438,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo akan menghentikan pemalam, kemudian mengalih keluar pemasangan, konfigurasi dan fail terpasangnya. Tindakan ini tidak boleh dibuat asal."
+      "value": "CouchNight akan menghentikan pemalam, kemudian mengalih keluar pemasangan, konfigurasi dan fail terpasangnya. Tindakan ini tidak boleh dibuat asal."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -50035,7 +50474,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo tidak dapat mengemas kini "
+          "value": "CouchNight tidak dapat mengemas kini "
         },
         {
           "type": 1,
@@ -50539,7 +50978,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Tambah sumber metadata, penanda main balik, penghalaan permintaan dan penyegerakan tontonan pada Silo."
+      "value": "Tambah sumber metadata, penanda main balik, penghalaan permintaan dan penyegerakan tontonan pada CouchNight."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -50763,7 +51202,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Tempat Silo mencari pemalam."
+      "value": "Tempat CouchNight mencari pemalam."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -51059,7 +51498,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Pemalam ini tidak dipautkan ke mana-mana katalog anda, jadi Silo tidak dapat mengesahkannya atau menyemak kemas kini untuknya. Jalankan hanya jika anda mempercayai sumbernya. Untuk mengemas kininya, muat naik versi baharu."
+      "value": "Pemalam ini tidak dipautkan ke mana-mana katalog anda, jadi CouchNight tidak dapat mengesahkannya atau menyemak kemas kini untuknya. Jalankan hanya jika anda mempercayai sumbernya. Untuk mengemas kininya, muat naik versi baharu."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -51489,7 +51928,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Jalankan kerja Pembenaman dahulu supaya Silo mempunyai vektor pustaka untuk dibandingkan."
+      "value": "Jalankan kerja Pembenaman dahulu supaya CouchNight mempunyai vektor pustaka untuk dibandingkan."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -51835,7 +52274,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo dikunci pada model pembenaman pertama yang digunakan supaya semua pembenaman tersimpan kekal serasi."
+      "value": "CouchNight dikunci pada model pembenaman pertama yang digunakan supaya semua pembenaman tersimpan kekal serasi."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -53252,7 +53691,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Ini susun atur lalai, yang mengikut lalai Silo sehingga anda mengubahnya."
+      "value": "Ini susun atur lalai, yang mengikut lalai CouchNight sehingga anda mengubahnya."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -53319,13 +53758,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Halaman Teroka untuk semua orang kembali kepada baris yang disediakan oleh Silo pada mulanya."
+      "value": "Halaman Teroka untuk semua orang kembali kepada baris yang disediakan oleh CouchNight pada mulanya."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Halaman ini mengikut lalai Silo semula sehingga anda mengubahnya."
+      "value": "Halaman ini mengikut lalai CouchNight semula sehingga anda mengubahnya."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -54458,7 +54897,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Tampal senarai awam daripada themoviedb.org. Silo membacanya semula lebih kurang setiap 12 jam."
+      "value": "Tampal senarai awam daripada themoviedb.org. CouchNight membacanya semula lebih kurang setiap 12 jam."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -55132,7 +55571,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Arahan jeda tidak dapat sampai ke pemain secara terus. Silo akan menamatkan sesi sebentar lagi sebagai gantinya."
+      "value": "Arahan jeda tidak dapat sampai ke pemain secara terus. CouchNight akan menamatkan sesi sebentar lagi sebagai gantinya."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -55182,7 +55621,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Permintaan jeda anda sebelum ini sudah pun diterima. Silo tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Jeda sekali lagi untuk menghantar arahan baharu."
+              "value": "Permintaan jeda anda sebelum ini sudah pun diterima. CouchNight tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Jeda sekali lagi untuk menghantar arahan baharu."
             }
           ]
         },
@@ -55190,7 +55629,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Permintaan sambung semula anda sebelum ini sudah pun diterima. Silo tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Sambung semula sekali lagi untuk menghantar arahan baharu."
+              "value": "Permintaan sambung semula anda sebelum ini sudah pun diterima. CouchNight tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Sambung semula sekali lagi untuk menghantar arahan baharu."
             }
           ]
         },
@@ -55198,7 +55637,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Permintaan henti anda sebelum ini sudah pun diterima. Silo tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Henti sekali lagi untuk menghantar arahan baharu."
+              "value": "Permintaan henti anda sebelum ini sudah pun diterima. CouchNight tidak dapat menghubungi pemain dan telah menjadualkan sesi untuk ditamatkan. Pilih Henti sekali lagi untuk menghantar arahan baharu."
             }
           ]
         }
@@ -55208,7 +55647,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Arahan sambung semula tidak dapat sampai ke pemain secara terus. Silo akan menamatkan sesi sebentar lagi sebagai gantinya."
+      "value": "Arahan sambung semula tidak dapat sampai ke pemain secara terus. CouchNight akan menamatkan sesi sebentar lagi sebagai gantinya."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -55220,7 +55659,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Arahan henti tidak dapat sampai ke pemain secara terus. Silo akan menamatkan sesi sebentar lagi sebagai gantinya."
+      "value": "Arahan henti tidak dapat sampai ke pemain secara terus. CouchNight akan menamatkan sesi sebentar lagi sebagai gantinya."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -55232,7 +55671,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Arahan tamatkan tidak dapat sampai ke pemain secara terus. Silo akan menamatkan sesi sebentar lagi sebagai gantinya."
+      "value": "Arahan tamatkan tidak dapat sampai ke pemain secara terus. CouchNight akan menamatkan sesi sebentar lagi sebagai gantinya."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -55474,7 +55913,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Selesaikan dalam masa sepuluh minit. Silo menyimpan bukti kelayakan akaun yang disambungkan dengan selamat di pelayan anda."
+      "value": "Selesaikan dalam masa sepuluh minit. CouchNight menyimpan bukti kelayakan akaun yang disambungkan dengan selamat di pelayan anda."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -55530,7 +55969,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Dialih keluar daripada Silo, tetapi ChatGPT tidak dapat mengesahkan pemutusan sambungan. Semak tetapan penggunaan ChatGPT untuk membatalkan akses di sana."
+      "value": "Dialih keluar daripada CouchNight, tetapi ChatGPT tidak dapat mengesahkan pemutusan sambungan. Semak tetapan penggunaan ChatGPT untuk membatalkan akses di sana."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -55622,7 +56061,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Buka ChatGPT dan benarkan Silo menggunakan pelan anda."
+      "value": "Buka ChatGPT dan benarkan CouchNight menggunakan pelan anda."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -55662,7 +56101,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Permintaan AI teks yang layak dalam Silo menggunakan pelan ChatGPT anda. Anda boleh mengurus akses dan had penggunaan Silo dalam tetapan ChatGPT."
+      "value": "Permintaan AI teks yang layak dalam CouchNight menggunakan pelan ChatGPT anda. Anda boleh mengurus akses dan had penggunaan CouchNight dalam tetapan ChatGPT."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -56060,7 +56499,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Gunakan URL yang boleh dicapai oleh Silo. Dalam Docker, localhost merujuk bekas Silo itu sendiri."
+      "value": "Gunakan URL yang boleh dicapai oleh CouchNight. Dalam Docker, localhost merujuk bekas CouchNight itu sendiri."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -57065,7 +57504,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Menetapkan semula lalai lencana seluruh pelayan kepada tetapan terbina dalam Silo. Suis lencana utama anda kekal tidak berubah, dan tiada apa-apa berkuat kuasa sehingga anda menyimpan."
+      "value": "Menetapkan semula lalai lencana seluruh pelayan kepada tetapan terbina dalam CouchNight. Suis lencana utama anda kekal tidak berubah, dan tiada apa-apa berkuat kuasa sehingga anda menyimpan."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -57263,7 +57702,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Lalainya ialah folder yang diurus oleh Silo."
+      "value": "Lalainya ialah folder yang diurus oleh CouchNight."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -57877,7 +58316,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo menghantar jemputan, tetapan semula kata laluan dan e-mel pemberitahuan melaluinya."
+      "value": "CouchNight menghantar jemputan, tetapan semula kata laluan dan e-mel pemberitahuan melaluinya."
     }
   ],
   "web.admin.settings.email.password": [
@@ -58045,7 +58484,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Membolehkan apl Silo pada rangkaian yang sama menemui pelayan ini secara automatik. Memerlukan rangkaian multicast (gunakan mod hos dalam Docker, bukan bridge lalai)."
+      "value": "Membolehkan apl CouchNight pada rangkaian yang sama menemui pelayan ini secara automatik. Memerlukan rangkaian multicast (gunakan mod hos dalam Docker, bukan bridge lalai)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -58069,7 +58508,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "Alamat HTTPS yang digunakan untuk mencapai Silo. Diperlukan untuk sambungan WebSocket, ubah hala log masuk dan pautan e-mel."
+      "value": "Alamat HTTPS yang digunakan untuk mencapai CouchNight. Diperlukan untuk sambungan WebSocket, ubah hala log masuk dan pautan e-mel."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -58623,7 +59062,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo menghantar pautan melalui e-mel. Anda juga boleh menyalinnya."
+      "value": "CouchNight menghantar pautan melalui e-mel. Anda juga boleh menyalinnya."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -59587,7 +60026,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Tidak dapat mencapai pembekal; Silo akan mencuba lagi pada muat semula seterusnya"
+      "value": "Tidak dapat mencapai pembekal; CouchNight akan mencuba lagi pada muat semula seterusnya"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -59635,7 +60074,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Akaun pembekal itu sudah disambungkan ke akaun Silo lain. Nyahpautkannya di sana dahulu."
+      "value": "Akaun pembekal itu sudah disambungkan ke akaun CouchNight lain. Nyahpautkannya di sana dahulu."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -59777,7 +60216,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Bilangan imej karya seni yang dikodkan oleh Silo serentak. 0 menggunakan satu bagi setiap teras CPU."
+      "value": "Bilangan imej karya seni yang dikodkan oleh CouchNight serentak. 0 menggunakan satu bagi setiap teras CPU."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -59801,7 +60240,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Bilangan item yang dipadankan oleh Silo dengan pembekal metadata secara serentak."
+      "value": "Bilangan item yang dipadankan oleh CouchNight dengan pembekal metadata secara serentak."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -59843,7 +60282,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Bilangan fail yang dibaca oleh Silo serentak."
+      "value": "Bilangan fail yang dibaca oleh CouchNight serentak."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -60183,7 +60622,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo menggunakan penanda dengan keyakinan tertinggi. Apabila dua pembekal sama yakin, Silo mengutamakan nombor yang lebih rendah."
+      "value": "CouchNight menggunakan penanda dengan keyakinan tertinggi. Apabila dua pembekal sama yakin, CouchNight mengutamakan nombor yang lebih rendah."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -61247,7 +61686,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Akses Silo melalui rangkaian "
+      "value": "Akses CouchNight melalui rangkaian "
     },
     {
       "type": 1,
@@ -61471,7 +61910,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Lalai Silo"
+      "value": "Lalai CouchNight"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -61575,7 +62014,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Pilih tempat Silo menghantar pemberitahuan. Anda boleh mengkonfigurasi mana-mana saluran sebelum menghidupkannya."
+      "value": "Pilih tempat CouchNight menghantar pemberitahuan. Anda boleh mengkonfigurasi mana-mana saluran sebelum menghidupkannya."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -61781,7 +62220,7 @@
     },
     {
       "type": 0,
-      "value": " — Silo tidak pernah menyambung ke gateway; ia hanya menghantar DM."
+      "value": " — CouchNight tidak pernah menyambung ke gateway; ia hanya menghantar DM."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -62121,7 +62560,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Belum ada pelayan mel dikonfigurasikan. Silo tidak dapat menghantar e-mel sehingga anda menyediakannya dalam "
+      "value": "Belum ada pelayan mel dikonfigurasikan. CouchNight tidak dapat menghantar e-mel sehingga anda menyediakannya dalam "
     },
     {
       "type": 8,
@@ -62323,13 +62762,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Tamat tempoh bukti kelayakan tidak diketahui. Silo menyegarkannya secara automatik."
+      "value": "Tamat tempoh bukti kelayakan tidak diketahui. CouchNight menyegarkannya secara automatik."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Bukti kelayakan telah tamat tempoh. Silo memperbaharuinya sebelum push seterusnya."
+      "value": "Bukti kelayakan telah tamat tempoh. CouchNight memperbaharuinya sebelum push seterusnya."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -62343,7 +62782,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo memperbaharuinya secara automatik."
+      "value": ". CouchNight memperbaharuinya secara automatik."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -62355,7 +62794,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Belum didaftarkan. Silo mendaftar secara automatik pada push pertama."
+      "value": "Belum didaftarkan. CouchNight mendaftar secara automatik pada push pertama."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -62563,7 +63002,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo akan berhenti menyiarkan peristiwa pelayan ke saluran ini. Tindakan ini tidak boleh dibuat asal."
+      "value": "CouchNight akan berhenti menyiarkan peristiwa pelayan ke saluran ini. Tindakan ini tidak boleh dibuat asal."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -63123,7 +63562,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Akaun yang tidak dipautkan menunjukkan nama pengguna Silo sebaliknya."
+      "value": "Akaun yang tidak dipautkan menunjukkan nama pengguna CouchNight sebaliknya."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -63341,7 +63780,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Auto memilih peranti terbaik. Jika transkod GPU gagal dimulakan, Silo mencuba penyahkodan CPU dengan pengekodan GPU sebelum beralih kepada perisian."
+      "value": "Auto memilih peranti terbaik. Jika transkod GPU gagal dimulakan, CouchNight mencuba penyahkodan CPU dengan pengekodan GPU sebelum beralih kepada perisian."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -63415,7 +63854,7 @@
     },
     {
       "type": 0,
-      "value": " memerlukan Silo berjalan secara asli pada macOS, bukan dalam Docker"
+      "value": " memerlukan CouchNight berjalan secara asli pada macOS, bukan dalam Docker"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -63595,7 +64034,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Penanda dalam talian diutamakan — Silo melangkau pengesanan setempat apabila penanda intro atau kredit dalam talian sudah disimpan. Pengesanan setempat menggunakan CPU."
+      "value": "Penanda dalam talian diutamakan — CouchNight melangkau pengesanan setempat apabila penanda intro atau kredit dalam talian sudah disimpan. Pengesanan setempat menggunakan CPU."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -63631,7 +64070,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo menyimpan penanda daripada pembekal yang didayakan seperti TheIntroDB. Tugas “Segerakkan penanda dalam talian” mengambil penanda yang tiada dan menyegarkan penanda yang disimpan setiap hari pada 03:00 (masa pelayan) secara lalai."
+      "value": "CouchNight menyimpan penanda daripada pembekal yang didayakan seperti TheIntroDB. Tugas “Segerakkan penanda dalam talian” mengambil penanda yang tiada dan menyegarkan penanda yang disimpan setiap hari pada 03:00 (masa pelayan) secara lalai."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -63667,7 +64106,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Menamatkan sesi video yang dijeda dalam apl Silo untuk membebaskan strim dan transkod; main balik disambung semula dari kedudukan yang sama. Tidak menjejaskan Tonton bersama, penghantaran ke peranti lain atau buku audio. 0–1440 (0 mematikan pilihan ini)."
+      "value": "Menamatkan sesi video yang dijeda dalam apl CouchNight untuk membebaskan strim dan transkod; main balik disambung semula dari kedudukan yang sama. Tidak menjejaskan Tonton bersama, penghantaran ke peranti lain atau buku audio. 0–1440 (0 mematikan pilihan ini)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -64027,7 +64466,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Apabila dimatikan, Silo tidak akan mengekod semula video. Silo masih membungkus semula fail dan menukar audio apabila peranti memerlukannya."
+      "value": "Apabila dimatikan, CouchNight tidak akan mengekod semula video. CouchNight masih membungkus semula fail dan menukar audio apabila peranti memerlukannya."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -64381,7 +64820,7 @@
     },
     {
       "type": 0,
-      "value": " dan mengalih keluar bukti kelayakan yang disimpan. Selepas menyimpan, Silo menunjukkan sama ada pelayan ini telah menerapkan perubahan tersebut; pelayan lain mungkin masih menggunakan tetapan yang lebih lama."
+      "value": " dan mengalih keluar bukti kelayakan yang disimpan. Selepas menyimpan, CouchNight menunjukkan sama ada pelayan ini telah menerapkan perubahan tersebut; pelayan lain mungkin masih menggunakan tetapan yang lebih lama."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -64749,7 +65188,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Menggantikan nombor pangkalan data URL. Setiap pelayan Silo yang berkongsi Redis memerlukan nombornya sendiri."
+      "value": "Menggantikan nombor pangkalan data URL. Setiap pelayan CouchNight yang berkongsi Redis memerlukan nombornya sendiri."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -67706,7 +68145,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Pilih cara Silo memilih pelayan untuk setiap permintaan. Perubahan disimpan serta-merta."
+      "value": "Pilih cara CouchNight memilih pelayan untuk setiap permintaan. Perubahan disimpan serta-merta."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -67818,7 +68257,7 @@
     },
     {
       "type": 0,
-      "value": " Silo menggunakan peraturan Lanjutan anda sehingga anda bertukar kepada Lanjutan atau mengalih keluar pelayan."
+      "value": " CouchNight menggunakan peraturan Lanjutan anda sehingga anda bertukar kepada Lanjutan atau mengalih keluar pelayan."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -67990,7 +68429,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo akan berhenti menghantar permintaan ke pelayan ini, dan mana-mana sambungan Autoscan yang berkongsi pelayan ini akan kehilangan butiran sambungannya."
+      "value": "CouchNight akan berhenti menghantar permintaan ke pelayan ini, dan mana-mana sambungan Autoscan yang berkongsi pelayan ini akan kehilangan butiran sambungannya."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -68002,7 +68441,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo akan berhenti menghantar permintaan ke pelayan ini, dan sambungan Autoscan yang dikongsi akan kehilangan butiran sambungannya. Ini turut mengosongkan “Semua yang lain” bagi siri, jadi permintaan yang tidak sepadan tidak akan dihalakan sehingga anda menambah pelayan lain."
+              "value": "CouchNight akan berhenti menghantar permintaan ke pelayan ini, dan sambungan Autoscan yang dikongsi akan kehilangan butiran sambungannya. Ini turut mengosongkan “Semua yang lain” bagi siri, jadi permintaan yang tidak sepadan tidak akan dihalakan sehingga anda menambah pelayan lain."
             }
           ]
         },
@@ -68010,7 +68449,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo akan berhenti menghantar permintaan ke pelayan ini, dan sambungan Autoscan yang dikongsi akan kehilangan butiran sambungannya. Ini turut mengosongkan “Semua yang lain” bagi filem, jadi permintaan yang tidak sepadan tidak akan dihalakan sehingga anda menambah pelayan lain."
+              "value": "CouchNight akan berhenti menghantar permintaan ke pelayan ini, dan sambungan Autoscan yang dikongsi akan kehilangan butiran sambungannya. Ini turut mengosongkan “Semua yang lain” bagi filem, jadi permintaan yang tidak sepadan tidak akan dihalakan sehingga anda menambah pelayan lain."
             }
           ]
         }
@@ -68046,7 +68485,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo menghantar permintaan yang diluluskan ke sini berdasarkan tetapan penghalaan anda."
+      "value": "CouchNight menghantar permintaan yang diluluskan ke sini berdasarkan tetapan penghalaan anda."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -69388,7 +69827,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "URL awam Silo"
+      "value": "URL awam CouchNight"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -69610,7 +70049,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Hanya diperlukan apabila pelayan Silo berkongsi satu Meilisearch."
+      "value": "Hanya diperlukan apabila pelayan CouchNight berkongsi satu Meilisearch."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -69658,7 +70097,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Mendayakan pilihan ini mengubah format indeks. Selepas anda menyimpan dan memulakan semula, Silo membina semula indeks secara automatik. Carian kata kunci kekal tersedia semasa indeks dibina semula."
+      "value": "Mendayakan pilihan ini mengubah format indeks. Selepas anda menyimpan dan memulakan semula, CouchNight membina semula indeks secara automatik. Carian kata kunci kekal tersedia semasa indeks dibina semula."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -70542,7 +70981,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Kata laluan dan pendaftaran Silo, log masuk tunggal, dan log masuk rangkaian."
+      "value": "Kata laluan dan pendaftaran CouchNight, log masuk tunggal, dan log masuk rangkaian."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -70656,7 +71095,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Kata laluan Silo"
+      "value": "Kata laluan CouchNight"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -71580,7 +72019,7 @@
     },
     {
       "type": 0,
-      "value": " baharu mendapat akaun Silo semasa log masuk pertama."
+      "value": " baharu mendapat akaun CouchNight semasa log masuk pertama."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -71664,7 +72103,7 @@
     },
     {
       "type": 0,
-      "value": " untuk pentadbir Silo, "
+      "value": " untuk pentadbir CouchNight, "
     },
     {
       "type": 8,
@@ -71678,7 +72117,7 @@
     },
     {
       "type": 0,
-      "value": " untuk pengguna biasa. Sesiapa sahaja yang boleh mengedit dasar itu boleh menjadikan dirinya pentadbir Silo. Mengalih keluar pemberian tidak mengubah peranan; berikan "
+      "value": " untuk pengguna biasa. Sesiapa sahaja yang boleh mengedit dasar itu boleh menjadikan dirinya pentadbir CouchNight. Mengalih keluar pemberian tidak mengubah peranan; berikan "
     },
     {
       "type": 8,
@@ -71860,7 +72299,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Akaun yang digunakan oleh setiap pengunjung demo awam untuk log masuk. Semasa mod demo dihidupkan, log masuk gagal dengan nama akaun ini dan kata laluan Silo akaun ini tidak dikira dalam had setiap nama, yang sebaliknya akan dikongsi oleh setiap pengunjung. Had permintaan mengikut alamat tidak berubah. Biarkan kosong untuk tidak menamakan sebarang akaun."
+      "value": "Akaun yang digunakan oleh setiap pengunjung demo awam untuk log masuk. Semasa mod demo dihidupkan, log masuk gagal dengan nama akaun ini dan kata laluan CouchNight akaun ini tidak dikira dalam had setiap nama, yang sebaliknya akan dikongsi oleh setiap pengunjung. Had permintaan mengikut alamat tidak berubah. Biarkan kosong untuk tidak menamakan sebarang akaun."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -71892,7 +72331,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Pada log masuk pertama, menyambung ke akaun Silo sedia ada dengan e-mel yang sama apabila pembekal menandakannya sebagai disahkan. Akaun pentadbir, pemilik dan kecemasan tidak sekali-kali dipadankan."
+      "value": "Pada log masuk pertama, menyambung ke akaun CouchNight sedia ada dengan e-mel yang sama apabila pembekal menandakannya sebagai disahkan. Akaun pentadbir, pemilik dan kecemasan tidak sekali-kali dipadankan."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -71904,13 +72343,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Sesiapa sahaja yang mengawal e-mel di pembekal anda boleh mengambil alih akaun Silo yang mula-mula mendaftar atau menetapkannya (Silo tidak mengesahkan e-mel). Pemadanan akan melog keluar akaun itu di semua tempat dan memadam kunci API akaun itu. Hidupkan pilihan ini hanya jika pembekal anda mengesahkan setiap e-mel dan pengguna tidak boleh mengubah e-mel sendiri."
+      "value": "Sesiapa sahaja yang mengawal e-mel di pembekal anda boleh mengambil alih akaun CouchNight yang mula-mula mendaftar atau menetapkannya (CouchNight tidak mengesahkan e-mel). Pemadanan akan melog keluar akaun itu di semua tempat dan memadam kunci API akaun itu. Hidupkan pilihan ini hanya jika pembekal anda mengesahkan setiap e-mel dan pengguna tidak boleh mengubah e-mel sendiri."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Log masuk luaran tidak tersedia di pelayan ini. Pengguna hanya boleh log masuk dengan kata laluan Silo."
+      "value": "Log masuk luaran tidak tersedia di pelayan ini. Pengguna hanya boleh log masuk dengan kata laluan CouchNight."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -72056,7 +72495,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Kata laluan Silo"
+      "value": "Kata laluan CouchNight"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -72197,7 +72636,7 @@
     },
     {
       "type": 0,
-      "value": " mengesahkan salah satu e-mel ini semasa log masuk, Silo menyambungkan orang itu ke akaunnya."
+      "value": " mengesahkan salah satu e-mel ini semasa log masuk, CouchNight menyambungkan orang itu ke akaunnya."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -72329,7 +72768,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Mencipta akaun Silo secara automatik kali pertama seseorang log masuk melalui pembekal anda. Apabila dimatikan, hanya akaun Silo yang sudah disambungkan boleh log masuk."
+      "value": "Mencipta akaun CouchNight secara automatik kali pertama seseorang log masuk melalui pembekal anda. Apabila dimatikan, hanya akaun CouchNight yang sudah disambungkan boleh log masuk."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -72391,7 +72830,7 @@
     },
     {
       "type": 0,
-      "value": " tidak akan dapat log masuk sehingga anda menghidupkannya semula. Akaun Silo mereka dan sambungan "
+      "value": " tidak akan dapat log masuk sehingga anda menghidupkannya semula. Akaun CouchNight mereka dan sambungan "
     },
     {
       "type": 1,
@@ -72413,7 +72852,7 @@
     },
     {
       "type": 0,
-      "value": " dihidupkan semula. Akaun Silo dan sambungan "
+      "value": " dihidupkan semula. Akaun CouchNight dan sambungan "
     },
     {
       "type": 1,
@@ -72445,7 +72884,7 @@
     },
     {
       "type": 0,
-      "value": " dimatikan. Pengguna hanya boleh log masuk dengan kata laluan Silo."
+      "value": " dimatikan. Pengguna hanya boleh log masuk dengan kata laluan CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -72667,13 +73106,13 @@
     },
     {
       "type": 0,
-      "value": " dihidupkan. Matikannya untuk log masuk dengan kata laluan Silo sahaja."
+      "value": " dihidupkan. Matikannya untuk log masuk dengan kata laluan CouchNight sahaja."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Tiada pembekal log masuk dihidupkan, jadi pengguna log masuk dengan kata laluan Silo. Pilih pembekal di atas untuk menyediakannya."
+      "value": "Tiada pembekal log masuk dihidupkan, jadi pengguna log masuk dengan kata laluan CouchNight. Pilih pembekal di atas untuk menyediakannya."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -72689,7 +73128,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Cipta klien sulit untuk Silo dan tambah URI ubah hala ini padanya."
+      "value": "Cipta klien sulit untuk CouchNight dan tambah URI ubah hala ini padanya."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -72751,7 +73190,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Daftarkan Silo di pembekal anda"
+      "value": "Daftarkan CouchNight di pembekal anda"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -72811,7 +73250,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Kata laluan Silo sahaja."
+      "value": "Kata laluan CouchNight sahaja."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -72933,7 +73372,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Masukkan nama pengguna untuk mempratonton kumpulan dan peranan Silo pengguna itu. Tiada kata laluan diperlukan."
+      "value": "Masukkan nama pengguna untuk mempratonton kumpulan dan peranan CouchNight pengguna itu. Tiada kata laluan diperlukan."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -73110,7 +73549,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Tempat Silo menyimpan karya seni, sari kata dan fail pustaka lain."
+      "value": "Tempat CouchNight menyimpan karya seni, sari kata dan fail pustaka lain."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -73170,7 +73609,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo mengesahkan dan menyalin fail yang anda pilih sebelum bertukar. Jika storan awam berubah, pautan karya seni pustaka dikemas kini di latar belakang selepas dimulakan semula. Storan lama anda tidak akan dipadam secara automatik."
+      "value": "CouchNight mengesahkan dan menyalin fail yang anda pilih sebelum bertukar. Jika storan awam berubah, pautan karya seni pustaka dikemas kini di latar belakang selepas dimulakan semula. Storan lama anda tidak akan dipadam secara automatik."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -73402,7 +73841,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Tetapan storan baharu anda telah disimpan, tetapi Silo tidak dapat dimulakan semula secara automatik. Mulakan semula pelayan untuk menggunakan storan baharu."
+      "value": "Tetapan storan baharu anda telah disimpan, tetapi CouchNight tidak dapat dimulakan semula secara automatik. Mulakan semula pelayan untuk menggunakan storan baharu."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -73780,25 +74219,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Menyimpan akan membuka pemindahan storan. Anda boleh mula semula atau menyalin avatar profil, berkas diagnostik dan fail kerja katalog; Silo mengesahkan kedua-dua lokasi sebelum bertukar."
+      "value": "Menyimpan akan membuka pemindahan storan. Anda boleh mula semula atau menyalin avatar profil, berkas diagnostik dan fail kerja katalog; CouchNight mengesahkan kedua-dua lokasi sebelum bertukar."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Menyimpan akan membuka pemindahan storan. Anda boleh mula semula atau menyalin fail dari lokasi S3 semasa anda; Silo mengesahkan kedua-dua lokasi sebelum bertukar."
+      "value": "Menyimpan akan membuka pemindahan storan. Anda boleh mula semula atau menyalin fail dari lokasi S3 semasa anda; CouchNight mengesahkan kedua-dua lokasi sebelum bertukar."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo mengunci baldi peribadi yang dikonfigurasikan semasa permulaan. Pilih baldi tersebut sebelum menyimpan avatar profil, berkas diagnostik atau fail kerja katalog; mengubahnya kemudian memerlukan pemindahan storan."
+      "value": "CouchNight mengunci baldi peribadi yang dikonfigurasikan semasa permulaan. Pilih baldi tersebut sebelum menyimpan avatar profil, berkas diagnostik atau fail kerja katalog; mengubahnya kemudian memerlukan pemindahan storan."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Lokasi ini akan dikunci sebaik sahaja Silo menyimpan karya seni pertamanya. Poster yang dimuat naik, karya seni koleksi dan penjenamaan tidak boleh dimuat turun semula, jadi pilih baldi anda sebelum mengimbas."
+      "value": "Lokasi ini akan dikunci sebaik sahaja CouchNight menyimpan karya seni pertamanya. Poster yang dimuat naik, karya seni koleksi dan penjenamaan tidak boleh dimuat turun semula, jadi pilih baldi anda sebelum mengimbas."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -75922,7 +76361,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Membaca semula pengepala fail MKV yang mempunyai sari kata ASS dan diimbas sebelum Silo mengecualikan fon terbenam daripada kadar bit, supaya fail itu tidak ditranskod untuk kadar bit yang sebenarnya tidak distrim."
+      "value": "Membaca semula pengepala fail MKV yang mempunyai sari kata ASS dan diimbas sebelum CouchNight mengecualikan fon terbenam daripada kadar bit, supaya fail itu tidak ditranskod untuk kadar bit yang sebenarnya tidak distrim."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -75946,7 +76385,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Membaca bingkai pertama video HDR yang diimbas sebelum Silo mengesan HDR10+, sekali bagi setiap fail, supaya fail HDR10+ dilabel HDR10+ dan bukan HDR10."
+      "value": "Membaca bingkai pertama video HDR yang diimbas sebelum CouchNight mengesan HDR10+, sekali bagi setiap fail, supaya fail HDR10+ dilabel HDR10+ dan bukan HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -75958,7 +76397,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Membaca senarai trek fail MKV yang mempunyai sari kata teks dan diimbas sebelum Silo merekodkan nombor trek sari kata, sekali bagi setiap fail, supaya apl boleh memaparkan sari kata terbenam tanpa pengekstrakan oleh pelayan."
+      "value": "Membaca senarai trek fail MKV yang mempunyai sari kata teks dan diimbas sebelum CouchNight merekodkan nombor trek sari kata, sekali bagi setiap fail, supaya apl boleh memaparkan sari kata terbenam tanpa pengekstrakan oleh pelayan."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -76366,7 +76805,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Menyemak permintaan media yang diluluskan dan aktif dengan Radarr, Sonarr dan katalog Silo"
+      "value": "Menyemak permintaan media yang diluluskan dan aktif dengan Radarr, Sonarr dan katalog CouchNight"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -78730,6 +79169,226 @@
     {
       "type": 1,
       "value": "count"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tidak akan dapat log masuk ke akaun "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Jika peranti itu miliknya, dia perlu menambahkannya semula dalam apl CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Alih keluar kunci"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Peranti yang sudah log masuk terus berfungsi sehingga anda mengalih keluarnya. Tiada peranti baharu boleh ditambah dengan kunci ini, dan peranti yang ditambah oleh kunci ini yang masih menunggu akan ditolak. Apl CouchNight milik "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " akan menyediakan kunci baharu apabila dia menambah peranti seterusnya semasa log masuk."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Alih keluar kunci akaun "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Mengalih keluar "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " akan melog keluar peranti itu daripada akaun "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " sekarang dan menghentikan kuncinya: peranti itu tidak boleh log masuk dengan kunci itu lagi. Untuk menggunakannya semula, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " perlu menambahkannya semula dalam apl CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tidak akan dapat menggunakan kelulusan ini untuk log masuk ke akaun "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Peranti dan apl yang log masuk ke akaun "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " dengan apl CouchNight, tanpa kata laluan."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Tiada peranti menggunakan apl CouchNight pada akaun ini."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat memuatkan peranti."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Log masuk dengan apl CouchNight dimatikan pada pelayan ini, jadi peranti ini tidak boleh log masuk. Anda masih boleh mengalih keluarnya."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Hanya pemilik pelayan boleh menukar peranti pentadbir lain atau peranti pemilik."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Apl CouchNight menggunakan kunci ini untuk menambah peranti baharu "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Disediakan "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Tiada kunci akaun. Apl CouchNight milik "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " akan menyediakannya apabila dia menambah peranti seterusnya semasa log masuk."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Alih keluar kunci akaun"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Kunci akaun dialih keluar"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Log masuk yang diluluskan oleh "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " untuk peranti yang belum bersambung."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Peranti baharu pada akaun pentadbir menunggu sehingga "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " meluluskannya daripada peranti yang dia sudah log masuk. Anda boleh menolaknya di sini."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Menunggu kelulusan"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -81960,6 +82619,12 @@
       "value": "Akaun ini telah mencapai had profil"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Diubah di sini"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -82157,6 +82822,632 @@
     {
       "type": 0,
       "value": "Simpan PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Benarkan semula"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Benarkan profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kembali ke pelayan ini"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Apl pengguna itu boleh menambah semula "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " pada penyegerakan seterusnya, sebagai profil baharu tanpa sejarahnya pada pelayan ini, jika profil dalam apl itu masih merangkumi "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " dan akaun ini masih ada ruang untuk satu lagi profil."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Benarkan "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " semula?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Perubahan itu sudah dikosongkan, atau "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telah mengubahnya semula. Senarai ini sudah dikemas kini."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Diubah oleh "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " pada "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Perubahan ini dikemas kini selepas anda membukanya, jadi tiada apa-apa yang dikosongkan. Baca semula dalam senarai, kemudian kosongkan jika anda masih mahu."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Profil berubah semasa tindakan ini berjalan, jadi tiada apa-apa yang diubah. Senarai ini sudah dikemas kini; cuba lagi jika anda masih mahu."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Kosongkan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Kosongkan dan alih keluar PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Kosongkan perubahan pada "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " untuk profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat mengosongkan perubahan."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " pada profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kembali kepada nilai yang diwarisi oleh profil itu sekarang, seperti yang diminta oleh apl pengguna itu. Perubahan daripada apl itu terpakai padanya semula."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " kekal seperti sekarang sehingga apl pengguna itu menghantarnya lagi. Selepas itu, perubahan daripada apl itu terpakai padanya semula."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "Profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kembali kepada nilai daripada apl pengguna itu sekarang, dan perubahan daripada apl itu terpakai padanya semula."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " pada profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kembali kepada "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", iaitu nilai daripada apl pengguna itu, sekarang. Perubahan daripada apl itu terpakai padanya semula."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "Profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " mengekalkan PIN yang anda tetapkan sehingga apl pengguna itu menghantar PIN lagi. Selepas itu, perubahan daripada apl itu terpakai padanya semula."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Apl pengguna itu menghantar profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " tanpa PIN, jadi pengosongan akan mengalih keluar PIN yang anda tetapkan, sekarang. Sesiapa yang menggunakan akaun ini kemudiannya boleh membuka profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " tanpa PIN."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Kosongkan perubahan pada "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " untuk profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "akaun yang telah dipadam"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Profil ini datang daripada apl "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ". Perubahan yang anda buat di sini kekal pada pelayan ini sehingga anda mengosongkannya. Ini bukan kunci: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " juga boleh mengubah perkara yang sama di sini."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Ketepikan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Ketepikan nota tentang "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " pada profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat mengetepikan nota."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Profil kanak-kanak"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Had umur"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Had penarafan kandungan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Nama"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Gambar"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Permintaan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Wajibkan penarafan umur"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Dialih keluar pada pelayan ini oleh "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " pada "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Apl pengguna itu tidak akan menambahkannya semula sehingga anda membenarkannya."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat memuatkan perubahan yang dibuat pada pelayan ini."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Profil "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " tidak boleh kembali kepada nama "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " daripada apl pengguna itu kerana profil lain di sini sudah menggunakan nama itu. Namakan semula profil itu dahulu, kemudian kosongkan perubahan ini sekali lagi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " boleh kembali apabila apl "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " disegerakkan seterusnya, jika profil dalam apl itu masih merangkuminya."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " boleh kembali apabila apl pengguna itu disegerakkan seterusnya, jika profil dalam apl itu masih merangkuminya. Telefon "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telah diminta untuk menyegerak."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Dikosongkan. Perubahan ini sampai ke apl "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " pada penyegerakan seterusnya."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Dikosongkan. Telefon "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telah diminta untuk menyegerak."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Dialih keluar oleh "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " pada "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Ini menggantikan nilai yang anda tetapkan."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Ditetapkan oleh "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " pada "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " mengubah ini pada "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "; nilai yang anda tetapkan tidak lagi terpakai."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Diubah pada pelayan ini"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (diwarisi)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Tiada gambar"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Tiada"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Mati"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Hidup"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Gambar tersuai"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Tiada PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN ditetapkan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Dibenarkan"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Disekat"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -82737,7 +84028,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Urus akses, lalai dan aliran jemputan untuk orang yang menggunakan Silo."
+      "value": "Urus akses, lalai dan aliran jemputan untuk orang yang menggunakan CouchNight."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -83093,7 +84384,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Tetapkan URL awam Silo untuk mencipta pautan tetapan semula. "
+      "value": "Tetapkan URL awam CouchNight untuk mencipta pautan tetapan semula. "
     },
     {
       "type": 8,
@@ -83243,7 +84534,7 @@
     },
     {
       "type": 0,
-      "value": " tidak boleh log masuk dengan kata laluan Silo sekarang. Menetapkan kata laluan akan menghidupkan semula log masuk kata laluan untuk akaun ini. Pembekal log masuk yang disambungkan terus berfungsi."
+      "value": " tidak boleh log masuk dengan kata laluan CouchNight sekarang. Menetapkan kata laluan akan menghidupkan semula log masuk kata laluan untuk akaun ini. Pembekal log masuk yang disambungkan terus berfungsi."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -83253,7 +84544,7 @@
     },
     {
       "type": 0,
-      "value": " tidak boleh log masuk dengan kata laluan Silo sekarang. Menetapkan kata laluan akan menghidupkan semula log masuk kata laluan untuk akaun ini. Pembekal log masuk yang disambungkan terus berfungsi. Log masuk kata laluan dimatikan untuk pelayan ini, jadi kata laluan ini hanya berfungsi setelah ia dihidupkan semula dalam Tetapan → Log masuk."
+      "value": " tidak boleh log masuk dengan kata laluan CouchNight sekarang. Menetapkan kata laluan akan menghidupkan semula log masuk kata laluan untuk akaun ini. Pembekal log masuk yang disambungkan terus berfungsi. Log masuk kata laluan dimatikan untuk pelayan ini, jadi kata laluan ini hanya berfungsi setelah ia dihidupkan semula dalam Tetapan → Log masuk."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -83366,6 +84657,144 @@
     {
       "type": 0,
       "value": "Tetapkan kata laluan"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Cipta pautan log masuk"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Kehilangan semua peranti"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Pautan sekali guna untuk "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " jika dia kehilangan semua peranti. Pautan ini membuka halaman yang memberikan kod untuk apl CouchNight, atau membolehkan dia memilih kata laluan. Pautan ini berfungsi selama 24 jam, dan pautan baharu menggantikan pautan sebelumnya."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Hantar melalui e-mel"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Cipta pautan untuk disalin dan dihantar sendiri, atau hantarkannya melalui e-mel ke "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Cipta pautan, kemudian salin dan hantarkannya sendiri. Akaun ini tiada alamat e-mel untuk menerimanya."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Cipta pautan, kemudian salin dan hantarkannya sendiri. Sediakan e-mel dalam Tetapan untuk menghantarnya dari sini."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Pautan dihantar ke "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Pautan ini tamat tempoh "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Pelayan mel tidak mengesahkan penghantaran. Pautan di bawah masih berfungsi: salin dan hantarkannya dengan cara lain."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat mencipta pautan log masuk."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Hantar pautan ini hanya kepada "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Sesiapa yang memilikinya boleh log masuk ke akaun ini sehingga pautan digunakan atau tamat tempoh "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Log masuk dengan kata laluan setempat dimatikan pada pelayan ini, jadi pautan log masuk akan memintas pembekal log masuk pelayan ini. Minta "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " log masuk dengan pembekal di laman pelayan ini, kemudian gunakan Buka dalam CouchNight dalam tetapan akaunnya."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Pautan log masuk untuk "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -84170,7 +85599,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Disimpan ke profil anda untuk setiap apl Silo"
+      "value": "Disimpan ke profil anda untuk setiap apl CouchNight"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -84672,7 +86101,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Permintaan ini datang daripada apl Silo yang menghantar main balik ke TV ini. Luluskannya dalam apl itu."
+      "value": "Permintaan ini datang daripada apl CouchNight yang menghantar main balik ke TV ini. Luluskannya dalam apl itu."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -84810,13 +86239,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Permintaan ini telah diluluskan dalam apl Silo."
+      "value": "Permintaan ini telah diluluskan dalam apl CouchNight."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "TV berhenti menunggu. Hantar main balik daripada apl Silo sekali lagi."
+      "value": "TV berhenti menunggu. Hantar main balik daripada apl CouchNight sekali lagi."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -84828,7 +86257,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Permintaan ini telah tamat tempoh. Hantar main balik daripada apl Silo sekali lagi."
+      "value": "Permintaan ini telah tamat tempoh. Hantar main balik daripada apl CouchNight sekali lagi."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -84937,6 +86366,120 @@
     {
       "type": 0,
       "value": "Luluskan log masuk"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kod"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Kod disalin"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Salin kod"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat menyalin kod. Pilih kod itu dan salin secara manual."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Kod ini telah tamat tempoh."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight tidak dapat menjana kod. Sila cuba lagi."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Tekan Buka CouchNight untuk meneruskan dalam apl CouchNight pada peranti ini. Jika apl belum dipasang, pasangkannya, kembali ke tab ini dan tekan Buka CouchNight sekali lagi."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Alamat pelayan ini terlalu panjang untuk kod imbasan. Taip alamat pelayan dan kod dalam apl CouchNight, atau salin kod dan tampalkannya di sana."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Buka CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Dapatkan kod baharu"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Kod imbasan untuk apl CouchNight"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Kod imbasan tidak dapat dipaparkan untuk pelayan ini. Taip alamat pelayan dan kod dalam apl CouchNight, atau salin kod dan tampalkannya di sana."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Imbas kod ini dengan pengimbas dalam apl CouchNight, atau taip atau salin alamat pelayan dan kod di bawah."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Alamat pelayan"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Kod ini hanya berfungsi sekali dan tamat tempoh selepas beberapa minit."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Buka CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "Dalam apl CouchNight pada telefon atau tablet anda, tambah pelayan ini menggunakan alamatnya dan taip kod ini untuk mencipta akaun anda. Sesiapa yang mempunyai kod ini boleh menyertai menggantikan anda, jadi jangan kongsikannya."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Sertai dengan kod ini"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Buka dengan pautan siloserver.org sebagai ganti"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -85141,10 +86684,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Akaun anda akan menggunakan "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Teruskan"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Dengan alamat e-mel, pelayan ini boleh menghantar pautan log masuk kepada anda jika anda kehilangan peranti anda."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Tiada apa-apa berlaku? Apl tidak dipasang — teruskan sahaja di bawah."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " menambah pengguna melalui pembekal log masuknya. Log masuk dengan pembekal itu di laman ini, kemudian buka CouchNight daripada tetapan akaun anda."
     }
   ],
   "web.auth.invite.created": [
@@ -85173,6 +86752,18 @@
       "value": "Masukkan alamat e-mel anda dan pilih kata laluan. Anda akan log masuk dengan alamat e-mel anda."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Sertai dengan apl CouchNight pada telefon atau tablet anda, atau pilih kata laluan untuk log masuk."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-mel (pilihan)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -85193,6 +86784,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Sertai dengan apl CouchNight"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Sertai dengan apl CouchNight sebagai ganti"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -85293,6 +86896,30 @@
     {
       "type": 0,
       "value": "Jemputan tidak tersedia"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Gunakan kata laluan sebagai ganti"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Nama pengguna yang mengandungi @ mestilah alamat e-mel yang anda masukkan di bawah."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Pilih nama pengguna."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Nama pengguna itu sudah digunakan. Pilih yang lain."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -85540,7 +87167,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automatik: akaun yang mempunyai kata laluan Silo log masuk dengannya, yang lain dengan direktori."
+      "value": "Automatik: akaun yang mempunyai kata laluan CouchNight log masuk dengannya, yang lain dengan direktori."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -85842,7 +87469,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Buka dalam apl Silo"
+      "value": "Buka dalam apl CouchNight"
     }
   ],
   "web.auth.password": [
@@ -86175,6 +87802,126 @@
     {
       "type": 0,
       "value": "Log masuk"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Kembali ke kod"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Minta pautan baharu daripada pentadbir pelayan ini untuk mendapatkan kod lain."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Pautan log masuk"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight tidak dapat membuka pautan ini. Sila cuba lagi."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Pautan ini berfungsi sekali sahaja dan kod bertahan beberapa minit. Pasang apl CouchNight pada telefon atau tablet anda dahulu, kemudian tekan Teruskan."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Pentadbir menghantar pautan ini kepada anda supaya anda boleh log masuk semula. Teruskan untuk mendapatkan kod bagi apl CouchNight atau untuk memilih kata laluan."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Biarkan halaman ini terbuka sehingga anda selesai. Pautan ini sudah digunakan, jadi memuat semula atau meninggalkan halaman ini akan menghilangkan apa yang diberikannya."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Tinggalkan"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Pautan ini sudah digunakan. Jika anda meninggalkan halaman ini, kod untuk apl CouchNight dan peluang untuk menetapkan kata laluan akan hilang, dan anda memerlukan pautan baharu."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Tinggalkan halaman ini?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Ini akaun pentadbir, jadi pautan ini hanya menetapkan kata laluan. Tetapkan kata laluan, log masuk di laman pelayan ini, kemudian buka apl CouchNight daripada tetapan akaun anda di sana."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "Apl CouchNight tidak boleh log masuk pada pelayan ini buat masa ini, jadi pautan ini hanya menetapkan kata laluan."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Menyimpan akan melog keluar akaun ini pada setiap peranti. Peranti yang log masuk dengan apl CouchNight akan log masuk semula dengan sendirinya."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Kata laluan anda telah disimpan. Log masuk dengannya."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Peranti hilang yang menggunakan apl CouchNight masih boleh log masuk sehingga anda mengalih keluarnya. Selepas log masuk, alih keluar peranti itu daripada senarai peranti dalam tetapan akaun anda."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Pilih kata laluan"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Pelayan ini melog masuk pengguna melalui pembekal log masuknya, jadi pautan ini tidak berfungsi. Sebaliknya, log masuk dengan pembekal itu."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Tetapkan kata laluan sebagai ganti"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Masuk semula ke akaun anda"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Pautan ini telah digunakan, digantikan oleh pautan yang lebih baharu atau tamat tempoh. Minta pautan baharu daripada pentadbir pelayan ini."
     }
   ],
   "web.auth.signup.closed": [
@@ -98405,7 +100152,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo menandatangani webhook dengan rahsia ini supaya perkhidmatan anda boleh mengesahkannya. Simpan sekarang — rahsia ini ditunjukkan sekali sahaja, tetapi anda boleh menukarnya jika hilang."
+      "value": "CouchNight menandatangani webhook dengan rahsia ini supaya perkhidmatan anda boleh mengesahkannya. Simpan sekarang — rahsia ini ditunjukkan sekali sahaja, tetapi anda boleh menukarnya jika hilang."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -104871,7 +106618,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Cadangan Silo"
+      "value": "Cadangan CouchNight"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -105313,7 +107060,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Muatkan susun atur yang dieksport daripada profil lain atau pelayan Silo lain. Anda akan melihat perubahannya sebelum apa-apa disimpan."
+      "value": "Muatkan susun atur yang dieksport daripada profil lain atau pelayan CouchNight lain. Anda akan melihat perubahannya sebelum apa-apa disimpan."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -105604,7 +107351,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Eksport ini datang daripada versi Silo yang lebih baharu."
+      "value": "Eksport ini datang daripada versi CouchNight yang lebih baharu."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -105616,7 +107363,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Ini bukan eksport susun atur Laman Utama Silo."
+      "value": "Ini bukan eksport susun atur Laman Utama CouchNight."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -105949,7 +107696,7 @@
     },
     {
       "type": 0,
-      "value": " untuk semua orang. Jika Silo membuat koleksi khusus untuk baris ini, Silo turut mengalih keluar koleksi itu apabila tiada apa-apa lagi yang menggunakannya."
+      "value": " untuk semua orang. Jika CouchNight membuat koleksi khusus untuk baris ini, CouchNight turut mengalih keluar koleksi itu apabila tiada apa-apa lagi yang menggunakannya."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -106000,7 +107747,7 @@
             },
             {
               "type": 0,
-              "value": " untuk semua orang. Jika Silo membuat koleksi khusus untuk salah satu baris itu, Silo turut mengalih keluar koleksi itu apabila tiada apa-apa lagi yang menggunakannya."
+              "value": " untuk semua orang. Jika CouchNight membuat koleksi khusus untuk salah satu baris itu, CouchNight turut mengalih keluar koleksi itu apabila tiada apa-apa lagi yang menggunakannya."
             }
           ]
         }
@@ -109030,7 +110777,7 @@
     },
     {
       "type": 0,
-      "value": ") juga kembali kepada baris lalai Silo, dan baris koleksinya dialih keluar."
+      "value": ") juga kembali kepada baris lalai CouchNight, dan baris koleksinya dialih keluar."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -109044,7 +110791,7 @@
     },
     {
       "type": 0,
-      "value": ") juga kembali kepada baris lalai Silo, dan baris koleksinya dialih keluar. Laman Utama tidak berubah."
+      "value": ") juga kembali kepada baris lalai CouchNight, dan baris koleksinya dialih keluar. Laman Utama tidak berubah."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -109060,7 +110807,7 @@
     },
     {
       "type": 0,
-      "value": " juga kembali kepada baris lalai Silo."
+      "value": " juga kembali kepada baris lalai CouchNight."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -109114,7 +110861,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Laman Utama kembali kepada baris permulaan Silo."
+              "value": "Laman Utama kembali kepada baris permulaan CouchNight."
             }
           ]
         },
@@ -109130,7 +110877,7 @@
             },
             {
               "type": 0,
-              "value": " kembali kepada baris permulaan Silo."
+              "value": " kembali kepada baris permulaan CouchNight."
             }
           ]
         },
@@ -109138,7 +110885,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Laman Utama dan setiap halaman pustaka kembali kepada baris permulaan Silo."
+              "value": "Laman Utama dan setiap halaman pustaka kembali kepada baris permulaan CouchNight."
             }
           ]
         },
@@ -109146,7 +110893,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Setiap halaman pustaka kembali kepada baris permulaan Silo."
+              "value": "Setiap halaman pustaka kembali kepada baris permulaan CouchNight."
             }
           ]
         }
@@ -109394,7 +111141,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " baris di Laman Utama digantikan dengan baris lalai Silo."
+                      "value": " baris di Laman Utama digantikan dengan baris lalai CouchNight."
                     }
                   ]
                 }
@@ -109425,7 +111172,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " digantikan dengan baris lalai Silo."
+                      "value": " digantikan dengan baris lalai CouchNight."
                     }
                   ]
                 }
@@ -109447,7 +111194,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Laman Utama menerima baris lalai Silo."
+              "value": "Laman Utama menerima baris lalai CouchNight."
             }
           ]
         },
@@ -109463,7 +111210,7 @@
             },
             {
               "type": 0,
-              "value": " menerima baris lalai Silo."
+              "value": " menerima baris lalai CouchNight."
             }
           ]
         }
@@ -115670,7 +117417,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo tidak dapat menukar fail ini kepada format yang boleh dimainkan oleh peranti ini."
+      "value": "CouchNight tidak dapat menukar fail ini kepada format yang boleh dimainkan oleh peranti ini."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -115766,7 +117513,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo tidak menemui cara untuk memainkan fail ini pada peranti ini. Cuba versi lain jika ada."
+      "value": "CouchNight tidak menemui cara untuk memainkan fail ini pada peranti ini. Cuba versi lain jika ada."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -115854,13 +117601,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo tidak dapat memulakan main balik sekarang. Sila cuba lagi."
+      "value": "CouchNight tidak dapat memulakan main balik sekarang. Sila cuba lagi."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo tidak dapat mengemas kini main balik sekarang. Sila cuba lagi."
+      "value": "CouchNight tidak dapat mengemas kini main balik sekarang. Sila cuba lagi."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -115884,7 +117631,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo belum cukup maklumat tentang fail ini untuk merancang main balik. Cuba lagi selepas imbasan selesai."
+      "value": "CouchNight belum cukup maklumat tentang fail ini untuk merancang main balik. Cuba lagi selepas imbasan selesai."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -115908,7 +117655,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo tidak dapat membaca fail ini. Fail ini kelihatan kosong atau rosak. Gantikan fail, kemudian imbas semula pustaka."
+      "value": "CouchNight tidak dapat membaca fail ini. Fail ini kelihatan kosong atau rosak. Gantikan fail, kemudian imbas semula pustaka."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -115932,7 +117679,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo tidak dapat menyediakan sari kata yang dipilih untuk peranti ini. Cuba trek lain."
+      "value": "CouchNight tidak dapat menyediakan sari kata yang dipilih untuk peranti ini. Cuba trek lain."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -117319,7 +119066,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo tidak dapat membaca fail ini. Fail ini nampaknya kosong atau rosak."
+      "value": "CouchNight tidak dapat membaca fail ini. Fail ini nampaknya kosong atau rosak."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -117561,7 +119308,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo tidak dapat memulakan main balik."
+      "value": "CouchNight tidak dapat memulakan main balik."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -120715,7 +122462,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo atau automasi muat turun mengalami ralat. Anda boleh mengalih keluarnya jika tiada apa-apa yang dihantar."
+      "value": "CouchNight atau automasi muat turun mengalami ralat. Anda boleh mengalih keluarnya jika tiada apa-apa yang dihantar."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -122034,7 +123781,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Pelayar dan apl lain mesti log masuk semula dengan kata laluan baharu. Pelayar ini kekal log masuk dan kunci API terus berfungsi."
+      "value": "Pelayar dan apl lain akan dilog keluar. Pelayar ini kekal log masuk dan kunci API terus berfungsi."
     }
   ],
   "web.settings.account.password.title": [
@@ -122132,7 +123879,7 @@
     },
     {
       "type": 0,
-      "value": " lagi. Selepas itu, log masuk dengan kata laluan Silo anda. Pelayan hanya membenarkan ini selagi akaun anda masih boleh log masuk dengan cara lain."
+      "value": " lagi. Selepas itu, log masuk dengan kata laluan CouchNight anda. Pelayan hanya membenarkan ini selagi akaun anda masih boleh log masuk dengan cara lain."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -122206,7 +123953,7 @@
     },
     {
       "type": 0,
-      "value": " ialah satu-satunya cara untuk log masuk ke akaun anda, jadi sambungannya tidak boleh diputuskan. Minta pentadbir menetapkan kata laluan Silo untuk anda dahulu."
+      "value": " ialah satu-satunya cara untuk log masuk ke akaun anda, jadi sambungannya tidak boleh diputuskan. Minta pentadbir menetapkan kata laluan CouchNight untuk anda dahulu."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -122234,7 +123981,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Akaun anda tiada kata laluan Silo untuk mengesahkan perkara ini. Minta pentadbir menyambungkan pembekal itu untuk anda."
+      "value": "Akaun anda tiada kata laluan CouchNight untuk mengesahkan perkara ini. Minta pentadbir menyambungkan pembekal itu untuk anda."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -122294,7 +124041,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Itu bukan kata laluan Silo semasa anda."
+      "value": "Itu bukan kata laluan CouchNight semasa anda."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -122342,7 +124089,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Sahkan kata laluan Silo anda, kemudian masukkan nama pengguna dan kata laluan "
+      "value": "Sahkan kata laluan CouchNight anda, kemudian masukkan nama pengguna dan kata laluan "
     },
     {
       "type": 1,
@@ -122358,13 +124105,13 @@
     },
     {
       "type": 0,
-      "value": " dan bukan dengan kata laluan Silo anda."
+      "value": " dan bukan dengan kata laluan CouchNight anda."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Sahkan kata laluan Silo anda untuk menyambungkan akaun "
+      "value": "Sahkan kata laluan CouchNight anda untuk menyambungkan akaun "
     },
     {
       "type": 1,
@@ -122380,13 +124127,13 @@
     },
     {
       "type": 0,
-      "value": " dan bukan dengan kata laluan Silo anda."
+      "value": " dan bukan dengan kata laluan CouchNight anda."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Sahkan kata laluan Silo anda untuk menyambungkan akaun "
+      "value": "Sahkan kata laluan CouchNight anda untuk menyambungkan akaun "
     },
     {
       "type": 1,
@@ -122410,13 +124157,13 @@
     },
     {
       "type": 0,
-      "value": " dan bukan dengan kata laluan Silo anda."
+      "value": " dan bukan dengan kata laluan CouchNight anda."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Sahkan kata laluan Silo anda, kemudian log masuk di "
+      "value": "Sahkan kata laluan CouchNight anda, kemudian log masuk di "
     },
     {
       "type": 1,
@@ -122432,7 +124179,7 @@
     },
     {
       "type": 0,
-      "value": " dan bukan dengan kata laluan Silo anda."
+      "value": " dan bukan dengan kata laluan CouchNight anda."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -122488,7 +124235,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Kata laluan Silo"
+      "value": "Kata laluan CouchNight"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -122810,7 +124557,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Kunci membolehkan skrip dan apl membaca serta mengemas kini data Silo anda tanpa kata laluan anda."
+      "value": "Kunci membolehkan skrip dan apl membaca serta mengemas kini data CouchNight anda tanpa kata laluan anda."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -122871,6 +124618,488 @@
     {
       "type": 0,
       "value": "Cara menggunakan kunci ini"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat membuat perubahan itu. Sila cuba lagi."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Hanya profil utama isi rumah boleh meluluskan peranti. Tukar ke profil itu untuk meluluskan."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " diluluskan"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Luluskan peranti"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " akan boleh log masuk ke akaun anda dengan apl CouchNight sehingga anda mengalih keluarnya. Luluskan hanya jika anda baru sahaja menyediakannya."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Luluskan "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Tolak peranti"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tidak akan dapat log masuk ke akaun anda. Jika peranti itu milik anda, tambah semula dalam apl CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Tolak "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Alih keluar peranti"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Mengalih keluar "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " akan melog keluar peranti itu sekarang dan menghentikan kuncinya: peranti itu tidak boleh log masuk dengan kunci itu lagi. Untuk menggunakannya semula, tambah semula dalam apl CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Alih keluar "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Tarik balik kelulusan"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " tidak akan dapat menggunakan kelulusan ini untuk log masuk ke akaun anda."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Tarik balik kelulusan untuk "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Menyimpan…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ditolak"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Peranti dan apl yang log masuk ke akaun anda dengan apl CouchNight, tanpa kata laluan."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Peranti"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Tiada peranti menggunakan apl CouchNight pada akaun anda."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Mengalih keluar peranti akan melog keluar peranti itu dan menghentikan kuncinya daripada berfungsi. Log keluar sesi tidak mengalih keluar peranti: peranti itu log masuk semula dengan kuncinya."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat memuatkan peranti anda."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Memuatkan peranti…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Log masuk apl CouchNight dimatikan pada pelayan ini, jadi peranti ini tidak boleh log masuk dan peranti yang menunggu tidak boleh diluluskan. Anda masih boleh mengalih keluarnya."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Apl CouchNight anda menggunakan kunci ini untuk menambah peranti baharu anda. Disediakan "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Tiada kunci akaun. Apl CouchNight anda akan menyediakannya pada kali seterusnya anda menambah peranti semasa log masuk."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Kunci akaun"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Masukkan PIN profil utama untuk meluluskan peranti ini."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Log masuk yang anda luluskan untuk peranti yang belum bersambung."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat memuatkan log masuk yang diluluskan lebih awal."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Diluluskan lebih awal"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Muat semula peranti apl CouchNight"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " dialih keluar"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Dibenarkan oleh "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Luluskan"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Luluskan "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Tolak"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Tolak "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Dari "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Tidak boleh log masuk: akaun pembekal log masuk peranti ini tidak lagi dipautkan"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Apl lain"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "Apl CouchNight"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Terakhir log masuk "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Belum log masuk dengan kuncinya"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Diluluskan lebih awal · tamat tempoh "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Disemak dengan pembekal log masuk"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Alih keluar"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Alih keluar "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Ditambah dengan kod sekali guna dari halaman web pelayan"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Ditambah oleh apl CouchNight pada peranti lain"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Ditambah semasa log masuk"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Menunggu kelulusan sehingga "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Tarik balik"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Tarik balik kelulusan untuk "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Peranti yang log masuk dengan apl CouchNight akan log masuk semula dengan sendirinya. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Alih keluar peranti"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " untuk menghentikannya."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "Peranti apl CouchNight"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "Log masuk apl CouchNight tidak tersedia pada pelayan ini, jadi peranti ini tidak boleh log masuk. Anda masih boleh mengalih keluarnya."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Peranti baharu meminta untuk log masuk ke akaun anda dengan apl CouchNight. Luluskan hanya jika anda baru sahaja menyediakannya."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Menunggu kelulusan anda"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Kelulusan ditarik balik"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -123074,7 +125303,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Apl atau laman web Silo"
+      "value": "Apl atau laman web CouchNight"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -123168,7 +125397,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Apl Jellyfin hanya menyediakan dua kotak dan tidak pernah meminta profil, jadi nama profil dan PIN ditambahkan di sini. Format ini ditolak pada skrin log masuk Silo."
+      "value": "Apl Jellyfin hanya menyediakan dua kotak dan tidak pernah meminta profil, jadi nama profil dan PIN ditambahkan di sini. Format ini ditolak pada skrin log masuk CouchNight."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -123202,19 +125431,19 @@
     },
     {
       "type": 0,
-      "value": " dan pilih Teruskan sebagai pada skrin log masuk. Tiada kata laluan Silo untuk ditaip."
+      "value": " dan pilih Teruskan sebagai pada skrin log masuk. Tiada kata laluan CouchNight untuk ditaip."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Akaun ini log masuk melalui pembekal luaran, bukan kata laluan Silo, dan API keserasian hanya menerima kata laluan Silo. Gunakan apl Silo, atau tanya pentadbir tentang akaun dengan log masuk kata laluan."
+      "value": "Akaun ini log masuk melalui pembekal luaran, bukan kata laluan CouchNight, dan API keserasian hanya menerima kata laluan CouchNight. Gunakan apl CouchNight, atau tanya pentadbir tentang akaun dengan log masuk kata laluan."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Pentadbir telah mematikan log masuk kata laluan pada pelayan ini, dan API keserasian hanya menerima kata laluan Silo. Gunakan apl Silo sebaliknya."
+      "value": "Pentadbir telah mematikan log masuk kata laluan pada pelayan ini, dan API keserasian hanya menerima kata laluan CouchNight. Gunakan apl CouchNight sebaliknya."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -123226,13 +125455,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Skrin log masuk Silo tidak menawarkan log masuk kata laluan yang boleh digunakan oleh akaun ini, dan akaun ini tidak disambungkan ke pembekal log masuk. Sambungkan satu dalam Tetapan → Akaun, atau tanya pentadbir."
+      "value": "Skrin log masuk CouchNight tidak menawarkan log masuk kata laluan yang boleh digunakan oleh akaun ini, dan akaun ini tidak disambungkan ke pembekal log masuk. Sambungkan satu dalam Tetapan → Akaun, atau tanya pentadbir."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Log masuk kata laluan dimatikan pada pelayan ini, jadi apl dan TV Silo menyembunyikan borang kata laluan. Sebagai akaun pemulihan, akaun ini masih boleh menggunakan kata laluannya di laman web ini di "
+      "value": "Log masuk kata laluan dimatikan pada pelayan ini, jadi apl dan TV CouchNight menyembunyikan borang kata laluan. Sebagai akaun pemulihan, akaun ini masih boleh menggunakan kata laluannya di laman web ini di "
     },
     {
       "type": 8,
@@ -123266,7 +125495,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Apl telefon Silo tidak menawarkan cara untuk akaun ini log masuk"
+      "value": "Apl telefon CouchNight tidak menawarkan cara untuk akaun ini log masuk"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -123286,7 +125515,7 @@
     },
     {
       "type": 0,
-      "value": " anda, bukan kata laluan Silo. PIN profil diminta secara berasingan, dalam apl."
+      "value": " anda, bukan kata laluan CouchNight. PIN profil diminta secara berasingan, dalam apl."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -123356,7 +125585,7 @@
     },
     {
       "type": 0,
-      "value": " pada skrin log masuk dan log masuk di situ. Tiada kata laluan Silo untuk ditaip."
+      "value": " pada skrin log masuk dan log masuk di situ. Tiada kata laluan CouchNight untuk ditaip."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -123396,7 +125625,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Bukti kelayakan ini tidak akan berfungsi pada skrin log masuk Silo."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Bukti kelayakan ini tidak akan berfungsi pada skrin log masuk CouchNight."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -123408,19 +125637,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo untuk iPhone, Apple TV, Android, Android TV dan laman web ini."
+      "value": "CouchNight untuk iPhone, Apple TV, Android, Android TV dan laman web ini."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo untuk iPhone, Apple TV, Android, Android TV dan laman web ini. Jangan tambah # pada mana-mana medan di sini."
+      "value": "CouchNight untuk iPhone, Apple TV, Android, Android TV dan laman web ini. Jangan tambah # pada mana-mana medan di sini."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Untuk apl Silo sendiri"
+      "value": "Untuk apl CouchNight sendiri"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -123468,7 +125697,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Taip kata laluan itu sepenuhnya dan tetap tambahkan #PIN. Silo hanya memisahkan pada # yang terakhir."
+      "value": "Taip kata laluan itu sepenuhnya dan tetap tambahkan #PIN. CouchNight hanya memisahkan pada # yang terakhir."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -123530,7 +125759,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Anda menggunakan alamat apl Silo"
+      "value": "Anda menggunakan alamat apl CouchNight"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -123638,7 +125867,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Kawalan peranti kekal tidak tersedia sehingga Silo mengesahkan tetapan yang disokong oleh pelayan ini."
+      "value": "Kawalan peranti kekal tidak tersedia sehingga CouchNight mengesahkan tetapan yang disokong oleh pelayan ini."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -123814,7 +126043,7 @@
     },
     {
       "type": 0,
-      "value": " Halaman ini menunjukkan cara Silo disediakan pada setiap peranti — bukan apa yang ditonton oleh sesiapa. Sejarah tontonan kekal peribadi bagi setiap profil."
+      "value": " Halaman ini menunjukkan cara CouchNight disediakan pada setiap peranti — bukan apa yang ditonton oleh sesiapa. Sejarah tontonan kekal peribadi bagi setiap profil."
     }
   ],
   "web.settings.device.rename": [
@@ -125148,7 +127377,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Import sejarah tontonan daripada pelayan media luaran ke dalam profil Silo."
+      "value": "Import sejarah tontonan daripada pelayan media luaran ke dalam profil CouchNight."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -125708,7 +127937,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Saiz poster dan menu boleh diubah setelah pelayan anda menjalankan versi Silo yang lebih baharu."
+      "value": "Saiz poster dan menu boleh diubah setelah pelayan anda menjalankan versi CouchNight yang lebih baharu."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -126126,7 +128355,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Butiran log masuk untuk Silo dan apl yang serasi dengan Jellyfin."
+      "value": "Butiran log masuk untuk CouchNight dan apl yang serasi dengan Jellyfin."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -126738,7 +128967,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Seluruh akaun: bot Silo menghantar mesej terus yang merangkumi setiap profil pada akaun ini. Anda mesti berkongsi pelayan Discord dengan bot itu."
+      "value": "Seluruh akaun: bot CouchNight menghantar mesej terus yang merangkumi setiap profil pada akaun ini. Anda mesti berkongsi pelayan Discord dengan bot itu."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -127673,6 +129902,54 @@
     {
       "type": 0,
       "value": "Anda di luar talian, jadi perubahan ini tidak disimpan"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Dapatkan kod untuk apl CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Dalam apl CouchNight pada telefon atau tablet anda, tambah pelayan ini menggunakan alamatnya dan taipkan kod ini. Sesiapa yang mempunyai kod ini boleh log masuk ke akaun ini, jadi jangan kongsikannya."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Kod untuk apl CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Log masuk apl CouchNight pada telefon atau tablet anda ke akaun ini, tanpa kata laluan."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tidak dapat menyemak sama ada pelayar ini boleh mendapatkan kod untuk apl CouchNight."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Hanya profil utama isi rumah boleh mendapatkan kod untuk apl CouchNight. Tukar ke profil itu dan cuba lagi."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Masukkan PIN profil utama untuk mendapatkan kod untuk apl CouchNight."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "Apl CouchNight"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -129048,7 +131325,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Hadkan jumlah lebar jalur yang boleh digunakan oleh main balik. Tiada had bermaksud Silo memilih mengikut resolusi yang dipilih."
+      "value": "Hadkan jumlah lebar jalur yang boleh digunakan oleh main balik. Tiada had bermaksud CouchNight memilih mengikut resolusi yang dipilih."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -129162,7 +131439,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Jarak lompatan undur dan mara laju. Tetapan ini milik profil aktif dan mengikutinya merentas apl Silo yang disokong."
+      "value": "Jarak lompatan undur dan mara laju. Tetapan ini milik profil aktif dan mengikutinya merentas apl CouchNight yang disokong."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -129280,13 +131557,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Tersedia sebaik sahaja Silo menyemak perkara yang disokong oleh pelayan ini."
+      "value": "Tersedia sebaik sahaja CouchNight menyemak perkara yang disokong oleh pelayan ini."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Langkau imbasan “sebelum ini…” secara automatik apabila Silo dapat mengesannya."
+      "value": "Langkau imbasan “sebelum ini…” secara automatik apabila CouchNight dapat mengesannya."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -130468,6 +132745,12 @@
       "value": "Log masuk"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Peranti ini log masuk semula dengan sendirinya"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -130550,6 +132833,24 @@
     {
       "type": 0,
       "value": "Tetapan"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Log masuk semula"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Log masuk semula untuk mengurus peranti anda"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Urus peranti anda dalam apl CouchNight."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -130741,7 +133042,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Sari kata yang dipilih oleh Silo untuk profil ini."
+      "value": "Sari kata yang dipilih oleh CouchNight untuk profil ini."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -132191,7 +134492,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Susun senarai tontonan Silo anda mengikut susunan di "
+      "value": "Susun senarai tontonan CouchNight anda mengikut susunan di "
     },
     {
       "type": 1,
@@ -132253,7 +134554,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Cipta titik akhir webhook khusus pembekal dan pilih profil Silo lalai."
+      "value": "Cipta titik akhir webhook khusus pembekal dan pilih profil CouchNight lalai."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -132721,7 +135022,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Petakan setiap pengguna luaran kepada profil Silo. Pengguna yang tidak dipetakan diabaikan."
+      "value": "Petakan setiap pengguna luaran kepada profil CouchNight. Pengguna yang tidak dipetakan diabaikan."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -132941,7 +135242,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Menyegerakkan kegemaran ke profil Silo yang dipetakan."
+      "value": "Menyegerakkan kegemaran ke profil CouchNight yang dipetakan."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -132953,7 +135254,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo hanya merekodkan penyelesaian, bukan keadaan yang sedang berjalan."
+      "value": "CouchNight hanya merekodkan penyelesaian, bukan keadaan yang sedang berjalan."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -133227,7 +135528,7 @@
     },
     {
       "type": 0,
-      "value": " untuk item yang ditanda sebagai sudah dimainkan atau belum dimainkan. User Data Saved juga dicetuskan semasa main balik; Silo mengabaikan penghantaran tersebut. Biarkan "
+      "value": " untuk item yang ditanda sebagai sudah dimainkan atau belum dimainkan. User Data Saved juga dicetuskan semasa main balik; CouchNight mengabaikan penghantaran tersebut. Biarkan "
     },
     {
       "type": 8,
@@ -133241,7 +135542,7 @@
     },
     {
       "type": 0,
-      "value": " dimatikan — Silo mengabaikannya dan ia menjana trafik yang tinggi."
+      "value": " dimatikan — CouchNight mengabaikannya dan ia menjana trafik yang tinggi."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -133319,7 +135620,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex tidak menghantar webhook apabila seseorang menandakan item sebagai ditonton atau belum ditonton secara manual, jadi hanya main balik yang sampai ke Silo."
+      "value": "Plex tidak menghantar webhook apabila seseorang menandakan item sebagai ditonton atau belum ditonton secara manual, jadi hanya main balik yang sampai ke CouchNight."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -133415,7 +135716,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Fail ini bukan eksport profil daripada Silo, atau fail ini daripada versi Silo yang lebih baharu."
+      "value": "Fail ini bukan eksport profil daripada CouchNight, atau fail ini daripada versi CouchNight yang lebih baharu."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -133635,13 +135936,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Apl Silo sendiri untuk iOS, Android dan TV berfungsi terus tanpa persediaan. Silo juga boleh menjawab apl yang dibina untuk Jellyfin."
+      "value": "Apl CouchNight sendiri untuk iOS, Android dan TV berfungsi terus tanpa persediaan. CouchNight juga boleh menjawab apl yang dibina untuk Jellyfin."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin dan lain-lain log masuk dan memainkan media melalui API keserasian Silo."
+      "value": "Infuse, Findroid, VidHub, Swiftfin dan lain-lain log masuk dan memainkan media melalui API keserasian CouchNight."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -133659,7 +135960,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Apl Silo sahaja"
+      "value": "Apl CouchNight sahaja"
     }
   ],
   "web.setup.connect.title": [
@@ -133677,7 +135978,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Tambah pustaka dari kawasan pentadbir apabila anda sudah sedia dan Silo akan mula mengimbas."
+      "value": "Tambah pustaka dari kawasan pentadbir apabila anda sudah sedia dan CouchNight akan mula mengimbas."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -133713,7 +136014,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Mula menggunakan Silo"
+      "value": "Mula menggunakan CouchNight"
     }
   ],
   "web.setup.done.starting": [
@@ -133725,7 +136026,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo sudah sedia"
+      "value": "CouchNight sudah sedia"
     }
   ],
   "web.setup.features.downloads": [
@@ -133893,7 +136194,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo menyimpan penanda daripada pembekal yang didayakan seperti TheIntroDB. Tugas “Segerakkan penanda dalam talian” mengambil penanda yang tiada dan menyegarkan penanda yang disimpan setiap hari pada 03:00 (masa pelayan) secara lalai."
+      "value": "CouchNight menyimpan penanda daripada pembekal yang didayakan seperti TheIntroDB. Tugas “Segerakkan penanda dalam talian” mengambil penanda yang tiada dan menyegarkan penanda yang disimpan setiap hari pada 03:00 (masa pelayan) secara lalai."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -133959,7 +136260,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Mengalih keluar pustaka dan semua yang Silo pelajari tentangnya. Fail anda pada cakera tidak disentuh."
+      "value": "Mengalih keluar pustaka dan semua yang CouchNight pelajari tentangnya. Fail anda pada cakera tidak disentuh."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -134023,7 +136324,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Halakan Silo ke folder tempat fail anda disimpan. Setiap pustaka memuatkan satu jenis media dan diimbas mengikut jadualnya sendiri."
+      "value": "Halakan CouchNight ke folder tempat fail anda disimpan. Setiap pustaka memuatkan satu jenis media dan diimbas mengikut jadualnya sendiri."
     }
   ],
   "web.setup.library.listTitle": [
@@ -134193,7 +136494,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Apabila peranti tidak dapat memainkan fail seadanya, Silo menukarnya secara serta-merta. GPU menjadikannya murah; tanpa GPU, proses ini dijalankan pada CPU."
+      "value": "Apabila peranti tidak dapat memainkan fail seadanya, CouchNight menukarnya secara serta-merta. GPU menjadikannya murah; tanpa GPU, proses ini dijalankan pada CPU."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -134229,7 +136530,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Menukar video HDR kepada SDR untuk skrin yang tidak dapat memaparkan HDR. Setiap laluan perlu dibenarkan sebelum Silo menggunakannya."
+      "value": "Menukar video HDR kepada SDR untuk skrin yang tidak dapat memaparkan HDR. Setiap laluan perlu dibenarkan sebelum CouchNight menggunakannya."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -134261,7 +136562,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Mati bermaksud video tidak sekali-kali dikod semula. Silo tetap membungkus semula fail dan menukar audio untuk peranti yang memerlukannya."
+      "value": "Mati bermaksud video tidak sekali-kali dikod semula. CouchNight tetap membungkus semula fail dan menukar audio untuk peranti yang memerlukannya."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -134387,7 +136688,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo membaca alamat sebenar klien daripada julat proksi ini. Biarkan kosong untuk mempercayai rangkaian peribadi sahaja."
+      "value": "CouchNight membaca alamat sebenar klien daripada julat proksi ini. Biarkan kosong untuk mempercayai rangkaian peribadi sahaja."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -134405,7 +136706,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo sedang dimulakan semula untuk menggunakan storan baharu. Persediaan diteruskan apabila Silo kembali."
+      "value": "CouchNight sedang dimulakan semula untuk menggunakan storan baharu. Persediaan diteruskan apabila CouchNight kembali."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -134441,7 +136742,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Tempat Silo menyimpan karya seni, sari kata dan aset pustaka yang lain."
+      "value": "Tempat CouchNight menyimpan karya seni, sari kata dan aset pustaka yang lain."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -134597,7 +136898,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Dikunci: Silo merekodkan bucket peribadi yang dikonfigurasikan semasa permulaan, walaupun kosong. Aset pustaka yang tersimpan juga mengunci lokasi ini. Tukar dari Pentadbir › Pelayan › Storan."
+      "value": "Dikunci: CouchNight merekodkan bucket peribadi yang dikonfigurasikan semasa permulaan, walaupun kosong. Aset pustaka yang tersimpan juga mengunci lokasi ini. Tukar dari Pentadbir › Pelayan › Storan."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -134693,13 +136994,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo kembali dengan sendirinya hanya jika Docker, Kubernetes atau systemd ditetapkan untuk memulakannya semula. Jika tidak, mulakan Silo semula sendiri. Persediaan diteruskan apabila Silo kembali."
+      "value": "CouchNight kembali dengan sendirinya hanya jika Docker, Kubernetes atau systemd ditetapkan untuk memulakannya semula. Jika tidak, mulakan CouchNight semula sendiri. Persediaan diteruskan apabila CouchNight kembali."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo belum dimulakan semula"
+      "value": "CouchNight belum dimulakan semula"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -134823,7 +137124,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Apabila fail tiada sari kata dalam bahasa yang dikehendaki seseorang, Silo boleh mendapatkannya. Setiap sumber memerlukan akaun percuma atau kunci API tersendiri."
+      "value": "Apabila fail tiada sari kata dalam bahasa yang dikehendaki seseorang, CouchNight boleh mendapatkannya. Setiap sumber memerlukan akaun percuma atau kunci API tersendiri."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -135706,7 +138007,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Video ini tiada audio yang boleh dibaca oleh Silo."
+      "value": "Video ini tiada audio yang boleh dibaca oleh CouchNight."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -137954,7 +140255,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Buka jemputan ini dalam apl Silo, atau teruskan dalam pelayar."
+      "value": "Buka jemputan ini dalam apl CouchNight, atau teruskan dalam pelayar."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -137978,7 +140279,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Buka dalam apl Silo"
+      "value": "Buka dalam apl CouchNight"
     }
   ],
   "web.watchTogether.invite.title": [

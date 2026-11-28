@@ -215,6 +215,12 @@
       "value": "Det er allerede koblet til denne kontoen."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Denne koden er ukjent, brukt eller utløpt. Hent en ny fra serverens side."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Denne verdien har feil type."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Denne nøkkelen er allerede i bruk på denne serveren."
     }
   ],
   "error.field.malformed_form": [
@@ -2521,6 +2533,30 @@
     {
       "type": 0,
       "value": "Automatisk"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Med «Bare direkte» brukes fortsatt den lokale nettverkstilkoblingen når den er tilgjengelig."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Tilkoblingsvei"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automatisk"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Bare direkte"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5264,7 +5300,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Disse reglene følger med hver Silo-versjon og gjelder alltid – en oppgradering av Silo oppdaterer dem uten å røre overstyringene dine. Sammendrag nedenfor; Rego-kildekoden under hvert kort er den gjeldende versjonen."
+      "value": "Disse reglene følger med hver CouchNight-versjon og gjelder alltid – en oppgradering av CouchNight oppdaterer dem uten å røre overstyringene dine. Sammendrag nedenfor; Rego-kildekoden under hvert kort er den gjeldende versjonen."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5804,7 +5840,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Denne overstyringen er deaktivert: Silos grunnlinje gjelder uendret til den aktiveres igjen fra listen over overstyringer."
+      "value": "Denne overstyringen er deaktivert: CouchNights grunnlinje gjelder uendret til den aktiveres igjen fra listen over overstyringer."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6398,7 +6434,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo bestemmer grunnlinjen"
+      "value": "CouchNight bestemmer grunnlinjen"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6670,7 +6706,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Tilgangsregler for husstanden: hva Silo tillater som standard, og hvor du strammer det inn."
+      "value": "Tilgangsregler for husstanden: hva CouchNight tillater som standard, og hvor du strammer det inn."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9478,7 +9514,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Ingen bibliotekmappe i Silo inneholder denne stien. Legg til en stitilordning for denne kilden, eller kontroller bibliotekmappene."
+      "value": "Ingen bibliotekmappe i CouchNight inneholder denne stien. Legg til en stitilordning for denne kilden, eller kontroller bibliotekmappene."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9502,7 +9538,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo kunne ikke undersøke denne stien."
+      "value": "CouchNight kunne ikke undersøke denne stien."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9514,7 +9550,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo har ikke tillatelse til å lese denne stien."
+      "value": "CouchNight har ikke tillatelse til å lese denne stien."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10344,7 +10380,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo har allerede denne påloggingsinformasjonen – du trenger ikke skrive den inn igjen."
+      "value": "CouchNight har allerede denne påloggingsinformasjonen – du trenger ikke skrive den inn igjen."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10396,7 +10432,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo skanner et bibliotek på nytt så snart noe endres, i stedet for å vente på neste planlagte skanning. Legg til en kilde for hver ting du vil overvåke."
+      "value": "CouchNight skanner et bibliotek på nytt så snart noe endres, i stedet for å vente på neste planlagte skanning. Legg til en kilde for hver ting du vil overvåke."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10432,7 +10468,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Trengs bare når denne kilden rapporterer andre stier enn dem Silo ser, for eksempel når Sonarr kjører i en annen container. La stå tomt når begge sider samsvarer."
+      "value": "Trengs bare når denne kilden rapporterer andre stier enn dem CouchNight ser, for eksempel når Sonarr kjører i en annen container. La stå tomt når begge sider samsvarer."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10506,7 +10542,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Bane Silo bruker"
+      "value": "Bane CouchNight bruker"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10526,7 +10562,7 @@
     },
     {
       "type": 0,
-      "value": " – rotmappen deres, ikke arbeidsmappen til nedlastingsklienten. Hvis den rotmappen er forskjellig fra banen Silo ser, tilordner du den her. Samme bane på begge sider? Skriv den inn to ganger."
+      "value": " – rotmappen deres, ikke arbeidsmappen til nedlastingsklienten. Hvis den rotmappen er forskjellig fra banen CouchNight ser, tilordner du den her. Samme bane på begge sider? Skriv den inn to ganger."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10664,7 +10700,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Ingen treff i Silo ("
+      "value": "Ingen treff i CouchNight ("
     },
     {
       "type": 1,
@@ -10684,7 +10720,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Velg hva Silo skal overvåke. Hver kilde ber bare om det den faktisk trenger."
+      "value": "Velg hva CouchNight skal overvåke. Hver kilde ber bare om det den faktisk trenger."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10732,13 +10768,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo spør etter en tidsplan. Fungerer uten å endre noe hos tjenesten."
+      "value": "CouchNight spør etter en tidsplan. Fungerer uten å endre noe hos tjenesten."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo sjekker tjenesten"
+      "value": "CouchNight sjekker tjenesten"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10750,13 +10786,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Tjenesten varsler Silo"
+      "value": "Tjenesten varsler CouchNight"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Hvordan skal Silo få vite om endringer?"
+      "value": "Hvordan skal CouchNight få vite om endringer?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10928,7 +10964,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Hva skal Silo overvåke?"
+      "value": "Hva skal CouchNight overvåke?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11726,7 +11762,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "La alle andre utløsere være uavkrysset – Silo ignorerer dem."
+      "value": "La alle andre utløsere være uavkrysset – CouchNight ignorerer dem."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11786,7 +11822,7 @@
     },
     {
       "type": 0,
-      "value": " der – Silo godtar testdata og viser leveringen på denne kilden."
+      "value": " der – CouchNight godtar testdata og viser leveringen på denne kilden."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11848,19 +11884,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Den tjenesten din tilbyr – lar Silo fjerne filer du har slettet."
+      "value": "Den tjenesten din tilbyr – lar CouchNight fjerne filer du har slettet."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Den tjenesten din tilbyr – lar Silo fjerne titler du har slettet sammen med filene."
+      "value": "Den tjenesten din tilbyr – lar CouchNight fjerne titler du har slettet sammen med filene."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Lar Silo fjerne episoder du har slettet, i stedet for å etterlate døde oppføringer."
+      "value": "Lar CouchNight fjerne episoder du har slettet, i stedet for å etterlate døde oppføringer."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11878,25 +11914,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Lar Silo fjerne en film du har slettet sammen med filene."
+      "value": "Lar CouchNight fjerne en film du har slettet sammen med filene."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Lar Silo fjerne filmer du har slettet, i stedet for å etterlate døde oppføringer."
+      "value": "Lar CouchNight fjerne filmer du har slettet, i stedet for å etterlate døde oppføringer."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Utløses når filer får nytt navn, slik at Silo ikke mister oversikten over dem."
+      "value": "Utløses når filer får nytt navn, slik at CouchNight ikke mister oversikten over dem."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Lar Silo fjerne en serie du har slettet sammen med filene."
+      "value": "Lar CouchNight fjerne en serie du har slettet sammen med filene."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12046,7 +12082,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Erstatter hele databasen, så stopp Silo før du kjører denne kommandoen."
+      "value": "Erstatter hele databasen, så stopp CouchNight før du kjører denne kommandoen."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12124,7 +12160,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Gjør hver kopi større. Uten disse dataene analyserer Silo en sesong på nytt når neste episode kommer."
+      "value": "Gjør hver kopi større. Uten disse dataene analyserer CouchNight en sesong på nytt når neste episode kommer."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12624,7 +12660,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Serveren svarte ikke. Kontroller at Silo kjører, og prøv igjen."
+      "value": "Serveren svarte ikke. Kontroller at CouchNight kjører, og prøv igjen."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12636,7 +12672,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Hver natt lagrer Silo databasen sin og filene folk har lastet opp."
+      "value": "Hver natt lagrer CouchNight databasen sin og filene folk har lastet opp."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12716,7 +12752,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Gjenoppretting av en sikkerhetskopi krever denne serverens SECRET_KEY. Silo viser aldri nøkkelen og lagrer ingen kopi av den andre steder. Hvis nøkkelen bare finnes i serverens .env-fil og disken svikter, kan disse sikkerhetskopiene ikke gjenopprettes, og ingen kan få dem tilbake."
+      "value": "Gjenoppretting av en sikkerhetskopi krever denne serverens SECRET_KEY. CouchNight viser aldri nøkkelen og lagrer ingen kopi av den andre steder. Hvis nøkkelen bare finnes i serverens .env-fil og disken svikter, kan disse sikkerhetskopiene ikke gjenopprettes, og ingen kan få dem tilbake."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13142,7 +13178,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Bruker Silos private S3-bøtte (delt med avatarer og diagnosepakker), kryptert med din SECRET_KEY."
+      "value": "Bruker CouchNights private S3-bøtte (delt med avatarer og diagnosepakker), kryptert med din SECRET_KEY."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13160,7 +13196,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "I Silos datamappe, på samme disk som databasen. Beskytter mot mislykkede oppgraderinger og feil, ikke mot diskfeil."
+      "value": "I CouchNights datamappe, på samme disk som databasen. Beskytter mot mislykkede oppgraderinger og feil, ikke mot diskfeil."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -14992,7 +15028,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Før noe endres, lagrer Silo en sikkerhetskopi av denne serveren slik den er nå. Den kopien er et gjenopprettingspunkt for en full gjenoppretting."
+      "value": "Før noe endres, lagrer CouchNight en sikkerhetskopi av denne serveren slik den er nå. Den kopien er et gjenopprettingspunkt for en full gjenoppretting."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15076,7 +15112,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo vil"
+      "value": "CouchNight vil"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15502,7 +15538,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "med Silo "
+      "value": "med CouchNight "
     },
     {
       "type": 1,
@@ -17242,19 +17278,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Mer enn én konto her samsvarer med brukernavnet eller e-postadressen, så Silo kan ikke avgjøre hvilken det er."
+      "value": "Mer enn én konto her samsvarer med brukernavnet eller e-postadressen, så CouchNight kan ikke avgjøre hvilken det er."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Mer enn én samling her har dette navnet, så Silo kan ikke avgjøre hvilken det skal legges til i."
+      "value": "Mer enn én samling her har dette navnet, så CouchNight kan ikke avgjøre hvilken det skal legges til i."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Mer enn én profil på kontoen her har dette navnet, så Silo kan ikke avgjøre hvilken det er."
+      "value": "Mer enn én profil på kontoen her har dette navnet, så CouchNight kan ikke avgjøre hvilken det er."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17588,7 +17624,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo kunne ikke lagre en sikkerhetskopi av denne serveren først, så ingenting ble gjenopprettet."
+      "value": "CouchNight kunne ikke lagre en sikkerhetskopi av denne serveren først, så ingenting ble gjenopprettet."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17648,7 +17684,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Tar omtrent ett minutt. Silo tar først en sikkerhetskopi av denne serveren."
+      "value": "Tar omtrent ett minutt. CouchNight tar først en sikkerhetskopi av denne serveren."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -17672,7 +17708,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo startet ikke gjenopprettingen. "
+      "value": "CouchNight startet ikke gjenopprettingen. "
     },
     {
       "type": 1,
@@ -17700,7 +17736,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo kan ikke bekrefte at denne sikkerhetskopien er uendret: den ble skrevet med en annen SECRET_KEY, så alle som kunne skrive til lagringen dens, kan ha endret den."
+      "value": "CouchNight kan ikke bekrefte at denne sikkerhetskopien er uendret: den ble skrevet med en annen SECRET_KEY, så alle som kunne skrive til lagringen dens, kan ha endret den."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18112,7 +18148,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo tar først en sikkerhetskopi av denne serveren."
+      "value": "CouchNight tar først en sikkerhetskopi av denne serveren."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18412,7 +18448,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo stopper etter elementet den jobber med. Elementer som allerede er gjenopprettet, forblir gjenopprettet, og rapporten viser dem. Det er trygt å kjøre den samme gjenopprettingen på nytt senere."
+      "value": "CouchNight stopper etter elementet den jobber med. Elementer som allerede er gjenopprettet, forblir gjenopprettet, og rapporten viser dem. Det er trygt å kjøre den samme gjenopprettingen på nytt senere."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -18682,7 +18718,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Den ble lastet opp, skrevet med en annen SECRET_KEY eller av en versjon av Silo som ikke registrerte hva som trengs for å kontrollere den. Alle som kunne endre filen, kan ha endret hva den gjenoppretter. Åpne den bare hvis du stoler på hvor den kom fra. Innstillinger som kobler til eksterne tjenester, og innstillinger for programtillegg gjenopprettes aldri fra den."
+      "value": "Den ble lastet opp, skrevet med en annen SECRET_KEY eller av en versjon av CouchNight som ikke registrerte hva som trengs for å kontrollere den. Alle som kunne endre filen, kan ha endret hva den gjenoppretter. Åpne den bare hvis du stoler på hvor den kom fra. Innstillinger som kobler til eksterne tjenester, og innstillinger for programtillegg gjenopprettes aldri fra den."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -18958,7 +18994,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo beholder den nyeste kopien."
+              "value": "CouchNight beholder den nyeste kopien."
             }
           ]
         },
@@ -18966,7 +19002,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo beholder de "
+              "value": "CouchNight beholder de "
             },
             {
               "type": 1,
@@ -19662,7 +19698,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Kunne ikke lese innstillingene for sikkerhetskopiering. Kontroller at Silo kjører, og prøv igjen."
+      "value": "Kunne ikke lese innstillingene for sikkerhetskopiering. Kontroller at CouchNight kjører, og prøv igjen."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -19884,7 +19920,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo-versjon"
+      "value": "CouchNight-versjon"
     }
   ],
   "web.admin.backups.table.size": [
@@ -20016,7 +20052,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Bruk en fil med et gjenopprettingssett. Hent en med Last ned på siden Sikkerhetskopier på en hvilken som helst Silo-server."
+      "value": "Bruk en fil med et gjenopprettingssett. Hent en med Last ned på siden Sikkerhetskopier på en hvilken som helst CouchNight-server."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20194,7 +20230,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Serveren svarte ikke. Kontroller at Silo kjører."
+      "value": "Serveren svarte ikke. Kontroller at CouchNight kjører."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20250,7 +20286,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20322,13 +20358,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Denne sikkerhetskopien er fra en nyere Silo-versjon"
+      "value": "Denne sikkerhetskopien er fra en nyere CouchNight-versjon"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Bruk filen restore-set.tar fra Last ned på siden Sikkerhetskopier på en Silo-server."
+      "value": "Bruk filen restore-set.tar fra Last ned på siden Sikkerhetskopier på en CouchNight-server."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20498,7 +20534,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -21882,7 +21918,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo laster inn den valgte seeden direkte fra den konfigurerte operative S3-bucketen."
+      "value": "CouchNight laster inn den valgte seeden direkte fra den konfigurerte operative S3-bucketen."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -21972,7 +22008,7 @@
     },
     {
       "type": 0,
-      "value": "-katalogseed. Silo laster den ned på serveren før importen."
+      "value": "-katalogseed. CouchNight laster den ned på serveren før importen."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23272,7 +23308,7 @@
             },
             {
               "type": 0,
-              "value": " logger på med denne leverandørkontoen. Som nødkonto beholder den Silo-passordet sitt."
+              "value": " logger på med denne leverandørkontoen. Som nødkonto beholder den CouchNight-passordet sitt."
             }
           ]
         },
@@ -23284,7 +23320,7 @@
             },
             {
               "type": 0,
-              "value": " logger på med denne leverandørkontoen. Den beholder også Silo-passordet sitt."
+              "value": " logger på med denne leverandørkontoen. Den beholder også CouchNight-passordet sitt."
             }
           ]
         },
@@ -23390,7 +23426,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Leverandørens nøyaktige ID for personen, slik Silo lagrer den. OpenID Connect: utstederen og subjektet slått sammen med | (Entra ID: tenant-ID og objekt-ID). LDAP: katalogens unike ID, for eksempel entryUUID eller objectGUID. Silo matcher aldri på navn eller e-post."
+      "value": "Leverandørens nøyaktige ID for personen, slik CouchNight lagrer den. OpenID Connect: utstederen og subjektet slått sammen med | (Entra ID: tenant-ID og objekt-ID). LDAP: katalogens unike ID, for eksempel entryUUID eller objectGUID. CouchNight matcher aldri på navn eller e-post."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23428,7 +23464,7 @@
     },
     {
       "type": 0,
-      "value": " kan ikke logge på med et Silo-passord."
+      "value": " kan ikke logge på med et CouchNight-passord."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23442,7 +23478,7 @@
     },
     {
       "type": 0,
-      "value": " kan logge på med et Silo-passord."
+      "value": " kan logge på med et CouchNight-passord."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23494,7 +23530,7 @@
     },
     {
       "type": 0,
-      "value": " kan ikke logge på med et Silo-passord før det er slått på igjen."
+      "value": " kan ikke logge på med et CouchNight-passord før det er slått på igjen."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23545,6 +23581,87 @@
               "value": " kan ikke lenger logge på med denne leverandørkontoen."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kan ikke lenger logge på med denne leverandørkontoen. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kan ikke logge på før du angir et passord eller kobler til en leverandør igjen."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " kan ikke lenger logge på med denne leverandørkontoen."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " CouchNight-appnøklene til "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " som er knyttet til denne leverandørkontoen, fjernes, og disse enhetene logges ut."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Eventuelle CouchNight-appnøkler til "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " som er knyttet til denne leverandørkontoen, fjernes, og disse enhetene logges ut."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -23988,7 +24105,7 @@
     },
     {
       "type": 0,
-      "value": " dimensjoner. Silo lagrer 1 til "
+      "value": " dimensjoner. CouchNight lagrer 1 til "
     },
     {
       "type": 1,
@@ -24074,7 +24191,7 @@
     },
     {
       "type": 0,
-      "value": " dimensjoner. Silo lagrer høyst "
+      "value": " dimensjoner. CouchNight lagrer høyst "
     },
     {
       "type": 1,
@@ -24142,7 +24259,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Modellen for tale til tekst returnerer ikke segmenter med tidsstempler, og det trenger Silo for å lage undertekster. Velg en modell som støtter tidsstempler for segmenter, for eksempel whisper-1 hos OpenAI."
+      "value": "Modellen for tale til tekst returnerer ikke segmenter med tidsstempler, og det trenger CouchNight for å lage undertekster. Velg en modell som støtter tidsstempler for segmenter, for eksempel whisper-1 hos OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24270,13 +24387,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo kunne ikke nå leverandøren av tekst-AI. Kontroller leverandørens basis-URL, og at denne serveren kan koble til den."
+      "value": "CouchNight kunne ikke nå leverandøren av tekst-AI. Kontroller leverandørens basis-URL, og at denne serveren kan koble til den."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Tekstmodellen returnerte et svar som Silo ikke kan bruke. Velg en annen modell."
+      "value": "Tekstmodellen returnerte et svar som CouchNight ikke kan bruke. Velg en annen modell."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -25841,6 +25958,18 @@
       "value": "Lager miniatyrbildene som avspillere viser under spoling, i det konfigurerte offentlige ressurslageret. Filene behandles i bakgrunnen med lav prioritet. Hvis du slår av dette, slettes bibliotekets forhåndsvisninger."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Generer manglende forhåndsvisninger med FFmpeg"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Eksisterende .trickplay- og .bif-sidefiler ved siden av mediefilene brukes først. Slå av dette for å bare importere sidefiler og hoppe over generering med FFmpeg."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -25868,7 +25997,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Filmserier vises når Silo har slått opp hvilke samlinger filmene dine hører til. Dette kjøres i bakgrunnen etter at du lagrer."
+      "value": "Filmserier vises når CouchNight har slått opp hvilke samlinger filmene dine hører til. Dette kjøres i bakgrunnen etter at du lagrer."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -26702,7 +26831,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo skanner disse mappene etter medier og overvåker dem for endringer."
+      "value": "CouchNight skanner disse mappene etter medier og overvåker dem for endringer."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -28096,7 +28225,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo avsluttes. Den starter igjen av seg selv bare hvis en tjenestebehandler som Docker eller systemd starter den på nytt. Ellers må du starte den igjen selv. Aktive strømmer blir avbrutt."
+      "value": "CouchNight avsluttes. Den starter igjen av seg selv bare hvis en tjenestebehandler som Docker eller systemd starter den på nytt. Ellers må du starte den igjen selv. Aktive strømmer blir avbrutt."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -28114,7 +28243,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo avsluttes for å starte på nytt."
+      "value": "CouchNight avsluttes for å starte på nytt."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -29903,6 +30032,40 @@
       "value": "Admin – brukere"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " venter på sidefil"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " venter på sidefil"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -30033,6 +30196,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "bare sidefiler"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30197,6 +30366,42 @@
     {
       "type": 0,
       "value": "Avspillere beholder de nåværende forhåndsvisningene til de nye er klare."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Venter på sidefil"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Ugyldig sidefil"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Utdatert sidefil"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Generert"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Sidefil (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Sidefil (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -32056,7 +32261,7 @@
     },
     {
       "type": 0,
-      "value": ". Brukerens andre enheter forblir pålogget. Klienten kan logge på igjen med kontoens passord."
+      "value": ". Brukerens andre enheter forblir pålogget. Klienten kan logge på igjen."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -33882,7 +34087,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo-prosess"
+      "value": "CouchNight-prosess"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -37208,7 +37413,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-appen på "
+              "value": "CouchNight-appen på "
             },
             {
               "type": 1,
@@ -37224,7 +37429,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-appen på "
+              "value": "CouchNight-appen på "
             },
             {
               "type": 1,
@@ -37250,7 +37455,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-appen på "
+              "value": "CouchNight-appen på "
             },
             {
               "type": 1,
@@ -37274,7 +37479,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-appen på "
+              "value": "CouchNight-appen på "
             },
             {
               "type": 1,
@@ -38171,7 +38376,7 @@
     },
     {
       "type": 0,
-      "value": " lagret nå. Over budsjettet sletter Silo bufrede filer tidlig, de som er brukt minst nylig først. Filer en enhet fortsatt venter på, blir værende."
+      "value": " lagret nå. Over budsjettet sletter CouchNight bufrede filer tidlig, de som er brukt minst nylig først. Filer en enhet fortsatt venter på, blir værende."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -41389,7 +41594,7 @@
           "value": [
             {
               "type": 0,
-              "value": "En enhet venter fortsatt på den. Hvis du sletter den, klargjør Silo den på nytt for enheten. Vil du frigjøre plassen for godt, trekker du heller tilbake nedlastingene i fanen Enhetskopier."
+              "value": "En enhet venter fortsatt på den. Hvis du sletter den, klargjør CouchNight den på nytt for enheten. Vil du frigjøre plassen for godt, trekker du heller tilbake nedlastingene i fanen Enhetskopier."
             }
           ]
         },
@@ -41397,7 +41602,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Enheter venter fortsatt på dem. Hvis du sletter dem, klargjør Silo dem på nytt for disse enhetene. Vil du frigjøre plassen for godt, trekker du heller tilbake nedlastingene i fanen Enhetskopier."
+              "value": "Enheter venter fortsatt på dem. Hvis du sletter dem, klargjør CouchNight dem på nytt for disse enhetene. Vil du frigjøre plassen for godt, trekker du heller tilbake nedlastingene i fanen Enhetskopier."
             }
           ]
         }
@@ -42597,7 +42802,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo har ingen oversikt over disse filene, så oppryddingen fjerner dem aldri."
+      "value": "CouchNight har ingen oversikt over disse filene, så oppryddingen fjerner dem aldri."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -42817,7 +43022,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Silos oversikt viser "
+      "value": "CouchNights oversikt viser "
     },
     {
       "type": 1,
@@ -42839,13 +43044,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Disken samsvarer med Silos oversikt"
+      "value": "Disken samsvarer med CouchNights oversikt"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Disken samsvarer med Silos oversikt · målt "
+      "value": "Disken samsvarer med CouchNights oversikt · målt "
     },
     {
       "type": 1,
@@ -42855,7 +43060,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Silos oversikt viser "
+      "value": "CouchNights oversikt viser "
     },
     {
       "type": 1,
@@ -43257,7 +43462,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "ikke i Silos oversikt"
+      "value": "ikke i CouchNights oversikt"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -43305,7 +43510,7 @@
             },
             {
               "type": 0,
-              "value": " fil ved siste kontroll. Silo lister opp mappen på nytt først og sletter bare filer som ikke dekkes av noen oppføring for forberedte filer, og som ingenting har skrevet til på en time."
+              "value": " fil ved siste kontroll. CouchNight lister opp mappen på nytt først og sletter bare filer som ikke dekkes av noen oppføring for forberedte filer, og som ingenting har skrevet til på en time."
             }
           ]
         },
@@ -43325,7 +43530,7 @@
             },
             {
               "type": 0,
-              "value": " filer ved siste kontroll. Silo lister opp mappen på nytt først og sletter bare filer som ikke dekkes av noen oppføring for forberedte filer, og som ingenting har skrevet til på en time."
+              "value": " filer ved siste kontroll. CouchNight lister opp mappen på nytt først og sletter bare filer som ikke dekkes av noen oppføring for forberedte filer, og som ingenting har skrevet til på en time."
             }
           ]
         }
@@ -43894,6 +44099,12 @@
       "value": "Profil"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Fremdrift"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -43928,6 +44139,12 @@
     {
       "type": 0,
       "value": "Øktlogger"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Tilbake til samlet avspilling"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -44038,6 +44255,12 @@
       "value": "Seertid"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Inspiser"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -44122,6 +44345,12 @@
       "value": "Hvorfor den ikke kunne spilles av direkte"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Økter i denne avspillingen"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -44132,6 +44361,94 @@
     {
       "type": 0,
       "value": "Tidspunkter og seerfremdrift"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Viser de første "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " av "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": " øktene i denne avspillingen."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Denne avspillingen har "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " økt. Detaljene om strøm, enhet og rute nedenfor gjelder den."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Denne avspillingen består av "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " økter. Detaljene om strøm, enhet og rute nedenfor gjelder hovedøkten. Velg en økt nedenfor for å inspisere den enkeltvis."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Avsluttet"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Metode"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Startet"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Sett"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -44360,6 +44677,12 @@
       "value": "Alle nettverk"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Alle medier"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -44396,6 +44719,24 @@
       "value": "Fullført"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Episoder"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Skjul <30 s"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Skjul ufullførte økter under 30 sekunder"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -44406,6 +44747,12 @@
     {
       "type": 0,
       "value": "Eksternt"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filmer"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44602,6 +44949,12 @@
       "value": "Nylig avspilling"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Undertekster innbrent i videoen"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -44622,6 +44975,48 @@
     {
       "type": 0,
       "value": "Anslått (registrert før nøyaktig seertid ble målt)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Satt sammen av "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " økt"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Satt sammen av "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " økter"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -44654,6 +45049,12 @@
       "value": "Delvis"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Avspillingsfremdrift"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -44664,16 +45065,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " konto"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " kontoer"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Fullført"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " fullført · "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": " delvis"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Delvis"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Avspillinger totalt"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Økter totalt"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Unike profiler"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Unike titler"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -44692,6 +45169,24 @@
     {
       "type": 0,
       "value": "Avspillingslogg"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Loggvisning"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Avspillinger"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Alle økter"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -44777,7 +45272,7 @@
     },
     {
       "type": 0,
-      "value": " til en Silo-bruker og en profil:"
+      "value": " til en CouchNight-bruker og en profil:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -44839,7 +45334,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo-bruker"
+      "value": "CouchNight-bruker"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -45015,7 +45510,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo-bruker"
+      "value": "CouchNight-bruker"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -45171,7 +45666,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Importer seerhistorikk fra eksterne servere til profiler for Silo-brukere."
+      "value": "Importer seerhistorikk fra eksterne servere til profiler for CouchNight-brukere."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -45189,7 +45684,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo leser avspillingshistorikken på denne serveren, som registrerer hver tittel en person har spilt av til slutt, og når. Silo ser ikke noe annet, så dette blir ikke importert:"
+      "value": "CouchNight leser avspillingshistorikken på denne serveren, som registrerer hver tittel en person har spilt av til slutt, og når. CouchNight ser ikke noe annet, så dette blir ikke importert:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -46051,7 +46546,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Denne nøkkelen brukes til å utforske brukere på serveren og importere visningshistorikken deres til Silo."
+      "value": "Denne nøkkelen brukes til å utforske brukere på serveren og importere visningshistorikken deres til CouchNight."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -46271,7 +46766,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Sett tilbake radene Silo starter med på denne siden."
+      "value": "Sett tilbake radene CouchNight starter med på denne siden."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -46601,7 +47096,7 @@
     },
     {
       "type": 0,
-      "value": ": den kan ha blitt gjenopprettet, men Silo kunne ikke bekrefte det. Last den inn på nytt for å sjekke."
+      "value": ": den kan ha blitt gjenopprettet, men CouchNight kunne ikke bekrefte det. Last den inn på nytt for å sjekke."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -48209,19 +48704,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo-apper"
+      "value": "CouchNight-apper"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Økter fra Silos egne apper og fra apper som kobler til via Jellyfin-kompatibilitet"
+      "value": "Økter fra CouchNights egne apper og fra apper som kobler til via Jellyfin-kompatibilitet"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo-apper mot Jellyfin-apper"
+      "value": "CouchNight-apper mot Jellyfin-apper"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -51229,7 +51724,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo prøver ikke å matche det igjen. Du kan gjenopprette det fra visningen Ignorert."
+      "value": "CouchNight prøver ikke å matche det igjen. Du kan gjenopprette det fra visningen Ignorert."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -51445,7 +51940,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Det er tilbake på listen over umatchede elementer, og Silo prøver å matche det igjen."
+      "value": "Det er tilbake på listen over umatchede elementer, og CouchNight prøver å matche det igjen."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -51551,7 +52046,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Merk dette elementet som bevisst umatchet: Silo slutter å prøve å matche det og flytter det til visningen Ignorert"
+      "value": "Merk dette elementet som bevisst umatchet: CouchNight slutter å prøve å matche det og flytter det til visningen Ignorert"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51573,7 +52068,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Legg dette elementet tilbake på listen over umatchede elementer, slik at Silo prøver å matche det igjen"
+      "value": "Legg dette elementet tilbake på listen over umatchede elementer, slik at CouchNight prøver å matche det igjen"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -54639,13 +55134,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "RAM for Silo-prosessen"
+      "value": "RAM for CouchNight-prosessen"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Residentminnet til denne Silo-prosessen, inkludert native allokeringer og delte tilordninger. Minnet til underprosesser telles separat; å trekke fra Go-heapen gir ikke nøyaktig native minne."
+      "value": "Residentminnet til denne CouchNight-prosessen, inkludert native allokeringer og delte tilordninger. Minnet til underprosesser telles separat; å trekke fra Go-heapen gir ikke nøyaktig native minne."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -55652,7 +56147,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Dette programtillegget er ikke installert, og Silo kunne ikke lese katalogen for å slå det opp."
+      "value": "Dette programtillegget er ikke installert, og CouchNight kunne ikke lese katalogen for å slå det opp."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -55676,7 +56171,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo kunne ikke lese de installerte programtilleggene. Prøv igjen om et øyeblikk."
+      "value": "CouchNight kunne ikke lese de installerte programtilleggene. Prøv igjen om et øyeblikk."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -55766,7 +56261,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Dette programtillegget er ikke installert og finnes ikke i noen katalog Silo kan se."
+      "value": "Dette programtillegget er ikke installert og finnes ikke i noen katalog CouchNight kan se."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -55806,7 +56301,7 @@
     },
     {
       "type": 0,
-      "value": " Godkjente programtillegg fra fellesskapet er slått av, så Silo ser ikke etter nye versjoner av "
+      "value": " Godkjente programtillegg fra fellesskapet er slått av, så CouchNight ser ikke etter nye versjoner av "
     },
     {
       "type": 1,
@@ -55886,7 +56381,7 @@
     },
     {
       "type": 0,
-      "value": ", er deaktivert, så Silo ser ikke etter nye versjoner av "
+      "value": ", er deaktivert, så CouchNight ser ikke etter nye versjoner av "
     },
     {
       "type": 1,
@@ -55958,7 +56453,7 @@
     },
     {
       "type": 0,
-      "value": " Repositoriet til programtillegget er deaktivert, så Silo ser ikke etter nye versjoner av "
+      "value": " Repositoriet til programtillegget er deaktivert, så CouchNight ser ikke etter nye versjoner av "
     },
     {
       "type": 1,
@@ -56076,7 +56571,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56106,7 +56601,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56146,7 +56641,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56184,7 +56679,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56232,7 +56727,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56262,7 +56757,7 @@
             },
             {
               "type": 0,
-              "value": " Silo har startet det på nytt "
+              "value": " CouchNight har startet det på nytt "
             },
             {
               "type": 1,
@@ -56296,7 +56791,7 @@
     },
     {
       "type": 0,
-      "value": " Silo prøver igjen neste gang programtillegget trengs."
+      "value": " CouchNight prøver igjen neste gang programtillegget trengs."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -56332,7 +56827,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo stopper programtillegget og fjerner deretter installasjonen, konfigurasjonen og de installerte filene. Dette kan ikke angres."
+      "value": "CouchNight stopper programtillegget og fjerner deretter installasjonen, konfigurasjonen og de installerte filene. Dette kan ikke angres."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -56368,7 +56863,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo kunne ikke oppdatere "
+          "value": "CouchNight kunne ikke oppdatere "
         },
         {
           "type": 1,
@@ -56904,7 +57399,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Legg til metadatakilder, avspillingsmarkører, ruting av forespørsler og synkronisering av seerhistorikk i Silo."
+      "value": "Legg til metadatakilder, avspillingsmarkører, ruting av forespørsler og synkronisering av seerhistorikk i CouchNight."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -57128,7 +57623,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Der Silo finner programtillegg."
+      "value": "Der CouchNight finner programtillegg."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -57424,7 +57919,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Det er ikke knyttet til noen av katalogene dine, så Silo kan ikke verifisere det eller se etter oppdateringer. Kjør det bare hvis du stoler på kilden. Last opp den nye versjonen for å oppdatere det."
+      "value": "Det er ikke knyttet til noen av katalogene dine, så CouchNight kan ikke verifisere det eller se etter oppdateringer. Kjør det bare hvis du stoler på kilden. Last opp den nye versjonen for å oppdatere det."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -57886,7 +58381,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Kjør Embeddinger-jobben først, slik at Silo har bibliotekvektorer å sammenligne med."
+      "value": "Kjør Embeddinger-jobben først, slik at CouchNight har bibliotekvektorer å sammenligne med."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -58288,7 +58783,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo låser seg til den første embeddingmodellen den bruker, slik at alle lagrede embeddinger forblir kompatible."
+      "value": "CouchNight låser seg til den første embeddingmodellen den bruker, slik at alle lagrede embeddinger forblir kompatible."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -60072,7 +60567,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Dette er standardoppsettet, som følger Silos standarder til du endrer det."
+      "value": "Dette er standardoppsettet, som følger CouchNights standarder til du endrer det."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -60154,13 +60649,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Alles Utforsk-side går tilbake til radene Silo starter med."
+      "value": "Alles Utforsk-side går tilbake til radene CouchNight starter med."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Siden følger Silos standarder igjen til du endrer den."
+      "value": "Siden følger CouchNights standarder igjen til du endrer den."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -61340,7 +61835,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Lim inn en offentlig liste fra themoviedb.org. Silo leser den på nytt omtrent hver 12. time."
+      "value": "Lim inn en offentlig liste fra themoviedb.org. CouchNight leser den på nytt omtrent hver 12. time."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -62078,7 +62573,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Pausekommandoen nådde ikke avspilleren direkte. Silo avslutter i stedet økten om kort tid."
+      "value": "Pausekommandoen nådde ikke avspilleren direkte. CouchNight avslutter i stedet økten om kort tid."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -62128,7 +62623,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Den tidligere pauseforespørselen din ble allerede godtatt. Silo kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Sett på pause igjen for å sende en ny kommando."
+              "value": "Den tidligere pauseforespørselen din ble allerede godtatt. CouchNight kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Sett på pause igjen for å sende en ny kommando."
             }
           ]
         },
@@ -62136,7 +62631,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Den tidligere forespørselen din om å fortsette ble allerede godtatt. Silo kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Fortsett igjen for å sende en ny kommando."
+              "value": "Den tidligere forespørselen din om å fortsette ble allerede godtatt. CouchNight kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Fortsett igjen for å sende en ny kommando."
             }
           ]
         },
@@ -62144,7 +62639,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Den tidligere stoppforespørselen din ble allerede godtatt. Silo kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Stopp igjen for å sende en ny kommando."
+              "value": "Den tidligere stoppforespørselen din ble allerede godtatt. CouchNight kunne ikke nå avspilleren og har planlagt å avslutte økten. Velg Stopp igjen for å sende en ny kommando."
             }
           ]
         }
@@ -62154,7 +62649,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Fortsett-kommandoen nådde ikke avspilleren direkte. Silo avslutter i stedet økten om kort tid."
+      "value": "Fortsett-kommandoen nådde ikke avspilleren direkte. CouchNight avslutter i stedet økten om kort tid."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -62166,7 +62661,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Stoppkommandoen nådde ikke avspilleren direkte. Silo avslutter i stedet økten om kort tid."
+      "value": "Stoppkommandoen nådde ikke avspilleren direkte. CouchNight avslutter i stedet økten om kort tid."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -62178,7 +62673,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Avslutt-kommandoen nådde ikke avspilleren direkte. Silo avslutter i stedet økten om kort tid."
+      "value": "Avslutt-kommandoen nådde ikke avspilleren direkte. CouchNight avslutter i stedet økten om kort tid."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -62420,7 +62915,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Fullfør innen ti minutter. Silo lagrer påloggingsinformasjonen for den tilkoblede kontoen trygt på serveren din."
+      "value": "Fullfør innen ti minutter. CouchNight lagrer påloggingsinformasjonen for den tilkoblede kontoen trygt på serveren din."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -62476,7 +62971,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Fjernet fra Silo, men ChatGPT kunne ikke bekrefte frakoblingen. Sjekk bruksinnstillingene i ChatGPT for å tilbakekalle tilgangen der."
+      "value": "Fjernet fra CouchNight, men ChatGPT kunne ikke bekrefte frakoblingen. Sjekk bruksinnstillingene i ChatGPT for å tilbakekalle tilgangen der."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -62576,7 +63071,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Åpne ChatGPT og gi Silo tillatelse til å bruke abonnementet ditt."
+      "value": "Åpne ChatGPT og gi CouchNight tillatelse til å bruke abonnementet ditt."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -62616,7 +63111,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Kvalifiserte AI-forespørsler for tekst i Silo bruker ChatGPT-abonnementet ditt. Du kan administrere Silos tilgang og bruksgrenser i innstillingene i ChatGPT."
+      "value": "Kvalifiserte AI-forespørsler for tekst i CouchNight bruker ChatGPT-abonnementet ditt. Du kan administrere CouchNights tilgang og bruksgrenser i innstillingene i ChatGPT."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -63026,7 +63521,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Bruk en URL som Silo kan nå. I Docker viser localhost til selve Silo-containeren."
+      "value": "Bruk en URL som CouchNight kan nå. I Docker viser localhost til selve CouchNight-containeren."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -64086,7 +64581,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Tilbakestiller standardinnstillingene for merker på hele serveren til Silos innebygde innstillinger. Hovedbryteren for merker forblir uendret, og ingenting trer i kraft før du lagrer."
+      "value": "Tilbakestiller standardinnstillingene for merker på hele serveren til CouchNights innebygde innstillinger. Hovedbryteren for merker forblir uendret, og ingenting trer i kraft før du lagrer."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -64284,7 +64779,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Standard er mappen Silo administrerer."
+      "value": "Standard er mappen CouchNight administrerer."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -64898,7 +65393,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo sender invitasjoner, tilbakestilling av passord og e-postvarsler gjennom den."
+      "value": "CouchNight sender invitasjoner, tilbakestilling av passord og e-postvarsler gjennom den."
     }
   ],
   "web.admin.settings.email.password": [
@@ -65066,7 +65561,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Lar Silo-apper på samme nettverk finne denne serveren automatisk. Krever multicast-nettverk (bruk host-modus i Docker, ikke standardnettverket bridge)."
+      "value": "Lar CouchNight-apper på samme nettverk finne denne serveren automatisk. Krever multicast-nettverk (bruk host-modus i Docker, ikke standardnettverket bridge)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -65090,7 +65585,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "HTTPS-adressen som brukes for å nå Silo. Kreves for WebSocket-tilkoblinger, omdirigeringer ved pålogging og lenker i e-post."
+      "value": "HTTPS-adressen som brukes for å nå CouchNight. Kreves for WebSocket-tilkoblinger, omdirigeringer ved pålogging og lenker i e-post."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -65660,7 +66155,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo sender lenken på e-post. Du kan også kopiere den."
+      "value": "CouchNight sender lenken på e-post. Du kan også kopiere den."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -66624,7 +67119,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Kunne ikke nå leverandøren; Silo prøver igjen ved neste oppdatering"
+      "value": "Kunne ikke nå leverandøren; CouchNight prøver igjen ved neste oppdatering"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -66672,7 +67167,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Den leverandørkontoen er allerede koblet til en annen Silo-konto. Koble den fra der først."
+      "value": "Den leverandørkontoen er allerede koblet til en annen CouchNight-konto. Koble den fra der først."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -66814,7 +67309,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Hvor mange illustrasjonsbilder Silo koder samtidig. 0 bruker én per CPU-kjerne."
+      "value": "Hvor mange illustrasjonsbilder CouchNight koder samtidig. 0 bruker én per CPU-kjerne."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -66838,7 +67333,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Hvor mange elementer Silo matcher mot metadataleverandører samtidig."
+      "value": "Hvor mange elementer CouchNight matcher mot metadataleverandører samtidig."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -66880,7 +67375,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Hvor mange filer Silo leser samtidig."
+      "value": "Hvor mange filer CouchNight leser samtidig."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -67220,7 +67715,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo bruker markøren med høyest sikkerhet. Når to leverandører er like sikre, foretrekkes det laveste tallet."
+      "value": "CouchNight bruker markøren med høyest sikkerhet. Når to leverandører er like sikre, foretrekkes det laveste tallet."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -68332,7 +68827,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Få tilgang til Silo via "
+      "value": "Få tilgang til CouchNight via "
     },
     {
       "type": 1,
@@ -68556,7 +69051,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silos standard"
+      "value": "CouchNights standard"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -68660,7 +69155,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Velg hvor Silo sender varsler. Du kan konfigurere hvilken som helst kanal før du slår den på."
+      "value": "Velg hvor CouchNight sender varsler. Du kan konfigurere hvilken som helst kanal før du slår den på."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -68866,7 +69361,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo kobler seg aldri til gatewayen, den sender bare DM-er."
+      "value": " – CouchNight kobler seg aldri til gatewayen, den sender bare DM-er."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -69206,7 +69701,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Ingen e-postserver er konfigurert ennå. Silo kan ikke sende e-post før du konfigurerer en under "
+      "value": "Ingen e-postserver er konfigurert ennå. CouchNight kan ikke sende e-post før du konfigurerer en under "
     },
     {
       "type": 8,
@@ -69408,13 +69903,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Utløpstid for legitimasjon er ukjent. Silo oppdaterer den automatisk."
+      "value": "Utløpstid for legitimasjon er ukjent. CouchNight oppdaterer den automatisk."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Legitimasjonen er utløpt. Silo fornyer den før neste push-varsel."
+      "value": "Legitimasjonen er utløpt. CouchNight fornyer den før neste push-varsel."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -69428,7 +69923,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo fornyer den automatisk."
+      "value": ". CouchNight fornyer den automatisk."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -69440,7 +69935,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Ikke registrert ennå. Silo registrerer automatisk ved første push-varsel."
+      "value": "Ikke registrert ennå. CouchNight registrerer automatisk ved første push-varsel."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -69648,7 +70143,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo slutter å publisere serverhendelser til denne kanalen. Dette kan ikke angres."
+      "value": "CouchNight slutter å publisere serverhendelser til denne kanalen. Dette kan ikke angres."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -70232,7 +70727,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Kontoer som ikke er koblet, viser Silo-brukernavnet i stedet."
+      "value": "Kontoer som ikke er koblet, viser CouchNight-brukernavnet i stedet."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -70450,7 +70945,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Auto velger den beste enheten. Hvis oppstart av GPU-transkoding mislykkes, prøver Silo CPU-dekoding med GPU-koding før det faller tilbake til programvare."
+      "value": "Auto velger den beste enheten. Hvis oppstart av GPU-transkoding mislykkes, prøver CouchNight CPU-dekoding med GPU-koding før det faller tilbake til programvare."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -70536,7 +71031,7 @@
     },
     {
       "type": 0,
-      "value": " krever at Silo kjører direkte på macOS, ikke i Docker"
+      "value": " krever at CouchNight kjører direkte på macOS, ikke i Docker"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -70716,7 +71211,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Nettmarkører har prioritet – Silo hopper over lokal deteksjon når en intro- eller rulletekstmarkør fra nettet allerede er lagret. Lokal deteksjon bruker CPU."
+      "value": "Nettmarkører har prioritet – CouchNight hopper over lokal deteksjon når en intro- eller rulletekstmarkør fra nettet allerede er lagret. Lokal deteksjon bruker CPU."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -70752,7 +71247,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo lagrer markører fra aktiverte leverandører som TheIntroDB. Oppgaven Synkroniser nettmarkører henter manglende markører og oppdaterer lagrede markører daglig kl. 03:00 (servertid) som standard."
+      "value": "CouchNight lagrer markører fra aktiverte leverandører som TheIntroDB. Oppgaven Synkroniser nettmarkører henter manglende markører og oppdaterer lagrede markører daglig kl. 03:00 (servertid) som standard."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -70788,7 +71283,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Avslutter videoøkter som står på pause i Silo-apper for å frigjøre strømmer og transkodinger; avspillingen fortsetter fra samme sted. Påvirker ikke Se sammen, casting eller lydbøker. 0–1440 (0 slår dette av)."
+      "value": "Avslutter videoøkter som står på pause i CouchNight-apper for å frigjøre strømmer og transkodinger; avspillingen fortsetter fra samme sted. Påvirker ikke Se sammen, casting eller lydbøker. 0–1440 (0 slår dette av)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -71180,7 +71675,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Når dette er av, koder Silo aldri video på nytt. Silo pakker fortsatt om filer og konverterer lyd når en enhet trenger det."
+      "value": "Når dette er av, koder CouchNight aldri video på nytt. CouchNight pakker fortsatt om filer og konverterer lyd når en enhet trenger det."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -71534,7 +72029,7 @@
     },
     {
       "type": 0,
-      "value": " og fjerner den lagrede påloggingsinformasjonen. Etter lagring viser Silo om denne serveren tok i bruk endringen; andre servere kan fortsatt bruke eldre innstillinger."
+      "value": " og fjerner den lagrede påloggingsinformasjonen. Etter lagring viser CouchNight om denne serveren tok i bruk endringen; andre servere kan fortsatt bruke eldre innstillinger."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -71902,7 +72397,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Overstyrer databasenummeret i URL-en. Hver Silo-server som deler Redis, trenger sitt eget."
+      "value": "Overstyrer databasenummeret i URL-en. Hver CouchNight-server som deler Redis, trenger sitt eget."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -74878,7 +75373,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Velg hvordan Silo velger serveren for hver forespørsel. Endringer lagres umiddelbart."
+      "value": "Velg hvordan CouchNight velger serveren for hver forespørsel. Endringer lagres umiddelbart."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -75002,7 +75497,7 @@
     },
     {
       "type": 0,
-      "value": " Silo bruker Avansert-reglene dine til du bytter til Avansert eller fjerner en server."
+      "value": " CouchNight bruker Avansert-reglene dine til du bytter til Avansert eller fjerner en server."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -75174,7 +75669,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo slutter å sende forespørsler til denne serveren, og eventuelle Autoscan-tilkoblinger som deler den, mister tilkoblingsdetaljene sine."
+      "value": "CouchNight slutter å sende forespørsler til denne serveren, og eventuelle Autoscan-tilkoblinger som deler den, mister tilkoblingsdetaljene sine."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -75186,7 +75681,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo slutter å sende forespørsler til denne serveren, og delte Autoscan-tilkoblinger mister tilkoblingsdetaljene sine. Dette tømmer også «Alt annet» for serier, slik at forespørsler som ikke samsvarer med noen regel, ikke blir rutet før du legger til en annen server."
+              "value": "CouchNight slutter å sende forespørsler til denne serveren, og delte Autoscan-tilkoblinger mister tilkoblingsdetaljene sine. Dette tømmer også «Alt annet» for serier, slik at forespørsler som ikke samsvarer med noen regel, ikke blir rutet før du legger til en annen server."
             }
           ]
         },
@@ -75194,7 +75689,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo slutter å sende forespørsler til denne serveren, og delte Autoscan-tilkoblinger mister tilkoblingsdetaljene sine. Dette tømmer også «Alt annet» for filmer, slik at forespørsler som ikke samsvarer med noen regel, ikke blir rutet før du legger til en annen server."
+              "value": "CouchNight slutter å sende forespørsler til denne serveren, og delte Autoscan-tilkoblinger mister tilkoblingsdetaljene sine. Dette tømmer også «Alt annet» for filmer, slik at forespørsler som ikke samsvarer med noen regel, ikke blir rutet før du legger til en annen server."
             }
           ]
         }
@@ -75230,7 +75725,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo sender godkjente forespørsler hit basert på rutingsinnstillingene dine."
+      "value": "CouchNight sender godkjente forespørsler hit basert på rutingsinnstillingene dine."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -76600,7 +77095,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Offentlig URL for Silo"
+      "value": "Offentlig URL for CouchNight"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -76822,7 +77317,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Bare nødvendig når Silo-servere deler én Meilisearch."
+      "value": "Bare nødvendig når CouchNight-servere deler én Meilisearch."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -76870,7 +77365,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Hvis du slår på dette, endres indeksformatet. Når du har lagret og startet på nytt, bygger Silo indeksen på nytt automatisk. Søk etter nøkkelord er fortsatt tilgjengelig mens den bygges på nytt."
+      "value": "Hvis du slår på dette, endres indeksformatet. Når du har lagret og startet på nytt, bygger CouchNight indeksen på nytt automatisk. Søk etter nøkkelord er fortsatt tilgjengelig mens den bygges på nytt."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -77754,7 +78249,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silo-passord og registreringer, enkel pålogging (SSO) og nettverkspålogging."
+      "value": "CouchNight-passord og registreringer, enkel pålogging (SSO) og nettverkspålogging."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -77868,7 +78363,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silo-passord"
+      "value": "CouchNight-passord"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -78816,7 +79311,7 @@
     },
     {
       "type": 0,
-      "value": "-brukere får en Silo-konto ved første pålogging."
+      "value": "-brukere får en CouchNight-konto ved første pålogging."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -78900,7 +79395,7 @@
     },
     {
       "type": 0,
-      "value": " for en Silo-administrator og "
+      "value": " for en CouchNight-administrator og "
     },
     {
       "type": 8,
@@ -78914,7 +79409,7 @@
     },
     {
       "type": 0,
-      "value": " for en vanlig bruker. Alle som kan redigere policyen, kan gjøre seg selv til Silo-administrator. Å fjerne en tildeling endrer ikke roller; tildel "
+      "value": " for en vanlig bruker. Alle som kan redigere policyen, kan gjøre seg selv til CouchNight-administrator. Å fjerne en tildeling endrer ikke roller; tildel "
     },
     {
       "type": 8,
@@ -79104,7 +79599,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Kontoen som alle besøkende i en offentlig demo logger på med. Mens demomodus er på, teller ikke mislykkede pålogginger med denne kontoens navn og Silo-passord mot grensen per navn, som alle besøkende ellers ville delt. Grensene for forespørsler per adresse er uendret. La feltet stå tomt for å ikke angi noen konto."
+      "value": "Kontoen som alle besøkende i en offentlig demo logger på med. Mens demomodus er på, teller ikke mislykkede pålogginger med denne kontoens navn og CouchNight-passord mot grensen per navn, som alle besøkende ellers ville delt. Grensene for forespørsler per adresse er uendret. La feltet stå tomt for å ikke angi noen konto."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -79136,7 +79631,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Ved første pålogging kobles brukeren til en eksisterende Silo-konto med samme e-postadresse når leverandøren markerer den som bekreftet. Administrator-, eier- og nødtilgangskontoer blir aldri matchet."
+      "value": "Ved første pålogging kobles brukeren til en eksisterende CouchNight-konto med samme e-postadresse når leverandøren markerer den som bekreftet. Administrator-, eier- og nødtilgangskontoer blir aldri matchet."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -79148,13 +79643,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Alle som kontrollerer en e-postadresse hos leverandøren din, kan overta Silo-kontoen som registrerte eller anga den først (Silo bekrefter ikke e-postadresser). Matching logger kontoen ut overalt og sletter API-nøklene dens. Slå bare på dette hvis leverandøren din bekrefter alle e-postadresser og folk ikke kan endre sin egen."
+      "value": "Alle som kontrollerer en e-postadresse hos leverandøren din, kan overta CouchNight-kontoen som registrerte eller anga den først (CouchNight bekrefter ikke e-postadresser). Matching logger kontoen ut overalt og sletter API-nøklene dens. Slå bare på dette hvis leverandøren din bekrefter alle e-postadresser og folk ikke kan endre sin egen."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Ekstern pålogging er ikke tilgjengelig på denne serveren. Det er bare mulig å logge på med Silo-passord."
+      "value": "Ekstern pålogging er ikke tilgjengelig på denne serveren. Det er bare mulig å logge på med CouchNight-passord."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -79300,7 +79795,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo-passord"
+      "value": "CouchNight-passord"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -79444,7 +79939,7 @@
     },
     {
       "type": 0,
-      "value": " bekrefter en av disse e-postadressene ved pålogging, kobler Silo personen til riktig konto."
+      "value": " bekrefter en av disse e-postadressene ved pålogging, kobler CouchNight personen til riktig konto."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -79602,7 +80097,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Oppretter automatisk en Silo-konto første gang noen logger på via leverandøren din. Når dette er av, kan bare allerede tilkoblede Silo-kontoer logge på."
+      "value": "Oppretter automatisk en CouchNight-konto første gang noen logger på via leverandøren din. Når dette er av, kan bare allerede tilkoblede CouchNight-kontoer logge på."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -79664,7 +80159,7 @@
     },
     {
       "type": 0,
-      "value": ", kan ikke logge på før du slår det på igjen. Silo-kontoene deres og "
+      "value": ", kan ikke logge på før du slår det på igjen. CouchNight-kontoene deres og "
     },
     {
       "type": 1,
@@ -79686,7 +80181,7 @@
     },
     {
       "type": 0,
-      "value": " er slått på igjen. Silo-kontoer og "
+      "value": " er slått på igjen. CouchNight-kontoer og "
     },
     {
       "type": 1,
@@ -79718,7 +80213,7 @@
     },
     {
       "type": 0,
-      "value": " er av. Det er bare mulig å logge på med Silo-passord."
+      "value": " er av. Det er bare mulig å logge på med CouchNight-passord."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -79940,13 +80435,13 @@
     },
     {
       "type": 0,
-      "value": " er på. Slå den av for å logge på bare med Silo-passord."
+      "value": " er på. Slå den av for å logge på bare med CouchNight-passord."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Ingen påloggingsleverandør er på, så folk logger på med Silo-passord. Velg en leverandør ovenfor for å konfigurere den."
+      "value": "Ingen påloggingsleverandør er på, så folk logger på med CouchNight-passord. Velg en leverandør ovenfor for å konfigurere den."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -79962,7 +80457,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Opprett en konfidensiell klient for Silo, og legg til denne omdirigerings-URI-en i den."
+      "value": "Opprett en konfidensiell klient for CouchNight, og legg til denne omdirigerings-URI-en i den."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -80024,7 +80519,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Registrer Silo hos leverandøren din"
+      "value": "Registrer CouchNight hos leverandøren din"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -80084,7 +80579,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Bare Silo-passord."
+      "value": "Bare CouchNight-passord."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -80206,7 +80701,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Skriv inn et brukernavn for å forhåndsvise personens grupper og Silo-rolle. Du trenger ikke passord."
+      "value": "Skriv inn et brukernavn for å forhåndsvise personens grupper og CouchNight-rolle. Du trenger ikke passord."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -80402,7 +80897,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Hvor Silo lagrer bilder, undertekster og andre bibliotekfiler."
+      "value": "Hvor CouchNight lagrer bilder, undertekster og andre bibliotekfiler."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -80462,7 +80957,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo verifiserer og kopierer de valgte filene før byttet. Hvis offentlig lagring endres, oppdateres bildelenker i biblioteket i bakgrunnen etter omstart. Den gamle lagringen slettes aldri automatisk."
+      "value": "CouchNight verifiserer og kopierer de valgte filene før byttet. Hvis offentlig lagring endres, oppdateres bildelenker i biblioteket i bakgrunnen etter omstart. Den gamle lagringen slettes aldri automatisk."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -80694,7 +81189,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "De nye lagringsinnstillingene er lagret, men Silo kunne ikke starte på nytt automatisk. Start serveren på nytt for å ta i bruk den nye lagringen."
+      "value": "De nye lagringsinnstillingene er lagret, men CouchNight kunne ikke starte på nytt automatisk. Start serveren på nytt for å ta i bruk den nye lagringen."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -81072,25 +81567,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Når du lagrer, åpnes en lagringsmigrering. Du kan starte på nytt eller kopiere profilbilder, diagnostikkpakker og filer fra katalogjobber; Silo verifiserer begge plasseringene før byttet."
+      "value": "Når du lagrer, åpnes en lagringsmigrering. Du kan starte på nytt eller kopiere profilbilder, diagnostikkpakker og filer fra katalogjobber; CouchNight verifiserer begge plasseringene før byttet."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Når du lagrer, åpnes en lagringsmigrering. Du kan starte på nytt eller kopiere filer fra den nåværende S3-plasseringen; Silo verifiserer begge plasseringene før byttet."
+      "value": "Når du lagrer, åpnes en lagringsmigrering. Du kan starte på nytt eller kopiere filer fra den nåværende S3-plasseringen; CouchNight verifiserer begge plasseringene før byttet."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo låser en konfigurert privat bøtte ved oppstart. Velg den før du lagrer profilbilder, diagnostikkpakker eller filer fra katalogjobber; å endre den senere krever en lagringsmigrering."
+      "value": "CouchNight låser en konfigurert privat bøtte ved oppstart. Velg den før du lagrer profilbilder, diagnostikkpakker eller filer fra katalogjobber; å endre den senere krever en lagringsmigrering."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Denne plasseringen låses så snart Silo lagrer det første bildet. Opplastede plakater, samlingsbilder og merkevarebilder kan ikke lastes ned på nytt, så velg bøtten før du skanner."
+      "value": "Denne plasseringen låses så snart CouchNight lagrer det første bildet. Opplastede plakater, samlingsbilder og merkevarebilder kan ikke lastes ned på nytt, så velg bøtten før du skanner."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -83308,7 +83803,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Leser filhodet på nytt i MKV-filer med ASS-undertekster som ble skannet før Silo holdt innebygde skrifter utenfor bithastigheten, slik at de ikke omkodes for en bithastighet de ikke strømmer."
+      "value": "Leser filhodet på nytt i MKV-filer med ASS-undertekster som ble skannet før CouchNight holdt innebygde skrifter utenfor bithastigheten, slik at de ikke omkodes for en bithastighet de ikke strømmer."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -83332,7 +83827,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Leser det første bildet i HDR-video som ble skannet før Silo oppdaget HDR10+, én gang per fil, slik at HDR10+-filer merkes HDR10+ i stedet for HDR10."
+      "value": "Leser det første bildet i HDR-video som ble skannet før CouchNight oppdaget HDR10+, én gang per fil, slik at HDR10+-filer merkes HDR10+ i stedet for HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -83344,7 +83839,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Leser sporlisten i MKV-filer med tekstundertekster som ble skannet før Silo registrerte spornummer for undertekster, én gang per fil, slik at apper kan vise innebygde undertekster uten uttrekking på serveren."
+      "value": "Leser sporlisten i MKV-filer med tekstundertekster som ble skannet før CouchNight registrerte spornummer for undertekster, én gang per fil, slik at apper kan vise innebygde undertekster uten uttrekking på serveren."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -83752,7 +84247,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Kontrollerer godkjente og aktive medieforespørsler mot Radarr, Sonarr og Silo-katalogen"
+      "value": "Kontrollerer godkjente og aktive medieforespørsler mot Radarr, Sonarr og CouchNight-katalogen"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -86465,6 +86960,226 @@
     {
       "type": 1,
       "value": "count"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " vil ikke kunne logge på kontoen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Hvis enheten var deres, kan de legge den til igjen i CouchNight-appen."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Fjern nøkkel"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Enheter som allerede er pålogget, fortsetter å fungere til du fjerner dem. Ingen nye enheter kan legges til med denne nøkkelen, og ventende enheter som den la til, avvises. CouchNight-appen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " setter opp en ny nøkkel neste gang de legger til en enhet mens de er pålogget."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Fjern kontonøkkelen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Når du fjerner "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": ", logges enheten ut av kontoen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " med en gang, og nøkkelen dens stoppes: enheten kan ikke logge på med den igjen. For å bruke enheten igjen må "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " legge den til igjen i CouchNight-appen."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " vil ikke kunne bruke denne godkjenningen til å logge på kontoen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Enheter og apper som logger på kontoen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " med CouchNight-appen, uten passord."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Ingen enheter bruker CouchNight-appen på denne kontoen."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke laste inn enhetene."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Pålogging med CouchNight-appen er av på denne serveren, så disse enhetene kan ikke logge på. Du kan fortsatt fjerne dem."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Bare serverens eier kan endre enhetene til en annen administrator eller til eieren."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight-appen bruker denne nøkkelen til å legge til nye enheter for "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Satt opp "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Ingen kontonøkkel. CouchNight-appen til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " setter opp en neste gang de legger til en enhet mens de er pålogget."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Fjern kontonøkkel"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Kontonøkkel fjernet"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Pålogginger "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " har godkjent for en enhet som ikke har koblet til ennå."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "En ny enhet på en administratorkonto venter til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " godkjenner den fra en enhet de er pålogget på. Du kan avvise den her."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Venter på godkjenning"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -89991,6 +90706,12 @@
       "value": "Kontoen har nådd profilgrensen"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Endret her"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -90188,6 +90909,628 @@
     {
       "type": 0,
       "value": "Lagre PIN-kode"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Tillat igjen"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "La "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " komme tilbake på denne serveren"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Appen deres kan legge til "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " igjen neste gang den synkroniserer, som en ny profil uten historikken på denne serveren, hvis profilene i appen fortsatt inkluderer "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " og denne kontoen har plass til en profil til."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Tillat "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " igjen?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Den endringen var allerede opphevet, eller "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " endret den igjen. Listen er oppdatert."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Endret av "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " den "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Denne endringen ble oppdatert etter at du åpnet den, så ingenting ble opphevet. Les den på nytt i listen, og opphev den deretter hvis du fortsatt vil."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Profilene ble endret mens dette pågikk, så ingenting ble endret. Listen er oppdatert. Prøv igjen hvis du fortsatt vil."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Opphev"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Opphev og fjern PIN-kode"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Opphev endringen av "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " på "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke oppheve endringen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " på "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " går tilbake til det "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " arver nå, slik appen deres ber om. Endringer fra appen deres gjelder for innstillingen igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " forblir som det er til appen deres sender det neste gang. Etter det gjelder endringer fra appen deres for det igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " går tilbake til verdien fra appen deres nå, og endringer fra appen deres gjelder for den igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " på "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " går tilbake til "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", verdien fra appen deres, nå. Endringer fra appen deres gjelder for det igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " beholder PIN-koden du angav, til appen deres sender en neste gang. Etter det gjelder endringer fra appen deres for den igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Appen deres sender "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " uten PIN-kode, så når du opphever, fjernes PIN-koden du angav, med en gang. Alle som bruker denne kontoen, kan da åpne "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " uten PIN-kode."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Opphev endringen av "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " på "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "en slettet konto"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Disse profilene kommer fra appen til "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ". En endring du gjør her, blir værende på denne serveren til du opphever den. Det er ikke en lås: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " kan også endre det samme her."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Skjul"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Skjul merknaden om "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " på "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke skjule merknaden."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Barneprofil"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Aldersgrense"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Grense for innholdsklassifisering"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Navn"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Bilde"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Forespørsler"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Krev aldersgrense"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Fjernet på denne serveren av "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " den "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Appen deres vil ikke legge den til igjen før du tillater det."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke laste inn endringene som er gjort på denne serveren."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kan ikke gå tilbake til navnet "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " fra appen deres, fordi en annen profil her har det navnet. Gi den profilen nytt navn først, og opphev deretter dette igjen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kan komme tilbake neste gang appen til "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " synkroniserer, hvis profilene der fortsatt inkluderer den."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kan komme tilbake når appen deres synkroniserer neste gang, hvis profilene der fortsatt inkluderer den. Telefonen til "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " er bedt om å synkronisere."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Opphevet. Det når appen til "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " neste gang den synkroniserer."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Opphevet. Telefonen til "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " er bedt om å synkronisere."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Fjernet av "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " den "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Dette erstattet verdien du angav."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Angitt av "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " den "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " endret dette den "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Verdien du angav, gjelder ikke lenger."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Endret på denne serveren"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (arvet)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Ingen bilde"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Ingen"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Av"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "På"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Egendefinert bilde"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Ingen PIN-kode"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN-kode angitt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Tillatt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Blokkert"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -90790,7 +92133,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Administrer tilgang, standarder og invitasjoner for dem som bruker Silo."
+      "value": "Administrer tilgang, standarder og invitasjoner for dem som bruker CouchNight."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -91146,7 +92489,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Angi den offentlige URL-en til Silo for å opprette tilbakestillingslenker. "
+      "value": "Angi den offentlige URL-en til CouchNight for å opprette tilbakestillingslenker. "
     },
     {
       "type": 8,
@@ -91296,7 +92639,7 @@
     },
     {
       "type": 0,
-      "value": " kan ikke logge på med et Silo-passord nå. Hvis du angir et, slås passordpålogging på igjen for denne kontoen. En tilkoblet påloggingsleverandør fortsetter å virke."
+      "value": " kan ikke logge på med et CouchNight-passord nå. Hvis du angir et, slås passordpålogging på igjen for denne kontoen. En tilkoblet påloggingsleverandør fortsetter å virke."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -91306,7 +92649,7 @@
     },
     {
       "type": 0,
-      "value": " kan ikke logge på med et Silo-passord nå. Hvis du angir et, slås passordpålogging på igjen for denne kontoen. En tilkoblet påloggingsleverandør fortsetter å virke. Passordpålogging er slått av for serveren, så passordet virker først når det slås på igjen i Innstillinger → Pålogging."
+      "value": " kan ikke logge på med et CouchNight-passord nå. Hvis du angir et, slås passordpålogging på igjen for denne kontoen. En tilkoblet påloggingsleverandør fortsetter å virke. Passordpålogging er slått av for serveren, så passordet virker først når det slås på igjen i Innstillinger → Pålogging."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -91419,6 +92762,144 @@
     {
       "type": 0,
       "value": "Angi et passord"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Opprett påloggingslenke"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Mistet alle enheter"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "En engangslenke for "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " hvis de har mistet alle enhetene sine. Den åpner en side som gir dem en kode til CouchNight-appen, eller lar dem velge et passord. Den fungerer i 24 timer, og en ny lenke erstatter den forrige."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Send på e-post"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Opprett lenken for å kopiere og sende den selv, eller send den på e-post til "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Opprett lenken, og kopier og send den selv. Denne kontoen har ingen e-postadresse å sende den til."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Opprett lenken, og kopier og send den selv. Sett opp e-post i Innstillinger for å sende den herfra."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Sendte lenken til "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Den utløper "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "E-postserveren bekreftet ikke leveringen. Lenken nedenfor fungerer fortsatt: kopier den og send den på en annen måte."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke opprette en påloggingslenke."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Send denne lenken bare til "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Alle som har den, kan logge på denne kontoen til den er brukt eller utløper "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Lokal pålogging med passord er av på denne serveren, så en påloggingslenke ville omgått påloggingsleverandøren. Be "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " logge på med leverandøren på nettstedet til denne serveren og deretter bruke Åpne i CouchNight i kontoinnstillingene sine."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Påloggingslenke for "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -92402,7 +93883,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Lagret i profilen din for alle Silo-apper"
+      "value": "Lagret i profilen din for alle CouchNight-apper"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -92964,7 +94445,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Denne forespørselen kommer fra Silo-appen som sendte avspilling til denne TV-en. Godkjenn den i den appen."
+      "value": "Denne forespørselen kommer fra CouchNight-appen som sendte avspilling til denne TV-en. Godkjenn den i den appen."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -93102,13 +94583,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Denne forespørselen ble godkjent i Silo-appen."
+      "value": "Denne forespørselen ble godkjent i CouchNight-appen."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "TV-en sluttet å vente. Send avspilling fra Silo-appen på nytt."
+      "value": "TV-en sluttet å vente. Send avspilling fra CouchNight-appen på nytt."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -93120,7 +94601,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Denne forespørselen er utløpt. Send avspilling fra Silo-appen på nytt."
+      "value": "Denne forespørselen er utløpt. Send avspilling fra CouchNight-appen på nytt."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -93229,6 +94710,120 @@
     {
       "type": 0,
       "value": "Godkjenn pålogging"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kode"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Koden er kopiert"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kopier koden"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke kopiere koden. Merk den og kopier den manuelt."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Denne koden er utløpt."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight kunne ikke lage en kode. Prøv igjen."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Trykk på Åpne CouchNight for å fortsette i CouchNight-appen på denne enheten. Hvis appen ikke er installert, installerer du den, går tilbake til denne fanen og trykker på Åpne CouchNight igjen."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Adressen til denne serveren er for lang for en skannekode. Skriv inn serveradressen og koden i CouchNight-appen, eller kopier koden og lim den inn der."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Åpne CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Få en ny kode"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Skannekode for CouchNight-appen"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Det går ikke an å vise en skannekode for denne serveren. Skriv inn serveradressen og koden i CouchNight-appen, eller kopier koden og lim den inn der."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Skann denne med skanneren i CouchNight-appen, eller skriv inn eller kopier serveradressen og koden nedenfor."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Serveradresse"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Denne koden kan brukes én gang og utløper etter noen minutter."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Åpne CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "I CouchNight-appen på telefonen eller nettbrettet ditt legger du til denne serveren med adressen og skriver inn denne koden for å opprette kontoen din. Alle som har koden, kan bli med i ditt sted, så ikke del den."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Bli med ved hjelp av denne koden"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Åpne med siloserver.org-lenken i stedet"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -93433,10 +95028,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Kontoen din vil bruke "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Fortsett"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Med en e-postadresse kan denne serveren sende deg en påloggingslenke hvis du mister enhetene dine."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Skjer det ingenting? Da er ikke appen installert – bare fortsett nedenfor."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " legger til personer via påloggingsleverandøren sin. Logg på med den på dette nettstedet, og åpne deretter CouchNight fra kontoinnstillingene dine."
     }
   ],
   "web.auth.invite.created": [
@@ -93465,6 +95096,18 @@
       "value": "Skriv inn e-postadressen din og velg et passord. Du logger på med e-postadressen din."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Bli med via CouchNight-appen på telefonen eller nettbrettet ditt, eller velg et passord for å logge på."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-post (valgfritt)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -93485,6 +95128,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Bli med via CouchNight-appen"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Bli med via CouchNight-appen i stedet"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -93585,6 +95240,30 @@
     {
       "type": 0,
       "value": "Invitasjonen er ikke tilgjengelig"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Bruk et passord i stedet"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Et brukernavn med @ må være e-postadressen du skriver inn nedenfor."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Velg et brukernavn."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Det brukernavnet er allerede i bruk. Velg et annet."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -93832,7 +95511,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automatisk: kontoer med et Silo-passord logger på med det, alle andre med katalogen."
+      "value": "Automatisk: kontoer med et CouchNight-passord logger på med det, alle andre med katalogen."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -94166,7 +95845,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Åpne i Silo-appen"
+      "value": "Åpne i CouchNight-appen"
     }
   ],
   "web.auth.password": [
@@ -94376,7 +96055,7 @@
   "web.auth.quickConnect.impersonating": [
     {
       "type": 0,
-      "value": "Bare kontoen selv kan godkjenne en enhet, ikke en administrator som ser Silo som kontoen."
+      "value": "Bare kontoen selv kan godkjenne en enhet, ikke en administrator som ser CouchNight som kontoen."
     }
   ],
   "web.auth.quickConnect.loadFailed": [
@@ -94529,6 +96208,126 @@
     {
       "type": 0,
       "value": "Logg på"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Tilbake til koden"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Be en administrator for denne serveren om en ny lenke for å få en ny kode."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Påloggingslenke"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight kunne ikke åpne denne lenken. Prøv igjen."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Lenken virker én gang, og koden varer i noen minutter. Installer CouchNight-appen på telefonen eller nettbrettet ditt først, og trykk deretter på Fortsett."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "En administrator sendte deg denne lenken slik at du kan logge på igjen. Fortsett for å få en kode for CouchNight-appen eller for å velge et passord."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "La denne siden være åpen til du er ferdig. Lenken er brukt opp, så hvis du laster inn siden på nytt eller forlater den, mister du det den ga deg."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Forlat"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Lenken er brukt opp. Hvis du forlater siden, forsvinner koden for CouchNight-appen og muligheten til å angi et passord, og du trenger en ny lenke."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Vil du forlate denne siden?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Dette er en administratorkonto, så denne lenken angir bare et passord. Angi et passord, logg på nettstedet til denne serveren, og åpne deretter CouchNight-appen fra kontoinnstillingene dine der."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "CouchNight-appen kan ikke logge på denne serveren akkurat nå, så denne lenken angir bare et passord."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Når du lagrer, logges denne kontoen ut på alle enheter. Enheter som er logget på med CouchNight-appen, logges på igjen automatisk."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Passordet ditt er lagret. Logg på med det."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Mistede enheter som brukte CouchNight-appen, kan fortsatt logge på til du fjerner dem. Når du har logget på, fjerner du dem fra enhetene dine i kontoinnstillingene."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Velg et passord"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Denne serveren logger på brukere via påloggingsleverandøren sin, så denne lenken virker ikke. Logg på med leverandøren i stedet."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Angi et passord i stedet"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Kom deg inn på kontoen din igjen"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Denne lenken er allerede brukt, erstattet av en nyere eller utløpt. Be en administrator for denne serveren om en ny."
     }
   ],
   "web.auth.signup.closed": [
@@ -108481,7 +110280,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo signerer webhooks med denne hemmeligheten, slik at tjenesten din kan verifisere dem. Lagre den nå – den vises bare én gang, men du kan rotere den hvis den går tapt."
+      "value": "CouchNight signerer webhooks med denne hemmeligheten, slik at tjenesten din kan verifisere dem. Lagre den nå – den vises bare én gang, men du kan rotere den hvis den går tapt."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -115477,7 +117276,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silo-anbefalinger"
+      "value": "CouchNight-anbefalinger"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -115923,7 +117722,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Last inn et oppsett eksportert fra en annen profil eller en annen Silo-server. Du ser hva som endres før noe lagres."
+      "value": "Last inn et oppsett eksportert fra en annen profil eller en annen CouchNight-server. Du ser hva som endres før noe lagres."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -116225,7 +118024,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Denne eksporten kommer fra en nyere versjon av Silo."
+      "value": "Denne eksporten kommer fra en nyere versjon av CouchNight."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -116237,7 +118036,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Dette er ikke en eksport av et oppsett for Hjem fra Silo."
+      "value": "Dette er ikke en eksport av et oppsett for Hjem fra CouchNight."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -116585,7 +118384,7 @@
     },
     {
       "type": 0,
-      "value": " for alle. Hvis Silo laget en samling bare for denne raden, fjernes også den samlingen når ingenting annet bruker den."
+      "value": " for alle. Hvis CouchNight laget en samling bare for denne raden, fjernes også den samlingen når ingenting annet bruker den."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -116651,7 +118450,7 @@
             },
             {
               "type": 0,
-              "value": " for alle. Hvis Silo laget en samling bare for én av dem, fjernes også den samlingen når ingenting annet bruker den."
+              "value": " for alle. Hvis CouchNight laget en samling bare for én av dem, fjernes også den samlingen når ingenting annet bruker den."
             }
           ]
         },
@@ -116667,7 +118466,7 @@
             },
             {
               "type": 0,
-              "value": " for alle. Hvis Silo laget en samling bare for én av dem, fjernes også den samlingen når ingenting annet bruker den."
+              "value": " for alle. Hvis CouchNight laget en samling bare for én av dem, fjernes også den samlingen når ingenting annet bruker den."
             }
           ]
         }
@@ -119864,7 +121663,7 @@
     },
     {
       "type": 0,
-      "value": ") går også tilbake til Silos standardrader, og samlingsradene deres fjernes."
+      "value": ") går også tilbake til CouchNights standardrader, og samlingsradene deres fjernes."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -119878,7 +121677,7 @@
     },
     {
       "type": 0,
-      "value": ") går også tilbake til Silos standardrader, og samlingsradene deres fjernes. Hjem endres ikke."
+      "value": ") går også tilbake til CouchNights standardrader, og samlingsradene deres fjernes. Hjem endres ikke."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -119894,7 +121693,7 @@
     },
     {
       "type": 0,
-      "value": " går også tilbake til Silos standardrader."
+      "value": " går også tilbake til CouchNights standardrader."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -119948,7 +121747,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Hjem går tilbake til radene Silo starter med."
+              "value": "Hjem går tilbake til radene CouchNight starter med."
             }
           ]
         },
@@ -119964,7 +121763,7 @@
             },
             {
               "type": 0,
-              "value": " går tilbake til radene Silo starter med."
+              "value": " går tilbake til radene CouchNight starter med."
             }
           ]
         },
@@ -119972,7 +121771,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Hjem og alle biblioteksidene går tilbake til radene Silo starter med."
+              "value": "Hjem og alle biblioteksidene går tilbake til radene CouchNight starter med."
             }
           ]
         },
@@ -119980,7 +121779,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Alle biblioteksidene går tilbake til radene Silo starter med."
+              "value": "Alle biblioteksidene går tilbake til radene CouchNight starter med."
             }
           ]
         }
@@ -120243,7 +122042,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " raden på Hjem erstattes av Silos standardrader."
+                      "value": " raden på Hjem erstattes av CouchNights standardrader."
                     }
                   ]
                 },
@@ -120258,7 +122057,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " radene på Hjem erstattes av Silos standardrader."
+                      "value": " radene på Hjem erstattes av CouchNights standardrader."
                     }
                   ]
                 }
@@ -120293,7 +122092,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " erstattes av Silos standardrader."
+                      "value": " erstattes av CouchNights standardrader."
                     }
                   ]
                 },
@@ -120316,7 +122115,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " erstattes av Silos standardrader."
+                      "value": " erstattes av CouchNights standardrader."
                     }
                   ]
                 }
@@ -120338,7 +122137,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Hjem får Silos standardrader."
+              "value": "Hjem får CouchNights standardrader."
             }
           ]
         },
@@ -120354,7 +122153,7 @@
             },
             {
               "type": 0,
-              "value": " får Silos standardrader."
+              "value": " får CouchNights standardrader."
             }
           ]
         }
@@ -127002,7 +128801,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo kan ikke konvertere denne filen til noe denne enheten kan spille av."
+      "value": "CouchNight kan ikke konvertere denne filen til noe denne enheten kan spille av."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -127098,7 +128897,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo fant ingen måte å spille av denne filen på denne enheten. Prøv en annen versjon hvis det finnes en."
+      "value": "CouchNight fant ingen måte å spille av denne filen på denne enheten. Prøv en annen versjon hvis det finnes en."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -127186,13 +128985,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo kunne ikke starte avspillingen akkurat nå. Prøv igjen."
+      "value": "CouchNight kunne ikke starte avspillingen akkurat nå. Prøv igjen."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo kunne ikke oppdatere avspillingen akkurat nå. Prøv igjen."
+      "value": "CouchNight kunne ikke oppdatere avspillingen akkurat nå. Prøv igjen."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -127216,7 +129015,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo vet ikke nok om denne filen ennå til å planlegge avspillingen. Prøv igjen når skanningen er ferdig."
+      "value": "CouchNight vet ikke nok om denne filen ennå til å planlegge avspillingen. Prøv igjen når skanningen er ferdig."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -127240,7 +129039,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo kunne ikke lese denne filen. Den ser ut til å være tom eller skadet. Erstatt filen, og skann biblioteket på nytt."
+      "value": "CouchNight kunne ikke lese denne filen. Den ser ut til å være tom eller skadet. Erstatt filen, og skann biblioteket på nytt."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -127264,7 +129063,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo kunne ikke klargjøre de valgte undertekstene for denne enheten. Prøv et annet spor."
+      "value": "CouchNight kunne ikke klargjøre de valgte undertekstene for denne enheten. Prøv et annet spor."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -128710,7 +130509,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo kunne ikke lese denne filen. Den ser ut til å være tom eller skadet."
+      "value": "CouchNight kunne ikke lese denne filen. Den ser ut til å være tom eller skadet."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -128990,7 +130789,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo kunne ikke starte avspillingen."
+      "value": "CouchNight kunne ikke starte avspillingen."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -132326,7 +134125,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo eller nedlastingsautomatiseringen støtte på en feil. Du kan fjerne den hvis ingenting ble levert."
+      "value": "CouchNight eller nedlastingsautomatiseringen støtte på en feil. Du kan fjerne den hvis ingenting ble levert."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -133792,7 +135591,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Andre nettlesere og apper må logge på igjen med det nye passordet. Denne nettleseren forblir pålogget, og API-nøkler fortsetter å virke."
+      "value": "Andre nettlesere og apper logges ut. Denne nettleseren forblir pålogget, og API-nøkler fortsetter å virke."
     }
   ],
   "web.settings.account.password.title": [
@@ -133890,7 +135689,7 @@
     },
     {
       "type": 0,
-      "value": ". Etterpå logger du på med Silo-passordet ditt. Serveren tillater dette bare så lenge kontoen din fortsatt kan logge på på en annen måte."
+      "value": ". Etterpå logger du på med CouchNight-passordet ditt. Serveren tillater dette bare så lenge kontoen din fortsatt kan logge på på en annen måte."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -133956,7 +135755,7 @@
     },
     {
       "type": 0,
-      "value": " er den eneste måten å logge på kontoen din på, så den kan ikke kobles fra. Be en administrator om å angi et Silo-passord for deg først."
+      "value": " er den eneste måten å logge på kontoen din på, så den kan ikke kobles fra. Be en administrator om å angi et CouchNight-passord for deg først."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -133984,7 +135783,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Kontoen din har ikke noe Silo-passord å bekrefte dette med. Be en administrator om å koble til leverandøren for deg."
+      "value": "Kontoen din har ikke noe CouchNight-passord å bekrefte dette med. Be en administrator om å koble til leverandøren for deg."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -134040,7 +135839,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Det er ikke det nåværende Silo-passordet ditt."
+      "value": "Det er ikke det nåværende CouchNight-passordet ditt."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -134088,7 +135887,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Bekreft Silo-passordet ditt, og skriv deretter inn brukernavnet og passordet ditt for "
+      "value": "Bekreft CouchNight-passordet ditt, og skriv deretter inn brukernavnet og passordet ditt for "
     },
     {
       "type": 1,
@@ -134104,13 +135903,13 @@
     },
     {
       "type": 0,
-      "value": " i stedet for Silo-passordet ditt."
+      "value": " i stedet for CouchNight-passordet ditt."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Bekreft Silo-passordet ditt for å koble til "
+      "value": "Bekreft CouchNight-passordet ditt for å koble til "
     },
     {
       "type": 1,
@@ -134126,13 +135925,13 @@
     },
     {
       "type": 0,
-      "value": " i stedet for Silo-passordet ditt."
+      "value": " i stedet for CouchNight-passordet ditt."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Bekreft Silo-passordet ditt for å koble til "
+      "value": "Bekreft CouchNight-passordet ditt for å koble til "
     },
     {
       "type": 1,
@@ -134156,13 +135955,13 @@
     },
     {
       "type": 0,
-      "value": " i stedet for Silo-passordet ditt."
+      "value": " i stedet for CouchNight-passordet ditt."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Bekreft Silo-passordet ditt, og logg deretter på hos "
+      "value": "Bekreft CouchNight-passordet ditt, og logg deretter på hos "
     },
     {
       "type": 1,
@@ -134178,7 +135977,7 @@
     },
     {
       "type": 0,
-      "value": " i stedet for Silo-passordet ditt."
+      "value": " i stedet for CouchNight-passordet ditt."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -134234,7 +136033,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo-passord"
+      "value": "CouchNight-passord"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -134568,7 +136367,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Med nøkler kan skript og apper lese og oppdatere Silo-dataene dine uten passordet ditt."
+      "value": "Med nøkler kan skript og apper lese og oppdatere CouchNight-dataene dine uten passordet ditt."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -134629,6 +136428,488 @@
     {
       "type": 0,
       "value": "Slik bruker du denne nøkkelen"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke gjøre endringen. Prøv igjen."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Bare husstandens hovedprofil kan godkjenne en enhet. Bytt til den for å godkjenne."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " er godkjent"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Godkjenn enhet"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " vil kunne logge på kontoen din med CouchNight-appen til du fjerner den. Godkjenn den bare hvis du nettopp har satt den opp."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Godkjenn "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Avvis enhet"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " vil ikke kunne logge på kontoen din. Hvis den var din, kan du legge den til igjen i CouchNight-appen."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Avvis "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Fjern enhet"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Når du fjerner "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": ", logges den ut med en gang og nøkkelen slutter å virke: den kan ikke logge på med den igjen. For å bruke den igjen må du legge den til på nytt i CouchNight-appen."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Fjern "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Trekk tilbake godkjenningen"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " vil ikke kunne bruke denne godkjenningen til å logge på kontoen din."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Trekk tilbake godkjenningen for "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Lagrer …"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " er avvist"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Enheter og apper som logger på kontoen din med CouchNight-appen, uten passord."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Enheter"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Ingen enheter bruker CouchNight-appen på kontoen din."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Når du fjerner en enhet, logges den ut og nøkkelen slutter å virke. Utlogging av en økt fjerner ikke enheten: den logger seg på igjen med nøkkelen sin."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke laste inn enhetene dine."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Laster inn enheter …"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Pålogging med CouchNight-appen er slått av på denne serveren, så disse enhetene kan ikke logge på, og ventende enheter kan ikke godkjennes. Du kan fortsatt fjerne dem."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight-appen din bruker denne nøkkelen til å legge til nye enheter. Satt opp "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Ingen kontonøkkel. CouchNight-appen din oppretter en neste gang du legger til en enhet mens du er pålogget."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Kontonøkkel"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Skriv inn PIN-koden til hovedprofilen for å godkjenne denne enheten."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Pålogginger du har godkjent for en enhet som ikke har koblet til ennå."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke laste inn påloggingene som er godkjent på forhånd."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Godkjent på forhånd"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Oppdater enheter med CouchNight-appen"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " er fjernet"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Tillatt av "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Godkjenn"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Godkjenn "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Avvis"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Avvis "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Fra "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Kan ikke logge på: kontoen hos påloggingsleverandøren er ikke lenger koblet til"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Annen app"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight-app"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Sist logget på "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Ikke logget på med nøkkelen ennå"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Godkjent på forhånd · utløper "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Kontrollert hos påloggingsleverandøren"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Fjern"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Fjern "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Lagt til med en engangskode fra serverens nettside"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Lagt til av CouchNight-appen på en annen enhet"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Lagt til fra en pålogget økt"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Venter på godkjenning til "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Trekk tilbake"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Trekk tilbake godkjenningen for "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Enheter som er logget på med CouchNight-appen, logger seg på igjen av seg selv. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Fjern en enhet"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " for å stoppe det."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "Enheter med CouchNight-appen"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "Pålogging med CouchNight-appen er ikke tilgjengelig på denne serveren, så disse enhetene kan ikke logge på. Du kan fortsatt fjerne dem."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "En ny enhet har bedt om å logge på kontoen din med CouchNight-appen. Godkjenn den bare hvis du nettopp har satt den opp."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Venter på godkjenningen din"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Godkjenningen er trukket tilbake"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -134832,7 +137113,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo-app eller nettsted"
+      "value": "CouchNight-app eller nettsted"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -134926,7 +137207,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Jellyfin-apper har bare to felt og ber aldri om en profil, så profilnavnet og PIN-koden legges til her. Dette formatet avvises på en påloggingsskjerm i Silo."
+      "value": "Jellyfin-apper har bare to felt og ber aldri om en profil, så profilnavnet og PIN-koden legges til her. Dette formatet avvises på en påloggingsskjerm i CouchNight."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -134960,19 +137241,19 @@
     },
     {
       "type": 0,
-      "value": " og velger Fortsett som på påloggingsskjermen. Det finnes ikke noe Silo-passord å skrive inn."
+      "value": " og velger Fortsett som på påloggingsskjermen. Det finnes ikke noe CouchNight-passord å skrive inn."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Den logger på via en ekstern leverandør i stedet for et Silo-passord, og kompatibilitets-API-et godtar bare Silo-passord. Bruk en Silo-app, eller spør en administrator om en konto med passordpålogging."
+      "value": "Den logger på via en ekstern leverandør i stedet for et CouchNight-passord, og kompatibilitets-API-et godtar bare CouchNight-passord. Bruk en CouchNight-app, eller spør en administrator om en konto med passordpålogging."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "En administrator har slått av passordpålogging på denne serveren, og kompatibilitets-API-et godtar bare Silo-passord. Bruk en Silo-app i stedet."
+      "value": "En administrator har slått av passordpålogging på denne serveren, og kompatibilitets-API-et godtar bare CouchNight-passord. Bruk en CouchNight-app i stedet."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -134984,13 +137265,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Silos påloggingsskjermer tilbyr ingen passordpålogging den kan bruke, og den er ikke koblet til en påloggingsleverandør. Koble til en under Innstillinger → Konto, eller spør en administrator."
+      "value": "CouchNights påloggingsskjermer tilbyr ingen passordpålogging den kan bruke, og den er ikke koblet til en påloggingsleverandør. Koble til en under Innstillinger → Konto, eller spør en administrator."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Passordpålogging er slått av på denne serveren, så Silos apper og TV-er skjuler passordskjemaet. Som gjenopprettingskonto kan denne fortsatt bruke passordet sitt på dette nettstedet på "
+      "value": "Passordpålogging er slått av på denne serveren, så CouchNights apper og TV-er skjuler passordskjemaet. Som gjenopprettingskonto kan denne fortsatt bruke passordet sitt på dette nettstedet på "
     },
     {
       "type": 8,
@@ -135024,7 +137305,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Silos telefonapper gir ikke denne kontoen noen måte å logge på"
+      "value": "CouchNights telefonapper gir ikke denne kontoen noen måte å logge på"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -135044,7 +137325,7 @@
     },
     {
       "type": 0,
-      "value": ", ikke et Silo-passord. PIN-koden for profilen spørres om separat, i appen."
+      "value": ", ikke et CouchNight-passord. PIN-koden for profilen spørres om separat, i appen."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -135114,7 +137395,7 @@
     },
     {
       "type": 0,
-      "value": " på påloggingsskjermen og logg på der. Det finnes ikke noe Silo-passord å skrive inn."
+      "value": " på påloggingsskjermen og logg på der. Det finnes ikke noe CouchNight-passord å skrive inn."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -135154,7 +137435,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Disse påloggingsopplysningene fungerer ikke på en påloggingsskjerm i Silo."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Disse påloggingsopplysningene fungerer ikke på en påloggingsskjerm i CouchNight."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -135166,19 +137447,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo for iPhone, Apple TV, Android, Android TV og dette nettstedet."
+      "value": "CouchNight for iPhone, Apple TV, Android, Android TV og dette nettstedet."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo for iPhone, Apple TV, Android, Android TV og dette nettstedet. Ikke legg til # i noen av feltene her."
+      "value": "CouchNight for iPhone, Apple TV, Android, Android TV og dette nettstedet. Ikke legg til # i noen av feltene her."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "For Silos egne apper"
+      "value": "For CouchNights egne apper"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -135226,7 +137507,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Skriv det inn i sin helhet og legg til #PIN likevel. Silo deler bare ved den siste #."
+      "value": "Skriv det inn i sin helhet og legg til #PIN likevel. CouchNight deler bare ved den siste #."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -135288,7 +137569,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Du brukte adressen til Silo-appen"
+      "value": "Du brukte adressen til CouchNight-appen"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -135396,7 +137677,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Enhetskontrollene er utilgjengelige til Silo har bekreftet hvilke innstillinger denne serveren støtter."
+      "value": "Enhetskontrollene er utilgjengelige til CouchNight har bekreftet hvilke innstillinger denne serveren støtter."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -135584,7 +137865,7 @@
     },
     {
       "type": 0,
-      "value": " Denne siden viser hvordan Silo er satt opp på hver enhet – ikke hva noen har sett på. Visningshistorikken er privat for hver profil."
+      "value": " Denne siden viser hvordan CouchNight er satt opp på hver enhet – ikke hva noen har sett på. Visningshistorikken er privat for hver profil."
     }
   ],
   "web.settings.device.rename": [
@@ -137106,7 +139387,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Importer visningshistorikk fra en ekstern medieserver til en Silo-profil."
+      "value": "Importer visningshistorikk fra en ekstern medieserver til en CouchNight-profil."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -137666,7 +139947,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Plakatstørrelsen og menyen kan endres når serveren din kjører en nyere versjon av Silo."
+      "value": "Plakatstørrelsen og menyen kan endres når serveren din kjører en nyere versjon av CouchNight."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -138110,7 +140391,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Påloggingsdetaljer for Silo og Jellyfin-kompatible apper."
+      "value": "Påloggingsdetaljer for CouchNight og Jellyfin-kompatible apper."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -138738,7 +141019,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Gjelder hele kontoen: Silo-boten sender direktemeldinger som dekker alle profiler på denne kontoen. Du må være på samme Discord-server som boten."
+      "value": "Gjelder hele kontoen: CouchNight-boten sender direktemeldinger som dekker alle profiler på denne kontoen. Du må være på samme Discord-server som boten."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -139689,6 +141970,54 @@
     {
       "type": 0,
       "value": "Du er frakoblet, så endringen ble ikke lagret"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Hent en kode for CouchNight-appen"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Legg til denne serveren med adressen i CouchNight-appen på telefonen eller nettbrettet ditt, og skriv inn denne koden. Alle som har koden, kan logge på denne kontoen, så ikke del den."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Kode for CouchNight-appen"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Logg på CouchNight-appen på telefonen eller nettbrettet ditt med denne kontoen, uten passord."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Kunne ikke sjekke om denne nettleseren kan hente en kode for CouchNight-appen."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Bare husstandens hovedprofil kan hente en kode for CouchNight-appen. Bytt til den og prøv igjen."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Skriv inn PIN-koden til hovedprofilen for å hente en kode for CouchNight-appen."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight-appen"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -141080,7 +143409,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Begrens hvor mye båndbredde avspillingen kan bruke. Med «Ingen grense» velger Silo ut fra den valgte oppløsningen."
+      "value": "Begrens hvor mye båndbredde avspillingen kan bruke. Med «Ingen grense» velger CouchNight ut fra den valgte oppløsningen."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -141194,7 +143523,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Hvor langt tilbakespoling og spoling fremover hopper. Disse hører til den aktive profilen og følger den på tvers av støttede Silo-apper."
+      "value": "Hvor langt tilbakespoling og spoling fremover hopper. Disse hører til den aktive profilen og følger den på tvers av støttede CouchNight-apper."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -141324,13 +143653,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Tilgjengelig når Silo har sjekket hva denne serveren støtter."
+      "value": "Tilgjengelig når CouchNight har sjekket hva denne serveren støtter."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Hopp automatisk over sammendrag («tidligere i …») når Silo kan oppdage dem."
+      "value": "Hopp automatisk over sammendrag («tidligere i …») når CouchNight kan oppdage dem."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -142663,6 +144992,12 @@
       "value": "Logget på"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Denne enheten logger seg på igjen av seg selv"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -142745,6 +145080,24 @@
     {
       "type": 0,
       "value": "Innstillinger"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Logg på igjen"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Logg på igjen for å administrere enhetene dine"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Administrer enhetene dine i CouchNight-appen."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -142936,7 +145289,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Hvilke undertekster Silo velger for denne profilen."
+      "value": "Hvilke undertekster CouchNight velger for denne profilen."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -144430,7 +146783,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Sorter huskelisten din i Silo i samme rekkefølge som på "
+      "value": "Sorter huskelisten din i CouchNight i samme rekkefølge som på "
     },
     {
       "type": 1,
@@ -144492,7 +146845,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Opprett et leverandørspesifikt webhook-endepunkt, og velg standardprofilen i Silo."
+      "value": "Opprett et leverandørspesifikt webhook-endepunkt, og velg standardprofilen i CouchNight."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -144980,7 +147333,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Knytt hver ekstern bruker til en Silo-profil. Brukere uten tilknytning ignoreres."
+      "value": "Knytt hver ekstern bruker til en CouchNight-profil. Brukere uten tilknytning ignoreres."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -145232,7 +147585,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Synkroniserer favoritter til den tilknyttede Silo-profilen."
+      "value": "Synkroniserer favoritter til den tilknyttede CouchNight-profilen."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -145244,7 +147597,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo registrerer bare fullføring, ikke pågående avspilling."
+      "value": "CouchNight registrerer bare fullføring, ikke pågående avspilling."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -145518,7 +147871,7 @@
     },
     {
       "type": 0,
-      "value": " for elementer som er markert som sett eller ikke sett. User Data Saved utløses også under avspilling; Silo ignorerer disse leveransene. La "
+      "value": " for elementer som er markert som sett eller ikke sett. User Data Saved utløses også under avspilling; CouchNight ignorerer disse leveransene. La "
     },
     {
       "type": 8,
@@ -145532,7 +147885,7 @@
     },
     {
       "type": 0,
-      "value": " være av – Silo ignorerer den, og den gir mye trafikk."
+      "value": " være av – CouchNight ignorerer den, og den gir mye trafikk."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -145610,7 +147963,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex sender ingen webhook når noen markerer et element som sett eller ikke sett manuelt, så bare avspilling når frem til Silo."
+      "value": "Plex sender ingen webhook når noen markerer et element som sett eller ikke sett manuelt, så bare avspilling når frem til CouchNight."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -145706,7 +148059,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Denne filen er ikke en profileksport fra Silo, eller den er fra en nyere versjon av Silo."
+      "value": "Denne filen er ikke en profileksport fra CouchNight, eller den er fra en nyere versjon av CouchNight."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -145908,7 +148261,7 @@
   "web.setup.connect.enableDescription": [
     {
       "type": 0,
-      "value": "Kjører en lytter for Jellyfin-protokollen ved siden av Silos eget API."
+      "value": "Kjører en lytter for Jellyfin-protokollen ved siden av CouchNights eget API."
     }
   ],
   "web.setup.connect.enableLabel": [
@@ -145926,13 +148279,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Silos egne apper for iOS, Android og TV fungerer rett ut av esken. Silo kan også svare apper laget for Jellyfin."
+      "value": "CouchNights egne apper for iOS, Android og TV fungerer rett ut av esken. CouchNight kan også svare apper laget for Jellyfin."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin og andre logger på og spiller av via Silos kompatibilitets-API."
+      "value": "Infuse, Findroid, VidHub, Swiftfin og andre logger på og spiller av via CouchNights kompatibilitets-API."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -145950,7 +148303,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Bare Silo-apper"
+      "value": "Bare CouchNight-apper"
     }
   ],
   "web.setup.connect.title": [
@@ -145968,7 +148321,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Legg til et bibliotek fra administrasjonsområdet når du er klar, så begynner Silo å skanne."
+      "value": "Legg til et bibliotek fra administrasjonsområdet når du er klar, så begynner CouchNight å skanne."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -146004,7 +148357,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Begynn å bruke Silo"
+      "value": "Begynn å bruke CouchNight"
     }
   ],
   "web.setup.done.starting": [
@@ -146016,7 +148369,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo er klar"
+      "value": "CouchNight er klar"
     }
   ],
   "web.setup.features.downloads": [
@@ -146184,7 +148537,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo lagrer markører fra aktiverte leverandører som TheIntroDB. Oppgaven Synkroniser nettmarkører henter manglende markører og oppdaterer lagrede markører daglig kl. 03:00 (servertid) som standard."
+      "value": "CouchNight lagrer markører fra aktiverte leverandører som TheIntroDB. Oppgaven Synkroniser nettmarkører henter manglende markører og oppdaterer lagrede markører daglig kl. 03:00 (servertid) som standard."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -146250,7 +148603,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Fjerner biblioteket og alt Silo har lært om det. Filene dine på disken blir ikke rørt."
+      "value": "Fjerner biblioteket og alt CouchNight har lært om det. Filene dine på disken blir ikke rørt."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -146314,7 +148667,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Pek Silo til mappene der filene dine ligger. Hvert bibliotek inneholder én type medier og skannes etter sin egen tidsplan."
+      "value": "Pek CouchNight til mappene der filene dine ligger. Hvert bibliotek inneholder én type medier og skannes etter sin egen tidsplan."
     }
   ],
   "web.setup.library.listTitle": [
@@ -146496,7 +148849,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Når en enhet ikke kan spille av en fil som den er, konverterer Silo den underveis. Med en GPU koster det lite; uten kjører det på CPU-en."
+      "value": "Når en enhet ikke kan spille av en fil som den er, konverterer CouchNight den underveis. Med en GPU koster det lite; uten kjører det på CPU-en."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -146532,7 +148885,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Konverterer HDR-video til SDR for skjermer som ikke kan vise HDR. Hver metode må tillates før Silo bruker den."
+      "value": "Konverterer HDR-video til SDR for skjermer som ikke kan vise HDR. Hver metode må tillates før CouchNight bruker den."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -146564,7 +148917,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Med Av blir video aldri kodet om. Silo pakker likevel om filer og konverterer lyd for enheter som trenger det."
+      "value": "Med Av blir video aldri kodet om. CouchNight pakker likevel om filer og konverterer lyd for enheter som trenger det."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -146690,7 +149043,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo leser den virkelige klientadressen fra disse proxy-områdene. La stå tomt for å stole bare på private nettverk."
+      "value": "CouchNight leser den virkelige klientadressen fra disse proxy-områdene. La stå tomt for å stole bare på private nettverk."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -146708,7 +149061,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo starter på nytt for å bruke den nye lagringen. Oppsettet fortsetter når Silo er tilbake."
+      "value": "CouchNight starter på nytt for å bruke den nye lagringen. Oppsettet fortsetter når CouchNight er tilbake."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -146744,7 +149097,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Hvor Silo lagrer bilder, undertekster og andre bibliotekfiler."
+      "value": "Hvor CouchNight lagrer bilder, undertekster og andre bibliotekfiler."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -146900,7 +149253,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Låst: Silo registrerer en konfigurert privat bucket ved oppstart, også når den er tom. Lagrede bibliotekfiler låser også denne plasseringen. Endre det under Admin › Server › Lagring."
+      "value": "Låst: CouchNight registrerer en konfigurert privat bucket ved oppstart, også når den er tom. Lagrede bibliotekfiler låser også denne plasseringen. Endre det under Admin › Server › Lagring."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -146996,13 +149349,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo kommer bare tilbake av seg selv hvis Docker, Kubernetes eller systemd er satt opp til å starte den på nytt. Ellers må du starte Silo igjen selv. Oppsettet fortsetter når Silo er tilbake."
+      "value": "CouchNight kommer bare tilbake av seg selv hvis Docker, Kubernetes eller systemd er satt opp til å starte den på nytt. Ellers må du starte CouchNight igjen selv. Oppsettet fortsetter når CouchNight er tilbake."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo har ikke startet på nytt ennå"
+      "value": "CouchNight har ikke startet på nytt ennå"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -147126,7 +149479,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Når en fil mangler undertekster på språket noen ønsker, kan Silo hente dem. Hver kilde trenger sin egen gratis konto eller API-nøkkel."
+      "value": "Når en fil mangler undertekster på språket noen ønsker, kan CouchNight hente dem. Hver kilde trenger sin egen gratis konto eller API-nøkkel."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -148066,7 +150419,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Denne videoen har ingen lyd som Silo kan lese."
+      "value": "Denne videoen har ingen lyd som CouchNight kan lese."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -150448,7 +152801,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Åpne denne invitasjonen i Silo-appen, eller fortsett i nettleseren."
+      "value": "Åpne denne invitasjonen i CouchNight-appen, eller fortsett i nettleseren."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -150472,7 +152825,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Åpne i Silo-appen"
+      "value": "Åpne i CouchNight-appen"
     }
   ],
   "web.watchTogether.invite.title": [

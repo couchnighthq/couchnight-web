@@ -215,6 +215,12 @@
       "value": "Це вже прив’язано до цього облікового запису."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Цей код невідомий, уже використаний або термін його дії минув. Отримайте новий на сторінці сервера."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Це значення має неправильний тип."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Цей ключ уже використовується на цьому сервері."
     }
   ],
   "error.field.malformed_form": [
@@ -2623,6 +2635,30 @@
     {
       "type": 0,
       "value": "Автоматично"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Режим «Лише напряму» все одно використовує з’єднання через локальну мережу, якщо воно доступне."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Шлях з’єднання"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Автоматично"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Лише напряму"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5634,7 +5670,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Ці правила постачаються з кожним випуском Silo й діють завжди – оновлення Silo оновлює їх, не зачіпаючи ваших перевизначень. Нижче наведено короткий опис; авторитетною версією є код Rego під кожною карткою."
+      "value": "Ці правила постачаються з кожним випуском CouchNight й діють завжди – оновлення CouchNight оновлює їх, не зачіпаючи ваших перевизначень. Нижче наведено короткий опис; авторитетною версією є код Rego під кожною карткою."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -6174,7 +6210,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Це перевизначення вимкнено: базові правила Silo застосовуються без змін, доки його не буде знову ввімкнено в списку перевизначень."
+      "value": "Це перевизначення вимкнено: базові правила CouchNight застосовуються без змін, доки його не буде знову ввімкнено в списку перевизначень."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6776,7 +6812,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo визначає базовий рівень"
+      "value": "CouchNight визначає базовий рівень"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -7048,7 +7084,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Правила доступу для домогосподарства: що Silo дозволяє за замовчуванням і де ви це обмежуєте."
+      "value": "Правила доступу для домогосподарства: що CouchNight дозволяє за замовчуванням і де ви це обмежуєте."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -10268,7 +10304,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Жодна папка бібліотеки Silo не містить цього шляху. Додайте зіставлення шляхів для цього джерела або перевірте папки бібліотек."
+      "value": "Жодна папка бібліотеки CouchNight не містить цього шляху. Додайте зіставлення шляхів для цього джерела або перевірте папки бібліотек."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -10292,7 +10328,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo не вдалося перевірити цей шлях."
+      "value": "CouchNight не вдалося перевірити цей шлях."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -10304,7 +10340,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo не має дозволу на читання цього шляху."
+      "value": "CouchNight не має дозволу на читання цього шляху."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -11358,7 +11394,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo вже має ці облікові дані – вводити їх ще раз не потрібно."
+      "value": "CouchNight вже має ці облікові дані – вводити їх ще раз не потрібно."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -11410,7 +11446,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo повторно сканує бібліотеку, щойно щось змінюється, не чекаючи наступного запланованого сканування. Додайте джерело для кожного об’єкта, який потрібно відстежувати."
+      "value": "CouchNight повторно сканує бібліотеку, щойно щось змінюється, не чекаючи наступного запланованого сканування. Додайте джерело для кожного об’єкта, який потрібно відстежувати."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -11446,7 +11482,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Потрібно, лише якщо це джерело повідомляє шляхи, відмінні від тих, які бачить Silo, наприклад коли Sonarr працює в іншому контейнері. Залиште порожнім, якщо шляхи з обох боків збігаються."
+      "value": "Потрібно, лише якщо це джерело повідомляє шляхи, відмінні від тих, які бачить CouchNight, наприклад коли Sonarr працює в іншому контейнері. Залиште порожнім, якщо шляхи з обох боків збігаються."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -11550,7 +11586,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Шлях, який використовує Silo"
+      "value": "Шлях, який використовує CouchNight"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -11570,7 +11606,7 @@
     },
     {
       "type": 0,
-      "value": " – їхню кореневу папку, а не робочу папку клієнта завантажень. Якщо ця коренева папка відрізняється від шляху, який бачить Silo, зіставте її тут. Шлях однаковий з обох боків? Введіть його двічі."
+      "value": " – їхню кореневу папку, а не робочу папку клієнта завантажень. Якщо ця коренева папка відрізняється від шляху, який бачить CouchNight, зіставте її тут. Шлях однаковий з обох боків? Введіть його двічі."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -11730,7 +11766,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Без відповідника в Silo ("
+      "value": "Без відповідника в CouchNight ("
     },
     {
       "type": 1,
@@ -11750,7 +11786,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Виберіть, що має відстежувати Silo. Кожне джерело запитує лише те, що йому справді потрібно."
+      "value": "Виберіть, що має відстежувати CouchNight. Кожне джерело запитує лише те, що йому справді потрібно."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -11798,13 +11834,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo перевіряє за розкладом. Працює без жодних змін на боці сервісу."
+      "value": "CouchNight перевіряє за розкладом. Працює без жодних змін на боці сервісу."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo перевіряє сервіс"
+      "value": "CouchNight перевіряє сервіс"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -11816,13 +11852,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Сервіс повідомляє Silo"
+      "value": "Сервіс повідомляє CouchNight"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Як Silo дізнаватиметься про зміни?"
+      "value": "Як CouchNight дізнаватиметься про зміни?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -11994,7 +12030,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Що має відстежувати Silo?"
+      "value": "Що має відстежувати CouchNight?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -12820,7 +12856,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Решту тригерів залиште непозначеними – Silo їх ігнорує."
+      "value": "Решту тригерів залиште непозначеними – CouchNight їх ігнорує."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -12880,7 +12916,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo приймає тестові дані й покаже доставку в цьому джерелі."
+      "value": " – CouchNight приймає тестові дані й покаже доставку в цьому джерелі."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -12942,19 +12978,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Будь-який із доступних у вашому сервісі – дає Silo змогу прибирати файли, які ви вилучили."
+      "value": "Будь-який із доступних у вашому сервісі – дає CouchNight змогу прибирати файли, які ви вилучили."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Будь-який із доступних у вашому сервісі – дає Silo змогу прибирати назви, які ви видалили разом із файлами."
+      "value": "Будь-який із доступних у вашому сервісі – дає CouchNight змогу прибирати назви, які ви видалили разом із файлами."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Дає Silo змогу прибирати вилучені вами епізоди, а не залишати неробочі записи."
+      "value": "Дає CouchNight змогу прибирати вилучені вами епізоди, а не залишати неробочі записи."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -12972,25 +13008,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Дає Silo змогу прибрати фільм, який ви видалили разом із його файлами."
+      "value": "Дає CouchNight змогу прибрати фільм, який ви видалили разом із його файлами."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Дає Silo змогу прибирати вилучені вами фільми, а не залишати неробочі записи."
+      "value": "Дає CouchNight змогу прибирати вилучені вами фільми, а не залишати неробочі записи."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Спрацьовує, коли файли перейменовано, щоб Silo і далі їх відстежував."
+      "value": "Спрацьовує, коли файли перейменовано, щоб CouchNight і далі їх відстежував."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Дає Silo змогу прибрати серіал, який ви видалили разом із його файлами."
+      "value": "Дає CouchNight змогу прибрати серіал, який ви видалили разом із його файлами."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -13140,7 +13176,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Замінює всю базу даних, тому зупиніть Silo перед виконанням цієї команди."
+      "value": "Замінює всю базу даних, тому зупиніть CouchNight перед виконанням цієї команди."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -13218,7 +13254,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Збільшує розмір кожної копії. Без цих даних Silo знову аналізує сезон, коли з’являється його наступний епізод."
+      "value": "Збільшує розмір кожної копії. Без цих даних CouchNight знову аналізує сезон, коли з’являється його наступний епізод."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -13890,7 +13926,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Сервер не відповів. Переконайтеся, що Silo працює, і спробуйте ще раз."
+      "value": "Сервер не відповів. Переконайтеся, що CouchNight працює, і спробуйте ще раз."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -13902,7 +13938,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Щоночі Silo зберігає свою базу даних і файли, які завантажили користувачі."
+      "value": "Щоночі CouchNight зберігає свою базу даних і файли, які завантажили користувачі."
     }
   ],
   "web.admin.backups.header.title": [
@@ -13982,7 +14018,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Для відновлення копії потрібен SECRET_KEY цього сервера. Silo ніколи не показує ключ і ніде більше не зберігає його копії. Якщо ключ є лише у файлі .env цього сервера і диск вийде з ладу, ці резервні копії не вдасться відновити, і ніхто не зможе їх повернути."
+      "value": "Для відновлення копії потрібен SECRET_KEY цього сервера. CouchNight ніколи не показує ключ і ніде більше не зберігає його копії. Якщо ключ є лише у файлі .env цього сервера і диск вийде з ладу, ці резервні копії не вдасться відновити, і ніхто не зможе їх повернути."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -14408,7 +14444,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Використовує приватний бакет S3 в Silo (спільно з аватарами й діагностичними пакетами) із шифруванням вашим SECRET_KEY."
+      "value": "Використовує приватний бакет S3 в CouchNight (спільно з аватарами й діагностичними пакетами) із шифруванням вашим SECRET_KEY."
     }
   ],
   "web.admin.backups.location.change": [
@@ -14426,7 +14462,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "У папці даних Silo, на тому самому диску, що й база даних. Захищає від невдалих оновлень і помилок, але не від збою диска."
+      "value": "У папці даних CouchNight, на тому самому диску, що й база даних. Захищає від невдалих оновлень і помилок, але не від збою диска."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -17330,7 +17366,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Перш ніж щось змінювати, Silo зберігає резервну копію поточного стану цього сервера. Ця копія – точка відновлення для повного відновлення."
+      "value": "Перш ніж щось змінювати, CouchNight зберігає резервну копію поточного стану цього сервера. Ця копія – точка відновлення для повного відновлення."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -17438,7 +17474,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo виконає"
+      "value": "CouchNight виконає"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -18056,7 +18092,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "створено в Silo "
+      "value": "створено в CouchNight "
     },
     {
       "type": 1,
@@ -20420,19 +20456,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "На цьому сервері кілька облікових записів мають таке ім’я користувача або електронну пошту, тому Silo не може визначити, який із них потрібний."
+      "value": "На цьому сервері кілька облікових записів мають таке ім’я користувача або електронну пошту, тому CouchNight не може визначити, який із них потрібний."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "На цьому сервері кілька колекцій мають таку назву, тому Silo не може визначити, до якої додавати."
+      "value": "На цьому сервері кілька колекцій мають таку назву, тому CouchNight не може визначити, до якої додавати."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "В обліковому записі на цьому сервері кілька профілів мають таке ім’я, тому Silo не може визначити, який саме."
+      "value": "В обліковому записі на цьому сервері кілька профілів мають таке ім’я, тому CouchNight не може визначити, який саме."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -20870,7 +20906,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo не вдалося спершу зберегти резервну копію цього сервера, тому нічого не відновлено."
+      "value": "CouchNight не вдалося спершу зберегти резервну копію цього сервера, тому нічого не відновлено."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -20930,7 +20966,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Триває близько хвилини. Спершу Silo створює резервну копію цього сервера."
+      "value": "Триває близько хвилини. Спершу CouchNight створює резервну копію цього сервера."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -20954,7 +20990,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo не розпочав відновлення. "
+      "value": "CouchNight не розпочав відновлення. "
     },
     {
       "type": 1,
@@ -20982,7 +21018,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo не може підтвердити, що цю резервну копію не змінено: її записано з іншим SECRET_KEY, тож будь-хто з доступом на запис до її сховища міг її змінити."
+      "value": "CouchNight не може підтвердити, що цю резервну копію не змінено: її записано з іншим SECRET_KEY, тож будь-хто з доступом на запис до її сховища міг її змінити."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -21522,7 +21558,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Спершу Silo створює резервну копію цього сервера."
+      "value": "Спершу CouchNight створює резервну копію цього сервера."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -21902,7 +21938,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo зупиниться після елемента, з яким зараз працює. Уже відновлені елементи залишаться відновленими, і звіт їх покаже. Пізніше той самий процес відновлення можна безпечно запустити знову."
+      "value": "CouchNight зупиниться після елемента, з яким зараз працює. Уже відновлені елементи залишаться відновленими, і звіт їх покаже. Пізніше той самий процес відновлення можна безпечно запустити знову."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -22172,7 +22208,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Її завантажили вручну, або записали з іншим SECRET_KEY, або створила версія Silo, яка не фіксувала, що потрібно для її перевірки. Будь-хто, хто міг змінити файл, міг змінити й те, що з нього відновлюється. Відкривайте її, лише якщо довіряєте її джерелу. Налаштування, що під’єднуються до зовнішніх сервісів, і налаштування плагінів ніколи з неї не відновлюються."
+      "value": "Її завантажили вручну, або записали з іншим SECRET_KEY, або створила версія CouchNight, яка не фіксувала, що потрібно для її перевірки. Будь-хто, хто міг змінити файл, міг змінити й те, що з нього відновлюється. Відкривайте її, лише якщо довіряєте її джерелу. Налаштування, що під’єднуються до зовнішніх сервісів, і налаштування плагінів ніколи з неї не відновлюються."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -22528,7 +22564,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo зберігає "
+              "value": "CouchNight зберігає "
             },
             {
               "type": 1,
@@ -22544,7 +22580,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo зберігає "
+              "value": "CouchNight зберігає "
             },
             {
               "type": 1,
@@ -22560,7 +22596,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo зберігає "
+              "value": "CouchNight зберігає "
             },
             {
               "type": 1,
@@ -22576,7 +22612,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo зберігає "
+              "value": "CouchNight зберігає "
             },
             {
               "type": 1,
@@ -23380,7 +23416,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Не вдалося прочитати налаштування резервного копіювання. Переконайтеся, що Silo працює, і спробуйте ще раз."
+      "value": "Не вдалося прочитати налаштування резервного копіювання. Переконайтеся, що CouchNight працює, і спробуйте ще раз."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -23626,7 +23662,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Версія Silo"
+      "value": "Версія CouchNight"
     }
   ],
   "web.admin.backups.table.size": [
@@ -23758,7 +23794,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Використовуйте файл набору для відновлення. Його можна отримати кнопкою «Завантажити» на сторінці «Резервні копії» будь-якого сервера Silo."
+      "value": "Використовуйте файл набору для відновлення. Його можна отримати кнопкою «Завантажити» на сторінці «Резервні копії» будь-якого сервера CouchNight."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -23984,7 +24020,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Сервер не відповів. Переконайтеся, що Silo працює."
+      "value": "Сервер не відповів. Переконайтеся, що CouchNight працює."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -24040,7 +24076,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -24112,13 +24148,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Цю резервну копію створено новішою версією Silo"
+      "value": "Цю резервну копію створено новішою версією CouchNight"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Використовуйте файл restore-set.tar, отриманий кнопкою «Завантажити» на сторінці «Резервні копії» сервера Silo."
+      "value": "Використовуйте файл restore-set.tar, отриманий кнопкою «Завантажити» на сторінці «Резервні копії» сервера CouchNight."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -24292,7 +24328,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -26248,7 +26284,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo завантажить вибраний знімок безпосередньо з налаштованого робочого бакета S3."
+      "value": "CouchNight завантажить вибраний знімок безпосередньо з налаштованого робочого бакета S3."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -26338,7 +26374,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo завантажить його на сервері перед імпортом."
+      "value": ". CouchNight завантажить його на сервері перед імпортом."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -27886,7 +27922,7 @@
             },
             {
               "type": 0,
-              "value": " входитиме за допомогою цього облікового запису постачальника. Як аварійний обліковий запис він зберігає свій пароль Silo."
+              "value": " входитиме за допомогою цього облікового запису постачальника. Як аварійний обліковий запис він зберігає свій пароль CouchNight."
             }
           ]
         },
@@ -27898,7 +27934,7 @@
             },
             {
               "type": 0,
-              "value": " входитиме за допомогою цього облікового запису постачальника. Пароль Silo також збережеться."
+              "value": " входитиме за допомогою цього облікового запису постачальника. Пароль CouchNight також збережеться."
             }
           ]
         },
@@ -28004,7 +28040,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Точний ідентифікатор особи в постачальника, як його зберігає Silo. OpenID Connect: видавець і суб’єкт, з’єднані символом | (Entra ID: ID клієнта й ID об’єкта). LDAP: унікальний ID у каталозі, наприклад entryUUID або objectGUID. Silo ніколи не зіставляє за іменем чи електронною поштою."
+      "value": "Точний ідентифікатор особи в постачальника, як його зберігає CouchNight. OpenID Connect: видавець і суб’єкт, з’єднані символом | (Entra ID: ID клієнта й ID об’єкта). LDAP: унікальний ID у каталозі, наприклад entryUUID або objectGUID. CouchNight ніколи не зіставляє за іменем чи електронною поштою."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -28042,7 +28078,7 @@
     },
     {
       "type": 0,
-      "value": " не може ввійти за паролем Silo."
+      "value": " не може ввійти за паролем CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -28056,7 +28092,7 @@
     },
     {
       "type": 0,
-      "value": " може ввійти за паролем Silo."
+      "value": " може ввійти за паролем CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -28108,7 +28144,7 @@
     },
     {
       "type": 0,
-      "value": " не зможе ввійти за паролем Silo, доки його не ввімкнуть знову."
+      "value": " не зможе ввійти за паролем CouchNight, доки його не ввімкнуть знову."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -28159,6 +28195,87 @@
               "value": " більше не зможе ввійти за допомогою цього облікового запису постачальника."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " більше не зможе ввійти за допомогою цього облікового запису постачальника. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " не зможе ввійти, доки ви не встановите пароль або знову не під’єднаєте постачальника."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " більше не зможе ввійти за допомогою цього облікового запису постачальника."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Ключі застосунку CouchNight облікового запису "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": ", прив’язані до цього облікового запису постачальника, буде вилучено, а на цих пристроях буде виконано вихід."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Якщо в облікового запису "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " є ключі застосунку CouchNight, прив’язані до цього облікового запису постачальника, їх буде вилучено, а на цих пристроях буде виконано вихід."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -28598,7 +28715,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo зберігає від 1 до "
+      "value": "; CouchNight зберігає від 1 до "
     },
     {
       "type": 1,
@@ -28684,7 +28801,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo зберігає не більше "
+      "value": "; CouchNight зберігає не більше "
     },
     {
       "type": 1,
@@ -28752,7 +28869,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Модель розпізнавання мовлення не повертає сегменти з часовими мітками, а Silo потрібні вони для створення субтитрів. Виберіть модель, яка підтримує часові мітки сегментів, наприклад whisper-1 в OpenAI."
+      "value": "Модель розпізнавання мовлення не повертає сегменти з часовими мітками, а CouchNight потрібні вони для створення субтитрів. Виберіть модель, яка підтримує часові мітки сегментів, наприклад whisper-1 в OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -28880,13 +28997,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo не вдалося зв’язатися з постачальником текстового ШІ. Перевірте базовий URL постачальника й те, чи може цей сервер до нього під’єднатися."
+      "value": "CouchNight не вдалося зв’язатися з постачальником текстового ШІ. Перевірте базовий URL постачальника й те, чи може цей сервер до нього під’єднатися."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Текстова модель повернула відповідь, яку Silo не може використати. Виберіть іншу модель."
+      "value": "Текстова модель повернула відповідь, яку CouchNight не може використати. Виберіть іншу модель."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -30803,6 +30920,18 @@
       "value": "Створює мініатюри, які плеєри показують під час перемотування, у налаштованому публічному сховищі ресурсів. Файли обробляються у фоні з низьким пріоритетом. Якщо вимкнути цей параметр, мініатюри бібліотеки буде видалено."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Створювати відсутні попередні перегляди за допомогою FFmpeg"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Спершу використовуються наявні супровідні файли .trickplay і .bif поруч із медіафайлами. Вимкніть це, щоб лише імпортувати супровідні файли й не створювати попередні перегляди за допомогою FFmpeg."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -30830,7 +30959,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Франшизи з’являться, коли Silo визначить колекції ваших фільмів. Це відбувається у фоні після збереження."
+      "value": "Франшизи з’являться, коли CouchNight визначить колекції ваших фільмів. Це відбувається у фоні після збереження."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -31744,7 +31873,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo сканує ці папки на наявність медіа й відстежує в них зміни."
+      "value": "CouchNight сканує ці папки на наявність медіа й відстежує в них зміни."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -33542,7 +33671,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo завершить роботу. Він запуститься сам, лише якщо його перезапустить менеджер служб, як-от Docker чи systemd; інакше запустіть його знову самостійно. Активні потоки буде перервано."
+      "value": "CouchNight завершить роботу. Він запуститься сам, лише якщо його перезапустить менеджер служб, як-от Docker чи systemd; інакше запустіть його знову самостійно. Активні потоки буде перервано."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -33560,7 +33689,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo завершує роботу для перезапуску."
+      "value": "CouchNight завершує роботу для перезапуску."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -35857,6 +35986,64 @@
       "value": "Адміністрування: користувачі"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " очікує супровідного файлу"
+            }
+          ]
+        },
+        "few": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " очікують супровідного файлу"
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " очікують супровідного файлу"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " очікують супровідного файлу"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -36059,6 +36246,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "лише супровідні файли"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -36271,6 +36464,42 @@
     {
       "type": 0,
       "value": "Плеєри використовують поточні мініатюри, доки нові не будуть готові."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Очікує супровідного файлу"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Недійсний супровідний файл"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Супровідний файл застарів"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Створено"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Супровідний файл (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Супровідний файл (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -38516,7 +38745,7 @@
     },
     {
       "type": 0,
-      "value": ". Інші пристрої цього облікового запису залишаться з виконаним входом. Клієнт зможе знову ввійти за допомогою пароля облікового запису."
+      "value": ". Інші пристрої цього облікового запису залишаться з виконаним входом. Клієнт зможе знову ввійти."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -40656,7 +40885,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Процес Silo"
+      "value": "Процес CouchNight"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -44988,7 +45217,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45004,7 +45233,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45020,7 +45249,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45036,7 +45265,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45062,7 +45291,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45086,7 +45315,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45110,7 +45339,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -45134,7 +45363,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Застосунок Silo на "
+              "value": "Застосунок CouchNight на "
             },
             {
               "type": 1,
@@ -46382,7 +46611,7 @@
     },
     {
       "type": 0,
-      "value": ". Коли ліміт перевищено, Silo видаляє кешовані файли раніше, починаючи з тих, що використовувалися найдавніше. Файли, на які ще чекає пристрій, залишаються."
+      "value": ". Коли ліміт перевищено, CouchNight видаляє кешовані файли раніше, починаючи з тих, що використовувалися найдавніше. Файли, на які ще чекає пристрій, залишаються."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -50790,7 +51019,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Пристрій досі чекає на цей файл. Якщо його видалити, Silo знову підготує його для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
+              "value": "Пристрій досі чекає на цей файл. Якщо його видалити, CouchNight знову підготує його для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
             }
           ]
         },
@@ -50798,7 +51027,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, Silo знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
+              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, CouchNight знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
             }
           ]
         },
@@ -50806,7 +51035,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, Silo знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
+              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, CouchNight знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
             }
           ]
         },
@@ -50814,7 +51043,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, Silo знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
+              "value": "Пристрої досі чекають на ці файли. Якщо їх видалити, CouchNight знову підготує їх для цих пристроїв. Щоб звільнити місце остаточно, натомість відкличте завантаження на вкладці «Копії на пристроях»."
             }
           ]
         }
@@ -52522,7 +52751,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo не має записів про ці файли, тож очищення ніколи їх не видаляє."
+      "value": "CouchNight не має записів про ці файли, тож очищення ніколи їх не видаляє."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -52770,7 +52999,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "За записами Silo – "
+      "value": "За записами CouchNight – "
     },
     {
       "type": 1,
@@ -52792,13 +53021,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Вміст диска збігається із записами Silo"
+      "value": "Вміст диска збігається із записами CouchNight"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Вміст диска збігається із записами Silo · виміряно "
+      "value": "Вміст диска збігається із записами CouchNight · виміряно "
     },
     {
       "type": 1,
@@ -52808,7 +53037,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "За записами Silo – "
+      "value": "За записами CouchNight – "
     },
     {
       "type": 1,
@@ -53330,7 +53559,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "немає в записах Silo"
+      "value": "немає в записах CouchNight"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -53382,7 +53611,7 @@
             },
             {
               "type": 0,
-              "value": " файл. Silo спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
+              "value": " файл. CouchNight спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
             }
           ]
         },
@@ -53406,7 +53635,7 @@
             },
             {
               "type": 0,
-              "value": " файли. Silo спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
+              "value": " файли. CouchNight спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
             }
           ]
         },
@@ -53430,7 +53659,7 @@
             },
             {
               "type": 0,
-              "value": " файлів. Silo спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
+              "value": " файлів. CouchNight спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
             }
           ]
         },
@@ -53454,7 +53683,7 @@
             },
             {
               "type": 0,
-              "value": " файлу. Silo спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
+              "value": " файлу. CouchNight спершу ще раз перегляне каталог і видалить лише файли, яких немає в жодному записі підготовлених файлів і в які протягом години нічого не записувалося."
             }
           ]
         }
@@ -54149,6 +54378,12 @@
       "value": "Профіль"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Прогрес"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -54183,6 +54418,12 @@
     {
       "type": 0,
       "value": "Журнали сеансу"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Назад до об’єднаного відтворення"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -54293,6 +54534,12 @@
       "value": "Час перегляду"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Переглянути"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -54377,6 +54624,12 @@
       "value": "Чому не відбулося пряме відтворення"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Сеанси в цьому відтворенні"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -54387,6 +54640,126 @@
     {
       "type": 0,
       "value": "Час і прогрес перегляду"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Показано перші "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " з "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": " сеансів у цьому відтворенні."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "У цьому відтворенні "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеанс. Відомості про потік, пристрій і маршрут нижче стосуються його."
+            }
+          ]
+        },
+        "few": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Це відтворення охоплює "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеанси. Відомості про потік, пристрій і маршрут нижче стосуються його основного сеансу; виберіть будь-який сеанс нижче, щоб переглянути його окремо."
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Це відтворення охоплює "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансів. Відомості про потік, пристрій і маршрут нижче стосуються його основного сеансу; виберіть будь-який сеанс нижче, щоб переглянути його окремо."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Це відтворення охоплює "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансу. Відомості про потік, пристрій і маршрут нижче стосуються його основного сеансу; виберіть будь-який сеанс нижче, щоб переглянути його окремо."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Завершено"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Спосіб"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Розпочато"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Переглянуто"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -54615,6 +54988,12 @@
       "value": "Усі мережі"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Усі медіа"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -54651,6 +55030,24 @@
       "value": "Завершені"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Епізоди"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Сховати <30 с"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Сховати незавершені сеанси, коротші за 30 секунд"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -54661,6 +55058,12 @@
     {
       "type": 0,
       "value": "Віддалена"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Фільми"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -54915,6 +55318,12 @@
       "value": "Нещодавні відтворення"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Субтитри вшито у відео"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -54935,6 +55344,80 @@
     {
       "type": 0,
       "value": "Оцінка (записано до того, як почали відстежувати точний час перегляду)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Об’єднано з "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансу"
+            }
+          ]
+        },
+        "few": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Об’єднано з "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансів"
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Об’єднано з "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансів"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Об’єднано з "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " сеансу"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -54967,6 +55450,12 @@
       "value": "Частково"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Прогрес відтворення"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -54977,16 +55466,116 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " обліковий запис"
+            }
+          ]
+        },
+        "few": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " облікові записи"
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " облікових записів"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " облікового запису"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Завершено"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 0,
+      "value": "завершено: "
+    },
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " · частково: "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Частково"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Усього відтворень"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Усього сеансів"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Унікальні профілі"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Унікальні назви"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -55005,6 +55594,24 @@
     {
       "type": 0,
       "value": "Історія відтворення"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Вигляд історії"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Відтворення"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Усі сеанси"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -55090,7 +55697,7 @@
     },
     {
       "type": 0,
-      "value": " з користувачем і профілем Silo:"
+      "value": " з користувачем і профілем CouchNight:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -55152,7 +55759,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Користувач Silo"
+      "value": "Користувач CouchNight"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -55364,7 +55971,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Користувач Silo"
+      "value": "Користувач CouchNight"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -55520,7 +56127,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Імпортуйте історію переглядів із зовнішніх серверів у профілі користувачів Silo."
+      "value": "Імпортуйте історію переглядів із зовнішніх серверів у профілі користувачів CouchNight."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -55538,7 +56145,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo читає історію відтворення цього сервера, у якій записано, що саме людина переглянула до кінця і коли. Нічого іншого Silo не бачить, тому не імпортується:"
+      "value": "CouchNight читає історію відтворення цього сервера, у якій записано, що саме людина переглянула до кінця і коли. Нічого іншого CouchNight не бачить, тому не імпортується:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -56536,7 +57143,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Цей ключ використовується, щоб відкрити список користувачів на сервері й імпортувати їхню історію переглядів у Silo."
+      "value": "Цей ключ використовується, щоб відкрити список користувачів на сервері й імпортувати їхню історію переглядів у CouchNight."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -56800,7 +57407,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Повернути на цю сторінку ряди, з якими Silo починає роботу."
+      "value": "Повернути на цю сторінку ряди, з якими CouchNight починає роботу."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -57310,7 +57917,7 @@
     },
     {
       "type": 0,
-      "value": ": можливо, сторінку відновлено, але Silo не вдалося це підтвердити. Перезавантажте її, щоб перевірити."
+      "value": ": можливо, сторінку відновлено, але CouchNight не вдалося це підтвердити. Перезавантажте її, щоб перевірити."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -59464,19 +60071,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Застосунки Silo"
+      "value": "Застосунки CouchNight"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Сеанси з власних застосунків Silo і з застосунків, що під’єднуються через сумісність із Jellyfin"
+      "value": "Сеанси з власних застосунків CouchNight і з застосунків, що під’єднуються через сумісність із Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Застосунки Silo і застосунки Jellyfin"
+      "value": "Застосунки CouchNight і застосунки Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -63220,7 +63827,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo більше не намагатиметься його зіставити. Ви можете відновити його в поданні «Ігноровані»."
+      "value": "CouchNight більше не намагатиметься його зіставити. Ви можете відновити його в поданні «Ігноровані»."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -63484,7 +64091,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Елемент знову в списку незіставлених, і Silo спробує зіставити його ще раз."
+      "value": "Елемент знову в списку незіставлених, і CouchNight спробує зіставити його ще раз."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -63590,7 +64197,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Позначити цей елемент як навмисно незіставлений: Silo перестане намагатися його зіставити й перемістить у подання «Ігноровані»"
+      "value": "Позначити цей елемент як навмисно незіставлений: CouchNight перестане намагатися його зіставити й перемістить у подання «Ігноровані»"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -63612,7 +64219,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Повернути цей елемент до списку незіставлених, щоб Silo знову спробував його зіставити"
+      "value": "Повернути цей елемент до списку незіставлених, щоб CouchNight знову спробував його зіставити"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -67064,13 +67671,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "ОЗП процесу Silo"
+      "value": "ОЗП процесу CouchNight"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Резидентна пам’ять цього процесу Silo, зокрема нативні виділення та спільні відображення. Пам’ять дочірніх процесів враховується окремо; якщо відняти купу Go, точного обсягу нативної пам’яті не отримати."
+      "value": "Резидентна пам’ять цього процесу CouchNight, зокрема нативні виділення та спільні відображення. Пам’ять дочірніх процесів враховується окремо; якщо відняти купу Go, точного обсягу нативної пам’яті не отримати."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -68151,7 +68758,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Цей плагін не встановлено, а Silo не вдалося прочитати каталог, щоб його знайти."
+      "value": "Цей плагін не встановлено, а CouchNight не вдалося прочитати каталог, щоб його знайти."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -68175,7 +68782,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo не вдалося прочитати встановлені плагіни. Спробуйте ще раз за мить."
+      "value": "CouchNight не вдалося прочитати встановлені плагіни. Спробуйте ще раз за мить."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -68265,7 +68872,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Цей плагін не встановлено, і його немає в жодному каталозі, доступному для Silo."
+      "value": "Цей плагін не встановлено, і його немає в жодному каталозі, доступному для CouchNight."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -68305,7 +68912,7 @@
     },
     {
       "type": 0,
-      "value": " Схвалені плагіни спільноти вимкнено, тому Silo не шукає нових версій "
+      "value": " Схвалені плагіни спільноти вимкнено, тому CouchNight не шукає нових версій "
     },
     {
       "type": 1,
@@ -68385,7 +68992,7 @@
     },
     {
       "type": 0,
-      "value": ", вимкнено, тому Silo не шукає нових версій "
+      "value": ", вимкнено, тому CouchNight не шукає нових версій "
     },
     {
       "type": 1,
@@ -68457,7 +69064,7 @@
     },
     {
       "type": 0,
-      "value": " Репозиторій плагіна вимкнено, тому Silo не шукає нових версій "
+      "value": " Репозиторій плагіна вимкнено, тому CouchNight не шукає нових версій "
     },
     {
       "type": 1,
@@ -68579,7 +69186,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68613,7 +69220,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68647,7 +69254,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68681,7 +69288,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68725,7 +69332,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68767,7 +69374,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68809,7 +69416,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68851,7 +69458,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68903,7 +69510,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68937,7 +69544,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -68971,7 +69578,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -69005,7 +69612,7 @@
             },
             {
               "type": 0,
-              "value": " Silo перезапускав його "
+              "value": " CouchNight перезапускав його "
             },
             {
               "type": 1,
@@ -69043,7 +69650,7 @@
     },
     {
       "type": 0,
-      "value": " Silo спробує знову, коли плагін знадобиться наступного разу."
+      "value": " CouchNight спробує знову, коли плагін знадобиться наступного разу."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -69079,7 +69686,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo зупинить плагін, а потім видалить його інсталяцію, конфігурацію та встановлені файли. Цю дію не можна скасувати."
+      "value": "CouchNight зупинить плагін, а потім видалить його інсталяцію, конфігурацію та встановлені файли. Цю дію не можна скасувати."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -69115,7 +69722,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo не вдалося оновити "
+          "value": "CouchNight не вдалося оновити "
         },
         {
           "type": 1,
@@ -69715,7 +70322,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Додавайте до Silo джерела метаданих, маркери відтворення, маршрутизацію запитів і синхронізацію переглядів."
+      "value": "Додавайте до CouchNight джерела метаданих, маркери відтворення, маршрутизацію запитів і синхронізацію переглядів."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -69939,7 +70546,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Звідки Silo бере плагіни."
+      "value": "Звідки CouchNight бере плагіни."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -70235,7 +70842,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Він не пов’язаний із жодним із ваших каталогів, тому Silo не може перевірити його чи наявність оновлень. Запускайте його, лише якщо довіряєте його джерелу. Щоб оновити його, завантажте нову версію."
+      "value": "Він не пов’язаний із жодним із ваших каталогів, тому CouchNight не може перевірити його чи наявність оновлень. Запускайте його, лише якщо довіряєте його джерелу. Щоб оновити його, завантажте нову версію."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -70765,7 +71372,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Спершу запустіть операцію «Ембединги», щоб Silo мав вектори бібліотеки для порівняння."
+      "value": "Спершу запустіть операцію «Ембединги», щоб CouchNight мав вектори бібліотеки для порівняння."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -71279,7 +71886,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo прив’язується до першої використаної моделі ембедингів, щоб усі збережені ембединги залишалися сумісними."
+      "value": "CouchNight прив’язується до першої використаної моделі ембедингів, щоб усі збережені ембединги залишалися сумісними."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -73813,7 +74420,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Це типовий макет, який відповідає типовим налаштуванням Silo, доки ви його не зміните."
+      "value": "Це типовий макет, який відповідає типовим налаштуванням CouchNight, доки ви його не зміните."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -73925,13 +74532,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Сторінка «Огляд» для всіх повернеться до рядів, з якими починає Silo."
+      "value": "Сторінка «Огляд» для всіх повернеться до рядів, з якими починає CouchNight."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Сторінка знову відповідатиме типовим налаштуванням Silo, доки ви її не зміните."
+      "value": "Сторінка знову відповідатиме типовим налаштуванням CouchNight, доки ви її не зміните."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -75225,7 +75832,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Вставте публічний список із themoviedb.org. Silo перечитує його приблизно кожні 12 годин."
+      "value": "Вставте публічний список із themoviedb.org. CouchNight перечитує його приблизно кожні 12 годин."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -76155,7 +76762,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Не вдалося передати команду призупинення безпосередньо програвачу. Натомість Silo незабаром завершить сеанс."
+      "value": "Не вдалося передати команду призупинення безпосередньо програвачу. Натомість CouchNight незабаром завершить сеанс."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -76205,7 +76812,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ваш попередній запит на призупинення вже прийнято. Silo не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Призупинити» ще раз."
+              "value": "Ваш попередній запит на призупинення вже прийнято. CouchNight не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Призупинити» ще раз."
             }
           ]
         },
@@ -76213,7 +76820,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ваш попередній запит на відновлення вже прийнято. Silo не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Відновити» ще раз."
+              "value": "Ваш попередній запит на відновлення вже прийнято. CouchNight не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Відновити» ще раз."
             }
           ]
         },
@@ -76221,7 +76828,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ваш попередній запит на зупинення вже прийнято. Silo не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Зупинити» ще раз."
+              "value": "Ваш попередній запит на зупинення вже прийнято. CouchNight не вдалося зв’язатися з програвачем, тому завершення сеансу заплановано. Щоб надіслати нову команду, виберіть «Зупинити» ще раз."
             }
           ]
         }
@@ -76231,7 +76838,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Не вдалося передати команду відновлення безпосередньо програвачу. Натомість Silo незабаром завершить сеанс."
+      "value": "Не вдалося передати команду відновлення безпосередньо програвачу. Натомість CouchNight незабаром завершить сеанс."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -76243,7 +76850,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Не вдалося передати команду зупинення безпосередньо програвачу. Натомість Silo незабаром завершить сеанс."
+      "value": "Не вдалося передати команду зупинення безпосередньо програвачу. Натомість CouchNight незабаром завершить сеанс."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -76255,7 +76862,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Не вдалося передати команду завершення безпосередньо програвачу. Натомість Silo незабаром завершить сеанс."
+      "value": "Не вдалося передати команду завершення безпосередньо програвачу. Натомість CouchNight незабаром завершить сеанс."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -76497,7 +77104,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Завершіть протягом десяти хвилин. Silo надійно зберігає облікові дані під’єднаного облікового запису на вашому сервері."
+      "value": "Завершіть протягом десяти хвилин. CouchNight надійно зберігає облікові дані під’єднаного облікового запису на вашому сервері."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -76553,7 +77160,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Вилучено із Silo, але ChatGPT не зміг підтвердити від’єднання. Перевірте налаштування використання ChatGPT, щоб відкликати доступ там."
+      "value": "Вилучено із CouchNight, але ChatGPT не зміг підтвердити від’єднання. Перевірте налаштування використання ChatGPT, щоб відкликати доступ там."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -76645,7 +77252,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Відкрийте ChatGPT і дозвольте Silo використовувати ваш план."
+      "value": "Відкрийте ChatGPT і дозвольте CouchNight використовувати ваш план."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -76685,7 +77292,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Відповідні текстові запити до ШІ в Silo використовують ваш план ChatGPT. Керувати доступом Silo й лімітами використання можна в налаштуваннях ChatGPT."
+      "value": "Відповідні текстові запити до ШІ в CouchNight використовують ваш план ChatGPT. Керувати доступом CouchNight й лімітами використання можна в налаштуваннях ChatGPT."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -77119,7 +77726,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Укажіть URL-адресу, доступну для Silo. У Docker localhost вказує на сам контейнер Silo."
+      "value": "Укажіть URL-адресу, доступну для CouchNight. У Docker localhost вказує на сам контейнер CouchNight."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -78301,7 +78908,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Скидає типові налаштування значків для всього сервера до вбудованих у Silo. Основний перемикач значків не зміниться, і нічого не буде застосовано, доки ви не збережете зміни."
+      "value": "Скидає типові налаштування значків для всього сервера до вбудованих у CouchNight. Основний перемикач значків не зміниться, і нічого не буде застосовано, доки ви не збережете зміни."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -78503,7 +79110,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Типово – папка, якою керує Silo."
+      "value": "Типово – папка, якою керує CouchNight."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -79113,7 +79720,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Через нього Silo надсилає запрошення, листи для скидання пароля та сповіщення."
+      "value": "Через нього CouchNight надсилає запрошення, листи для скидання пароля та сповіщення."
     }
   ],
   "web.admin.settings.email.password": [
@@ -79281,7 +79888,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Дозволяє застосункам Silo в тій самій мережі автоматично знаходити цей сервер. Потрібна підтримка multicast у мережі (використовуйте режим host у Docker, а не типовий bridge)."
+      "value": "Дозволяє застосункам CouchNight в тій самій мережі автоматично знаходити цей сервер. Потрібна підтримка multicast у мережі (використовуйте режим host у Docker, а не типовий bridge)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -79305,7 +79912,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "HTTPS-адреса для доступу до Silo. Потрібна для з’єднань WebSocket, переспрямувань під час входу й посилань у листах."
+      "value": "HTTPS-адреса для доступу до CouchNight. Потрібна для з’єднань WebSocket, переспрямувань під час входу й посилань у листах."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -79907,7 +80514,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo надсилає посилання електронною поштою. Ви також можете його скопіювати."
+      "value": "CouchNight надсилає посилання електронною поштою. Ви також можете його скопіювати."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -80871,7 +81478,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Не вдалося зв’язатися з постачальником; Silo спробує ще раз під час наступного оновлення"
+      "value": "Не вдалося зв’язатися з постачальником; CouchNight спробує ще раз під час наступного оновлення"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -80919,7 +81526,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Цей обліковий запис постачальника вже під’єднано до іншого облікового запису Silo. Спершу від’єднайте його там."
+      "value": "Цей обліковий запис постачальника вже під’єднано до іншого облікового запису CouchNight. Спершу від’єднайте його там."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -81061,7 +81668,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Скільки зображень оформлення Silo кодує одночасно. 0 – по одному на ядро процесора."
+      "value": "Скільки зображень оформлення CouchNight кодує одночасно. 0 – по одному на ядро процесора."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -81085,7 +81692,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Скільки елементів Silo зіставляє з постачальниками метаданих одночасно."
+      "value": "Скільки елементів CouchNight зіставляє з постачальниками метаданих одночасно."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -81127,7 +81734,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Скільки файлів Silo читає одночасно."
+      "value": "Скільки файлів CouchNight читає одночасно."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -81467,7 +82074,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo використовує мітку з найвищою впевненістю. Коли два постачальники однаково впевнені, перевага надається меншому числу."
+      "value": "CouchNight використовує мітку з найвищою впевненістю. Коли два постачальники однаково впевнені, перевага надається меншому числу."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -82675,7 +83282,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Доступ до Silo через вашу мережу "
+      "value": "Доступ до CouchNight через вашу мережу "
     },
     {
       "type": 1,
@@ -82899,7 +83506,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Типові налаштування Silo"
+      "value": "Типові налаштування CouchNight"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -83003,7 +83610,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Виберіть, куди Silo надсилає сповіщення. Будь-який канал можна налаштувати перед увімкненням."
+      "value": "Виберіть, куди CouchNight надсилає сповіщення. Будь-який канал можна налаштувати перед увімкненням."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -83209,7 +83816,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo ніколи не під’єднується до шлюзу, а лише надсилає особисті повідомлення."
+      "value": " – CouchNight ніколи не під’єднується до шлюзу, а лише надсилає особисті повідомлення."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -83549,7 +84156,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Поштовий сервер ще не налаштовано. Silo не може надсилати листи, доки ви не налаштуєте його в розділі "
+      "value": "Поштовий сервер ще не налаштовано. CouchNight не може надсилати листи, доки ви не налаштуєте його в розділі "
     },
     {
       "type": 8,
@@ -83751,13 +84358,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Термін дії облікових даних невідомий. Silo оновлює їх автоматично."
+      "value": "Термін дії облікових даних невідомий. CouchNight оновлює їх автоматично."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Термін дії облікових даних минув. Silo поновить їх перед наступним push-сповіщенням."
+      "value": "Термін дії облікових даних минув. CouchNight поновить їх перед наступним push-сповіщенням."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -83771,7 +84378,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo поновлює їх автоматично."
+      "value": ". CouchNight поновлює їх автоматично."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -83783,7 +84390,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Ще не зареєстровано. Silo реєструється автоматично під час першого push-сповіщення."
+      "value": "Ще не зареєстровано. CouchNight реєструється автоматично під час першого push-сповіщення."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -83991,7 +84598,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo припинить надсилати події сервера до цього каналу. Цю дію не можна скасувати."
+      "value": "CouchNight припинить надсилати події сервера до цього каналу. Цю дію не можна скасувати."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -84623,7 +85230,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Для непов’язаних облікових записів натомість показується ім’я користувача Silo."
+      "value": "Для непов’язаних облікових записів натомість показується ім’я користувача CouchNight."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -84849,7 +85456,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Режим «Авто» вибирає найкращий пристрій. Якщо не вдається запустити транскодування на GPU, Silo спробує декодування на CPU з кодуванням на GPU, перш ніж перейти на програмне транскодування."
+      "value": "Режим «Авто» вибирає найкращий пристрій. Якщо не вдається запустити транскодування на GPU, CouchNight спробує декодування на CPU з кодуванням на GPU, перш ніж перейти на програмне транскодування."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -84939,7 +85546,7 @@
     },
     {
       "type": 0,
-      "value": " потрібно запускати Silo безпосередньо в macOS, а не в Docker"
+      "value": " потрібно запускати CouchNight безпосередньо в macOS, а не в Docker"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -85123,7 +85730,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Онлайн-мітки мають пріоритет – Silo пропускає локальне виявлення, якщо онлайн-мітку вступу чи титрів уже збережено. Локальне виявлення використовує CPU."
+      "value": "Онлайн-мітки мають пріоритет – CouchNight пропускає локальне виявлення, якщо онлайн-мітку вступу чи титрів уже збережено. Локальне виявлення використовує CPU."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -85159,7 +85766,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo зберігає мітки від увімкнених постачальників, як-от TheIntroDB. Завдання «Синхронізувати онлайн-мітки» типово щодня о 03:00 (за часом сервера) отримує відсутні мітки й оновлює збережені."
+      "value": "CouchNight зберігає мітки від увімкнених постачальників, як-от TheIntroDB. Завдання «Синхронізувати онлайн-мітки» типово щодня о 03:00 (за часом сервера) отримує відсутні мітки й оновлює збережені."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -85195,7 +85802,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Завершує призупинені сеанси відео в застосунках Silo, щоб звільнити потоки й транскодування; відтворення продовжиться з того самого місця. Не впливає на «Дивитися разом», трансляцію на інші пристрої та аудіокниги. 0–1440 (0 вимикає цю функцію)."
+      "value": "Завершує призупинені сеанси відео в застосунках CouchNight, щоб звільнити потоки й транскодування; відтворення продовжиться з того самого місця. Не впливає на «Дивитися разом», трансляцію на інші пристрої та аудіокниги. 0–1440 (0 вимикає цю функцію)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -85651,7 +86258,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Якщо вимкнено, Silo ніколи не перекодовує відео, проте все одно перепаковує файли й перетворює аудіо, коли це потрібно пристрою."
+      "value": "Якщо вимкнено, CouchNight ніколи не перекодовує відео, проте все одно перепаковує файли й перетворює аудіо, коли це потрібно пристрою."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -86005,7 +86612,7 @@
     },
     {
       "type": 0,
-      "value": " і вилучає збережені облікові дані. Після збереження Silo покаже, чи застосував цей сервер зміну; інші сервери можуть усе ще використовувати старі налаштування."
+      "value": " і вилучає збережені облікові дані. Після збереження CouchNight покаже, чи застосував цей сервер зміну; інші сервери можуть усе ще використовувати старі налаштування."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -86373,7 +86980,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Замінює номер бази даних в URL-адресі. Кожному серверу Silo, який спільно використовує Redis, потрібен власний номер."
+      "value": "Замінює номер бази даних в URL-адресі. Кожному серверу CouchNight, який спільно використовує Redis, потрібен власний номер."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -89391,7 +89998,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Виберіть, як Silo визначає сервер для кожного запиту. Зміни зберігаються одразу."
+      "value": "Виберіть, як CouchNight визначає сервер для кожного запиту. Зміни зберігаються одразу."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -89539,7 +90146,7 @@
     },
     {
       "type": 0,
-      "value": " Silo використовує ваші розширені правила, доки ви не перейдете в режим «Розширена» або не вилучите сервер."
+      "value": " CouchNight використовує ваші розширені правила, доки ви не перейдете в режим «Розширена» або не вилучите сервер."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -89711,7 +90318,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo припинить надсилати запити на цей сервер, а всі з’єднання Autoscan, які спільно його використовують, втратять дані під’єднання."
+      "value": "CouchNight припинить надсилати запити на цей сервер, а всі з’єднання Autoscan, які спільно його використовують, втратять дані під’єднання."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -89723,7 +90330,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для серіалів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер."
+              "value": "CouchNight припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для серіалів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер."
             }
           ]
         },
@@ -89731,7 +90338,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для фільмів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер."
+              "value": "CouchNight припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для фільмів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер."
             }
           ]
         }
@@ -89767,7 +90374,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo надсилає сюди схвалені запити відповідно до ваших налаштувань маршрутизації."
+      "value": "CouchNight надсилає сюди схвалені запити відповідно до ваших налаштувань маршрутизації."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -91185,7 +91792,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Публічна URL-адреса Silo"
+      "value": "Публічна URL-адреса CouchNight"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -91407,7 +92014,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Потрібно, лише коли кілька серверів Silo використовують один Meilisearch."
+      "value": "Потрібно, лише коли кілька серверів CouchNight використовують один Meilisearch."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -91455,7 +92062,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Увімкнення цього параметра змінює формат індексу. Після збереження й перезапуску Silo автоматично перебудує індекс. Пошук за ключовими словами залишається доступним під час перебудови."
+      "value": "Увімкнення цього параметра змінює формат індексу. Після збереження й перезапуску CouchNight автоматично перебудує індекс. Пошук за ключовими словами залишається доступним під час перебудови."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -92339,7 +92946,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Паролі Silo й реєстрація, єдиний вхід і мережевий вхід."
+      "value": "Паролі CouchNight й реєстрація, єдиний вхід і мережевий вхід."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -92453,7 +93060,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Паролі Silo"
+      "value": "Паролі CouchNight"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -93449,7 +94056,7 @@
     },
     {
       "type": 0,
-      "value": " отримують обліковий запис Silo під час першого входу."
+      "value": " отримують обліковий запис CouchNight під час першого входу."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -93533,7 +94140,7 @@
     },
     {
       "type": 0,
-      "value": " для адміністратора Silo, "
+      "value": " для адміністратора CouchNight, "
     },
     {
       "type": 8,
@@ -93547,7 +94154,7 @@
     },
     {
       "type": 0,
-      "value": " для звичайного користувача. Будь-хто, хто може редагувати політику, може зробити себе адміністратором Silo. Вилучення дозволу не змінює ролей; надайте "
+      "value": " для звичайного користувача. Будь-хто, хто може редагувати політику, може зробити себе адміністратором CouchNight. Вилучення дозволу не змінює ролей; надайте "
     },
     {
       "type": 8,
@@ -93765,7 +94372,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Обліковий запис, у який входить кожен відвідувач публічної демоверсії. Поки демонстраційний режим увімкнено, невдалі спроби входу з іменами для входу цього облікового запису та його паролем Silo не зараховуються до ліміту для кожного імені, який інакше ділили б усі відвідувачі. Ліміти запитів для кожної адреси не змінюються. Залиште порожнім, щоб не вказувати жодного облікового запису."
+      "value": "Обліковий запис, у який входить кожен відвідувач публічної демоверсії. Поки демонстраційний режим увімкнено, невдалі спроби входу з іменами для входу цього облікового запису та його паролем CouchNight не зараховуються до ліміту для кожного імені, який інакше ділили б усі відвідувачі. Ліміти запитів для кожної адреси не змінюються. Залиште порожнім, щоб не вказувати жодного облікового запису."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -93797,7 +94404,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Під час першого входу під’єднується до наявного облікового запису Silo з тією самою електронною адресою, якщо постачальник позначає її як перевірену. Облікові записи адміністраторів, власника й аварійного доступу ніколи не зіставляються."
+      "value": "Під час першого входу під’єднується до наявного облікового запису CouchNight з тією самою електронною адресою, якщо постачальник позначає її як перевірену. Облікові записи адміністраторів, власника й аварійного доступу ніколи не зіставляються."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -93809,13 +94416,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Будь-хто, хто контролює електронну адресу у вашого постачальника, може перехопити контроль над обліковим записом Silo, який першим зареєструвався з нею або вказав її (Silo не перевіряє електронні адреси). Зіставлення виконує вихід із цього облікового запису на всіх пристроях і видаляє його ключі API. Вмикайте це, лише якщо ваш постачальник перевіряє кожну електронну адресу, а люди не можуть змінювати власну."
+      "value": "Будь-хто, хто контролює електронну адресу у вашого постачальника, може перехопити контроль над обліковим записом CouchNight, який першим зареєструвався з нею або вказав її (CouchNight не перевіряє електронні адреси). Зіставлення виконує вихід із цього облікового запису на всіх пристроях і видаляє його ключі API. Вмикайте це, лише якщо ваш постачальник перевіряє кожну електронну адресу, а люди не можуть змінювати власну."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Зовнішній вхід недоступний на цьому сервері. Люди можуть входити лише з паролями Silo."
+      "value": "Зовнішній вхід недоступний на цьому сервері. Люди можуть входити лише з паролями CouchNight."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -93961,7 +94568,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Паролі Silo"
+      "value": "Паролі CouchNight"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -94127,7 +94734,7 @@
     },
     {
       "type": 0,
-      "value": " підтверджує одну з цих електронних адрес під час входу, Silo під’єднує цю людину до її облікового запису."
+      "value": " підтверджує одну з цих електронних адрес під час входу, CouchNight під’єднує цю людину до її облікового запису."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -94321,7 +94928,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Автоматично створює обліковий запис Silo під час першого входу через вашого постачальника. Якщо вимкнено, увійти можуть лише вже під’єднані облікові записи Silo."
+      "value": "Автоматично створює обліковий запис CouchNight під час першого входу через вашого постачальника. Якщо вимкнено, увійти можуть лише вже під’єднані облікові записи CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -94383,7 +94990,7 @@
     },
     {
       "type": 0,
-      "value": ", не зможуть увійти, доки ви не ввімкнете його знову. Їхні облікові записи Silo та з’єднання з "
+      "value": ", не зможуть увійти, доки ви не ввімкнете його знову. Їхні облікові записи CouchNight та з’єднання з "
     },
     {
       "type": 1,
@@ -94405,7 +95012,7 @@
     },
     {
       "type": 0,
-      "value": " увійти зможуть лише адміністратори аварійного доступу. Облікові записи Silo та їхні з’єднання з "
+      "value": " увійти зможуть лише адміністратори аварійного доступу. Облікові записи CouchNight та їхні з’єднання з "
     },
     {
       "type": 1,
@@ -94437,7 +95044,7 @@
     },
     {
       "type": 0,
-      "value": " вимкнено. Входити можна лише з паролями Silo."
+      "value": " вимкнено. Входити можна лише з паролями CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -94663,13 +95270,13 @@
     },
     {
       "type": 0,
-      "value": " увімкнено. Вимкніть, щоб входити лише з паролями Silo."
+      "value": " увімкнено. Вимкніть, щоб входити лише з паролями CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Жодного постачальника входу не ввімкнено, тому люди входять із паролями Silo. Виберіть постачальника вище, щоб налаштувати його."
+      "value": "Жодного постачальника входу не ввімкнено, тому люди входять із паролями CouchNight. Виберіть постачальника вище, щоб налаштувати його."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -94685,7 +95292,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Створіть для Silo конфіденційний клієнт і додайте до нього цей URI перенаправлення."
+      "value": "Створіть для CouchNight конфіденційний клієнт і додайте до нього цей URI перенаправлення."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -94747,7 +95354,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Зареєструйте Silo у свого постачальника"
+      "value": "Зареєструйте CouchNight у свого постачальника"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -94807,7 +95414,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Лише паролі Silo."
+      "value": "Лише паролі CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -94929,7 +95536,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Введіть ім’я користувача, щоб переглянути групи й роль цієї особи в Silo. Пароль не потрібен."
+      "value": "Введіть ім’я користувача, щоб переглянути групи й роль цієї особи в CouchNight. Пароль не потрібен."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -95179,7 +95786,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Де Silo зберігає обкладинки, субтитри та інші файли бібліотеки."
+      "value": "Де CouchNight зберігає обкладинки, субтитри та інші файли бібліотеки."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -95239,7 +95846,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo перевіряє й копіює вибрані файли перед перемиканням. Якщо публічне сховище змінюється, посилання на обкладинки бібліотеки оновлюються у фоновому режимі після перезапуску. Старе сховище ніколи не видаляється автоматично."
+      "value": "CouchNight перевіряє й копіює вибрані файли перед перемиканням. Якщо публічне сховище змінюється, посилання на обкладинки бібліотеки оновлюються у фоновому режимі після перезапуску. Старе сховище ніколи не видаляється автоматично."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -95471,7 +96078,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Нові налаштування сховища збережено, але Silo не вдалося перезапуститися автоматично. Перезапустіть сервер, щоб використовувати нове сховище."
+      "value": "Нові налаштування сховища збережено, але CouchNight не вдалося перезапуститися автоматично. Перезапустіть сервер, щоб використовувати нове сховище."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -95849,25 +96456,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Збереження відкриє перенесення сховища. Можна почати з нуля або скопіювати аватари профілів, пакети діагностики й файли операцій каталогу; Silo перевірить обидва розташування перед перемиканням."
+      "value": "Збереження відкриє перенесення сховища. Можна почати з нуля або скопіювати аватари профілів, пакети діагностики й файли операцій каталогу; CouchNight перевірить обидва розташування перед перемиканням."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Збереження відкриє перенесення сховища. Можна почати з нуля або скопіювати файли з поточного розташування S3; Silo перевірить обидва розташування перед перемиканням."
+      "value": "Збереження відкриє перенесення сховища. Можна почати з нуля або скопіювати файли з поточного розташування S3; CouchNight перевірить обидва розташування перед перемиканням."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo фіксує налаштований приватний бакет під час запуску. Виберіть його, перш ніж зберігати аватари профілів, пакети діагностики чи файли операцій каталогу; щоб змінити його пізніше, знадобиться перенесення сховища."
+      "value": "CouchNight фіксує налаштований приватний бакет під час запуску. Виберіть його, перш ніж зберігати аватари профілів, пакети діагностики чи файли операцій каталогу; щоб змінити його пізніше, знадобиться перенесення сховища."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Це розташування зафіксується, щойно Silo збереже перше зображення. Завантажені постери, зображення колекцій і брендинг не можна завантажити повторно, тож виберіть бакет перед скануванням."
+      "value": "Це розташування зафіксується, щойно CouchNight збереже перше зображення. Завантажені постери, зображення колекцій і брендинг не можна завантажити повторно, тож виберіть бакет перед скануванням."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -98233,7 +98840,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Повторно зчитує заголовок MKV-файлів із субтитрами ASS, просканованих до того, як у Silo вбудовані шрифти перестали враховуватися в бітрейті, щоб ці файли не транскодувалися через бітрейт, з яким вони насправді не транслюються."
+      "value": "Повторно зчитує заголовок MKV-файлів із субтитрами ASS, просканованих до того, як у CouchNight вбудовані шрифти перестали враховуватися в бітрейті, щоб ці файли не транскодувалися через бітрейт, з яким вони насправді не транслюються."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -98257,7 +98864,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Один раз для кожного файлу зчитує перший кадр HDR-відео, просканованого до появи в Silo розпізнавання HDR10+, щоб файли HDR10+ позначалися як HDR10+, а не HDR10."
+      "value": "Один раз для кожного файлу зчитує перший кадр HDR-відео, просканованого до появи в CouchNight розпізнавання HDR10+, щоб файли HDR10+ позначалися як HDR10+, а не HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -98269,7 +98876,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Один раз для кожного файлу зчитує список доріжок MKV-файлів із текстовими субтитрами, просканованих до появи в Silo запису номерів доріжок субтитрів, щоб застосунки могли показувати вбудовані субтитри без видобування на сервері."
+      "value": "Один раз для кожного файлу зчитує список доріжок MKV-файлів із текстовими субтитрами, просканованих до появи в CouchNight запису номерів доріжок субтитрів, щоб застосунки могли показувати вбудовані субтитри без видобування на сервері."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -98677,7 +99284,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Звіряє схвалені й активні медіазапити з Radarr, Sonarr і каталогом Silo"
+      "value": "Звіряє схвалені й активні медіазапити з Radarr, Sonarr і каталогом CouchNight"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -102108,6 +102715,234 @@
     {
       "type": 0,
       "value": ")"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " не зможе ввійти в обліковий запис "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Якщо пристрій належить "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", його можна знову додати в застосунку CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Вилучити ключ"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Пристрої, на яких уже виконано вхід, працюватимуть, доки ви їх не вилучите. За допомогою цього ключа більше не можна буде додати жоден новий пристрій, а пристрої, які він додав і які ще очікують, буде відхилено. Застосунок CouchNight налаштує для "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " новий ключ, коли наступного разу буде додано пристрій із виконаним входом."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Вилучити ключ облікового запису "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Якщо вилучити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": ", на ньому одразу буде виконано вихід з облікового запису "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", а дію його ключа буде припинено: увійти з цим ключем знову не вийде. Щоб знову користуватися пристроєм, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " має повторно додати його в застосунку CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " не зможе скористатися цим схваленням, щоб увійти в обліковий запис "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Пристрої й застосунки, що входять в обліковий запис "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " через застосунок CouchNight без пароля."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Жоден пристрій не використовує застосунок CouchNight в цьому обліковому записі."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося завантажити пристрої."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Вхід через застосунок CouchNight вимкнено на цьому сервері, тому ці пристрої не можуть увійти. Ви все одно можете їх вилучити."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Змінювати пристрої іншого адміністратора або власника може лише власник сервера."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Застосунок CouchNight використовує цей ключ, щоб додавати нові пристрої облікового запису "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Налаштовано "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Немає ключа облікового запису. Застосунок CouchNight налаштує його для "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", коли наступного разу буде додано пристрій із виконаним входом."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Вилучити ключ облікового запису"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Ключ облікового запису вилучено"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Входи, схвалені "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " для пристрою, який ще не під’єднався."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Новий пристрій в обліковому записі адміністратора очікує, доки "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " не схвалить його з пристрою, на якому виконано вхід. Ви можете відхилити його тут."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Очікує схвалення"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -106250,6 +107085,12 @@
       "value": "Обліковий запис досяг ліміту профілів"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Змінено тут"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -106447,6 +107288,664 @@
     {
       "type": 0,
       "value": "Зберегти PIN-код"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Дозволити знову"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Дозволити профілю "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " повернутися на цей сервер"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Під час наступної синхронізації застосунок цієї особи зможе знову додати "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " як новий профіль без історії на цьому сервері, якщо в застосунку досі є профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": ", а в цьому обліковому записі є місце ще для одного профілю."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Знову дозволити "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Цю зміну вже очищено, або в обліковому записі "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " її знову змінено. Список актуальний."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Змінено: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Цю зміну оновлено після того, як ви її відкрили, тому нічого не очищено. Перегляньте її ще раз у списку, а потім очистіть, якщо все ще бажаєте."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Профілі змінилися під час виконання, тому нічого не змінено. Список актуальний; спробуйте ще раз, якщо все ще бажаєте."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Очистити"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Очистити й вилучити PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Очистити зміну поля «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» у профілі "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося очистити зміну."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "Поле «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» у профілі "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " повернеться до значення, яке "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " зараз успадковує, як запитує застосунок цієї особи. Зміни із застосунку знову застосовуватимуться до нього."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "Поле «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» залишиться без змін, доки застосунок наступного разу його не надішле. Після цього зміни із застосунку знову застосовуватимуться до нього."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "Профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " одразу повернеться до значення із застосунку, і зміни із застосунку знову застосовуватимуться до нього."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "Поле «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» у профілі "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " одразу повернеться до значення "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", отриманого із застосунку. Зміни із застосунку знову застосовуватимуться до нього."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "Профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " зберігатиме встановлений вами PIN, доки застосунок наступного разу не надішле PIN. Після цього зміни із застосунку знову застосовуватимуться до нього."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Застосунок надсилає профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " без PIN, тому очищення одразу вилучить установлений вами PIN. Після цього будь-хто, хто користується цим обліковим записом, зможе відкрити "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " без PIN."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Очистити зміну поля «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» у профілі "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "видалений обліковий запис"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Ці профілі надходять із застосунку, яким користується "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ". Зміна, яку ви вносите тут, залишається на цьому сервері, доки ви її не очистите. Це не блокування: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " також може змінити те саме тут."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Прибрати"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Прибрати примітку про поле «"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "» у профілі "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося прибрати примітку."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Дитячий профіль"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Вікове обмеження"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Обмеження вікового рейтингу"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Ім’я"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Зображення"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Запити"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Вимагати віковий рейтинг"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Вилучено на цьому сервері: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Застосунок не додасть його знову, доки ви цього не дозволите."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося завантажити зміни, внесені на цьому сервері."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " не може повернутися до імені "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " із застосунку, оскільки інший профіль тут уже має це ім’я. Спочатку перейменуйте той профіль, а потім знову очистіть цю зміну."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "Профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " може повернутися під час наступної синхронізації застосунку, яким користується "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", якщо профілі застосунку досі його містять."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "Профіль "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " може повернутися під час наступної синхронізації застосунку, якщо профілі застосунку досі його містять. Телефону "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " надіслано запит на синхронізацію."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Очищено. Зміна надійде в застосунок, яким користується "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", під час наступної синхронізації."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Очищено. Телефону "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " надіслано запит на синхронізацію."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Вилучено: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Це замінило встановлене вами значення."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Установлено: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 0,
+      "value": "Змінено: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "; встановлене вами значення більше не діє."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Змінено на цьому сервері"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (успадковано)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Немає зображення"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Немає"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Вимк."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Увімк."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Власне зображення"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Без PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN установлено"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Дозволено"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Заблоковано"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -107093,7 +108592,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Керуйте доступом, типовими налаштуваннями й запрошеннями для людей, які користуються Silo."
+      "value": "Керуйте доступом, типовими налаштуваннями й запрошеннями для людей, які користуються CouchNight."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -107461,7 +108960,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Задайте публічну URL-адресу Silo, щоб створювати посилання для скидання. "
+      "value": "Задайте публічну URL-адресу CouchNight, щоб створювати посилання для скидання. "
     },
     {
       "type": 8,
@@ -107611,7 +109110,7 @@
     },
     {
       "type": 0,
-      "value": " зараз не може ввійти за допомогою пароля Silo. Якщо задати пароль, вхід за паролем для цього облікового запису знову буде ввімкнено. Під’єднаний постачальник входу й далі працюватиме."
+      "value": " зараз не може ввійти за допомогою пароля CouchNight. Якщо задати пароль, вхід за паролем для цього облікового запису знову буде ввімкнено. Під’єднаний постачальник входу й далі працюватиме."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -107621,7 +109120,7 @@
     },
     {
       "type": 0,
-      "value": " зараз не може ввійти за допомогою пароля Silo. Якщо задати пароль, вхід за паролем для цього облікового запису знову буде ввімкнено. Під’єднаний постачальник входу й далі працюватиме. Вхід за паролем вимкнено для сервера, тож пароль працюватиме лише після того, як його знову ввімкнуть у розділі «Налаштування → Вхід»."
+      "value": " зараз не може ввійти за допомогою пароля CouchNight. Якщо задати пароль, вхід за паролем для цього облікового запису знову буде ввімкнено. Під’єднаний постачальник входу й далі працюватиме. Вхід за паролем вимкнено для сервера, тож пароль працюватиме лише після того, як його знову ввімкнуть у розділі «Налаштування → Вхід»."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -107734,6 +109233,144 @@
     {
       "type": 0,
       "value": "Задати пароль"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Створити посилання для входу"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Втрачено всі пристрої"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Одноразове посилання для "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " на випадок, якщо всі пристрої втрачено. Воно відкриває сторінку, яка надає код для застосунку CouchNight або дає змогу вибрати пароль. Посилання діє 24 години, а нове посилання замінює попереднє."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Надіслати електронною поштою"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Створіть посилання, щоб скопіювати й надіслати його самостійно, або надішліть його електронною поштою на "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Створіть посилання, а потім скопіюйте й надішліть його самостійно. У цього облікового запису немає електронної адреси, на яку можна його надіслати."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Створіть посилання, а потім скопіюйте й надішліть його самостійно. Щоб надсилати його звідси, налаштуйте електронну пошту в розділі «Налаштування»."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Посилання надіслано на "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Воно діє до "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Поштовий сервер не підтвердив доставку. Посилання нижче все одно працює: скопіюйте його й надішліть іншим способом."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Не вдалося створити посилання для входу."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Надсилайте це посилання лише "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Будь-хто, хто його має, може ввійти в цей обліковий запис, доки посилання не буде використано, але не пізніше ніж до "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Локальний вхід за паролем вимкнено на цьому сервері, тому посилання для входу оминуло б постачальника входу. Попросіть "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " увійти через постачальника на сайті цього сервера, а потім скористатися дією «Відкрити в CouchNight» в налаштуваннях облікового запису."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Посилання для входу: "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -109079,7 +110716,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Збережено у вашому профілі для всіх застосунків Silo"
+      "value": "Збережено у вашому профілі для всіх застосунків CouchNight"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -109765,7 +111402,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Цей запит надійшов від застосунку Silo, який надіслав відтворення на цей телевізор. Схваліть його в тому застосунку."
+      "value": "Цей запит надійшов від застосунку CouchNight, який надіслав відтворення на цей телевізор. Схваліть його в тому застосунку."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -109903,13 +111540,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Цей запит схвалено в застосунку Silo."
+      "value": "Цей запит схвалено в застосунку CouchNight."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "Телевізор перестав чекати. Надішліть відтворення із застосунку Silo ще раз."
+      "value": "Телевізор перестав чекати. Надішліть відтворення із застосунку CouchNight ще раз."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -109921,7 +111558,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Термін дії цього запиту минув. Надішліть відтворення із застосунку Silo ще раз."
+      "value": "Термін дії цього запиту минув. Надішліть відтворення із застосунку CouchNight ще раз."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -110030,6 +111667,120 @@
     {
       "type": 0,
       "value": "Схвалити вхід"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Код"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Код скопійовано"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Скопіювати код"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося скопіювати код. Виділіть і скопіюйте його вручну."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Термін дії цього коду минув."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight не вдалося створити код. Спробуйте ще раз."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Натисніть «Відкрити CouchNight», щоб продовжити в застосунку CouchNight на цьому пристрої. Якщо застосунок не встановлено, установіть його, поверніться до цієї вкладки й знову натисніть «Відкрити CouchNight»."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Адреса цього сервера задовга для коду сканування. Введіть адресу сервера й код у застосунку CouchNight або скопіюйте код і вставте його туди."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Відкрити CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Отримати новий код"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Код сканування для застосунку CouchNight"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Для цього сервера не можна показати код сканування. Введіть адресу сервера й код у застосунку CouchNight або скопіюйте код і вставте його туди."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Відскануйте його сканером у застосунку CouchNight або введіть чи скопіюйте адресу сервера й код нижче."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Адреса сервера"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Цей код працює один раз, і термін його дії минає через кілька хвилин."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Відкрити CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "У застосунку CouchNight на телефоні чи планшеті додайте цей сервер за його адресою та введіть цей код, щоб створити обліковий запис. Будь-хто з цим кодом може приєднатися замість вас, тому нікому його не повідомляйте."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Приєднатися за цим кодом"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Натомість відкрити за посиланням siloserver.org"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -110234,10 +111985,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Ваш обліковий запис використовуватиме "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Продовжити"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Якщо вказати електронну адресу, цей сервер зможе надіслати вам посилання для входу, коли ви втратите свої пристрої."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Нічого не відбувається? Застосунок не встановлено – просто продовжте нижче."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " додає людей через свого постачальника входу. Увійдіть через нього на цьому сайті, а потім відкрийте CouchNight з налаштувань облікового запису."
     }
   ],
   "web.auth.invite.created": [
@@ -110266,6 +112053,18 @@
       "value": "Введіть електронну адресу й виберіть пароль. Ви входитимете за допомогою електронної адреси."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Приєднайтеся через застосунок CouchNight на телефоні чи планшеті або виберіть пароль для входу."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "Електронна адреса (необов’язково)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -110286,6 +112085,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Приєднатися через застосунок CouchNight"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Натомість приєднатися через застосунок CouchNight"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -110386,6 +112197,30 @@
     {
       "type": 0,
       "value": "Запрошення недоступне"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Натомість використати пароль"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Ім’я користувача із символом @ має збігатися з електронною адресою, яку ви вводите нижче."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Виберіть ім’я користувача."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Це ім’я користувача вже використовується. Виберіть інше."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -110633,7 +112468,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Автоматично: облікові записи з паролем Silo використовують його для входу, усі інші – каталог."
+      "value": "Автоматично: облікові записи з паролем CouchNight використовують його для входу, усі інші – каталог."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -111031,7 +112866,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Відкрити в застосунку Silo"
+      "value": "Відкрити в застосунку CouchNight"
     }
   ],
   "web.auth.password": [
@@ -111454,6 +113289,126 @@
     {
       "type": 0,
       "value": "Увійти"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Назад до коду"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Попросіть адміністратора цього сервера надіслати нове посилання, щоб отримати інший код."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Посилання для входу"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight не вдалося відкрити це посилання. Спробуйте ще раз."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Посилання працює один раз, а код діє кілька хвилин. Спочатку встановіть застосунок CouchNight на телефон чи планшет, а потім натисніть «Продовжити»."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Адміністратор надіслав вам це посилання, щоб ви могли знову ввійти. Продовжте, щоб отримати код для застосунку CouchNight або вибрати пароль."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Не закривайте цю сторінку, доки не завершите. Посилання вже використано, тож якщо перезавантажити сторінку чи піти з неї, усе, що воно надало, буде втрачено."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Піти"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Посилання вже використано. Якщо ви підете, код для застосунку CouchNight та можливість установити пароль зникнуть, і вам знадобиться нове посилання."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Піти з цієї сторінки?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Це обліковий запис адміністратора, тому за цим посиланням можна лише встановити пароль. Установіть його, увійдіть на сайті цього сервера, а потім відкрийте застосунок CouchNight з налаштувань облікового запису там."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "Застосунок CouchNight зараз не може ввійти на цьому сервері, тому за цим посиланням можна лише встановити пароль."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Після збереження на всіх пристроях буде виконано вихід із цього облікового запису. Пристрої, на яких виконано вхід через застосунок CouchNight, увійдуть знову самі."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Ваш пароль збережено. Увійдіть за його допомогою."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Утрачені пристрої, що використовували застосунок CouchNight, і далі можуть входити, доки ви їх не вилучите. Після входу вилучіть їх зі списку пристроїв у налаштуваннях облікового запису."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Виберіть пароль"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Цей сервер виконує вхід через свого постачальника входу, тому це посилання не працює. Натомість увійдіть через постачальника."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Натомість установити пароль"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Відновіть доступ до облікового запису"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Це посилання вже використано, замінено новішим або термін його дії минув. Попросіть нове в адміністратора цього сервера."
     }
   ],
   "web.auth.signup.closed": [
@@ -128465,7 +130420,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo підписує вебхуки цим секретом, щоб ваш сервіс міг їх перевірити. Збережіть його зараз – він показується лише один раз, але за потреби його можна оновити."
+      "value": "CouchNight підписує вебхуки цим секретом, щоб ваш сервіс міг їх перевірити. Збережіть його зараз – він показується лише один раз, але за потреби його можна оновити."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -136591,7 +138546,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Рекомендації Silo"
+      "value": "Рекомендації CouchNight"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -137045,7 +139000,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Завантажте макет, експортований з іншого профілю або іншого сервера Silo. Перш ніж щось буде збережено, ви побачите, що зміниться."
+      "value": "Завантажте макет, експортований з іншого профілю або іншого сервера CouchNight. Перш ніж щось буде збережено, ви побачите, що зміниться."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -137369,7 +139324,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Цей експорт створено новішою версією Silo."
+      "value": "Цей експорт створено новішою версією CouchNight."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -137381,7 +139336,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Це не експорт макета головного екрана Silo."
+      "value": "Це не експорт макета головного екрана CouchNight."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -137763,7 +139718,7 @@
     },
     {
       "type": 0,
-      "value": "» для всіх. Якщо колекцію створено в Silo лише для цього ряду, її теж буде вилучено, якщо вона більше ніде не використовується."
+      "value": "» для всіх. Якщо колекцію створено в CouchNight лише для цього ряду, її теж буде вилучено, якщо вона більше ніде не використовується."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -137859,7 +139814,7 @@
             },
             {
               "type": 0,
-              "value": "» для всіх. Якщо колекцію створено в Silo лише для нього, її теж буде вилучено, якщо вона більше ніде не використовується."
+              "value": "» для всіх. Якщо колекцію створено в CouchNight лише для нього, її теж буде вилучено, якщо вона більше ніде не використовується."
             }
           ]
         },
@@ -137875,7 +139830,7 @@
             },
             {
               "type": 0,
-              "value": "» для всіх. Якщо колекцію створено в Silo лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
+              "value": "» для всіх. Якщо колекцію створено в CouchNight лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
             }
           ]
         },
@@ -137891,7 +139846,7 @@
             },
             {
               "type": 0,
-              "value": "» для всіх. Якщо колекцію створено в Silo лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
+              "value": "» для всіх. Якщо колекцію створено в CouchNight лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
             }
           ]
         },
@@ -137907,7 +139862,7 @@
             },
             {
               "type": 0,
-              "value": "» для всіх. Якщо колекцію створено в Silo лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
+              "value": "» для всіх. Якщо колекцію створено в CouchNight лише для одного з них, її теж буде вилучено, якщо вона більше ніде не використовується."
             }
           ]
         }
@@ -141534,7 +143489,7 @@
     },
     {
       "type": 0,
-      "value": ") також повернуться до типових рядів Silo, а їхні ряди колекцій буде вилучено."
+      "value": ") також повернуться до типових рядів CouchNight, а їхні ряди колекцій буде вилучено."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -141548,7 +143503,7 @@
     },
     {
       "type": 0,
-      "value": ") також повернуться до типових рядів Silo, а їхні ряди колекцій буде вилучено. Головна не зміниться."
+      "value": ") також повернуться до типових рядів CouchNight, а їхні ряди колекцій буде вилучено. Головна не зміниться."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -141568,7 +143523,7 @@
     },
     {
       "type": 0,
-      "value": " теж повернуться до типових рядів Silo."
+      "value": " теж повернуться до типових рядів CouchNight."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -141622,7 +143577,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Головна повернеться до початкових рядів Silo."
+              "value": "Головна повернеться до початкових рядів CouchNight."
             }
           ]
         },
@@ -141638,7 +143593,7 @@
             },
             {
               "type": 0,
-              "value": " повернеться до початкових рядів Silo."
+              "value": " повернеться до початкових рядів CouchNight."
             }
           ]
         },
@@ -141646,7 +143601,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Головна й усі сторінки бібліотек повернуться до початкових рядів Silo."
+              "value": "Головна й усі сторінки бібліотек повернуться до початкових рядів CouchNight."
             }
           ]
         },
@@ -141654,7 +143609,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Усі сторінки бібліотек повернуться до початкових рядів Silo."
+              "value": "Усі сторінки бібліотек повернуться до початкових рядів CouchNight."
             }
           ]
         }
@@ -141935,7 +143890,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " ряд на Головній буде замінено типовими рядами Silo."
+                      "value": " ряд на Головній буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -141946,7 +143901,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " ряди на Головній буде замінено типовими рядами Silo."
+                      "value": " ряди на Головній буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -141957,7 +143912,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " рядів на Головній буде замінено типовими рядами Silo."
+                      "value": " рядів на Головній буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -141968,7 +143923,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " ряду на Головній буде замінено типовими рядами Silo."
+                      "value": " ряду на Головній буде замінено типовими рядами CouchNight."
                     }
                   ]
                 }
@@ -141999,7 +143954,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " буде замінено типовими рядами Silo."
+                      "value": " буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -142018,7 +143973,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " буде замінено типовими рядами Silo."
+                      "value": " буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -142037,7 +143992,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " буде замінено типовими рядами Silo."
+                      "value": " буде замінено типовими рядами CouchNight."
                     }
                   ]
                 },
@@ -142056,7 +144011,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " буде замінено типовими рядами Silo."
+                      "value": " буде замінено типовими рядами CouchNight."
                     }
                   ]
                 }
@@ -142078,7 +144033,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Головна отримає типові ряди Silo."
+              "value": "Головна отримає типові ряди CouchNight."
             }
           ]
         },
@@ -142094,7 +144049,7 @@
             },
             {
               "type": 0,
-              "value": " отримає типові ряди Silo."
+              "value": " отримає типові ряди CouchNight."
             }
           ]
         }
@@ -149688,7 +151643,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo не може перетворити цей файл у формат, який можна відтворити на цьому пристрої."
+      "value": "CouchNight не може перетворити цей файл у формат, який можна відтворити на цьому пристрої."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -149784,7 +151739,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo не вдалося знайти спосіб відтворити цей файл на цьому пристрої. Спробуйте іншу версію, якщо вона є."
+      "value": "CouchNight не вдалося знайти спосіб відтворити цей файл на цьому пристрої. Спробуйте іншу версію, якщо вона є."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -149872,13 +151827,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo зараз не вдалося почати відтворення. Спробуйте ще раз."
+      "value": "CouchNight зараз не вдалося почати відтворення. Спробуйте ще раз."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo зараз не вдалося оновити відтворення. Спробуйте ще раз."
+      "value": "CouchNight зараз не вдалося оновити відтворення. Спробуйте ще раз."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -149902,7 +151857,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo ще не має достатньо даних про цей файл, щоб спланувати відтворення. Спробуйте ще раз після завершення сканування."
+      "value": "CouchNight ще не має достатньо даних про цей файл, щоб спланувати відтворення. Спробуйте ще раз після завершення сканування."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -149926,7 +151881,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo не вдалося прочитати цей файл. Схоже, він порожній або пошкоджений. Замініть файл, а потім повторно проскануйте бібліотеку."
+      "value": "CouchNight не вдалося прочитати цей файл. Схоже, він порожній або пошкоджений. Замініть файл, а потім повторно проскануйте бібліотеку."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -149950,7 +151905,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo не вдалося підготувати вибрані субтитри для цього пристрою. Спробуйте іншу доріжку."
+      "value": "CouchNight не вдалося підготувати вибрані субтитри для цього пристрою. Спробуйте іншу доріжку."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -151514,7 +153469,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo не вдалося прочитати цей файл. Схоже, він порожній або пошкоджений."
+      "value": "CouchNight не вдалося прочитати цей файл. Схоже, він порожній або пошкоджений."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -151886,7 +153841,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo не вдалося почати відтворення."
+      "value": "CouchNight не вдалося почати відтворення."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -155582,7 +157537,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo або автоматизація завантажень натрапили на помилку. Якщо нічого не доставлено, запит можна видалити."
+      "value": "CouchNight або автоматизація завантажень натрапили на помилку. Якщо нічого не доставлено, запит можна видалити."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -157424,7 +159379,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "В інших браузерах і застосунках потрібно буде ввійти знову з новим паролем. У цьому браузері вхід збережеться, а ключі API продовжать працювати."
+      "value": "В інших браузерах і застосунках буде виконано вихід. У цьому браузері вхід збережеться, а ключі API продовжать працювати."
     }
   ],
   "web.settings.account.password.title": [
@@ -157522,7 +159477,7 @@
     },
     {
       "type": 0,
-      "value": ". Надалі входьте з паролем Silo. Сервер дозволяє це, лише якщо ваш обліковий запис може входити іншим способом."
+      "value": ". Надалі входьте з паролем CouchNight. Сервер дозволяє це, лише якщо ваш обліковий запис може входити іншим способом."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -157592,7 +159547,7 @@
     },
     {
       "type": 0,
-      "value": " – єдиний спосіб увійти у ваш обліковий запис, тому його не можна від’єднати. Спершу попросіть адміністратора встановити для вас пароль Silo."
+      "value": " – єдиний спосіб увійти у ваш обліковий запис, тому його не можна від’єднати. Спершу попросіть адміністратора встановити для вас пароль CouchNight."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -157620,7 +159575,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "У вашого облікового запису немає пароля Silo для підтвердження. Попросіть адміністратора під’єднати постачальника для вас."
+      "value": "У вашого облікового запису немає пароля CouchNight для підтвердження. Попросіть адміністратора під’єднати постачальника для вас."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -157680,7 +159635,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Це не ваш поточний пароль Silo."
+      "value": "Це не ваш поточний пароль CouchNight."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -157728,7 +159683,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Підтвердьте пароль Silo, а потім введіть ім’я користувача й пароль "
+      "value": "Підтвердьте пароль CouchNight, а потім введіть ім’я користувача й пароль "
     },
     {
       "type": 1,
@@ -157744,13 +159699,13 @@
     },
     {
       "type": 0,
-      "value": " замість пароля Silo."
+      "value": " замість пароля CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Підтвердьте пароль Silo, щоб під’єднати обліковий запис "
+      "value": "Підтвердьте пароль CouchNight, щоб під’єднати обліковий запис "
     },
     {
       "type": 1,
@@ -157766,13 +159721,13 @@
     },
     {
       "type": 0,
-      "value": " замість пароля Silo."
+      "value": " замість пароля CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Підтвердьте пароль Silo, щоб під’єднати обліковий запис "
+      "value": "Підтвердьте пароль CouchNight, щоб під’єднати обліковий запис "
     },
     {
       "type": 1,
@@ -157796,13 +159751,13 @@
     },
     {
       "type": 0,
-      "value": " замість пароля Silo."
+      "value": " замість пароля CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Підтвердьте пароль Silo, а потім увійдіть у "
+      "value": "Підтвердьте пароль CouchNight, а потім увійдіть у "
     },
     {
       "type": 1,
@@ -157818,7 +159773,7 @@
     },
     {
       "type": 0,
-      "value": " замість пароля Silo."
+      "value": " замість пароля CouchNight."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -157874,7 +159829,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Пароль Silo"
+      "value": "Пароль CouchNight"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -158232,7 +160187,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Ключі дають змогу скриптам і застосункам читати й оновлювати ваші дані Silo без пароля."
+      "value": "Ключі дають змогу скриптам і застосункам читати й оновлювати ваші дані CouchNight без пароля."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -158293,6 +160248,512 @@
     {
       "type": 0,
       "value": "Як використовувати цей ключ"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося внести цю зміну. Спробуйте ще раз."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Лише основний профіль домогосподарства може схвалити пристрій. Перемкніться на нього, щоб схвалити."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " схвалено"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Схвалити пристрій"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " зможе входити у ваш обліковий запис через застосунок CouchNight, доки ви його не вилучите. Схвалюйте його, лише якщо ви щойно його налаштували."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Схвалити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Відхилити пристрій"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " не зможе входити у ваш обліковий запис. Якщо це ваш пристрій, додайте його знову в застосунку CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Відхилити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Вилучити пристрій"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Вилучення пристрою "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " одразу виконує на ньому вихід і деактивує його ключ: пристрій більше не зможе входити з цим ключем. Щоб знову користуватися пристроєм, додайте його ще раз у застосунку CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Вилучити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Відкликати схвалення"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " не зможе використати це схвалення для входу у ваш обліковий запис."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Відкликати схвалення для "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Збереження…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " відхилено"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Пристрої та застосунки, які входять у ваш обліковий запис через застосунок CouchNight без пароля."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Пристрої"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "У вашому обліковому записі немає пристроїв, які використовують застосунок CouchNight."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Вилучення пристрою виконує на ньому вихід і деактивує його ключ. Вихід із сеансу не вилучає пристрій: він знову ввійде за допомогою свого ключа."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося завантажити ваші пристрої."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Завантаження пристроїв…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Вхід через застосунок CouchNight на цьому сервері вимкнено, тому ці пристрої не можуть увійти, а пристрої, які очікують, не можна схвалити. Ви все ще можете їх вилучити."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Ваш застосунок CouchNight використовує цей ключ, щоб додавати ваші нові пристрої. Налаштовано "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Немає ключа облікового запису. Ваш застосунок CouchNight налаштує його, коли ви наступного разу додасте пристрій після входу."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Ключ облікового запису"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Введіть PIN-код основного профілю, щоб схвалити цей пристрій."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Входи, які ви схвалили для пристрою, що ще не під’єднався."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося завантажити входи, схвалені заздалегідь."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Схвалено заздалегідь"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Оновити пристрої застосунку CouchNight"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Пристрій "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " вилучено"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Дозволено обліковим записом "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Схвалити"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Схвалити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Відхилити"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Відхилити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "З адреси "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Вхід неможливий: обліковий запис постачальника входу більше не пов’язано"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Інший застосунок"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "Застосунок CouchNight"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Останній вхід: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Ще не було входу за допомогою ключа"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Схвалено заздалегідь · діє до "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Перевіряється через постачальника входу"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Вилучити"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Вилучити "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Додано за одноразовим кодом із вебсторінки сервера"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Додано застосунком CouchNight на іншому пристрої"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Додано із сеансу з виконаним входом"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Очікує схвалення до "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Відкликати"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Відкликати схвалення для "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Пристрої, у яких виконано вхід через застосунок CouchNight, входять знову самостійно. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Вилучіть пристрій"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": ", щоб це припинити."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "Пристрої застосунку CouchNight"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "Вхід через застосунок CouchNight недоступний на цьому сервері, тому ці пристрої не можуть увійти. Ви все ще можете їх вилучити."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Новий пристрій запитав вхід у ваш обліковий запис через застосунок CouchNight. Схвалюйте його, лише якщо ви щойно його налаштували."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Очікують вашого схвалення"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Схвалення відкликано"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -158496,7 +160957,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Застосунок або вебсайт Silo"
+      "value": "Застосунок або вебсайт CouchNight"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -158590,7 +161051,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Застосунки Jellyfin мають лише два поля й ніколи не запитують профіль, тому ім’я профілю та PIN додаються тут. На екрані входу Silo цей формат не приймається."
+      "value": "Застосунки Jellyfin мають лише два поля й ніколи не запитують профіль, тому ім’я профілю та PIN додаються тут. На екрані входу CouchNight цей формат не приймається."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -158624,19 +161085,19 @@
     },
     {
       "type": 0,
-      "value": " і виберіть «Продовжити як» на екрані входу. Вводити пароль Silo не потрібно."
+      "value": " і виберіть «Продовжити як» на екрані входу. Вводити пароль CouchNight не потрібно."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Цей обліковий запис входить через зовнішнього постачальника, а не за паролем Silo, а API сумісності приймає лише паролі Silo. Використовуйте застосунок Silo або запитайте адміністратора про обліковий запис із входом за паролем."
+      "value": "Цей обліковий запис входить через зовнішнього постачальника, а не за паролем CouchNight, а API сумісності приймає лише паролі CouchNight. Використовуйте застосунок CouchNight або запитайте адміністратора про обліковий запис із входом за паролем."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Вхід за паролем на цьому сервері вимкнено адміністратором, а API сумісності приймає лише паролі Silo. Натомість використовуйте застосунок Silo."
+      "value": "Вхід за паролем на цьому сервері вимкнено адміністратором, а API сумісності приймає лише паролі CouchNight. Натомість використовуйте застосунок CouchNight."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -158648,13 +161109,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Екрани входу Silo не пропонують входу за паролем, який може використати цей обліковий запис, і його не під’єднано до постачальника входу. Під’єднайте його в розділі Налаштування → Обліковий запис або зверніться до адміністратора."
+      "value": "Екрани входу CouchNight не пропонують входу за паролем, який може використати цей обліковий запис, і його не під’єднано до постачальника входу. Під’єднайте його в розділі Налаштування → Обліковий запис або зверніться до адміністратора."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Вхід за паролем на цьому сервері вимкнено, тому застосунки Silo й телевізори приховують форму пароля. Як обліковий запис для відновлення, цей запис усе ще може використовувати свій пароль на цьому вебсайті за адресою "
+      "value": "Вхід за паролем на цьому сервері вимкнено, тому застосунки CouchNight й телевізори приховують форму пароля. Як обліковий запис для відновлення, цей запис усе ще може використовувати свій пароль на цьому вебсайті за адресою "
     },
     {
       "type": 8,
@@ -158688,7 +161149,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Застосунки Silo для телефонів не пропонують цьому обліковому запису способу входу"
+      "value": "Застосунки CouchNight для телефонів не пропонують цьому обліковому запису способу входу"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -158708,7 +161169,7 @@
     },
     {
       "type": 0,
-      "value": ", а не Silo. PIN-код профілю запитується окремо, у застосунку."
+      "value": ", а не CouchNight. PIN-код профілю запитується окремо, у застосунку."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -158786,7 +161247,7 @@
     },
     {
       "type": 0,
-      "value": " на екрані входу та ввійдіть там. Вводити пароль Silo не потрібно."
+      "value": " на екрані входу та ввійдіть там. Вводити пароль CouchNight не потрібно."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -158826,7 +161287,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Ці облікові дані не працюватимуть на екрані входу Silo."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Ці облікові дані не працюватимуть на екрані входу CouchNight."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -158838,19 +161299,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo для iPhone, Apple TV, Android, Android TV і цього вебсайту."
+      "value": "CouchNight для iPhone, Apple TV, Android, Android TV і цього вебсайту."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo для iPhone, Apple TV, Android, Android TV і цього вебсайту. Не додавайте # до жодного з цих полів."
+      "value": "CouchNight для iPhone, Apple TV, Android, Android TV і цього вебсайту. Не додавайте # до жодного з цих полів."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Для власних застосунків Silo"
+      "value": "Для власних застосунків CouchNight"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -158898,7 +161359,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Введіть його повністю й однаково додайте #PIN. Silo розділяє лише за останнім символом #."
+      "value": "Введіть його повністю й однаково додайте #PIN. CouchNight розділяє лише за останнім символом #."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -158960,7 +161421,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Ви використали адресу застосунку Silo"
+      "value": "Ви використали адресу застосунку CouchNight"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -159068,7 +161529,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Керування пристроями недоступне, доки Silo не підтвердить, які налаштування підтримує цей сервер."
+      "value": "Керування пристроями недоступне, доки CouchNight не підтвердить, які налаштування підтримує цей сервер."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -159280,7 +161741,7 @@
     },
     {
       "type": 0,
-      "value": " На цій сторінці показано, як Silo налаштовано на кожному пристрої, – а не те, що хтось дивився. Історія переглядів залишається приватною для кожного профілю."
+      "value": " На цій сторінці показано, як CouchNight налаштовано на кожному пристрої, – а не те, що хтось дивився. Історія переглядів залишається приватною для кожного профілю."
     }
   ],
   "web.settings.device.rename": [
@@ -161090,7 +163551,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Імпортуйте історію переглядів із зовнішнього медіасервера в профіль Silo."
+      "value": "Імпортуйте історію переглядів із зовнішнього медіасервера в профіль CouchNight."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -161646,7 +164107,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Розмір постерів і меню можна буде змінити, коли ваш сервер працюватиме на новішій версії Silo."
+      "value": "Розмір постерів і меню можна буде змінити, коли ваш сервер працюватиме на новішій версії CouchNight."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -162158,7 +164619,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Дані для входу в Silo та застосунки, сумісні з Jellyfin."
+      "value": "Дані для входу в CouchNight та застосунки, сумісні з Jellyfin."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -162818,7 +165279,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Для всього облікового запису: бот Silo надсилає особисті повідомлення щодо всіх профілів цього облікового запису. Ви повинні мати спільний сервер Discord із ботом."
+      "value": "Для всього облікового запису: бот CouchNight надсилає особисті повідомлення щодо всіх профілів цього облікового запису. Ви повинні мати спільний сервер Discord із ботом."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -163801,6 +166262,54 @@
     {
       "type": 0,
       "value": "Ви офлайн, тому цю зміну не збережено"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Отримати код для застосунку CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "У застосунку CouchNight на телефоні чи планшеті додайте цей сервер за його адресою та введіть цей код. Будь-хто з цим кодом може ввійти в цей обліковий запис, тож нікому його не повідомляйте."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Код для застосунку CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Увійдіть у цей обліковий запис у застосунку CouchNight на телефоні чи планшеті без пароля."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Не вдалося перевірити, чи може цей браузер отримати код для застосунку CouchNight."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Лише основний профіль домогосподарства може отримати код для застосунку CouchNight. Перемкніться на нього й спробуйте ще раз."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Введіть PIN-код основного профілю, щоб отримати код для застосунку CouchNight."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "Застосунок CouchNight"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -165220,7 +167729,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Обмежте пропускну здатність, яку може використовувати відтворення. Якщо вибрано «Без обмежень», Silo підбирає бітрейт відповідно до вибраної роздільної здатності."
+      "value": "Обмежте пропускну здатність, яку може використовувати відтворення. Якщо вибрано «Без обмежень», CouchNight підбирає бітрейт відповідно до вибраної роздільної здатності."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -165334,7 +167843,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "На скільки перескакує перемотування назад і вперед. Ці значення належать активному профілю й діють у всіх підтримуваних застосунках Silo."
+      "value": "На скільки перескакує перемотування назад і вперед. Ці значення належать активному профілю й діють у всіх підтримуваних застосунках CouchNight."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -165488,13 +167997,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Стане доступно, щойно Silo перевірить, що підтримує цей сервер."
+      "value": "Стане доступно, щойно CouchNight перевірить, що підтримує цей сервер."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Автоматично пропускати короткий зміст попередніх епізодів («Раніше в серіалі…»), коли Silo може його розпізнати."
+      "value": "Автоматично пропускати короткий зміст попередніх епізодів («Раніше в серіалі…»), коли CouchNight може його розпізнати."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -167057,6 +169566,12 @@
       "value": "Вхід виконано"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Цей пристрій знову входить самостійно"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -167139,6 +169654,24 @@
     {
       "type": 0,
       "value": "Налаштування"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Увійти знову"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Увійдіть знову, щоб керувати своїми пристроями"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Керуйте своїми пристроями в застосунку CouchNight."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -167330,7 +169863,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Які субтитри Silo вибирає для цього профілю."
+      "value": "Які субтитри CouchNight вибирає для цього профілю."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -168920,7 +171453,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Упорядковувати ваш список перегляду в Silo відповідно до сортування в "
+      "value": "Упорядковувати ваш список перегляду в CouchNight відповідно до сортування в "
     },
     {
       "type": 1,
@@ -168982,7 +171515,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Створіть кінцеву точку вебхука для конкретного постачальника й виберіть типовий профіль Silo."
+      "value": "Створіть кінцеву точку вебхука для конкретного постачальника й виберіть типовий профіль CouchNight."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -169502,7 +172035,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Зіставте кожного зовнішнього користувача з профілем Silo. Незіставлених користувачів буде проігноровано."
+      "value": "Зіставте кожного зовнішнього користувача з профілем CouchNight. Незіставлених користувачів буде проігноровано."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -169806,7 +172339,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Синхронізує обране з пов’язаним профілем Silo."
+      "value": "Синхронізує обране з пов’язаним профілем CouchNight."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -169818,7 +172351,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo записує лише завершення перегляду, а не проміжний стан."
+      "value": "CouchNight записує лише завершення перегляду, а не проміжний стан."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -170092,7 +172625,7 @@
     },
     {
       "type": 0,
-      "value": " для елементів, позначених як переглянуті чи непереглянуті. User Data Saved також спрацьовує під час відтворення; Silo ігнорує ці надсилання. Залиште "
+      "value": " для елементів, позначених як переглянуті чи непереглянуті. User Data Saved також спрацьовує під час відтворення; CouchNight ігнорує ці надсилання. Залиште "
     },
     {
       "type": 8,
@@ -170106,7 +172639,7 @@
     },
     {
       "type": 0,
-      "value": " вимкненим – Silo його ігнорує, а він створює великий трафік."
+      "value": " вимкненим – CouchNight його ігнорує, а він створює великий трафік."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -170184,7 +172717,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex не надсилає вебхук, коли хтось вручну позначає елемент як переглянутий чи непереглянутий, тож до Silo надходять лише дані про відтворення."
+      "value": "Plex не надсилає вебхук, коли хтось вручну позначає елемент як переглянутий чи непереглянутий, тож до CouchNight надходять лише дані про відтворення."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -170280,7 +172813,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Цей файл не є експортом профілю із Silo або створений у новішій версії Silo."
+      "value": "Цей файл не є експортом профілю із CouchNight або створений у новішій версії CouchNight."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -170500,13 +173033,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Власні застосунки Silo для iOS, Android і телевізорів працюють одразу. Silo також може відповідати застосункам, створеним для Jellyfin."
+      "value": "Власні застосунки CouchNight для iOS, Android і телевізорів працюють одразу. CouchNight також може відповідати застосункам, створеним для Jellyfin."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin та інші входять і відтворюють вміст через API сумісності Silo."
+      "value": "Infuse, Findroid, VidHub, Swiftfin та інші входять і відтворюють вміст через API сумісності CouchNight."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -170524,7 +173057,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Лише застосунки Silo"
+      "value": "Лише застосунки CouchNight"
     }
   ],
   "web.setup.connect.title": [
@@ -170542,7 +173075,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Коли будете готові, додайте бібліотеку в розділі адміністрування, і Silo почне сканування."
+      "value": "Коли будете готові, додайте бібліотеку в розділі адміністрування, і CouchNight почне сканування."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -170578,7 +173111,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Почати користуватися Silo"
+      "value": "Почати користуватися CouchNight"
     }
   ],
   "web.setup.done.starting": [
@@ -170590,7 +173123,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo готовий до роботи"
+      "value": "CouchNight готовий до роботи"
     }
   ],
   "web.setup.features.downloads": [
@@ -170758,7 +173291,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo зберігає мітки від увімкнених постачальників, як-от TheIntroDB. Завдання «Синхронізувати онлайн-мітки» типово щодня о 03:00 (за часом сервера) отримує відсутні мітки й оновлює збережені."
+      "value": "CouchNight зберігає мітки від увімкнених постачальників, як-от TheIntroDB. Завдання «Синхронізувати онлайн-мітки» типово щодня о 03:00 (за часом сервера) отримує відсутні мітки й оновлює збережені."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -170824,7 +173357,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Видаляє бібліотеку й усі дані, які Silo зібрав про неї. Ваші файли на диску залишаться недоторканими."
+      "value": "Видаляє бібліотеку й усі дані, які CouchNight зібрав про неї. Ваші файли на диску залишаться недоторканими."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -170888,7 +173421,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Вкажіть Silo папки, де зберігаються ваші файли. Кожна бібліотека містить один тип медіа й сканується за власним розкладом."
+      "value": "Вкажіть CouchNight папки, де зберігаються ваші файли. Кожна бібліотека містить один тип медіа й сканується за власним розкладом."
     }
   ],
   "web.setup.library.listTitle": [
@@ -171094,7 +173627,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Коли пристрій не може відтворити файл як є, Silo конвертує його на льоту. З GPU це майже не навантажує систему; без нього конвертація виконується на CPU."
+      "value": "Коли пристрій не може відтворити файл як є, CouchNight конвертує його на льоту. З GPU це майже не навантажує систему; без нього конвертація виконується на CPU."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -171130,7 +173663,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Перетворює HDR-відео на SDR для екранів, які не підтримують HDR. Кожен спосіб потрібно дозволити, перш ніж Silo почне його використовувати."
+      "value": "Перетворює HDR-відео на SDR для екранів, які не підтримують HDR. Кожен спосіб потрібно дозволити, перш ніж CouchNight почне його використовувати."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -171162,7 +173695,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "У стані «Вимк.» відео ніколи не перекодовується. Silo однаково перепаковує файли й конвертує аудіо для пристроїв, яким це потрібно."
+      "value": "У стані «Вимк.» відео ніколи не перекодовується. CouchNight однаково перепаковує файли й конвертує аудіо для пристроїв, яким це потрібно."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -171288,7 +173821,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo зчитує справжню адресу клієнта з цих діапазонів проксі. Залиште порожнім, щоб довіряти лише приватним мережам."
+      "value": "CouchNight зчитує справжню адресу клієнта з цих діапазонів проксі. Залиште порожнім, щоб довіряти лише приватним мережам."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -171306,7 +173839,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo перезапускається, щоб використовувати нове сховище. Майстер налаштування продовжить роботу, щойно Silo знову запрацює."
+      "value": "CouchNight перезапускається, щоб використовувати нове сховище. Майстер налаштування продовжить роботу, щойно CouchNight знову запрацює."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -171342,7 +173875,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Де Silo зберігає обкладинки, субтитри та інші ресурси бібліотеки."
+      "value": "Де CouchNight зберігає обкладинки, субтитри та інші ресурси бібліотеки."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -171498,7 +174031,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Заблоковано: Silo записує налаштований приватний бакет під час запуску, навіть якщо він порожній. Збережені ресурси бібліотеки також блокують це розташування. Змініть його в розділі «Адміністрування › Сервер › Сховище»."
+      "value": "Заблоковано: CouchNight записує налаштований приватний бакет під час запуску, навіть якщо він порожній. Збережені ресурси бібліотеки також блокують це розташування. Змініть його в розділі «Адміністрування › Сервер › Сховище»."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -171594,13 +174127,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo запуститься знову автоматично, лише якщо Docker, Kubernetes або systemd налаштовано на його перезапуск. Інакше запустіть Silo ще раз самостійно. Майстер налаштування продовжить роботу, щойно Silo знову запрацює."
+      "value": "CouchNight запуститься знову автоматично, лише якщо Docker, Kubernetes або systemd налаштовано на його перезапуск. Інакше запустіть CouchNight ще раз самостійно. Майстер налаштування продовжить роботу, щойно CouchNight знову запрацює."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo ще не перезапущено"
+      "value": "CouchNight ще не перезапущено"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -171724,7 +174257,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Якщо файл не має субтитрів потрібною мовою, Silo може їх завантажити. Кожне джерело потребує власного безкоштовного облікового запису або ключа API."
+      "value": "Якщо файл не має субтитрів потрібною мовою, CouchNight може їх завантажити. Кожне джерело потребує власного безкоштовного облікового запису або ключа API."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -172778,7 +175311,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "У цьому відео немає аудіо, яке Silo може прочитати."
+      "value": "У цьому відео немає аудіо, яке CouchNight може прочитати."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -175432,7 +177965,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Відкрийте це запрошення в застосунку Silo або продовжте в браузері."
+      "value": "Відкрийте це запрошення в застосунку CouchNight або продовжте в браузері."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -175456,7 +177989,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Відкрити в застосунку Silo"
+      "value": "Відкрити в застосунку CouchNight"
     }
   ],
   "web.watchTogether.invite.title": [

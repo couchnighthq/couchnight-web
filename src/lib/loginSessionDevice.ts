@@ -54,8 +54,8 @@ export function loginSessionDevice(session: { device_name: string; device_platfo
   }
   if (!raw) return { name: t("web.settings.sessions.device.unknown"), kind: "unknown" };
   const platform = platformLabel(raw);
-  const app = /\bSilo\b/i.test(raw)
-    ? "Silo app"
+  const app = /\b(?:CouchNight|Silo)\b/i.test(raw)
+    ? "CouchNight app"
     : /Edg(?:e|A|iOS)?\//.test(raw)
       ? "Edge"
       : /(?:Firefox|FxiOS)\//.test(raw)

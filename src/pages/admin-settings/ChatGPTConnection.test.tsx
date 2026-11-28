@@ -644,7 +644,7 @@ describe("ChatGPTConnection", () => {
     await userEvent.click(screen.getByRole("button", { name: "Disconnect" }));
     expect(mocks.disconnect).toHaveBeenCalledWith("app");
     expect(mocks.error).toHaveBeenCalledWith(
-      expect.stringContaining("Removed from Silo, but ChatGPT couldn’t confirm disconnect"),
+      expect.stringContaining("Removed from CouchNight, but ChatGPT couldn’t confirm disconnect"),
     );
     expect(mocks.success).not.toHaveBeenCalled();
   });

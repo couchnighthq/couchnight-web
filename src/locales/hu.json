@@ -215,6 +215,12 @@
       "value": "Ez már össze van kapcsolva ezzel a fiókkal."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Ez a kód ismeretlen, már felhasználták, vagy lejárt. Kérjen újat a szerver weboldalán."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Ennek az értéknek nem megfelelő a típusa."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Ez a kulcs már használatban van ezen a szerveren."
     }
   ],
   "error.field.malformed_form": [
@@ -2521,6 +2533,30 @@
     {
       "type": 0,
       "value": "Automatikus"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "A „Csak közvetlen” lehetőség is a helyi hálózati kapcsolatot használja, ha van ilyen."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Kapcsolódási útvonal"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automatikus"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Csak közvetlen"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5232,7 +5268,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Ezek a szabályok minden Silo-kiadással érkeznek, és mindig érvényesek — a Silo frissítése a felülbírálások érintése nélkül frissíti őket. Alább összefoglalók láthatók; az egyes kártyák alatti Rego-forrás a hiteles változat."
+      "value": "Ezek a szabályok minden CouchNight-kiadással érkeznek, és mindig érvényesek — a CouchNight frissítése a felülbírálások érintése nélkül frissíti őket. Alább összefoglalók láthatók; az egyes kártyák alatti Rego-forrás a hiteles változat."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5772,7 +5808,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Ez a felülbírálás le van tiltva: a Silo alapszabályzata változatlanul érvényes, amíg a felülbírálások listájából újra nem engedélyezik."
+      "value": "Ez a felülbírálás le van tiltva: a CouchNight alapszabályzata változatlanul érvényes, amíg a felülbírálások listájából újra nem engedélyezik."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6370,7 +6406,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "A Silo határozza meg az alapszabályokat"
+      "value": "A CouchNight határozza meg az alapszabályokat"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6642,7 +6678,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "A háztartás hozzáférési szabályai: mit enged a Silo alapértelmezés szerint, és hol szigoríthatja ezt."
+      "value": "A háztartás hozzáférési szabályai: mit enged a CouchNight alapértelmezés szerint, és hol szigoríthatja ezt."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9450,7 +9486,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Egyik Silo-könyvtármappa sem tartalmazza ezt az útvonalat. Adjon hozzá útvonal-leképezést ehhez a forráshoz, vagy ellenőrizze a könyvtár mappáit."
+      "value": "Egyik CouchNight-könyvtármappa sem tartalmazza ezt az útvonalat. Adjon hozzá útvonal-leképezést ehhez a forráshoz, vagy ellenőrizze a könyvtár mappáit."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9474,7 +9510,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "A Silo nem tudta megvizsgálni ezt az útvonalat."
+      "value": "A CouchNight nem tudta megvizsgálni ezt az útvonalat."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9486,7 +9522,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "A Silo nem jogosult olvasni ezt az útvonalat."
+      "value": "A CouchNight nem jogosult olvasni ezt az útvonalat."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10316,7 +10352,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "A Silo már ismeri ezeket a hitelesítő adatokat — nem kell újra megadni őket."
+      "value": "A CouchNight már ismeri ezeket a hitelesítő adatokat — nem kell újra megadni őket."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10368,7 +10404,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "A Silo azonnal újra átvizsgál egy könyvtárat, amint valami megváltozik, ahelyett, hogy a következő ütemezett vizsgálatra várna. Adjon hozzá egy forrást mindenhez, amit figyelni szeretne."
+      "value": "A CouchNight azonnal újra átvizsgál egy könyvtárat, amint valami megváltozik, ahelyett, hogy a következő ütemezett vizsgálatra várna. Adjon hozzá egy forrást mindenhez, amit figyelni szeretne."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10404,7 +10440,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Csak akkor szükséges, ha ez a forrás más útvonalakat jelent, mint amelyeket a Silo lát, például ha a Sonarr egy másik konténerben fut. Hagyja üresen, ha a két oldal egyezik."
+      "value": "Csak akkor szükséges, ha ez a forrás más útvonalakat jelent, mint amelyeket a CouchNight lát, például ha a Sonarr egy másik konténerben fut. Hagyja üresen, ha a két oldal egyezik."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10478,7 +10514,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "A Silo által használt útvonal"
+      "value": "A CouchNight által használt útvonal"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10498,7 +10534,7 @@
     },
     {
       "type": 0,
-      "value": " útvonalát jelenti — a saját gyökérmappáját, nem a letöltőkliens munkamappáját. Ha ez a gyökérmappa eltér a Silo által látott útvonaltól, itt képezze le. Mindkét oldalon ugyanaz az útvonal? Adja meg kétszer."
+      "value": " útvonalát jelenti — a saját gyökérmappáját, nem a letöltőkliens munkamappáját. Ha ez a gyökérmappa eltér a CouchNight által látott útvonaltól, itt képezze le. Mindkét oldalon ugyanaz az útvonal? Adja meg kétszer."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10636,7 +10672,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Nincs Silo-egyezés ("
+      "value": "Nincs CouchNight-egyezés ("
     },
     {
       "type": 1,
@@ -10656,7 +10692,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Válassza ki, mit figyeljen a Silo. Minden forrás csak azt kéri, amire valóban szüksége van."
+      "value": "Válassza ki, mit figyeljen a CouchNight. Minden forrás csak azt kéri, amire valóban szüksége van."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10704,13 +10740,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "A Silo ütemezetten lekérdez. A szolgáltatás oldalán semmit sem kell módosítani."
+      "value": "A CouchNight ütemezetten lekérdez. A szolgáltatás oldalán semmit sem kell módosítani."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "A Silo ellenőrzi a szolgáltatást"
+      "value": "A CouchNight ellenőrzi a szolgáltatást"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10722,13 +10758,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "A szolgáltatás értesíti a Silót"
+      "value": "A szolgáltatás értesíti a CouchNightot"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Hogyan értesüljön a Silo a változásokról?"
+      "value": "Hogyan értesüljön a CouchNight a változásokról?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10900,7 +10936,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Mit figyeljen a Silo?"
+      "value": "Mit figyeljen a CouchNight?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -10960,7 +10996,7 @@
   "web.admin.autoscan.sourceDialog.step.how": [
     {
       "type": 0,
-      "value": "Hogyan értesül róla a Silo?"
+      "value": "Hogyan értesül róla a CouchNight?"
     }
   ],
   "web.admin.autoscan.sourceDialog.step.paths": [
@@ -11694,7 +11730,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "A többi eseményindítót hagyja bejelöletlenül – a Silo figyelmen kívül hagyja őket."
+      "value": "A többi eseményindítót hagyja bejelöletlenül – a CouchNight figyelmen kívül hagyja őket."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11754,7 +11790,7 @@
     },
     {
       "type": 0,
-      "value": " gombját is – a Silo elfogadja a tesztüzeneteket, és megjeleníti a kézbesítést ennél a forrásnál."
+      "value": " gombját is – a CouchNight elfogadja a tesztüzeneteket, és megjeleníti a kézbesítést ennél a forrásnál."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11816,19 +11852,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Amelyiket a szolgáltatás kínálja – így a Silo eltávolíthatja a törölt fájlokat."
+      "value": "Amelyiket a szolgáltatás kínálja – így a CouchNight eltávolíthatja a törölt fájlokat."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Amelyiket a szolgáltatás kínálja – így a Silo eltávolíthatja a fájljaikkal együtt törölt címeket."
+      "value": "Amelyiket a szolgáltatás kínálja – így a CouchNight eltávolíthatja a fájljaikkal együtt törölt címeket."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Így a Silo eltávolíthatja a törölt epizódokat, és nem maradnak halott bejegyzések."
+      "value": "Így a CouchNight eltávolíthatja a törölt epizódokat, és nem maradnak halott bejegyzések."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11846,25 +11882,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Így a Silo eltávolíthatja a fájljaival együtt törölt filmet."
+      "value": "Így a CouchNight eltávolíthatja a fájljaival együtt törölt filmet."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Így a Silo eltávolíthatja a törölt filmeket, és nem maradnak halott bejegyzések."
+      "value": "Így a CouchNight eltávolíthatja a törölt filmeket, és nem maradnak halott bejegyzések."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Akkor aktiválódik, amikor fájlokat átneveznek, így a Silo nem veszíti szem elől őket."
+      "value": "Akkor aktiválódik, amikor fájlokat átneveznek, így a CouchNight nem veszíti szem elől őket."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Így a Silo eltávolíthatja a fájljaival együtt törölt sorozatot."
+      "value": "Így a CouchNight eltávolíthatja a fájljaival együtt törölt sorozatot."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12014,7 +12050,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Lecseréli a teljes adatbázist, ezért a parancs futtatása előtt állítsa le a Silo szervert."
+      "value": "Lecseréli a teljes adatbázist, ezért a parancs futtatása előtt állítsa le a CouchNight szervert."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12092,7 +12128,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Minden példányt nagyobbá tesz. Nélküle a Silo újra elemzi az évadot, amikor megérkezik a következő epizódja."
+      "value": "Minden példányt nagyobbá tesz. Nélküle a CouchNight újra elemzi az évadot, amikor megérkezik a következő epizódja."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12596,7 +12632,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "A szerver nem válaszolt. Ellenőrizze, hogy fut-e a Silo, majd próbálja újra."
+      "value": "A szerver nem válaszolt. Ellenőrizze, hogy fut-e a CouchNight, majd próbálja újra."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12608,7 +12644,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "A Silo minden éjjel elmenti az adatbázisát és a felhasználók által feltöltött fájlokat."
+      "value": "A CouchNight minden éjjel elmenti az adatbázisát és a felhasználók által feltöltött fájlokat."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12688,7 +12724,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "A visszaállításukhoz a szerver SECRET_KEY kulcsa szükséges. A Silo soha nem jeleníti meg a kulcsot, és máshol nem tárol róla másolatot. Ha a kulcs csak a szerver .env fájljában létezik, és a lemez meghibásodik, ezek a biztonsági mentések nem állíthatók vissza, és senki sem tudja helyreállítani őket."
+      "value": "A visszaállításukhoz a szerver SECRET_KEY kulcsa szükséges. A CouchNight soha nem jeleníti meg a kulcsot, és máshol nem tárol róla másolatot. Ha a kulcs csak a szerver .env fájljában létezik, és a lemez meghibásodik, ezek a biztonsági mentések nem állíthatók vissza, és senki sem tudja helyreállítani őket."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13114,7 +13150,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "A Silo privát S3-bucketjét használja (az avatarokkal és a diagnosztikai csomagokkal közösen), a SECRET_KEY kulccsal titkosítva."
+      "value": "A CouchNight privát S3-bucketjét használja (az avatarokkal és a diagnosztikai csomagokkal közösen), a SECRET_KEY kulccsal titkosítva."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13132,7 +13168,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "A Silo adatmappájában, ugyanazon a lemezen, ahol az adatbázis is van. Véd a sikertelen frissítések és a tévedések ellen, a lemez meghibásodása ellen nem."
+      "value": "A CouchNight adatmappájában, ugyanazon a lemezen, ahol az adatbázis is van. Véd a sikertelen frissítések és a tévedések ellen, a lemez meghibásodása ellen nem."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -14972,7 +15008,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Mielőtt bármit módosítana, a Silo biztonsági mentést készít a szerver jelenlegi állapotáról. Ez a másolat helyreállítási pontként szolgál egy teljes visszaállításhoz."
+      "value": "Mielőtt bármit módosítana, a CouchNight biztonsági mentést készít a szerver jelenlegi állapotáról. Ez a másolat helyreállítási pontként szolgál egy teljes visszaállításhoz."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15056,7 +15092,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "A Silo a következőket teszi:"
+      "value": "A CouchNight a következőket teszi:"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15494,7 +15530,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -17330,19 +17366,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Itt több fiók is egyezik a felhasználónevével vagy e-mail-címével, ezért a Silo nem tudja megállapítani, melyikről van szó."
+      "value": "Itt több fiók is egyezik a felhasználónevével vagy e-mail-címével, ezért a CouchNight nem tudja megállapítani, melyikről van szó."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Itt több gyűjteménynek is ez a neve, ezért a Silo nem tudja megállapítani, melyikhez adja hozzá."
+      "value": "Itt több gyűjteménynek is ez a neve, ezért a CouchNight nem tudja megállapítani, melyikhez adja hozzá."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Az itteni fiókban több profilnak is ez a neve, ezért a Silo nem tudja megállapítani, melyikről van szó."
+      "value": "Az itteni fiókban több profilnak is ez a neve, ezért a CouchNight nem tudja megállapítani, melyikről van szó."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17668,7 +17704,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "A Silo nem tudott előbb biztonsági mentést készíteni erről a szerverről, ezért nem történt visszaállítás."
+      "value": "A CouchNight nem tudott előbb biztonsági mentést készíteni erről a szerverről, ezért nem történt visszaállítás."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17728,7 +17764,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Körülbelül egy percig tart. A Silo előbb biztonsági mentést készít erről a szerverről."
+      "value": "Körülbelül egy percig tart. A CouchNight előbb biztonsági mentést készít erről a szerverről."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -17752,7 +17788,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "A Silo nem indította el a visszaállítást. "
+      "value": "A CouchNight nem indította el a visszaállítást. "
     },
     {
       "type": 1,
@@ -17780,7 +17816,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "A Silo nem tudja megerősíteni, hogy ez a biztonsági mentés változatlan: más SECRET_KEY kulccsal készült, így bárki módosíthatta, aki írhatott a tárhelyére."
+      "value": "A CouchNight nem tudja megerősíteni, hogy ez a biztonsági mentés változatlan: más SECRET_KEY kulccsal készült, így bárki módosíthatta, aki írhatott a tárhelyére."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18188,7 +18224,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "A Silo előbb biztonsági mentést készít erről a szerverről."
+      "value": "A CouchNight előbb biztonsági mentést készít erről a szerverről."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18484,7 +18520,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "A Silo az éppen feldolgozott elem után leáll. A már visszaállított elemek visszaállítva maradnak, és a jelentés felsorolja őket. Ugyanannak a visszaállításnak a későbbi újbóli futtatása biztonságos."
+      "value": "A CouchNight az éppen feldolgozott elem után leáll. A már visszaállított elemek visszaállítva maradnak, és a jelentés felsorolja őket. Ugyanannak a visszaállításnak a későbbi újbóli futtatása biztonságos."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -18754,7 +18790,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Feltöltötték, vagy egy másik SECRET_KEY kulccsal készült, vagy a Silo olyan verziójával, amely nem rögzítette, milyen ellenőrzés szükséges hozzá. Aki módosíthatta a fájlt, azt is megváltoztathatta, mit állít vissza. Csak akkor nyissa meg, ha megbízik a forrásában. A külső szolgáltatásokhoz kapcsolódó beállítások és a bővítménybeállítások soha nem állíthatók vissza belőle."
+      "value": "Feltöltötték, vagy egy másik SECRET_KEY kulccsal készült, vagy a CouchNight olyan verziójával, amely nem rögzítette, milyen ellenőrzés szükséges hozzá. Aki módosíthatta a fájlt, azt is megváltoztathatta, mit állít vissza. Csak akkor nyissa meg, ha megbízik a forrásában. A külső szolgáltatásokhoz kapcsolódó beállítások és a bővítménybeállítások soha nem állíthatók vissza belőle."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -19030,7 +19066,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Silo a legújabb példányt őrzi meg."
+              "value": "A CouchNight a legújabb példányt őrzi meg."
             }
           ]
         },
@@ -19038,7 +19074,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Silo a legújabb "
+              "value": "A CouchNight a legújabb "
             },
             {
               "type": 1,
@@ -19750,7 +19786,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Nem sikerült beolvasni a biztonsági mentési beállításokat. Ellenőrizze, hogy fut-e a Silo, majd próbálja újra."
+      "value": "Nem sikerült beolvasni a biztonsági mentési beállításokat. Ellenőrizze, hogy fut-e a CouchNight, majd próbálja újra."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -19988,7 +20024,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo verziója"
+      "value": "CouchNight verziója"
     }
   ],
   "web.admin.backups.table.size": [
@@ -20120,7 +20156,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Használjon visszaállítási csomagfájlt. Ilyet bármelyik Silo szerver Biztonsági mentések oldalán kaphat a Letöltés gombbal."
+      "value": "Használjon visszaállítási csomagfájlt. Ilyet bármelyik CouchNight szerver Biztonsági mentések oldalán kaphat a Letöltés gombbal."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20298,7 +20334,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "A szerver nem válaszolt. Ellenőrizze, hogy fut-e a Silo."
+      "value": "A szerver nem válaszolt. Ellenőrizze, hogy fut-e a CouchNight."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20354,7 +20390,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20426,13 +20462,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Ez a biztonsági mentés a Silo egy újabb verziójából származik"
+      "value": "Ez a biztonsági mentés a CouchNight egy újabb verziójából származik"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Használja a restore-set.tar fájlt, amelyet egy Silo szerver Biztonsági mentések oldalán a Letöltés gombbal kaphat meg."
+      "value": "Használja a restore-set.tar fájlt, amelyet egy CouchNight szerver Biztonsági mentések oldalán a Letöltés gombbal kaphat meg."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20606,7 +20642,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -21994,7 +22030,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "A Silo közvetlenül a beállított üzemeltetési S3-bucketből tölti be a kiválasztott seedet."
+      "value": "A CouchNight közvetlenül a beállított üzemeltetési S3-bucketből tölti be a kiválasztott seedet."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -22084,7 +22120,7 @@
     },
     {
       "type": 0,
-      "value": " katalógus-seed URL-t. A Silo importálás előtt a szerveren tölti le."
+      "value": " katalógus-seed URL-t. A CouchNight importálás előtt a szerveren tölti le."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23360,7 +23396,7 @@
             },
             {
               "type": 0,
-              "value": " ezzel a szolgáltatói fiókkal fog bejelentkezni. Vészhelyzeti fiókként megtartja a Silo-jelszavát."
+              "value": " ezzel a szolgáltatói fiókkal fog bejelentkezni. Vészhelyzeti fiókként megtartja a CouchNight-jelszavát."
             }
           ]
         },
@@ -23372,7 +23408,7 @@
             },
             {
               "type": 0,
-              "value": " ezzel a szolgáltatói fiókkal fog bejelentkezni. A Silo-jelszavát is megtartja."
+              "value": " ezzel a szolgáltatói fiókkal fog bejelentkezni. A CouchNight-jelszavát is megtartja."
             }
           ]
         },
@@ -23478,7 +23514,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "A szolgáltató pontos azonosítója a személyhez, ahogy a Silo tárolja. OpenID Connect: a kibocsátó és az alanyazonosító | jellel összefűzve (Entra ID: bérlőazonosító és objektumazonosító). LDAP: a címtár egyedi azonosítója, például entryUUID vagy objectGUID. A Silo soha nem név vagy e-mail-cím alapján párosít."
+      "value": "A szolgáltató pontos azonosítója a személyhez, ahogy a CouchNight tárolja. OpenID Connect: a kibocsátó és az alanyazonosító | jellel összefűzve (Entra ID: bérlőazonosító és objektumazonosító). LDAP: a címtár egyedi azonosítója, például entryUUID vagy objectGUID. A CouchNight soha nem név vagy e-mail-cím alapján párosít."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23516,7 +23552,7 @@
     },
     {
       "type": 0,
-      "value": " nem jelentkezhet be Silo-jelszóval."
+      "value": " nem jelentkezhet be CouchNight-jelszóval."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23530,7 +23566,7 @@
     },
     {
       "type": 0,
-      "value": " bejelentkezhet Silo-jelszóval."
+      "value": " bejelentkezhet CouchNight-jelszóval."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23582,7 +23618,7 @@
     },
     {
       "type": 0,
-      "value": " nem jelentkezhet be Silo-jelszóval, amíg vissza nem kapcsolják."
+      "value": " nem jelentkezhet be CouchNight-jelszóval, amíg vissza nem kapcsolják."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23633,6 +23669,87 @@
               "value": " ezentúl nem jelentkezhet be ezzel a szolgáltatói fiókkal."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ezentúl nem jelentkezhet be ezzel a szolgáltatói fiókkal. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " addig nem tud bejelentkezni, amíg nem állít be jelszót, vagy újra nem csatlakoztat egy szolgáltatót."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ezentúl nem jelentkezhet be ezzel a szolgáltatói fiókkal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " A rendszer eltávolítja "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ehhez a szolgáltatói fiókhoz kötött CouchNight-alkalmazáskulcsait, és kijelentkezteti ezeket az eszközöket."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " A rendszer eltávolítja "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " minden olyan CouchNight-alkalmazáskulcsát, amely ehhez a szolgáltatói fiókhoz kötött, ha van ilyen, és kijelentkezteti az érintett eszközöket."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -24076,7 +24193,7 @@
     },
     {
       "type": 0,
-      "value": " dimenziós vektorokat rögzít; a Silo 1 és "
+      "value": " dimenziós vektorokat rögzít; a CouchNight 1 és "
     },
     {
       "type": 1,
@@ -24162,7 +24279,7 @@
     },
     {
       "type": 0,
-      "value": " dimenziót ad vissza; a Silo legfeljebb "
+      "value": " dimenziót ad vissza; a CouchNight legfeljebb "
     },
     {
       "type": 1,
@@ -24230,7 +24347,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "A beszédfelismerési modell nem ad vissza időbélyeges szegmenseket, amelyekre a Silónak a feliratok készítéséhez szüksége van. Válasszon olyan modellt, amely támogatja a szegmensidőbélyegeket, például az OpenAI whisper-1 modelljét."
+      "value": "A beszédfelismerési modell nem ad vissza időbélyeges szegmenseket, amelyekre a CouchNightnak a feliratok készítéséhez szüksége van. Válasszon olyan modellt, amely támogatja a szegmensidőbélyegeket, például az OpenAI whisper-1 modelljét."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24358,13 +24475,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "A Silo nem érte el a szöveges AI-szolgáltatót. Ellenőrizze a szolgáltató alap-URL-jét, és azt, hogy ez a szerver tud-e csatlakozni hozzá."
+      "value": "A CouchNight nem érte el a szöveges AI-szolgáltatót. Ellenőrizze a szolgáltató alap-URL-jét, és azt, hogy ez a szerver tud-e csatlakozni hozzá."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "A szöveges modell olyan választ adott, amelyet a Silo nem tud használni. Válasszon másik modellt."
+      "value": "A szöveges modell olyan választ adott, amelyet a CouchNight nem tud használni. Válasszon másik modellt."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -25913,6 +26030,18 @@
       "value": "Elkészíti a lejátszók által tekeréskor megjelenített bélyegképeket a beállított nyilvános erőforrástárolóban. A fájlok feldolgozása a háttérben, alacsony prioritással történik. A kikapcsolás törli a könyvtár előnézeteit."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Hiányzó előnézetek létrehozása FFmpeg-gel"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "A rendszer elsőként a médiafájlok mellett lévő .trickplay és .bif kísérőfájlokat használja. Kapcsolja ki, ha csak kísérőfájlokat szeretne importálni, FFmpeg-gel történő létrehozás nélkül."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -25940,7 +26069,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "A filmsorozatok akkor jelennek meg, amikor a Silo már lekérte a filmek gyűjteményeit; ez a mentés után a háttérben fut."
+      "value": "A filmsorozatok akkor jelennek meg, amikor a CouchNight már lekérte a filmek gyűjteményeit; ez a mentés után a háttérben fut."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -26758,7 +26887,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "A Silo ezekben a mappákban keres médiát, és figyeli a változásaikat."
+      "value": "A CouchNight ezekben a mappákban keres médiát, és figyeli a változásaikat."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -28144,7 +28273,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "A Silo leáll. Csak akkor indul el magától, ha egy szolgáltatáskezelő (például a Docker vagy a systemd) újraindítja; ellenkező esetben indítsa el újra saját maga. Az aktív streamek megszakadnak."
+      "value": "A CouchNight leáll. Csak akkor indul el magától, ha egy szolgáltatáskezelő (például a Docker vagy a systemd) újraindítja; ellenkező esetben indítsa el újra saját maga. Az aktív streamek megszakadnak."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -28162,7 +28291,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "A Silo leáll az újraindításhoz."
+      "value": "A CouchNight leáll az újraindításhoz."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -29951,6 +30080,40 @@
       "value": "Adminisztráció: Felhasználók"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fájl kísérőfájlra vár"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fájl kísérőfájlra vár"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -30081,6 +30244,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "csak kísérőfájlok"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30245,6 +30414,42 @@
     {
       "type": 0,
       "value": "A lejátszók az új előnézetek elkészültéig a jelenlegieket használják."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Kísérőfájlra vár"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Érvénytelen kísérőfájl"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Elavult kísérőfájl"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Létrehozva"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Kísérőfájl (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Kísérőfájl (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -32072,7 +32277,7 @@
     },
     {
       "type": 0,
-      "value": " egyik bejelentkezési munkamenete. A többi eszköze bejelentkezve marad. A kliens a fiók jelszavával újra bejelentkezhet."
+      "value": " egyik bejelentkezési munkamenete. A többi eszköze bejelentkezve marad. A kliens újra bejelentkezhet."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -33886,7 +34091,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo-folyamat"
+      "value": "CouchNight-folyamat"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -37188,7 +37393,7 @@
             },
             {
               "type": 0,
-              "value": " eszközön a Silo alkalmazás a következő csatlakozáskor törli a letöltést."
+              "value": " eszközön a CouchNight alkalmazás a következő csatlakozáskor törli a letöltést."
             }
           ]
         },
@@ -37204,7 +37409,7 @@
             },
             {
               "type": 0,
-              "value": " eszközön a Silo alkalmazás a következő csatlakozáskor törli a letöltéseket."
+              "value": " eszközön a CouchNight alkalmazás a következő csatlakozáskor törli a letöltéseket."
             }
           ]
         }
@@ -37234,7 +37439,7 @@
             },
             {
               "type": 0,
-              "value": " eszközén a Silo alkalmazás a következő csatlakozáskor törli a letöltést."
+              "value": " eszközén a CouchNight alkalmazás a következő csatlakozáskor törli a letöltést."
             }
           ]
         },
@@ -37254,7 +37459,7 @@
             },
             {
               "type": 0,
-              "value": " eszközén a Silo alkalmazás a következő csatlakozáskor törli a letöltéseket."
+              "value": " eszközén a CouchNight alkalmazás a következő csatlakozáskor törli a letöltéseket."
             }
           ]
         }
@@ -38131,7 +38336,7 @@
     },
     {
       "type": 0,
-      "value": ". A keret túllépésekor a Silo idő előtt törli a gyorsítótárazott fájlokat, a legrégebben használtakkal kezdve. Azok a fájlok megmaradnak, amelyekre egy eszköz még vár."
+      "value": ". A keret túllépésekor a CouchNight idő előtt törli a gyorsítótárazott fájlokat, a legrégebben használtakkal kezdve. Azok a fájlok megmaradnak, amelyekre egy eszköz még vár."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -41245,7 +41450,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Egy eszköz még vár rá. Ha törli, a Silo újra előkészíti az érintett eszközöknek. A hely végleges felszabadításához inkább vonja vissza a letöltéseket az Eszközmásolatok lapon."
+              "value": "Egy eszköz még vár rá. Ha törli, a CouchNight újra előkészíti az érintett eszközöknek. A hely végleges felszabadításához inkább vonja vissza a letöltéseket az Eszközmásolatok lapon."
             }
           ]
         },
@@ -41253,7 +41458,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Eszközök még várnak rájuk. Ha törli őket, a Silo újra előkészíti őket az érintett eszközöknek. A hely végleges felszabadításához inkább vonja vissza a letöltéseket az Eszközmásolatok lapon."
+              "value": "Eszközök még várnak rájuk. Ha törli őket, a CouchNight újra előkészíti őket az érintett eszközöknek. A hely végleges felszabadításához inkább vonja vissza a letöltéseket az Eszközmásolatok lapon."
             }
           ]
         }
@@ -42425,7 +42630,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "A Silo nem tartja nyilván ezeket a fájlokat, ezért a takarítás soha nem távolítja el őket."
+      "value": "A CouchNight nem tartja nyilván ezeket a fájlokat, ezért a takarítás soha nem távolítja el őket."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -42657,7 +42862,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "A Silo nyilvántartása: "
+      "value": "A CouchNight nyilvántartása: "
     },
     {
       "type": 1,
@@ -42679,13 +42884,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "A lemez tartalma egyezik a Silo nyilvántartásával"
+      "value": "A lemez tartalma egyezik a CouchNight nyilvántartásával"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "A lemez tartalma egyezik a Silo nyilvántartásával · mérve: "
+      "value": "A lemez tartalma egyezik a CouchNight nyilvántartásával · mérve: "
     },
     {
       "type": 1,
@@ -42695,7 +42900,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "A Silo nyilvántartása: "
+      "value": "A CouchNight nyilvántartása: "
     },
     {
       "type": 1,
@@ -43089,7 +43294,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "nincs a Silo nyilvántartásában"
+      "value": "nincs a CouchNight nyilvántartásában"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -43137,7 +43342,7 @@
             },
             {
               "type": 0,
-              "value": " fájlban a legutóbbi ellenőrzéskor. A Silo előbb újra listázza a mappát, és csak azokat a fájlokat törli, amelyeket egyetlen előkészítettfájl-rekord sem tart nyilván, és amelyekbe egy órája semmi sem írt."
+              "value": " fájlban a legutóbbi ellenőrzéskor. A CouchNight előbb újra listázza a mappát, és csak azokat a fájlokat törli, amelyeket egyetlen előkészítettfájl-rekord sem tart nyilván, és amelyekbe egy órája semmi sem írt."
             }
           ]
         },
@@ -43157,7 +43362,7 @@
             },
             {
               "type": 0,
-              "value": " fájlban a legutóbbi ellenőrzéskor. A Silo előbb újra listázza a mappát, és csak azokat a fájlokat törli, amelyeket egyetlen előkészítettfájl-rekord sem tart nyilván, és amelyekbe egy órája semmi sem írt."
+              "value": " fájlban a legutóbbi ellenőrzéskor. A CouchNight előbb újra listázza a mappát, és csak azokat a fájlokat törli, amelyeket egyetlen előkészítettfájl-rekord sem tart nyilván, és amelyekbe egy órája semmi sem írt."
             }
           ]
         }
@@ -43710,6 +43915,12 @@
       "value": "Profil"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Előrehaladás"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -43744,6 +43955,12 @@
     {
       "type": 0,
       "value": "Munkamenet-naplók"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Vissza az összevont lejátszáshoz"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -43854,6 +44071,12 @@
       "value": "Megtekintési idő"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Vizsgálat"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -43938,6 +44161,12 @@
       "value": "Miért nem volt közvetlen lejátszás"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "A lejátszás munkamenetei"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -43948,6 +44177,94 @@
     {
       "type": 0,
       "value": "Időzítés és megtekintési előrehaladás"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "A lejátszás első "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " munkamenete látható (összesen: "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Ez a lejátszás "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " munkamenetből áll. Az alábbi stream-, eszköz- és útvonaladatok erre vonatkoznak."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Ez a lejátszás "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " munkamenetből áll. Az alábbi stream-, eszköz- és útvonaladatok az elsődleges munkamenetre vonatkoznak; egy munkamenet külön vizsgálatához válassza ki alább."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Befejezés"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Módszer"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Kezdés"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Megtekintve"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -44176,6 +44493,12 @@
       "value": "Összes hálózat"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Összes média"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -44212,6 +44535,24 @@
       "value": "Befejezve"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Epizódok"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "<30 mp elrejtése"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "30 másodpercnél rövidebb befejezetlen munkamenetek elrejtése"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -44222,6 +44563,12 @@
     {
       "type": 0,
       "value": "Távoli"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filmek"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44410,6 +44757,12 @@
       "value": "Legutóbbi lejátszások"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Feliratok a videóba égetve"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -44430,6 +44783,48 @@
     {
       "type": 0,
       "value": "Becsült (a pontos megtekintési idő követése előtt rögzítve)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Összevonva "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " munkamenetből"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Összevonva "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " munkamenetből"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -44462,6 +44857,12 @@
       "value": "Részleges"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Lejátszási előrehaladás"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -44472,16 +44873,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fiók"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fiók"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Befejezve"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " befejezett · "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": " részleges"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Részleges"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Összes lejátszás"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Összes munkamenet"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Egyedi profilok"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Egyedi címek"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -44500,6 +44977,24 @@
     {
       "type": 0,
       "value": "Lejátszási előzmények"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Előzmények nézete"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Lejátszások"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Összes munkamenet"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -44581,7 +45076,7 @@
     },
     {
       "type": 0,
-      "value": " hozzárendelése Silo-felhasználóhoz és profilhoz:"
+      "value": " hozzárendelése CouchNight-felhasználóhoz és profilhoz:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -44643,7 +45138,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo-felhasználó"
+      "value": "CouchNight-felhasználó"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -44807,7 +45302,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo-felhasználó"
+      "value": "CouchNight-felhasználó"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -44963,7 +45458,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Megtekintési előzmények importálása külső szerverekről Silo-felhasználók profiljaiba."
+      "value": "Megtekintési előzmények importálása külső szerverekről CouchNight-felhasználók profiljaiba."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -44981,7 +45476,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "A Silo ennek a szervernek a lejátszási előzményeit olvassa, amelyek rögzítik, hogy egy személy mely címeket játszotta le végig, és mikor. Mást nem lát, ezért a következőket nem importálja:"
+      "value": "A CouchNight ennek a szervernek a lejátszási előzményeit olvassa, amelyek rögzítik, hogy egy személy mely címeket játszotta le végig, és mikor. Mást nem lát, ezért a következőket nem importálja:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -45843,7 +46338,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Ez a kulcs a szerveren lévő felhasználók felfedezésére, valamint megtekintési előzményeik Silóba importálására szolgál."
+      "value": "Ez a kulcs a szerveren lévő felhasználók felfedezésére, valamint megtekintési előzményeik CouchNightba importálására szolgál."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -46063,7 +46558,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Ezen az oldalon visszaállítja azokat a sorokat, amelyekkel a Silo indul."
+      "value": "Ezen az oldalon visszaállítja azokat a sorokat, amelyekkel a CouchNight indul."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -46409,7 +46904,7 @@
     },
     {
       "type": 0,
-      "value": ": lehet, hogy a visszaállítás megtörtént, de a Silo nem tudta ezt megerősíteni. Az ellenőrzéshez töltse be újra."
+      "value": ": lehet, hogy a visszaállítás megtörtént, de a CouchNight nem tudta ezt megerősíteni. Az ellenőrzéshez töltse be újra."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -47973,19 +48468,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo-alkalmazások"
+      "value": "CouchNight-alkalmazások"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Munkamenetek a Silo saját alkalmazásaiból és a Jellyfin-kompatibilitáson keresztül csatlakozó alkalmazásokból"
+      "value": "Munkamenetek a CouchNight saját alkalmazásaiból és a Jellyfin-kompatibilitáson keresztül csatlakozó alkalmazásokból"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo-alkalmazások és Jellyfin-alkalmazások"
+      "value": "CouchNight-alkalmazások és Jellyfin-alkalmazások"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -50989,7 +51484,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "A Silo nem próbálja meg újra egyeztetni. A Figyelmen kívül hagyott nézetből visszaállíthatja."
+      "value": "A CouchNight nem próbálja meg újra egyeztetni. A Figyelmen kívül hagyott nézetből visszaállíthatja."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -51205,7 +51700,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Újra a nem egyeztetett elemek listáján van, és a Silo ismét megpróbálja egyeztetni."
+      "value": "Újra a nem egyeztetett elemek listáján van, és a CouchNight ismét megpróbálja egyeztetni."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -51311,7 +51806,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Az elem megjelölése szándékosan nem egyeztetettként: a Silo nem próbálja tovább egyeztetni, és áthelyezi a Figyelmen kívül hagyott nézetbe"
+      "value": "Az elem megjelölése szándékosan nem egyeztetettként: a CouchNight nem próbálja tovább egyeztetni, és áthelyezi a Figyelmen kívül hagyott nézetbe"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51333,7 +51828,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Az elem visszahelyezése a nem egyeztetett elemek listájára, hogy a Silo újra megpróbálja egyeztetni"
+      "value": "Az elem visszahelyezése a nem egyeztetett elemek listájára, hogy a CouchNight újra megpróbálja egyeztetni"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -54411,13 +54906,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "Silo-folyamat RAM"
+      "value": "CouchNight-folyamat RAM"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Ennek a Silo folyamatnak a rezidens memóriája, beleértve a natív foglalásokat és a megosztott leképezéseket. A gyermekfolyamatok memóriája külön szerepel; a Go-heap kivonása nem adja meg pontosan a natív memóriát."
+      "value": "Ennek a CouchNight folyamatnak a rezidens memóriája, beleértve a natív foglalásokat és a megosztott leképezéseket. A gyermekfolyamatok memóriája külön szerepel; a Go-heap kivonása nem adja meg pontosan a natív memóriát."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -55416,7 +55911,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Ez a bővítmény nincs telepítve, és a Silo nem tudta beolvasni a katalógust, hogy megkeresse benne."
+      "value": "Ez a bővítmény nincs telepítve, és a CouchNight nem tudta beolvasni a katalógust, hogy megkeresse benne."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -55440,7 +55935,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "A Silo nem tudta beolvasni a telepített bővítményeket. Próbálja újra egy kicsit később."
+      "value": "A CouchNight nem tudta beolvasni a telepített bővítményeket. Próbálja újra egy kicsit később."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -55530,7 +56025,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Ez a bővítmény nincs telepítve, és egyik olyan katalógusban sem szerepel, amelyet a Silo lát."
+      "value": "Ez a bővítmény nincs telepítve, és egyik olyan katalógusban sem szerepel, amelyet a CouchNight lát."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -55570,7 +56065,7 @@
     },
     {
       "type": 0,
-      "value": " A jóváhagyott közösségi bővítmények ki vannak kapcsolva, ezért a Silo nem keres új verziókat a(z) "
+      "value": " A jóváhagyott közösségi bővítmények ki vannak kapcsolva, ezért a CouchNight nem keres új verziókat a(z) "
     },
     {
       "type": 1,
@@ -55650,7 +56145,7 @@
     },
     {
       "type": 0,
-      "value": ") le van tiltva, ezért a Silo nem keres új verziókat a(z) "
+      "value": ") le van tiltva, ezért a CouchNight nem keres új verziókat a(z) "
     },
     {
       "type": 1,
@@ -55722,7 +56217,7 @@
     },
     {
       "type": 0,
-      "value": " A bővítmény tárolója le van tiltva, ezért a Silo nem keres új verziókat a(z) "
+      "value": " A bővítmény tárolója le van tiltva, ezért a CouchNight nem keres új verziókat a(z) "
     },
     {
       "type": 1,
@@ -55844,7 +56339,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -55878,7 +56373,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -55922,7 +56417,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -55964,7 +56459,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -56016,7 +56511,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -56050,7 +56545,7 @@
             },
             {
               "type": 0,
-              "value": " A Silo eddig "
+              "value": " A CouchNight eddig "
             },
             {
               "type": 1,
@@ -56088,7 +56583,7 @@
     },
     {
       "type": 0,
-      "value": " A Silo akkor próbálja újra, amikor legközelebb szüksége lesz a bővítményre."
+      "value": " A CouchNight akkor próbálja újra, amikor legközelebb szüksége lesz a bővítményre."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -56124,7 +56619,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "A Silo leállítja a bővítményt, majd eltávolítja a telepítését, a konfigurációját és a telepített fájljait. Ez nem vonható vissza."
+      "value": "A CouchNight leállítja a bővítményt, majd eltávolítja a telepítését, a konfigurációját és a telepített fájljait. Ez nem vonható vissza."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -56160,7 +56655,7 @@
       "children": [
         {
           "type": 0,
-          "value": "A Silo nem tudta frissíteni a(z) "
+          "value": "A CouchNight nem tudta frissíteni a(z) "
         },
         {
           "type": 1,
@@ -56696,7 +57191,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Adjon hozzá a Silóhoz metaadatforrásokat, lejátszási jelölőket, kéréstovábbítást és megtekintés-szinkronizálást."
+      "value": "Adjon hozzá a CouchNighthoz metaadatforrásokat, lejátszási jelölőket, kéréstovábbítást és megtekintés-szinkronizálást."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -56920,7 +57415,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Itt keresi a Silo a bővítményeket."
+      "value": "Itt keresi a CouchNight a bővítményeket."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -57212,7 +57707,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Nincs egyik katalógusához sem kapcsolva, ezért a Silo nem tudja ellenőrizni, és frissítéseket sem kereshet hozzá. Csak akkor futtassa, ha megbízik a forrásában. A frissítéshez töltse fel az új verziót."
+      "value": "Nincs egyik katalógusához sem kapcsolva, ezért a CouchNight nem tudja ellenőrizni, és frissítéseket sem kereshet hozzá. Csak akkor futtassa, ha megbízik a forrásában. A frissítéshez töltse fel az új verziót."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -57662,7 +58157,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Először futtassa a Beágyazások műveletet, hogy a Silónak legyenek könyvtárvektorai az összehasonlításhoz."
+      "value": "Először futtassa a Beágyazások műveletet, hogy a CouchNightnak legyenek könyvtárvektorai az összehasonlításhoz."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -58064,7 +58559,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "A Silo az elsőként használt beágyazási modellhez zárolja magát, hogy az összes tárolt beágyazás kompatibilis maradjon."
+      "value": "A CouchNight az elsőként használt beágyazási modellhez zárolja magát, hogy az összes tárolt beágyazás kompatibilis maradjon."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -59832,7 +60327,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Ez az alapértelmezett elrendezés, amely a Silo alapértékeit követi, amíg meg nem változtatja."
+      "value": "Ez az alapértelmezett elrendezés, amely a CouchNight alapértékeit követi, amíg meg nem változtatja."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -59914,13 +60409,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Mindenkinél visszaállítja a Felfedezés oldalt a Silo kezdeti soraira."
+      "value": "Mindenkinél visszaállítja a Felfedezés oldalt a CouchNight kezdeti soraira."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Az oldal ismét a Silo alapértékeit követi, amíg meg nem változtatja."
+      "value": "Az oldal ismét a CouchNight alapértékeit követi, amíg meg nem változtatja."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -61092,7 +61587,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Illesszen be egy nyilvános listát a themoviedb.org webhelyről. A Silo körülbelül 12 óránként újraolvassa."
+      "value": "Illesszen be egy nyilvános listát a themoviedb.org webhelyről. A CouchNight körülbelül 12 óránként újraolvassa."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -61866,7 +62361,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "A szüneteltetés nem érte el közvetlenül a lejátszót. A Silo helyette hamarosan befejezi a munkamenetet."
+      "value": "A szüneteltetés nem érte el közvetlenül a lejátszót. A CouchNight helyette hamarosan befejezi a munkamenetet."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -61916,7 +62411,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A korábbi szüneteltetési kérést a szerver már elfogadta. A Silo nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Szüneteltetés lehetőséget."
+              "value": "A korábbi szüneteltetési kérést a szerver már elfogadta. A CouchNight nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Szüneteltetés lehetőséget."
             }
           ]
         },
@@ -61924,7 +62419,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A korábbi folytatási kérést a szerver már elfogadta. A Silo nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Folytatás lehetőséget."
+              "value": "A korábbi folytatási kérést a szerver már elfogadta. A CouchNight nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Folytatás lehetőséget."
             }
           ]
         },
@@ -61932,7 +62427,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A korábbi leállítási kérést a szerver már elfogadta. A Silo nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Leállítás lehetőséget."
+              "value": "A korábbi leállítási kérést a szerver már elfogadta. A CouchNight nem érte el a lejátszót, és ütemezte a munkamenet befejezését. Új parancs küldéséhez válassza ismét a Leállítás lehetőséget."
             }
           ]
         }
@@ -61942,7 +62437,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "A folytatás nem érte el közvetlenül a lejátszót. A Silo helyette hamarosan befejezi a munkamenetet."
+      "value": "A folytatás nem érte el közvetlenül a lejátszót. A CouchNight helyette hamarosan befejezi a munkamenetet."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -61954,7 +62449,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "A leállítás nem érte el közvetlenül a lejátszót. A Silo helyette hamarosan befejezi a munkamenetet."
+      "value": "A leállítás nem érte el közvetlenül a lejátszót. A CouchNight helyette hamarosan befejezi a munkamenetet."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -61966,7 +62461,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "A megszakítás nem érte el közvetlenül a lejátszót. A Silo helyette hamarosan befejezi a munkamenetet."
+      "value": "A megszakítás nem érte el közvetlenül a lejátszót. A CouchNight helyette hamarosan befejezi a munkamenetet."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -62208,7 +62703,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Tíz percen belül fejezze be. A Silo biztonságosan tárolja a csatlakoztatott fiók hitelesítő adatait az Ön szerverén."
+      "value": "Tíz percen belül fejezze be. A CouchNight biztonságosan tárolja a csatlakoztatott fiók hitelesítő adatait az Ön szerverén."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -62264,7 +62759,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Eltávolítva a Silóból, de a ChatGPT nem tudta megerősíteni a leválasztást. Ellenőrizze a ChatGPT használati beállításait, és vonja vissza ott a hozzáférést."
+      "value": "Eltávolítva a CouchNightból, de a ChatGPT nem tudta megerősíteni a leválasztást. Ellenőrizze a ChatGPT használati beállításait, és vonja vissza ott a hozzáférést."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -62356,7 +62851,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Nyissa meg a ChatGPT-t, és engedélyezze, hogy a Silo használja a csomagját."
+      "value": "Nyissa meg a ChatGPT-t, és engedélyezze, hogy a CouchNight használja a csomagját."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -62396,7 +62891,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "A Silo jogosult szöveges AI-kérései az Ön ChatGPT-csomagját használják. A Silo hozzáférését és használati korlátait a ChatGPT beállításaiban kezelheti."
+      "value": "A CouchNight jogosult szöveges AI-kérései az Ön ChatGPT-csomagját használják. A CouchNight hozzáférését és használati korlátait a ChatGPT beállításaiban kezelheti."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -62806,7 +63301,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Olyan URL-t adjon meg, amelyet a Silo elér. Dockerben a localhost magára a Silo konténerre vonatkozik."
+      "value": "Olyan URL-t adjon meg, amelyet a CouchNight elér. Dockerben a localhost magára a CouchNight konténerre vonatkozik."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -63866,7 +64361,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Visszaállítja a szerverszintű jelvény-alapértelmezéseket a Silo beépített beállításaira. A fő jelvénykapcsoló változatlan marad, és semmi sem lép érvénybe, amíg nem menti a módosításokat."
+      "value": "Visszaállítja a szerverszintű jelvény-alapértelmezéseket a CouchNight beépített beállításaira. A fő jelvénykapcsoló változatlan marad, és semmi sem lép érvénybe, amíg nem menti a módosításokat."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -64064,7 +64559,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Alapértelmezés szerint a Silo által kezelt mappa."
+      "value": "Alapértelmezés szerint a CouchNight által kezelt mappa."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -64674,7 +65169,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "A Silo ezen keresztül küldi a meghívókat, a jelszó-visszaállítási és az értesítési e-maileket."
+      "value": "A CouchNight ezen keresztül küldi a meghívókat, a jelszó-visszaállítási és az értesítési e-maileket."
     }
   ],
   "web.admin.settings.email.password": [
@@ -64842,7 +65337,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Lehetővé teszi, hogy az ugyanazon a hálózaton lévő Silo-alkalmazások automatikusan megtalálják ezt a szervert. Multicast hálózatkezelés szükséges (Dockerben a host módot használja, ne az alapértelmezett bridge módot)."
+      "value": "Lehetővé teszi, hogy az ugyanazon a hálózaton lévő CouchNight-alkalmazások automatikusan megtalálják ezt a szervert. Multicast hálózatkezelés szükséges (Dockerben a host módot használja, ne az alapértelmezett bridge módot)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -64866,7 +65361,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "A Silo elérésére használt HTTPS-cím. A WebSocket-kapcsolatokhoz, a bejelentkezési átirányításokhoz és az e-mail-hivatkozásokhoz szükséges."
+      "value": "A CouchNight elérésére használt HTTPS-cím. A WebSocket-kapcsolatokhoz, a bejelentkezési átirányításokhoz és az e-mail-hivatkozásokhoz szükséges."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -65436,7 +65931,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "A Silo e-mailben elküldi a linket. Ki is másolhatja."
+      "value": "A CouchNight e-mailben elküldi a linket. Ki is másolhatja."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -66404,7 +66899,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Nem sikerült elérni a szolgáltatót; a Silo a következő frissítéskor újra megpróbálja"
+      "value": "Nem sikerült elérni a szolgáltatót; a CouchNight a következő frissítéskor újra megpróbálja"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -66452,7 +66947,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Ez a szolgáltatói fiók már egy másik Silo-fiókhoz kapcsolódik. Előbb ott szüntesse meg a kapcsolatot."
+      "value": "Ez a szolgáltatói fiók már egy másik CouchNight-fiókhoz kapcsolódik. Előbb ott szüntesse meg a kapcsolatot."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -66594,7 +67089,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Hány borítóképet kódol a Silo egyszerre. A 0 CPU-magonként egyet használ."
+      "value": "Hány borítóképet kódol a CouchNight egyszerre. A 0 CPU-magonként egyet használ."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -66618,7 +67113,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Hány elemet egyeztet a Silo egyszerre a metaadat-szolgáltatókkal."
+      "value": "Hány elemet egyeztet a CouchNight egyszerre a metaadat-szolgáltatókkal."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -66660,7 +67155,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Hány fájlt olvas be a Silo egyszerre."
+      "value": "Hány fájlt olvas be a CouchNight egyszerre."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -67000,7 +67495,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "A Silo a legnagyobb megbízhatóságú jelölőt használja. Ha két szolgáltató egyformán megbízható, a kisebb számút részesíti előnyben."
+      "value": "A CouchNight a legnagyobb megbízhatóságú jelölőt használja. Ha két szolgáltató egyformán megbízható, a kisebb számút részesíti előnyben."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -68116,7 +68611,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Érje el a Silót a saját "
+      "value": "Érje el a CouchNightot a saját "
     },
     {
       "type": 1,
@@ -68340,7 +68835,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silo alapértelmezései"
+      "value": "CouchNight alapértelmezései"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -68444,7 +68939,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Válassza ki, hová küldjön értesítéseket a Silo. Bármely csatornát beállíthat, mielőtt bekapcsolná."
+      "value": "Válassza ki, hová küldjön értesítéseket a CouchNight. Bármely csatornát beállíthat, mielőtt bekapcsolná."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -68650,7 +69145,7 @@
     },
     {
       "type": 0,
-      "value": " – a Silo soha nem csatlakozik a gatewayhez; csak közvetlen üzeneteket küld."
+      "value": " – a CouchNight soha nem csatlakozik a gatewayhez; csak közvetlen üzeneteket küld."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -68990,7 +69485,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Még nincs beállítva levelezőszerver. A Silo addig nem tud e-maileket küldeni, amíg be nem állít egyet az "
+      "value": "Még nincs beállítva levelezőszerver. A CouchNight addig nem tud e-maileket küldeni, amíg be nem állít egyet az "
     },
     {
       "type": 8,
@@ -69192,13 +69687,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "A hitelesítő adat lejárata ismeretlen. A Silo automatikusan frissíti."
+      "value": "A hitelesítő adat lejárata ismeretlen. A CouchNight automatikusan frissíti."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "A hitelesítő adat lejárt. A Silo a következő push-értesítés előtt megújítja."
+      "value": "A hitelesítő adat lejárt. A CouchNight a következő push-értesítés előtt megújítja."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -69212,7 +69707,7 @@
     },
     {
       "type": 0,
-      "value": ". A Silo automatikusan megújítja."
+      "value": ". A CouchNight automatikusan megújítja."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -69224,7 +69719,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Még nincs regisztrálva. A Silo az első push-értesítéskor automatikusan regisztrál."
+      "value": "Még nincs regisztrálva. A CouchNight az első push-értesítéskor automatikusan regisztrál."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -69436,7 +69931,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "A Silo a továbbiakban nem tesz közzé szervereseményeket ezen a csatornán. Ez nem vonható vissza."
+      "value": "A CouchNight a továbbiakban nem tesz közzé szervereseményeket ezen a csatornán. Ez nem vonható vissza."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -70020,7 +70515,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "A nem összekapcsolt fiókoknál helyette a Silo-felhasználónév jelenik meg."
+      "value": "A nem összekapcsolt fiókoknál helyette a CouchNight-felhasználónév jelenik meg."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -70238,7 +70733,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Az Auto beállítás a legjobb eszközt választja ki. Ha a GPU-s átkódolás indítása sikertelen, a Silo a szoftveres módra váltás előtt megpróbálja a CPU-s dekódolást GPU-s kódolással."
+      "value": "Az Auto beállítás a legjobb eszközt választja ki. Ha a GPU-s átkódolás indítása sikertelen, a CouchNight a szoftveres módra váltás előtt megpróbálja a CPU-s dekódolást GPU-s kódolással."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -70324,7 +70819,7 @@
     },
     {
       "type": 0,
-      "value": ": a Silónak natívan kell futnia macOS-en, nem Dockerben"
+      "value": ": a CouchNightnak natívan kell futnia macOS-en, nem Dockerben"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -70496,7 +70991,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Az online jelölők elsőbbséget élveznek – a Silo kihagyja a helyi észlelést, ha már van mentett online bevezető- vagy stáblista-jelölő. A helyi észlelés CPU-t használ."
+      "value": "Az online jelölők elsőbbséget élveznek – a CouchNight kihagyja a helyi észlelést, ha már van mentett online bevezető- vagy stáblista-jelölő. A helyi észlelés CPU-t használ."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -70532,7 +71027,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "A Silo menti az engedélyezett szolgáltatók, például a TheIntroDB jelölőit. Az Online jelölők szinkronizálása feladat alapértelmezés szerint naponta 03:00-kor (szeveridő szerint) lekéri a hiányzó jelölőket, és frissíti a mentett jelölőket."
+      "value": "A CouchNight menti az engedélyezett szolgáltatók, például a TheIntroDB jelölőit. Az Online jelölők szinkronizálása feladat alapértelmezés szerint naponta 03:00-kor (szeveridő szerint) lekéri a hiányzó jelölőket, és frissíti a mentett jelölőket."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -70568,7 +71063,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Leállítja a szüneteltetett videós munkameneteket a Silo-alkalmazásokban, így felszabadítja a streameket és az átkódolásokat; a lejátszás ugyanonnan folytatódik. A Közös nézést, a kivetítést és a hangoskönyveket nem érinti. 0–1440 (a 0 kikapcsolja)."
+      "value": "Leállítja a szüneteltetett videós munkameneteket a CouchNight-alkalmazásokban, így felszabadítja a streameket és az átkódolásokat; a lejátszás ugyanonnan folytatódik. A Közös nézést, a kivetítést és a hangoskönyveket nem érinti. 0–1440 (a 0 kikapcsolja)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -70960,7 +71455,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Kikapcsolva a Silo soha nem kódolja újra a videót. Továbbra is újracsomagolja a fájlokat, és átalakítja a hangot, ha egy eszköz igényli."
+      "value": "Kikapcsolva a CouchNight soha nem kódolja újra a videót. Továbbra is újracsomagolja a fájlokat, és átalakítja a hangot, ha egy eszköz igényli."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -71314,7 +71809,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatót, és eltávolítja a mentett hitelesítő adatait. Mentés után a Silo megmutatja, hogy ez a szerver alkalmazta-e a módosítást; más szerverek még a régebbi beállításokat használhatják."
+      "value": " szolgáltatót, és eltávolítja a mentett hitelesítő adatait. Mentés után a CouchNight megmutatja, hogy ez a szerver alkalmazta-e a módosítást; más szerverek még a régebbi beállításokat használhatják."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -71682,7 +72177,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Felülírja az URL-ben szereplő adatbázisszámot. A Redisen osztozó Silo szerverek mindegyikének saját számra van szüksége."
+      "value": "Felülírja az URL-ben szereplő adatbázisszámot. A Redisen osztozó CouchNight szerverek mindegyikének saját számra van szüksége."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -74674,7 +75169,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Válassza ki, hogyan válassza ki a Silo a szervert az egyes kérésekhez. A módosítások azonnal mentődnek."
+      "value": "Válassza ki, hogyan válassza ki a CouchNight a szervert az egyes kérésekhez. A módosítások azonnal mentődnek."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -74798,7 +75293,7 @@
     },
     {
       "type": 0,
-      "value": " A Silo a Speciális szabályokat használja, amíg át nem vált a Speciális módra, vagy el nem távolít egy szervert."
+      "value": " A CouchNight a Speciális szabályokat használja, amíg át nem vált a Speciális módra, vagy el nem távolít egy szervert."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -74970,7 +75465,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "A Silo többé nem küld kéréseket erre a szerverre, és a szervert közösen használó Autoscan-kapcsolatok elveszítik a kapcsolati adataikat."
+      "value": "A CouchNight többé nem küld kéréseket erre a szerverre, és a szervert közösen használó Autoscan-kapcsolatok elveszítik a kapcsolati adataikat."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -74982,7 +75477,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Silo többé nem küld kéréseket erre a szerverre, és a megosztott Autoscan-kapcsolatok elveszítik a kapcsolati adataikat. Ez a sorozatok „Minden más” útvonalát is törli, így a nem illeszkedő kérések egy másik szerver hozzáadásáig nem lesznek továbbítva."
+              "value": "A CouchNight többé nem küld kéréseket erre a szerverre, és a megosztott Autoscan-kapcsolatok elveszítik a kapcsolati adataikat. Ez a sorozatok „Minden más” útvonalát is törli, így a nem illeszkedő kérések egy másik szerver hozzáadásáig nem lesznek továbbítva."
             }
           ]
         },
@@ -74990,7 +75485,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Silo többé nem küld kéréseket erre a szerverre, és a megosztott Autoscan-kapcsolatok elveszítik a kapcsolati adataikat. Ez a filmek „Minden más” útvonalát is törli, így a nem illeszkedő kérések egy másik szerver hozzáadásáig nem lesznek továbbítva."
+              "value": "A CouchNight többé nem küld kéréseket erre a szerverre, és a megosztott Autoscan-kapcsolatok elveszítik a kapcsolati adataikat. Ez a filmek „Minden más” útvonalát is törli, így a nem illeszkedő kérések egy másik szerver hozzáadásáig nem lesznek továbbítva."
             }
           ]
         }
@@ -75026,7 +75521,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "A Silo az útválasztási beállítások alapján küldi ide a jóváhagyott kéréseket."
+      "value": "A CouchNight az útválasztási beállítások alapján küldi ide a jóváhagyott kéréseket."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -76412,7 +76907,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "A Silo nyilvános URL-je"
+      "value": "A CouchNight nyilvános URL-je"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -76634,7 +77129,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Csak akkor szükséges, ha több Silo szerver egy Meilisearch-példányon osztozik."
+      "value": "Csak akkor szükséges, ha több CouchNight szerver egy Meilisearch-példányon osztozik."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -76682,7 +77177,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "A bekapcsolás megváltoztatja az index formátumát. Mentés és újraindítás után a Silo automatikusan újraépíti az indexet. A kulcsszavas keresés az újraépítés alatt is elérhető marad."
+      "value": "A bekapcsolás megváltoztatja az index formátumát. Mentés és újraindítás után a CouchNight automatikusan újraépíti az indexet. A kulcsszavas keresés az újraépítés alatt is elérhető marad."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -77566,7 +78061,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silo-jelszavak és regisztrációk, egyszeri bejelentkezés és hálózati bejelentkezés."
+      "value": "CouchNight-jelszavak és regisztrációk, egyszeri bejelentkezés és hálózati bejelentkezés."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -77680,7 +78175,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silo-jelszavak"
+      "value": "CouchNight-jelszavak"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -78628,7 +79123,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatás új felhasználói az első bejelentkezéskor Silo-fiókot kapnak."
+      "value": " szolgáltatás új felhasználói az első bejelentkezéskor CouchNight-fiókot kapnak."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -78712,7 +79207,7 @@
     },
     {
       "type": 0,
-      "value": " Silo-rendszergazdához, "
+      "value": " CouchNight-rendszergazdához, "
     },
     {
       "type": 8,
@@ -78726,7 +79221,7 @@
     },
     {
       "type": 0,
-      "value": " normál felhasználóhoz. Bárki, aki szerkesztheti a szabályzatot, Silo-rendszergazdává teheti magát. Egy engedély eltávolítása változatlanul hagyja a szerepköröket; egy rendszergazda lefokozásához adjon "
+      "value": " normál felhasználóhoz. Bárki, aki szerkesztheti a szabályzatot, CouchNight-rendszergazdává teheti magát. Egy engedély eltávolítása változatlanul hagyja a szerepköröket; egy rendszergazda lefokozásához adjon "
     },
     {
       "type": 8,
@@ -78924,7 +79419,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Az a fiók, amelybe egy nyilvános bemutató minden látogatója bejelentkezik. Amíg a bemutató mód be van kapcsolva, a fiók neveivel és Silo-jelszavával végzett sikertelen bejelentkezések nem számítanak bele a névenkénti korlátba, amelyen egyébként minden látogató osztozna. A címenkénti kéréskorlátok nem változnak. Hagyja üresen, ha egyik fiókot sem szeretné megadni."
+      "value": "Az a fiók, amelybe egy nyilvános bemutató minden látogatója bejelentkezik. Amíg a bemutató mód be van kapcsolva, a fiók neveivel és CouchNight-jelszavával végzett sikertelen bejelentkezések nem számítanak bele a névenkénti korlátba, amelyen egyébként minden látogató osztozna. A címenkénti kéréskorlátok nem változnak. Hagyja üresen, ha egyik fiókot sem szeretné megadni."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -78956,7 +79451,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Az első bejelentkezéskor az azonos e-mail-címmel rendelkező meglévő Silo-fiókhoz csatlakozik, ha a szolgáltató ellenőrzöttként jelöli meg azt. A rendszergazdai, tulajdonosi és vészhelyzeti fiókokat soha nem társítja."
+      "value": "Az első bejelentkezéskor az azonos e-mail-címmel rendelkező meglévő CouchNight-fiókhoz csatlakozik, ha a szolgáltató ellenőrzöttként jelöli meg azt. A rendszergazdai, tulajdonosi és vészhelyzeti fiókokat soha nem társítja."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -78968,13 +79463,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Bárki, aki egy e-mail-címet irányít a szolgáltatónál, átveheti azt a Silo-fiókot, amelyik elsőként regisztrált vele vagy állította be (a Silo nem ellenőrzi az e-mail-címeket). A társítás mindenhol kijelentkezteti azt a fiókot, és törli az API-kulcsait. Csak akkor kapcsolja be, ha a szolgáltató minden e-mail-címet ellenőriz, és a felhasználók nem módosíthatják a sajátjukat."
+      "value": "Bárki, aki egy e-mail-címet irányít a szolgáltatónál, átveheti azt a CouchNight-fiókot, amelyik elsőként regisztrált vele vagy állította be (a CouchNight nem ellenőrzi az e-mail-címeket). A társítás mindenhol kijelentkezteti azt a fiókot, és törli az API-kulcsait. Csak akkor kapcsolja be, ha a szolgáltató minden e-mail-címet ellenőriz, és a felhasználók nem módosíthatják a sajátjukat."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "A külső bejelentkezés nem érhető el ezen a szerveren. Csak Silo-jelszavakkal lehet bejelentkezni."
+      "value": "A külső bejelentkezés nem érhető el ezen a szerveren. Csak CouchNight-jelszavakkal lehet bejelentkezni."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -79120,7 +79615,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo-jelszavak"
+      "value": "CouchNight-jelszavak"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -79268,7 +79763,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltató bejelentkezéskor megerősíti valamelyik e-mail-címet, a Silo összekapcsolja az illető személyt a fiókjával."
+      "value": " szolgáltató bejelentkezéskor megerősíti valamelyik e-mail-címet, a CouchNight összekapcsolja az illető személyt a fiókjával."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -79426,7 +79921,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Automatikusan létrehoz egy Silo-fiókot, amikor valaki először jelentkezik be a szolgáltatón keresztül. Kikapcsolt állapotban csak a már csatlakoztatott Silo-fiókok jelentkezhetnek be."
+      "value": "Automatikusan létrehoz egy CouchNight-fiókot, amikor valaki először jelentkezik be a szolgáltatón keresztül. Kikapcsolt állapotban csak a már csatlakoztatott CouchNight-fiókok jelentkezhetnek be."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -79488,7 +79983,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatást használók nem tudnak bejelentkezni, amíg újra be nem kapcsolja. A Silo-fiókjaik és a(z) "
+      "value": " szolgáltatást használók nem tudnak bejelentkezni, amíg újra be nem kapcsolja. A CouchNight-fiókjaik és a(z) "
     },
     {
       "type": 1,
@@ -79510,7 +80005,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatás újra be nincs kapcsolva. A Silo-fiókok és a(z) "
+      "value": " szolgáltatás újra be nincs kapcsolva. A CouchNight-fiókok és a(z) "
     },
     {
       "type": 1,
@@ -79542,7 +80037,7 @@
     },
     {
       "type": 0,
-      "value": " kikapcsolva. Csak Silo-jelszavakkal lehet bejelentkezni."
+      "value": " kikapcsolva. Csak CouchNight-jelszavakkal lehet bejelentkezni."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -79768,13 +80263,13 @@
     },
     {
       "type": 0,
-      "value": " be van kapcsolva. Kapcsolja ki, hogy csak Silo-jelszavakkal lehessen bejelentkezni."
+      "value": " be van kapcsolva. Kapcsolja ki, hogy csak CouchNight-jelszavakkal lehessen bejelentkezni."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Egyetlen bejelentkezési szolgáltató sincs bekapcsolva, ezért a felhasználók Silo-jelszavakkal jelentkeznek be. A beállításhoz válasszon fent egy szolgáltatót."
+      "value": "Egyetlen bejelentkezési szolgáltató sincs bekapcsolva, ezért a felhasználók CouchNight-jelszavakkal jelentkeznek be. A beállításhoz válasszon fent egy szolgáltatót."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -79790,7 +80285,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Hozzon létre egy bizalmas klienst a Silo számára, és adja hozzá ezt az átirányítási URI-t."
+      "value": "Hozzon létre egy bizalmas klienst a CouchNight számára, és adja hozzá ezt az átirányítási URI-t."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -79852,7 +80347,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "A Silo regisztrálása a szolgáltatónál"
+      "value": "A CouchNight regisztrálása a szolgáltatónál"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -79912,7 +80407,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Csak Silo-jelszavak."
+      "value": "Csak CouchNight-jelszavak."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -80030,7 +80525,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Adjon meg egy felhasználónevet az adott személy csoportjainak és Silo-szerepkörének előnézetéhez. Jelszóra nincs szükség."
+      "value": "Adjon meg egy felhasználónevet az adott személy csoportjainak és CouchNight-szerepkörének előnézetéhez. Jelszóra nincs szükség."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -80226,7 +80721,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Hol tárolja a Silo a képeket, a feliratokat és a könyvtár egyéb fájljait."
+      "value": "Hol tárolja a CouchNight a képeket, a feliratokat és a könyvtár egyéb fájljait."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -80286,7 +80781,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "A Silo a váltás előtt ellenőrzi és átmásolja a kiválasztott fájlokat. Ha a nyilvános tárhely megváltozik, a könyvtári grafikák hivatkozásai az újraindítás után a háttérben frissülnek. A régi tárhely soha nem törlődik automatikusan."
+      "value": "A CouchNight a váltás előtt ellenőrzi és átmásolja a kiválasztott fájlokat. Ha a nyilvános tárhely megváltozik, a könyvtári grafikák hivatkozásai az újraindítás után a háttérben frissülnek. A régi tárhely soha nem törlődik automatikusan."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -80518,7 +81013,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "A Silo mentette az új tárhelybeállításokat, de nem tudott automatikusan újraindulni. Az új tárhely használatához indítsa újra a szervert."
+      "value": "A CouchNight mentette az új tárhelybeállításokat, de nem tudott automatikusan újraindulni. Az új tárhely használatához indítsa újra a szervert."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -80896,25 +81391,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Mentéskor megnyílik a tárhely-áttelepítés. Kezdhet tiszta lappal, vagy átmásolhatja a profilképeket, a diagnosztikai csomagokat és a katalógusműveletek fájljait; a Silo a váltás előtt mindkét helyet ellenőrzi."
+      "value": "Mentéskor megnyílik a tárhely-áttelepítés. Kezdhet tiszta lappal, vagy átmásolhatja a profilképeket, a diagnosztikai csomagokat és a katalógusműveletek fájljait; a CouchNight a váltás előtt mindkét helyet ellenőrzi."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Mentéskor megnyílik a tárhely-áttelepítés. Kezdhet tiszta lappal, vagy átmásolhatja a fájlokat a jelenlegi S3-tárhelyről; a Silo a váltás előtt mindkét helyet ellenőrzi."
+      "value": "Mentéskor megnyílik a tárhely-áttelepítés. Kezdhet tiszta lappal, vagy átmásolhatja a fájlokat a jelenlegi S3-tárhelyről; a CouchNight a váltás előtt mindkét helyet ellenőrzi."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "A Silo indításkor zárolja a beállított privát bucketet. Válassza ki, mielőtt profilképeket, diagnosztikai csomagokat vagy a katalógusműveletek fájljait tárolná; későbbi módosításához tárhely-áttelepítés szükséges."
+      "value": "A CouchNight indításkor zárolja a beállított privát bucketet. Válassza ki, mielőtt profilképeket, diagnosztikai csomagokat vagy a katalógusműveletek fájljait tárolná; későbbi módosításához tárhely-áttelepítés szükséges."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "A Silo zárolja ezt a helyet, amint eltárolja az első grafikát. A feltöltött posztereket, a gyűjteménygrafikákat és az arculati elemeket nem lehet újra letölteni, ezért a beolvasás előtt válassza ki a bucketet."
+      "value": "A CouchNight zárolja ezt a helyet, amint eltárolja az első grafikát. A feltöltött posztereket, a gyűjteménygrafikákat és az arculati elemeket nem lehet újra letölteni, ezért a beolvasás előtt válassza ki a bucketet."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -83112,7 +83607,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Újra beolvassa azoknak az ASS-feliratot tartalmazó MKV-fájloknak a fejlécét, amelyeket még azelőtt vizsgált át a szerver, hogy a Silo kihagyta volna a beágyazott betűtípusokat a bitsebességből, így a szerver nem kódolja át őket olyan bitsebesség miatt, amely streameléskor nem is jelentkezik."
+      "value": "Újra beolvassa azoknak az ASS-feliratot tartalmazó MKV-fájloknak a fejlécét, amelyeket még azelőtt vizsgált át a szerver, hogy a CouchNight kihagyta volna a beágyazott betűtípusokat a bitsebességből, így a szerver nem kódolja át őket olyan bitsebesség miatt, amely streameléskor nem is jelentkezik."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -83136,7 +83631,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Fájlonként egyszer beolvassa azoknak a HDR-videóknak az első képkockáját, amelyeket még azelőtt vizsgált át a szerver, hogy a Silo felismerte volna a HDR10+ formátumot, így a HDR10+ formátumú fájlok HDR10+, nem pedig HDR10 címkét kapnak."
+      "value": "Fájlonként egyszer beolvassa azoknak a HDR-videóknak az első képkockáját, amelyeket még azelőtt vizsgált át a szerver, hogy a CouchNight felismerte volna a HDR10+ formátumot, így a HDR10+ formátumú fájlok HDR10+, nem pedig HDR10 címkét kapnak."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -83148,7 +83643,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Fájlonként egyszer beolvassa azoknak a szöveges feliratot tartalmazó MKV-fájloknak a sávlistáját, amelyeket még azelőtt vizsgált át a szerver, hogy a Silo rögzítette volna a feliratsávok sorszámát, így az alkalmazások szerveroldali kinyerés nélkül is megjeleníthetik a beágyazott feliratokat."
+      "value": "Fájlonként egyszer beolvassa azoknak a szöveges feliratot tartalmazó MKV-fájloknak a sávlistáját, amelyeket még azelőtt vizsgált át a szerver, hogy a CouchNight rögzítette volna a feliratsávok sorszámát, így az alkalmazások szerveroldali kinyerés nélkül is megjeleníthetik a beágyazott feliratokat."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -83556,7 +84051,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Összeveti a jóváhagyott és aktív médiakéréseket a Radarrral, a Sonarrral és a Silo katalógusával"
+      "value": "Összeveti a jóváhagyott és aktív médiakéréseket a Radarrral, a Sonarrral és a CouchNight katalógusával"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -86225,6 +86720,234 @@
     {
       "type": 0,
       "value": ")"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz nem fog tudni bejelentkezni "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " fiókjába. Ha az ő eszköze volt, újra hozzáadhatja a CouchNight alkalmazásban."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Kulcs eltávolítása"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "A már bejelentkezett eszközök tovább működnek, amíg el nem távolítja őket. Ezzel a kulccsal nem adható hozzá új eszköz, és a vele hozzáadott, még várakozó eszközöket a rendszer elutasítja. "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight alkalmazása új kulcsot állít be, amikor legközelebb bejelentkezve hozzáad egy eszközt."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Eltávolítja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " fiókkulcsát?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz eltávolításával az eszköz azonnal kijelentkezik "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " fiókjából, és a kulcsa megszűnik: azzal többé nem jelentkezhet be. Az újbóli használathoz "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " újra hozzáadhatja a CouchNight alkalmazásban."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz nem használhatja ezt a jóváhagyást "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " fiókjába való bejelentkezéshez."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Eszközök és alkalmazások, amelyek jelszó nélkül, a CouchNight alkalmazással jelentkeznek be "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " fiókjába."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Ennél a fióknál egyetlen eszköz sem használja a CouchNight alkalmazást."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült betölteni az eszközöket."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazással történő bejelentkezés ki van kapcsolva ezen a szerveren, ezért ezek az eszközök nem tudnak bejelentkezni. Ettől még eltávolíthatja őket."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Más rendszergazda vagy a tulajdonos eszközeit csak a szerver tulajdonosa módosíthatja."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazás ezzel a kulccsal adja hozzá "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " új eszközeit. Beállítva: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Nincs fiókkulcs. "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight alkalmazása akkor állít be egyet, amikor legközelebb bejelentkezve hozzáad egy eszközt."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Fiókkulcs eltávolítása"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Fiókkulcs eltávolítva"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Bejelentkezések, amelyeket "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " egy még nem csatlakozott eszköz számára jóváhagyott."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Egy rendszergazdai fiók új eszköze addig vár, amíg "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " jóvá nem hagyja egy olyan eszközről, amelyen be van jelentkezve. Itt elutasíthatja."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Jóváhagyásra vár"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -89747,6 +90470,12 @@
       "value": "A fiók elérte a profilok maximális számát"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Itt módosítva"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -89944,6 +90673,668 @@
     {
       "type": 0,
       "value": "PIN-kód mentése"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Újbóli engedélyezés"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil visszatérésének engedélyezése ezen a szerveren"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "A felhasználó alkalmazása a következő szinkronizáláskor újra hozzáadhatja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profilt új profilként, az ezen a szerveren lévő előzményei nélkül, ha a profiljai között még szerepel a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil, és ebben a fiókban van hely még egy profilnak."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Újra engedélyezi a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profilt?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Ezt a módosítást már visszavonták, vagy "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " újra módosította. A lista naprakész."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Módosította: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Ez a módosítás megváltozott, miután megnyitotta, ezért semmi sem lett visszavonva. Olvassa el újra a listában, majd vonja vissza, ha továbbra is szeretné."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "A profilok a művelet futása közben megváltoztak, ezért semmi sem módosult. A lista naprakész; próbálja újra, ha továbbra is szeretné."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Visszavonás"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Visszavonás és a PIN-kód eltávolítása"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mezőjén végzett módosítás visszavonása"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült visszavonni a módosítást."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mezője visszaáll arra az értékre, amelyet a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil most örököl, ahogy a felhasználó alkalmazása kéri. A felhasználó alkalmazásából érkező módosítások ismét érvényesek rá."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mező úgy marad, ahogy van, amíg a felhasználó alkalmazása legközelebb el nem küldi. Ezután a felhasználó alkalmazásából érkező módosítások ismét érvényesek rá."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil most visszaáll a felhasználó alkalmazásából származó értékre, és az alkalmazásból érkező módosítások ismét érvényesek rá."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mezője most visszaáll a felhasználó alkalmazásából származó értékre: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ". Az alkalmazásból érkező módosítások ismét érvényesek rá."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil megtartja az Ön által beállított PIN-kódot, amíg a felhasználó alkalmazása legközelebb nem küld egyet. Ezután az alkalmazásból érkező módosítások ismét érvényesek rá."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "A felhasználó alkalmazása PIN-kód nélkül küldi a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profilt, ezért a visszavonás most eltávolítja az Ön által beállított PIN-kódot. Ezután bárki, aki ezt a fiókot használja, PIN-kód nélkül megnyithatja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profilt."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Visszavonja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mezőjén végzett módosítást?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "egy törölt fiók"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Ezek a profilok "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " alkalmazásából származnak. Az itt végzett módosítás ezen a szerveren marad, amíg vissza nem vonja. Ez nem zárolás: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " is módosíthatja itt ugyanezt."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Elvetés"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " mezőjére vonatkozó megjegyzés elvetése"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült elvetni a megjegyzést."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Gyerekprofil"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Korhatár"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Legmagasabb korhatár-besorolás"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Név"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Kép"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Kérések"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Korhatár-besorolás megkövetelése"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Eltávolította ezen a szerveren: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". A felhasználó alkalmazása addig nem adja hozzá újra, amíg nem engedélyezi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült betölteni az ezen a szerveren végzett módosításokat."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil nem kaphatja vissza a felhasználó alkalmazásából származó nevet ("
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "), mert itt egy másik profil már ezt a nevet viseli. Előbb nevezze át azt a profilt, majd próbálja újra a visszavonást."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil visszatérhet, amikor "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " alkalmazása legközelebb szinkronizál, ha a profiljai között még szerepel."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nevű profil visszatérhet, amikor a felhasználó alkalmazása legközelebb szinkronizál, ha a profiljai között még szerepel. A rendszer szinkronizálásra kérte "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telefonját."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Visszavonva. "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " alkalmazása a következő szinkronizáláskor kapja meg."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Visszavonva. A rendszer szinkronizálásra kérte "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " telefonját."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Eltávolította: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Ez felülírta az Ön által beállított értéket."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Beállította: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " módosította ezt ekkor: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "; az Ön által beállított érték már nem érvényes."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Ezen a szerveren módosítva"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (örökölt)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Nincs kép"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Nincs"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Ki"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Be"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Egyéni kép"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Nincs PIN-kód"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN-kód beállítva"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Engedélyezve"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Letiltva"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -90542,7 +91933,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "A Silót használó személyek hozzáférésének, alapértelmezéseinek és meghívási folyamatának kezelése."
+      "value": "A CouchNightot használó személyek hozzáférésének, alapértelmezéseinek és meghívási folyamatának kezelése."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -90894,7 +92285,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "A visszaállítási hivatkozások létrehozásához állítsa be a Silo nyilvános URL-jét. "
+      "value": "A visszaállítási hivatkozások létrehozásához állítsa be a CouchNight nyilvános URL-jét. "
     },
     {
       "type": 8,
@@ -91044,7 +92435,7 @@
     },
     {
       "type": 0,
-      "value": " jelenleg nem tud Silo-jelszóval bejelentkezni. Jelszó beállításával a jelszavas bejelentkezés újra bekapcsol ennél a fióknál. A csatlakoztatott bejelentkezési szolgáltató továbbra is működik."
+      "value": " jelenleg nem tud CouchNight-jelszóval bejelentkezni. Jelszó beállításával a jelszavas bejelentkezés újra bekapcsol ennél a fióknál. A csatlakoztatott bejelentkezési szolgáltató továbbra is működik."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -91054,7 +92445,7 @@
     },
     {
       "type": 0,
-      "value": " jelenleg nem tud Silo-jelszóval bejelentkezni. Jelszó beállításával a jelszavas bejelentkezés újra bekapcsol ennél a fióknál. A csatlakoztatott bejelentkezési szolgáltató továbbra is működik. A jelszavas bejelentkezés ki van kapcsolva a szerveren, ezért a jelszó csak azután működik, hogy újra bekapcsolják itt: Beállítások → Bejelentkezés."
+      "value": " jelenleg nem tud CouchNight-jelszóval bejelentkezni. Jelszó beállításával a jelszavas bejelentkezés újra bekapcsol ennél a fióknál. A csatlakoztatott bejelentkezési szolgáltató továbbra is működik. A jelszavas bejelentkezés ki van kapcsolva a szerveren, ezért a jelszó csak azután működik, hogy újra bekapcsolják itt: Beállítások → Bejelentkezés."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -91167,6 +92558,148 @@
     {
       "type": 0,
       "value": "Jelszó beállítása"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Bejelentkezési hivatkozás létrehozása"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Minden eszközét elvesztette"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Egyszer használható hivatkozás "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " számára, ha minden eszközét elvesztette. Egy olyan oldalt nyit meg, amely kódot ad a CouchNight alkalmazáshoz, vagy lehetővé teszi egy jelszó megadását. 24 óráig érvényes, és egy új hivatkozás felváltja az előzőt."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Küldés e-mailben"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Hozza létre a hivatkozást, majd másolja ki, és küldje el saját maga, vagy küldje el e-mailben ide: "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Hozza létre a hivatkozást, majd másolja ki, és küldje el saját maga. Ennek a fióknak nincs e-mail-címe, amelyre el lehetne küldeni."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Hozza létre a hivatkozást, majd másolja ki, és küldje el saját maga. Ha innen szeretné elküldeni, állítsa be az e-mailt a Beállításokban."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Hivatkozás elküldve ide: "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Lejárat: "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "A levelezőszerver nem erősítette meg a kézbesítést. Az alábbi hivatkozás továbbra is működik: másolja ki, és küldje el más módon."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült létrehozni a bejelentkezési hivatkozást."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Ezt a hivatkozást csak "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " számára küldje el. Bárki, akinél megvan, bejelentkezhet ebbe a fiókba, amíg fel nem használják, de legkésőbb eddig: "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "A helyi jelszavas bejelentkezés ki van kapcsolva ezen a szerveren, így egy bejelentkezési hivatkozás megkerülné a bejelentkezési szolgáltatót. Kérje meg "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " felhasználót, hogy jelentkezzen be a szolgáltatóval a szerver webhelyén, majd használja a fiókbeállításaiban a „Megnyitás a CouchNightban” lehetőséget."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Bejelentkezési hivatkozás "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " számára"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -92158,7 +93691,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "A profilba mentve minden Silo-alkalmazáshoz"
+      "value": "A profilba mentve minden CouchNight-alkalmazáshoz"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -92724,7 +94257,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Ez a kérés attól a Silo alkalmazástól érkezik, amely a lejátszást erre a TV-re küldte. Hagyja jóvá abban az alkalmazásban."
+      "value": "Ez a kérés attól a CouchNight alkalmazástól érkezik, amely a lejátszást erre a TV-re küldte. Hagyja jóvá abban az alkalmazásban."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -92866,13 +94399,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Ezt a kérést jóváhagyták a Silo alkalmazásban."
+      "value": "Ezt a kérést jóváhagyták a CouchNight alkalmazásban."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "A TV már nem várakozik. Küldje el újra a lejátszást a Silo alkalmazásból."
+      "value": "A TV már nem várakozik. Küldje el újra a lejátszást a CouchNight alkalmazásból."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -92884,7 +94417,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Ez a kérés lejárt. Küldje el újra a lejátszást a Silo alkalmazásból."
+      "value": "Ez a kérés lejárt. Küldje el újra a lejátszást a CouchNight alkalmazásból."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -92993,6 +94526,120 @@
     {
       "type": 0,
       "value": "Bejelentkezés jóváhagyása"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kód"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Kód másolva"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kód másolása"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült másolni a kódot. Jelölje ki, és másolja ki kézzel."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Ez a kód lejárt."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "A CouchNight nem tudott kódot létrehozni. Próbálja újra."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Nyomja meg a CouchNight megnyitása gombot, hogy ezen az eszközön a CouchNight alkalmazásban folytassa. Ha az alkalmazás nincs telepítve, telepítse, térjen vissza erre a lapra, és nyomja meg újra a CouchNight megnyitása gombot."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "A szerver címe túl hosszú egy beolvasható kódhoz. Írja be a szervercímet és a kódot a CouchNight alkalmazásba, vagy másolja ki a kódot, és illessze be oda."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "CouchNight megnyitása"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Új kód kérése"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Beolvasható kód a CouchNight alkalmazáshoz"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Ehhez a szerverhez nem jeleníthető meg beolvasható kód. Írja be a szervercímet és a kódot a CouchNight alkalmazásba, vagy másolja ki a kódot, és illessze be oda."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Olvassa be ezt a CouchNight alkalmazás kódolvasójával, vagy írja be, illetve másolja ki az alábbi szervercímet és kódot."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Szervercím"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Ez a kód egyszer használható, és néhány perc múlva lejár."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "CouchNight megnyitása"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "A telefonján vagy táblagépén lévő CouchNight alkalmazásban adja hozzá ezt a szervert a címe alapján, és a fiók létrehozásához írja be ezt a kódot. Bárki, akinél a kód van, csatlakozhat Ön helyett, ezért ne ossza meg."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Csatlakozás ezzel a kóddal"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Megnyitás inkább a siloserver.org linkkel"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -93197,10 +94844,50 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "A fiók ezt a címet fogja használni: "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Folytatás"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "E-mail-cím megadása esetén ez a szerver bejelentkezési linket küldhet Önnek, ha elveszíti az eszközeit."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Nem történik semmi? Az alkalmazás nincs telepítve – egyszerűen folytassa lent."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " szerver a bejelentkezési szolgáltatóján keresztül adja hozzá a felhasználókat. Jelentkezzen be vele ezen az oldalon, majd nyissa meg a CouchNightot a fiókbeállításaiból."
     }
   ],
   "web.auth.invite.created": [
@@ -93229,6 +94916,18 @@
       "value": "Adja meg az e-mail-címét, és válasszon jelszót. Az e-mail-címével fog bejelentkezni."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Csatlakozzon a telefonján vagy táblagépén lévő CouchNight alkalmazással, vagy válasszon jelszót a bejelentkezéshez."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-mail (nem kötelező)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -93249,6 +94948,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Csatlakozás a CouchNight alkalmazással"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Csatlakozás inkább a CouchNight alkalmazással"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -93353,6 +95064,30 @@
     {
       "type": 0,
       "value": "A meghívó nem érhető el"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Inkább jelszó használata"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "A @ karaktert tartalmazó felhasználónévnek meg kell egyeznie az alább megadott e-mail-címmel."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Válasszon felhasználónevet."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Ez a felhasználónév már foglalt. Válasszon másikat."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -93612,7 +95347,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automatikus: a Silo-jelszóval rendelkező fiókok azzal jelentkeznek be, mindenki más a címtárral."
+      "value": "Automatikus: a CouchNight-jelszóval rendelkező fiókok azzal jelentkeznek be, mindenki más a címtárral."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -93950,7 +95685,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Megnyitás a Silo alkalmazásban"
+      "value": "Megnyitás a CouchNight alkalmazásban"
     }
   ],
   "web.auth.password": [
@@ -94309,6 +96044,126 @@
     {
       "type": 0,
       "value": "Bejelentkezés"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Vissza a kódhoz"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Új kódhoz kérjen új linket a szerver egyik rendszergazdájától."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Bejelentkezési link"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "A CouchNight nem tudta megnyitni ezt a linket. Próbálja újra."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "A link egyszer használható, a kód pedig néhány percig érvényes. Először telepítse a CouchNight alkalmazást a telefonjára vagy táblagépére, majd nyomja meg a Folytatás gombot."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Egy rendszergazda azért küldte Önnek ezt a linket, hogy újra bejelentkezhessen. Folytassa, hogy kódot kapjon a CouchNight alkalmazáshoz, vagy hogy jelszót válasszon."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Tartsa nyitva ezt az oldalt, amíg végez. A link felhasználódott, így újratöltéskor vagy az oldal elhagyásakor elvész minden, amit a link biztosított."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Távozás"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "A link felhasználódott. Ha elhagyja az oldalt, a CouchNight alkalmazáshoz kapott kód és a jelszó beállításának lehetősége elvész, és új linkre lesz szüksége."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Elhagyja ezt az oldalt?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Ez egy rendszergazdai fiók, ezért ez a link csak jelszót állít be. Állítson be egyet, jelentkezzen be a szerver webhelyén, majd ott nyissa meg a CouchNight alkalmazást a fiókbeállításaiból."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazás jelenleg nem tud bejelentkezni ezen a szerveren, ezért ez a link csak jelszót állít be."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "A mentés ezt a fiókot minden eszközön kijelentkezteti. A CouchNight alkalmazással bejelentkezett eszközök maguktól újra bejelentkeznek."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "A jelszó mentve. Jelentkezzen be vele."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Az elveszett, CouchNight alkalmazást használó eszközök addig be tudnak jelentkezni, amíg el nem távolítja őket. Bejelentkezés után távolítsa el őket a fiókbeállításokban az eszközei közül."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Válasszon jelszót"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Ez a szerver a bejelentkezési szolgáltatóján keresztül jelentkezteti be a felhasználókat, ezért ez a link nem működik. Jelentkezzen be inkább a szolgáltatóval."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Inkább jelszó beállítása"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Jusson vissza a fiókjába"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Ezt a linket már felhasználták, egy újabb váltotta fel, vagy lejárt. Kérjen újat a szerver egyik rendszergazdájától."
     }
   ],
   "web.auth.signup.closed": [
@@ -108009,7 +109864,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "A Silo ezzel a titokkal írja alá a webhookokat, hogy a szolgáltatása ellenőrizni tudja őket. Mentse el most – csak egyszer jelenik meg, de lecserélheti, ha elveszik."
+      "value": "A CouchNight ezzel a titokkal írja alá a webhookokat, hogy a szolgáltatása ellenőrizni tudja őket. Mentse el most – csak egyszer jelenik meg, de lecserélheti, ha elveszik."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -115003,7 +116858,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silo-ajánlások"
+      "value": "CouchNight-ajánlások"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -115441,7 +117296,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Töltsön be egy másik profilból vagy egy másik Silo szerverről exportált elrendezést. Mentés előtt megnézheti, mi fog változni."
+      "value": "Töltsön be egy másik profilból vagy egy másik CouchNight szerverről exportált elrendezést. Mentés előtt megnézheti, mi fog változni."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -115743,7 +117598,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Ez az export a Silo egy újabb verziójából származik."
+      "value": "Ez az export a CouchNight egy újabb verziójából származik."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -115755,7 +117610,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Ez nem egy Silo kezdőlap-elrendezésből készült export."
+      "value": "Ez nem egy CouchNight kezdőlap-elrendezésből készült export."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -116107,7 +117962,7 @@
     },
     {
       "type": 0,
-      "value": ". Ha a Silo külön ehhez a sorhoz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
+      "value": ". Ha a CouchNight külön ehhez a sorhoz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -116165,7 +118020,7 @@
             },
             {
               "type": 0,
-              "value": ". Ha a Silo külön ehhez a sorhoz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
+              "value": ". Ha a CouchNight külön ehhez a sorhoz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
             }
           ]
         },
@@ -116181,7 +118036,7 @@
             },
             {
               "type": 0,
-              "value": ". Ha a Silo külön valamelyikükhöz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
+              "value": ". Ha a CouchNight külön valamelyikükhöz hozott létre gyűjteményt, azt is eltávolítja, ha semmi más nem használja."
             }
           ]
         }
@@ -119410,7 +121265,7 @@
     },
     {
       "type": 0,
-      "value": ") is visszaállnak a Silo alapértelmezett soraira, a gyűjteménysoraik pedig törlődnek."
+      "value": ") is visszaállnak a CouchNight alapértelmezett soraira, a gyűjteménysoraik pedig törlődnek."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -119424,7 +121279,7 @@
     },
     {
       "type": 0,
-      "value": ") is visszaáll a Silo alapértelmezett soraira, a gyűjteménysoraik pedig törlődnek. A Kezdőlap nem változik."
+      "value": ") is visszaáll a CouchNight alapértelmezett soraira, a gyűjteménysoraik pedig törlődnek. A Kezdőlap nem változik."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -119436,7 +121291,7 @@
   "web.home.rows.restore.alsoHelp": [
     {
       "type": 0,
-      "value": "Ezek is visszaállnak a Silo alapértelmezett soraira: "
+      "value": "Ezek is visszaállnak a CouchNight alapértelmezett soraira: "
     },
     {
       "type": 1,
@@ -119502,7 +121357,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Kezdőlap visszaáll azokra a sorokra, amelyekkel a Silo indul."
+              "value": "A Kezdőlap visszaáll azokra a sorokra, amelyekkel a CouchNight indul."
             }
           ]
         },
@@ -119518,7 +121373,7 @@
             },
             {
               "type": 0,
-              "value": " oldal visszaáll azokra a sorokra, amelyekkel a Silo indul."
+              "value": " oldal visszaáll azokra a sorokra, amelyekkel a CouchNight indul."
             }
           ]
         },
@@ -119526,7 +121381,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Kezdőlap és minden könyvtároldal visszaáll azokra a sorokra, amelyekkel a Silo indul."
+              "value": "A Kezdőlap és minden könyvtároldal visszaáll azokra a sorokra, amelyekkel a CouchNight indul."
             }
           ]
         },
@@ -119534,7 +121389,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Minden könyvtároldal visszaáll azokra a sorokra, amelyekkel a Silo indul."
+              "value": "Minden könyvtároldal visszaáll azokra a sorokra, amelyekkel a CouchNight indul."
             }
           ]
         }
@@ -119797,7 +121652,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sorát a Silo alapértelmezett sorai váltják fel."
+                      "value": " sorát a CouchNight alapértelmezett sorai váltják fel."
                     }
                   ]
                 },
@@ -119812,7 +121667,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sorát a Silo alapértelmezett sorai váltják fel."
+                      "value": " sorát a CouchNight alapértelmezett sorai váltják fel."
                     }
                   ]
                 }
@@ -119847,7 +121702,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sorát a Silo alapértelmezett sorai váltják fel."
+                      "value": " sorát a CouchNight alapértelmezett sorai váltják fel."
                     }
                   ]
                 },
@@ -119870,7 +121725,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sorát a Silo alapértelmezett sorai váltják fel."
+                      "value": " sorát a CouchNight alapértelmezett sorai váltják fel."
                     }
                   ]
                 }
@@ -119892,7 +121747,7 @@
           "value": [
             {
               "type": 0,
-              "value": "A Kezdőlap megkapja a Silo alapértelmezett sorait."
+              "value": "A Kezdőlap megkapja a CouchNight alapértelmezett sorait."
             }
           ]
         },
@@ -119908,7 +121763,7 @@
             },
             {
               "type": 0,
-              "value": " oldal megkapja a Silo alapértelmezett sorait."
+              "value": " oldal megkapja a CouchNight alapértelmezett sorait."
             }
           ]
         }
@@ -126540,7 +128395,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "A Silo nem tudja ezt a fájlt olyan formátumra konvertálni, amelyet ez az eszköz le tud játszani."
+      "value": "A CouchNight nem tudja ezt a fájlt olyan formátumra konvertálni, amelyet ez az eszköz le tud játszani."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -126636,7 +128491,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "A Silo nem talált módot a fájl lejátszására ezen az eszközön. Próbáljon ki egy másik verziót, ha van ilyen."
+      "value": "A CouchNight nem talált módot a fájl lejátszására ezen az eszközön. Próbáljon ki egy másik verziót, ha van ilyen."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -126724,13 +128579,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "A Silónak most nem sikerült elindítania a lejátszást. Próbálja újra."
+      "value": "A CouchNightnak most nem sikerült elindítania a lejátszást. Próbálja újra."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "A Silónak most nem sikerült frissítenie a lejátszást. Próbálja újra."
+      "value": "A CouchNightnak most nem sikerült frissítenie a lejátszást. Próbálja újra."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -126754,7 +128609,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "A Silo még nem rendelkezik elég információval a fájlról a lejátszás megtervezéséhez. Próbálja újra, amikor befejeződött a beolvasás."
+      "value": "A CouchNight még nem rendelkezik elég információval a fájlról a lejátszás megtervezéséhez. Próbálja újra, amikor befejeződött a beolvasás."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -126778,7 +128633,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "A Silónak nem sikerült olvasnia a fájlt. Úgy tűnik, üres vagy sérült. Cserélje le a fájlt, majd olvassa be újra a könyvtárat."
+      "value": "A CouchNightnak nem sikerült olvasnia a fájlt. Úgy tűnik, üres vagy sérült. Cserélje le a fájlt, majd olvassa be újra a könyvtárat."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -126802,7 +128657,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "A Silónak nem sikerült előkészítenie a kiválasztott feliratot ehhez az eszközhöz. Próbáljon ki egy másik sávot."
+      "value": "A CouchNightnak nem sikerült előkészítenie a kiválasztott feliratot ehhez az eszközhöz. Próbáljon ki egy másik sávot."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -128248,7 +130103,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "A Silo nem tudta beolvasni ezt a fájlt. Úgy tűnik, üres vagy sérült."
+      "value": "A CouchNight nem tudta beolvasni ezt a fájlt. Úgy tűnik, üres vagy sérült."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -128536,7 +130391,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "A Silo nem tudta elindítani a lejátszást."
+      "value": "A CouchNight nem tudta elindítani a lejátszást."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -131860,7 +133715,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "A Silo vagy a letöltési automatizálás hibába ütközött. Eltávolíthatja, ha semmi sem érkezett meg."
+      "value": "A CouchNight vagy a letöltési automatizálás hibába ütközött. Eltávolíthatja, ha semmi sem érkezett meg."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -133326,7 +135181,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "A többi böngészőben és alkalmazásban újra be kell jelentkezni az új jelszóval. Ez a böngésző bejelentkezve marad, és az API-kulcsok továbbra is működnek."
+      "value": "A többi böngésző és alkalmazás ki lesz jelentkeztetve. Ez a böngésző bejelentkezve marad, és az API-kulcsok továbbra is működnek."
     }
   ],
   "web.settings.account.password.title": [
@@ -133428,7 +135283,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatóval. Ezután a Silo-jelszavával jelentkezzen be. A szerver csak akkor engedi ezt, ha a fiókjába még más módon is be tud jelentkezni."
+      "value": " szolgáltatóval. Ezután a CouchNight-jelszavával jelentkezzen be. A szerver csak akkor engedi ezt, ha a fiókjába még más módon is be tud jelentkezni."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -133506,7 +135361,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltató az egyetlen módja annak, hogy bejelentkezzen a fiókjába, ezért nem választható le. Előbb kérjen meg egy rendszergazdát, hogy állítson be Önnek egy Silo-jelszót."
+      "value": " szolgáltató az egyetlen módja annak, hogy bejelentkezzen a fiókjába, ezért nem választható le. Előbb kérjen meg egy rendszergazdát, hogy állítson be Önnek egy CouchNight-jelszót."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -133534,7 +135389,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "A fiókjához nem tartozik Silo-jelszó, amellyel ezt megerősíthetné. Kérjen meg egy rendszergazdát, hogy csatlakoztassa Önnek a szolgáltatót."
+      "value": "A fiókjához nem tartozik CouchNight-jelszó, amellyel ezt megerősíthetné. Kérjen meg egy rendszergazdát, hogy csatlakoztassa Önnek a szolgáltatót."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -133598,7 +135453,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Ez nem a jelenlegi Silo-jelszava."
+      "value": "Ez nem a jelenlegi CouchNight-jelszava."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -133646,7 +135501,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Erősítse meg a Silo-jelszavát, majd adja meg a(z) "
+      "value": "Erősítse meg a CouchNight-jelszavát, majd adja meg a(z) "
     },
     {
       "type": 1,
@@ -133654,7 +135509,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatónál használt felhasználónevét és jelszavát. Ezután a Silo-jelszava helyett a(z) "
+      "value": " szolgáltatónál használt felhasználónevét és jelszavát. Ezután a CouchNight-jelszava helyett a(z) "
     },
     {
       "type": 1,
@@ -133668,7 +135523,7 @@
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Erősítse meg a Silo-jelszavát, hogy csatlakoztassa az ezen az eszközön használt "
+      "value": "Erősítse meg a CouchNight-jelszavát, hogy csatlakoztassa az ezen az eszközön használt "
     },
     {
       "type": 1,
@@ -133676,7 +135531,7 @@
     },
     {
       "type": 0,
-      "value": " fiókot. Ezután a Silo-jelszava helyett a(z) "
+      "value": " fiókot. Ezután a CouchNight-jelszava helyett a(z) "
     },
     {
       "type": 1,
@@ -133690,7 +135545,7 @@
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Erősítse meg a Silo-jelszavát, hogy csatlakoztassa "
+      "value": "Erősítse meg a CouchNight-jelszavát, hogy csatlakoztassa "
     },
     {
       "type": 1,
@@ -133706,7 +135561,7 @@
     },
     {
       "type": 0,
-      "value": " fiókját ezen az eszközön. Ezután a Silo-jelszava helyett a(z) "
+      "value": " fiókját ezen az eszközön. Ezután a CouchNight-jelszava helyett a(z) "
     },
     {
       "type": 1,
@@ -133720,7 +135575,7 @@
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Erősítse meg a Silo-jelszavát, majd jelentkezzen be itt: "
+      "value": "Erősítse meg a CouchNight-jelszavát, majd jelentkezzen be itt: "
     },
     {
       "type": 1,
@@ -133728,7 +135583,7 @@
     },
     {
       "type": 0,
-      "value": ". Ezután a Silo-jelszava helyett a(z) "
+      "value": ". Ezután a CouchNight-jelszava helyett a(z) "
     },
     {
       "type": 1,
@@ -133792,7 +135647,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo-jelszó"
+      "value": "CouchNight-jelszó"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -134130,7 +135985,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "A kulcsokkal szkriptek és alkalmazások jelszó nélkül olvashatják és frissíthetik a Silóban tárolt adatait."
+      "value": "A kulcsokkal szkriptek és alkalmazások jelszó nélkül olvashatják és frissíthetik a CouchNightban tárolt adatait."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -134191,6 +136046,500 @@
     {
       "type": 0,
       "value": "A kulcs használata"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült végrehajtani a módosítást. Próbálja újra."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Eszközt csak a háztartás fő profilja hagyhat jóvá. A jóváhagyáshoz váltson arra a profilra."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Jóváhagyva: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Eszköz jóváhagyása"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz a CouchNight alkalmazással bejelentkezhet a fiókjába, amíg el nem távolítja. Csak akkor hagyja jóvá, ha az imént állította be."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Jóváhagyja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszközt?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Eszköz elutasítása"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz nem tud majd bejelentkezni a fiókjába. Ha az Öné volt, adja hozzá újra a CouchNight alkalmazásban."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Elutasítja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszközt?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Eszköz eltávolítása"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz eltávolítása azonnal kijelentkezteti az eszközt, és letiltja a kulcsát: azzal többé nem tud bejelentkezni. Ha újra használni szeretné, adja hozzá újra a CouchNight alkalmazásban."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Eltávolítja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszközt?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Jóváhagyás visszavonása"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz nem tud majd ezzel a jóváhagyással bejelentkezni a fiókjába."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Visszavonja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " eszköz jóváhagyását?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Mentés…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Elutasítva: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Eszközök és alkalmazások, amelyek jelszó nélkül, a CouchNight alkalmazással bejelentkeznek a fiókjába."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Eszközök"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Egyetlen eszköz sem használja a CouchNight alkalmazást a fiókjában."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Egy eszköz eltávolítása kijelentkezteti az eszközt, és a kulcsa többé nem működik. Egy munkamenet kijelentkeztetése nem távolítja el az eszközt: a kulcsával újra bejelentkezik."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült betölteni az eszközöket."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Eszközök betöltése…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazással történő bejelentkezés ki van kapcsolva ezen a szerveren, ezért ezek az eszközök nem tudnak bejelentkezni, és a várakozó eszközök nem hagyhatók jóvá. Ettől még eltávolíthatja őket."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazás ezzel a kulccsal adja hozzá az új eszközeit. Beállítva: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Nincs fiókkulcs. A CouchNight alkalmazás akkor állít be egyet, amikor legközelebb bejelentkezve hozzáad egy eszközt."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Fiókkulcs"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Az eszköz jóváhagyásához adja meg a fő profil PIN-kódját."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Bejelentkezések, amelyeket egy még nem csatlakozott eszközhöz hagyott jóvá."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült betölteni az előre jóváhagyott bejelentkezéseket."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Előre jóváhagyva"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "CouchNight alkalmazást használó eszközök frissítése"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Eltávolítva: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Engedélyezte: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Jóváhagyás"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Jóváhagyás: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Elutasítás"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Elutasítás: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Innen: "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Nem tud bejelentkezni: a bejelentkezési szolgáltatónál lévő fiókja már nincs társítva"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Más alkalmazás"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight alkalmazás"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Utolsó bejelentkezés: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Még nem jelentkezett be a kulcsával"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Előre jóváhagyva · lejár: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Ellenőrizve a bejelentkezési szolgáltatóval"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Eltávolítás"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Eltávolítás: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Hozzáadva a szerver weboldaláról kapott egyszeri kóddal"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Egy másik eszközön futó CouchNight alkalmazás adta hozzá"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Bejelentkezett állapotban hozzáadva"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Jóváhagyásra vár eddig: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Visszavonás"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Jóváhagyás visszavonása: "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazással bejelentkezett eszközök maguktól újra bejelentkeznek. Ennek megállításához "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "távolítsa el az eszközt"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "CouchNight alkalmazást használó eszközök"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazással történő bejelentkezés nem érhető el ezen a szerveren, ezért ezek az eszközök nem tudnak bejelentkezni. Ettől még eltávolíthatja őket."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Egy új eszköz azt kérte, hogy a CouchNight alkalmazással bejelentkezhessen a fiókjába. Csak akkor hagyja jóvá, ha az imént állította be."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Az Ön jóváhagyására vár"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Jóváhagyás visszavonva"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -134394,7 +136743,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo-alkalmazás vagy webhely"
+      "value": "CouchNight-alkalmazás vagy webhely"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -134488,7 +136837,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "A Jellyfin-alkalmazások csak két mezőt kínálnak, és sosem kérnek profilt, ezért a profilnév és a PIN-kód itt hozzá van fűzve. Ezt a formátumot a Silo bejelentkezési képernyője elutasítja."
+      "value": "A Jellyfin-alkalmazások csak két mezőt kínálnak, és sosem kérnek profilt, ezért a profilnév és a PIN-kód itt hozzá van fűzve. Ezt a formátumot a CouchNight bejelentkezési képernyője elutasítja."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -134522,19 +136871,19 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatáson keresztül, és a bejelentkezési képernyőn válassza a „Folytatás mint” lehetőséget. Nem kell Silo-jelszót beírnia."
+      "value": " szolgáltatáson keresztül, és a bejelentkezési képernyőn válassza a „Folytatás mint” lehetőséget. Nem kell CouchNight-jelszót beírnia."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Külső szolgáltatón keresztül jelentkezik be, nem Silo-jelszóval, a kompatibilitási API pedig csak Silo-jelszavakat fogad el. Használjon Silo-alkalmazást, vagy kérdezzen meg egy rendszergazdát egy jelszavas bejelentkezésű fiókról."
+      "value": "Külső szolgáltatón keresztül jelentkezik be, nem CouchNight-jelszóval, a kompatibilitási API pedig csak CouchNight-jelszavakat fogad el. Használjon CouchNight-alkalmazást, vagy kérdezzen meg egy rendszergazdát egy jelszavas bejelentkezésű fiókról."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Egy rendszergazda kikapcsolta a jelszavas bejelentkezést ezen a szerveren, a kompatibilitási API pedig csak Silo-jelszavakat fogad el. Használjon inkább Silo-alkalmazást."
+      "value": "Egy rendszergazda kikapcsolta a jelszavas bejelentkezést ezen a szerveren, a kompatibilitási API pedig csak CouchNight-jelszavakat fogad el. Használjon inkább CouchNight-alkalmazást."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -134546,13 +136895,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "A Silo bejelentkezési képernyői nem kínálnak olyan jelszavas bejelentkezést, amelyet használhatna, és nincs bejelentkezési szolgáltatóhoz kapcsolva. Kapcsoljon hozzá egyet a Beállítások → Fiók oldalon, vagy kérdezzen meg egy rendszergazdát."
+      "value": "A CouchNight bejelentkezési képernyői nem kínálnak olyan jelszavas bejelentkezést, amelyet használhatna, és nincs bejelentkezési szolgáltatóhoz kapcsolva. Kapcsoljon hozzá egyet a Beállítások → Fiók oldalon, vagy kérdezzen meg egy rendszergazdát."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "A jelszavas bejelentkezés ki van kapcsolva ezen a szerveren, ezért a Silo alkalmazásai és TV-s alkalmazásai elrejtik a jelszóűrlapot. Helyreállítási fiókként ez a fiók továbbra is használhatja a jelszavát ezen a webhelyen: "
+      "value": "A jelszavas bejelentkezés ki van kapcsolva ezen a szerveren, ezért a CouchNight alkalmazásai és TV-s alkalmazásai elrejtik a jelszóűrlapot. Helyreállítási fiókként ez a fiók továbbra is használhatja a jelszavát ezen a webhelyen: "
     },
     {
       "type": 8,
@@ -134586,7 +136935,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "A Silo telefonos alkalmazásai nem kínálnak bejelentkezési módot ehhez a fiókhoz"
+      "value": "A CouchNight telefonos alkalmazásai nem kínálnak bejelentkezési módot ehhez a fiókhoz"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -134606,7 +136955,7 @@
     },
     {
       "type": 0,
-      "value": " szolgáltatásban használt jelszava, nem Silo-jelszó. A profil PIN-kódját az alkalmazás külön kéri."
+      "value": " szolgáltatásban használt jelszava, nem CouchNight-jelszó. A profil PIN-kódját az alkalmazás külön kéri."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -134684,7 +137033,7 @@
     },
     {
       "type": 0,
-      "value": " lehetőséget a bejelentkezési képernyőn, és jelentkezzen be ott. Nem kell Silo-jelszót beírnia."
+      "value": " lehetőséget a bejelentkezési képernyőn, és jelentkezzen be ott. Nem kell CouchNight-jelszót beírnia."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -134724,7 +137073,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Ezek a hitelesítő adatok nem működnek a Silo bejelentkezési képernyőjén."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Ezek a hitelesítő adatok nem működnek a CouchNight bejelentkezési képernyőjén."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -134736,19 +137085,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "A Silo iPhone-, Apple TV-, Android- és Android TV-alkalmazásai, valamint ez a webhely."
+      "value": "A CouchNight iPhone-, Apple TV-, Android- és Android TV-alkalmazásai, valamint ez a webhely."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "A Silo iPhone-, Apple TV-, Android- és Android TV-alkalmazásai, valamint ez a webhely. Itt egyik mezőhöz se fűzzön # jelet."
+      "value": "A CouchNight iPhone-, Apple TV-, Android- és Android TV-alkalmazásai, valamint ez a webhely. Itt egyik mezőhöz se fűzzön # jelet."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "A Silo saját alkalmazásaihoz"
+      "value": "A CouchNight saját alkalmazásaihoz"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -134796,7 +137145,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Írja be teljes egészében, és ettől függetlenül fűzze hozzá a #PIN-t. A Silo csak az utolsó # jelnél választja szét."
+      "value": "Írja be teljes egészében, és ettől függetlenül fűzze hozzá a #PIN-t. A CouchNight csak az utolsó # jelnél választja szét."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -134858,7 +137207,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "A Silo-alkalmazás címét használta"
+      "value": "A CouchNight-alkalmazás címét használta"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -134966,7 +137315,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Az eszközvezérlők nem érhetők el, amíg a Silo meg nem erősíti, hogy a szerver mely beállításokat támogatja."
+      "value": "Az eszközvezérlők nem érhetők el, amíg a CouchNight meg nem erősíti, hogy a szerver mely beállításokat támogatja."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -135150,7 +137499,7 @@
     },
     {
       "type": 0,
-      "value": " Ez az oldal azt mutatja, hogyan van beállítva a Silo az egyes eszközökön — nem azt, hogy ki mit nézett. A megtekintési előzmények minden profilnál privátak maradnak."
+      "value": " Ez az oldal azt mutatja, hogyan van beállítva a CouchNight az egyes eszközökön — nem azt, hogy ki mit nézett. A megtekintési előzmények minden profilnál privátak maradnak."
     }
   ],
   "web.settings.device.rename": [
@@ -136632,7 +138981,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Megtekintési előzmények importálása egy külső médiaszerverről egy Silo-profilba."
+      "value": "Megtekintési előzmények importálása egy külső médiaszerverről egy CouchNight-profilba."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -137180,7 +139529,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "A poszterméret és a menü akkor módosítható, ha a szerveren a Silo újabb verziója fut."
+      "value": "A poszterméret és a menü akkor módosítható, ha a szerveren a CouchNight újabb verziója fut."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -137624,7 +139973,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Bejelentkezési adatok a Silóhoz és a Jellyfinnel kompatibilis alkalmazásokhoz."
+      "value": "Bejelentkezési adatok a CouchNighthoz és a Jellyfinnel kompatibilis alkalmazásokhoz."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -138252,7 +140601,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Fiókszintű: a Silo bot közvetlen üzeneteket küld az ebben a fiókban lévő összes profilról. Önnek és a botnak közös Discord-szerveren kell lennie."
+      "value": "Fiókszintű: a CouchNight bot közvetlen üzeneteket küld az ebben a fiókban lévő összes profilról. Önnek és a botnak közös Discord-szerveren kell lennie."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -139195,6 +141544,54 @@
     {
       "type": 0,
       "value": "Nincs internetkapcsolat, ezért nem sikerült menteni ezt a módosítást"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Kód kérése a CouchNight alkalmazáshoz"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "A telefonján vagy táblagépén futó CouchNight alkalmazásban adja hozzá ezt a szervert a címe alapján, és írja be ezt a kódot. A kóddal bárki bejelentkezhet ebbe a fiókba, ezért ne ossza meg senkivel."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Kód a CouchNight alkalmazáshoz"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "A telefonján vagy táblagépén futó CouchNight alkalmazás bejelentkeztetése ebbe a fiókba, jelszó nélkül."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Nem sikerült ellenőrizni, hogy ez a böngésző kérhet-e kódot a CouchNight alkalmazáshoz."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Kódot a CouchNight alkalmazáshoz csak a háztartás fő profilja kérhet. Váltson arra a profilra, és próbálja újra."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "A CouchNight alkalmazáshoz tartozó kód kéréséhez adja meg a fő profil PIN-kódját."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight alkalmazás"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -140582,7 +142979,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Korlátozza, mennyi sávszélességet használhat a lejátszás. A „Nincs korlát” beállításnál a Silo a választott felbontáshoz igazítja."
+      "value": "Korlátozza, mennyi sávszélességet használhat a lejátszás. A „Nincs korlát” beállításnál a CouchNight a választott felbontáshoz igazítja."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -140696,7 +143093,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Mennyit ugrik a visszatekerés és az előretekerés. Ezek az aktív profilhoz tartoznak, és követik azt a támogatott Silo-alkalmazásokban."
+      "value": "Mennyit ugrik a visszatekerés és az előretekerés. Ezek az aktív profilhoz tartoznak, és követik azt a támogatott CouchNight-alkalmazásokban."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -140826,13 +143223,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Akkor érhető el, ha a Silo ellenőrizte, mit támogat ez a szerver."
+      "value": "Akkor érhető el, ha a CouchNight ellenőrizte, mit támogat ez a szerver."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Az „Előző részek tartalmából…” összefoglalók automatikus átugrása, ha a Silo felismeri őket."
+      "value": "Az „Előző részek tartalmából…” összefoglalók automatikus átugrása, ha a CouchNight felismeri őket."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -142137,6 +144534,12 @@
       "value": "Bejelentkezve"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Ez az eszköz magától újra bejelentkezik"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -142219,6 +144622,24 @@
     {
       "type": 0,
       "value": "Beállítások"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Újbóli bejelentkezés"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Az eszközei kezeléséhez jelentkezzen be újra"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Az eszközeit a CouchNight alkalmazásban kezelheti."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -142410,7 +144831,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Milyen feliratot válasszon a Silo ehhez a profilhoz."
+      "value": "Milyen feliratot válasszon a CouchNight ehhez a profilhoz."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -143920,7 +146341,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "A Silo figyelőlista sorrendje a(z) "
+      "value": "A CouchNight figyelőlista sorrendje a(z) "
     },
     {
       "type": 1,
@@ -143982,7 +146403,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Hozzon létre szolgáltatóspecifikus webhook-végpontot, és válassza ki az alapértelmezett Silo-profilt."
+      "value": "Hozzon létre szolgáltatóspecifikus webhook-végpontot, és válassza ki az alapértelmezett CouchNight-profilt."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -144466,7 +146887,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Rendeljen minden külső felhasználót egy Silo-profilhoz. A hozzá nem rendelt felhasználókat a rendszer figyelmen kívül hagyja."
+      "value": "Rendeljen minden külső felhasználót egy CouchNight-profilhoz. A hozzá nem rendelt felhasználókat a rendszer figyelmen kívül hagyja."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -144714,7 +147135,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Szinkronizálja a kedvenceket a hozzárendelt Silo profilba."
+      "value": "Szinkronizálja a kedvenceket a hozzárendelt CouchNight profilba."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -144726,7 +147147,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "A Silo csak a befejezést rögzíti, a folyamatban lévő állapotot nem."
+      "value": "A CouchNight csak a befejezést rögzíti, a folyamatban lévő állapotot nem."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -145000,7 +147421,7 @@
     },
     {
       "type": 0,
-      "value": " eseményt a lejátszottnak vagy nem lejátszottnak jelölt elemekhez. A User Data Saved lejátszás közben is aktiválódik; ezeket a kézbesítéseket a Silo figyelmen kívül hagyja. A "
+      "value": " eseményt a lejátszottnak vagy nem lejátszottnak jelölt elemekhez. A User Data Saved lejátszás közben is aktiválódik; ezeket a kézbesítéseket a CouchNight figyelmen kívül hagyja. A "
     },
     {
       "type": 8,
@@ -145014,7 +147435,7 @@
     },
     {
       "type": 0,
-      "value": " maradjon kikapcsolva – a Silo figyelmen kívül hagyja, és nagy forgalmat generál."
+      "value": " maradjon kikapcsolva – a CouchNight figyelmen kívül hagyja, és nagy forgalmat generál."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -145092,7 +147513,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "A Plex nem küld webhookot, ha valaki kézzel jelöl meg egy elemet megtekintettként vagy nem megtekintettként, így csak a lejátszás jut el a Silóhoz."
+      "value": "A Plex nem küld webhookot, ha valaki kézzel jelöl meg egy elemet megtekintettként vagy nem megtekintettként, így csak a lejátszás jut el a CouchNighthoz."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -145188,7 +147609,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Ez a fájl nem a Silóból származó profilexport, vagy a Silo egy újabb verziójából származik."
+      "value": "Ez a fájl nem a CouchNightból származó profilexport, vagy a CouchNight egy újabb verziójából származik."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -145408,13 +147829,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "A Silo saját iOS-, Android- és TV-alkalmazásai azonnal működnek. A Silo a Jellyfinhez készült alkalmazásoknak is tud válaszolni."
+      "value": "A CouchNight saját iOS-, Android- és TV-alkalmazásai azonnal működnek. A CouchNight a Jellyfinhez készült alkalmazásoknak is tud válaszolni."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Az Infuse, a Findroid, a VidHub, a Swiftfin és más alkalmazások a Silo kompatibilitási API-ján keresztül biztosítják a bejelentkezést és a lejátszást."
+      "value": "Az Infuse, a Findroid, a VidHub, a Swiftfin és más alkalmazások a CouchNight kompatibilitási API-ján keresztül biztosítják a bejelentkezést és a lejátszást."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -145432,7 +147853,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Csak Silo-alkalmazások"
+      "value": "Csak CouchNight-alkalmazások"
     }
   ],
   "web.setup.connect.title": [
@@ -145450,7 +147871,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Ha készen áll, adjon hozzá egy könyvtárat az adminisztrációs felületen, és a Silo megkezdi a beolvasást."
+      "value": "Ha készen áll, adjon hozzá egy könyvtárat az adminisztrációs felületen, és a CouchNight megkezdi a beolvasást."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -145486,7 +147907,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "A Silo használatának megkezdése"
+      "value": "A CouchNight használatának megkezdése"
     }
   ],
   "web.setup.done.starting": [
@@ -145498,7 +147919,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "A Silo készen áll"
+      "value": "A CouchNight készen áll"
     }
   ],
   "web.setup.features.downloads": [
@@ -145666,7 +148087,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "A Silo menti a jelölőket az engedélyezett szolgáltatóktól, például a TheIntroDB-ből. Az „Online jelölők szinkronizálása” feladat alapértelmezés szerint naponta 03:00-kor (szerveridő) lekéri a hiányzó jelölőket, és frissíti a mentetteket."
+      "value": "A CouchNight menti a jelölőket az engedélyezett szolgáltatóktól, például a TheIntroDB-ből. Az „Online jelölők szinkronizálása” feladat alapértelmezés szerint naponta 03:00-kor (szerveridő) lekéri a hiányzó jelölőket, és frissíti a mentetteket."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -145732,7 +148153,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Eltávolítja a könyvtárat és mindent, amit a Silo megtudott róla. A lemezen lévő fájlok érintetlenek maradnak."
+      "value": "Eltávolítja a könyvtárat és mindent, amit a CouchNight megtudott róla. A lemezen lévő fájlok érintetlenek maradnak."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -145796,7 +148217,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Adja meg a Silónak azokat a mappákat, amelyekben a fájlok vannak. Minden könyvtár egyféle médiát tárol, és saját ütemezés szerint történik a vizsgálata."
+      "value": "Adja meg a CouchNightnak azokat a mappákat, amelyekben a fájlok vannak. Minden könyvtár egyféle médiát tárol, és saját ütemezés szerint történik a vizsgálata."
     }
   ],
   "web.setup.library.listTitle": [
@@ -145978,7 +148399,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Ha egy eszköz nem tud lejátszani egy fájlt eredeti formájában, a Silo menet közben átalakítja. GPU-val ez kevés erőforrást igényel; GPU nélkül a CPU végzi."
+      "value": "Ha egy eszköz nem tud lejátszani egy fájlt eredeti formájában, a CouchNight menet közben átalakítja. GPU-val ez kevés erőforrást igényel; GPU nélkül a CPU végzi."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -146014,7 +148435,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "A HDR-videót SDR-re alakítja a HDR megjelenítésére nem képes kijelzőkhöz. Minden módszert engedélyezni kell, mielőtt a Silo használná."
+      "value": "A HDR-videót SDR-re alakítja a HDR megjelenítésére nem képes kijelzőkhöz. Minden módszert engedélyezni kell, mielőtt a CouchNight használná."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -146046,7 +148467,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Ki állásban a videó soha nem lesz újrakódolva. A Silo ettől még újracsomagolja a fájlokat, és átalakítja a hangot az ezt igénylő eszközökhöz."
+      "value": "Ki állásban a videó soha nem lesz újrakódolva. A CouchNight ettől még újracsomagolja a fájlokat, és átalakítja a hangot az ezt igénylő eszközökhöz."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -146172,7 +148593,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "A Silo ezekből a proxytartományokból olvassa ki a kliens valódi címét. Ha üresen hagyja, csak a magánhálózatok számítanak megbízhatónak."
+      "value": "A CouchNight ezekből a proxytartományokból olvassa ki a kliens valódi címét. Ha üresen hagyja, csak a magánhálózatok számítanak megbízhatónak."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -146190,7 +148611,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "A Silo újraindul, hogy az új tárhelyet használja. A beállítás folytatódik, amint a Silo újra elérhető."
+      "value": "A CouchNight újraindul, hogy az új tárhelyet használja. A beállítás folytatódik, amint a CouchNight újra elérhető."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -146226,7 +148647,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Ahol a Silo a képeket, a feliratokat és a könyvtár egyéb fájljait tárolja."
+      "value": "Ahol a CouchNight a képeket, a feliratokat és a könyvtár egyéb fájljait tárolja."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -146382,7 +148803,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Zárolva: a Silo indításkor rögzíti a beállított privát bucketet, akkor is, ha üres. A tárolt könyvtárfájlok szintén zárolják ezt a helyet. Az Admin › Szerver › Tárhely oldalon módosítható."
+      "value": "Zárolva: a CouchNight indításkor rögzíti a beállított privát bucketet, akkor is, ha üres. A tárolt könyvtárfájlok szintén zárolják ezt a helyet. Az Admin › Szerver › Tárhely oldalon módosítható."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -146478,13 +148899,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "A Silo csak akkor indul el újra magától, ha a Docker, a Kubernetes vagy a systemd úgy van beállítva, hogy újraindítsa. Ellenkező esetben indítsa el újra a Silót saját maga. A beállítás folytatódik, amint a Silo újra elérhető."
+      "value": "A CouchNight csak akkor indul el újra magától, ha a Docker, a Kubernetes vagy a systemd úgy van beállítva, hogy újraindítsa. Ellenkező esetben indítsa el újra a CouchNightot saját maga. A beállítás folytatódik, amint a CouchNight újra elérhető."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "A Silo még nem indult újra"
+      "value": "A CouchNight még nem indult újra"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -146608,7 +149029,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Ha egy fájlhoz nincs felirat a kívánt nyelven, a Silo letöltheti. Minden forráshoz saját ingyenes fiók vagy API-kulcs szükséges."
+      "value": "Ha egy fájlhoz nincs felirat a kívánt nyelven, a CouchNight letöltheti. Minden forráshoz saját ingyenes fiók vagy API-kulcs szükséges."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -147548,7 +149969,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "A videóban nincs olyan hang, amelyet a Silo be tud olvasni."
+      "value": "A videóban nincs olyan hang, amelyet a CouchNight be tud olvasni."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -149914,7 +152335,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Nyissa meg ezt a meghívót a Silo alkalmazásban, vagy folytassa a böngészőben."
+      "value": "Nyissa meg ezt a meghívót a CouchNight alkalmazásban, vagy folytassa a böngészőben."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -149938,7 +152359,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Megnyitás a Silo alkalmazásban"
+      "value": "Megnyitás a CouchNight alkalmazásban"
     }
   ],
   "web.watchTogether.invite.title": [

@@ -215,6 +215,12 @@
       "value": "\u200F\u202EThat’s already linked to this account.\u202C"
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis code is unknown, used or expired. Get a new one from the server’s page.\u202C"
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "\u200F\u202EThis value has the wrong type.\u202C"
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis key is already in use on this server.\u202C"
     }
   ],
   "error.field.malformed_form": [
@@ -2545,6 +2557,30 @@
     {
       "type": 0,
       "value": "\u200F\u202EAuto\u202C"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDirect only still uses the local network connection when one is available.\u202C"
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EConnection path\u202C"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAutomatic\u202C"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDirect only\u202C"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5344,7 +5380,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "\u200F\u202EThese rules ship with each Silo release and always apply — upgrading Silo updates them without touching your overrides. Summaries below; the Rego source under each card is the authoritative version.\u202C"
+      "value": "\u200F\u202EThese rules ship with each CouchNight release and always apply — upgrading CouchNight updates them without touching your overrides. Summaries below; the Rego source under each card is the authoritative version.\u202C"
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5888,7 +5924,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis override is disabled: the Silo baseline applies unchanged until it is re-enabled from the overrides list.\u202C"
+      "value": "\u200F\u202EThis override is disabled: the CouchNight baseline applies unchanged until it is re-enabled from the overrides list.\u202C"
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6498,7 +6534,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo decides the baseline\u202C"
+      "value": "\u200F\u202ECouchNight decides the baseline\u202C"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6774,7 +6810,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EHousehold access rules: what Silo allows by default, and where you tighten it.\u202C"
+      "value": "\u200F\u202EHousehold access rules: what CouchNight allows by default, and where you tighten it.\u202C"
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9754,7 +9790,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "\u200F\u202ENo Silo library folder contains this path. Add a path mapping for this source or check the library folders.\u202C"
+      "value": "\u200F\u202ENo CouchNight library folder contains this path. Add a path mapping for this source or check the library folders.\u202C"
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9778,7 +9814,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo could not inspect this path.\u202C"
+      "value": "\u200F\u202ECouchNight could not inspect this path.\u202C"
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9790,7 +9826,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo is not allowed to read this path.\u202C"
+      "value": "\u200F\u202ECouchNight is not allowed to read this path.\u202C"
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10688,7 +10724,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo already has these credentials — no need to enter them again.\u202C"
+      "value": "\u200F\u202ECouchNight already has these credentials — no need to enter them again.\u202C"
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10744,7 +10780,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo re-scans a library as soon as something changes, instead of waiting for the next scheduled scan. Add a source for each thing you want watched.\u202C"
+      "value": "\u200F\u202ECouchNight re-scans a library as soon as something changes, instead of waiting for the next scheduled scan. Add a source for each thing you want watched.\u202C"
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10780,7 +10816,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EOnly needed when this source reports paths that differ from the ones Silo sees, for example when Sonarr runs in another container. Leave empty when both sides match.\u202C"
+      "value": "\u200F\u202EOnly needed when this source reports paths that differ from the ones CouchNight sees, for example when Sonarr runs in another container. Leave empty when both sides match.\u202C"
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10854,7 +10890,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "\u200F\u202EPath Silo uses\u202C"
+      "value": "\u200F\u202EPath CouchNight uses\u202C"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10874,7 +10910,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E — their root folder, not the download client's working directory. If that root differs from the path Silo sees, map it here. Same path on both sides? Enter it twice.\u202C"
+      "value": "\u202E — their root folder, not the download client's working directory. If that root differs from the path CouchNight sees, map it here. Same path on both sides? Enter it twice.\u202C"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -11020,7 +11056,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "\u200F\u202ENo Silo match (\u202C"
+      "value": "\u200F\u202ENo CouchNight match (\u202C"
     },
     {
       "type": 1,
@@ -11040,7 +11076,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EPick what you want Silo to watch. Each source only asks for what it actually needs.\u202C"
+      "value": "\u200F\u202EPick what you want CouchNight to watch. Each source only asks for what it actually needs.\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -11088,13 +11124,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo asks on a schedule. Works without changing anything upstream.\u202C"
+      "value": "\u200F\u202ECouchNight asks on a schedule. Works without changing anything upstream.\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo checks the service\u202C"
+      "value": "\u200F\u202ECouchNight checks the service\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -11106,13 +11142,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe service tells Silo\u202C"
+      "value": "\u200F\u202EThe service tells CouchNight\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "\u200F\u202EHow should Silo hear about changes?\u202C"
+      "value": "\u200F\u202EHow should CouchNight hear about changes?\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -11284,7 +11320,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhat should Silo watch?\u202C"
+      "value": "\u200F\u202EWhat should CouchNight watch?\u202C"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -12114,7 +12150,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "\u200F\u202ELeave every other trigger unchecked — Silo ignores them.\u202C"
+      "value": "\u200F\u202ELeave every other trigger unchecked — CouchNight ignores them.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -12174,7 +12210,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E button — Silo accepts test payloads and will show the delivery on this source.\u202C"
+      "value": "\u202E button — CouchNight accepts test payloads and will show the delivery on this source.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -12236,19 +12272,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhichever your service offers — lets Silo drop files you removed.\u202C"
+      "value": "\u200F\u202EWhichever your service offers — lets CouchNight drop files you removed.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhichever your service offers — lets Silo drop titles you deleted with their files.\u202C"
+      "value": "\u200F\u202EWhichever your service offers — lets CouchNight drop titles you deleted with their files.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202ELets Silo drop episodes you removed, instead of leaving dead entries.\u202C"
+      "value": "\u200F\u202ELets CouchNight drop episodes you removed, instead of leaving dead entries.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -12266,25 +12302,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202ELets Silo drop a movie you deleted along with its files.\u202C"
+      "value": "\u200F\u202ELets CouchNight drop a movie you deleted along with its files.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202ELets Silo drop movies you removed, instead of leaving dead entries.\u202C"
+      "value": "\u200F\u202ELets CouchNight drop movies you removed, instead of leaving dead entries.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "\u200F\u202EFires when files are renamed, so Silo does not lose track of them.\u202C"
+      "value": "\u200F\u202EFires when files are renamed, so CouchNight does not lose track of them.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "\u200F\u202ELets Silo drop a series you deleted along with its files.\u202C"
+      "value": "\u200F\u202ELets CouchNight drop a series you deleted along with its files.\u202C"
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12442,7 +12478,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EReplaces the entire database, so stop Silo before running this command.\u202C"
+      "value": "\u200F\u202EReplaces the entire database, so stop CouchNight before running this command.\u202C"
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12524,7 +12560,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EMakes each copy larger. Without it, Silo analyzes a season again when its next episode arrives.\u202C"
+      "value": "\u200F\u202EMakes each copy larger. Without it, CouchNight analyzes a season again when its next episode arrives.\u202C"
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -13096,7 +13132,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe server didn't answer. Check that Silo is running, then try again.\u202C"
+      "value": "\u200F\u202EThe server didn't answer. Check that CouchNight is running, then try again.\u202C"
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -13108,7 +13144,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EEvery night Silo saves its database and the files people uploaded.\u202C"
+      "value": "\u200F\u202EEvery night CouchNight saves its database and the files people uploaded.\u202C"
     }
   ],
   "web.admin.backups.header.title": [
@@ -13188,7 +13224,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "\u200F\u202ERestoring one needs this server's SECRET_KEY. Silo never shows the key and doesn't keep a copy of it anywhere else. If the key exists only in this server's .env file and the disk fails, these backups can't be restored, and no one can recover them.\u202C"
+      "value": "\u200F\u202ERestoring one needs this server's SECRET_KEY. CouchNight never shows the key and doesn't keep a copy of it anywhere else. If the key exists only in this server's .env file and the disk fails, these backups can't be restored, and no one can recover them.\u202C"
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13646,7 +13682,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EUses Silo’s private S3 bucket (shared with avatars and diagnostic bundles), encrypted with your SECRET_KEY.\u202C"
+      "value": "\u200F\u202EUses CouchNight’s private S3 bucket (shared with avatars and diagnostic bundles), encrypted with your SECRET_KEY.\u202C"
     }
   ],
   "web.admin.backups.location.change": [
@@ -13664,7 +13700,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EIn Silo's data folder, on the same disk as the database. Covers bad upgrades and mistakes, not a failed disk.\u202C"
+      "value": "\u200F\u202EIn CouchNight's data folder, on the same disk as the database. Covers bad upgrades and mistakes, not a failed disk.\u202C"
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -15848,7 +15884,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "\u200F\u202EBefore changing anything, Silo saves a backup of this server as it is now. That copy is a recovery point for a full restore.\u202C"
+      "value": "\u200F\u202EBefore changing anything, CouchNight saves a backup of this server as it is now. That copy is a recovery point for a full restore.\u202C"
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15944,7 +15980,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will\u202C"
+      "value": "\u200F\u202ECouchNight will\u202C"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -16442,7 +16478,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "\u200F\u202Ewith Silo \u202C"
+      "value": "\u200F\u202Ewith CouchNight \u202C"
     },
     {
       "type": 1,
@@ -18250,19 +18286,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "\u200F\u202EMore than one account here matches its username or email, so Silo can't tell which one it is.\u202C"
+      "value": "\u200F\u202EMore than one account here matches its username or email, so CouchNight can't tell which one it is.\u202C"
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "\u200F\u202EMore than one collection here has this name, so Silo can't tell which one to add to.\u202C"
+      "value": "\u200F\u202EMore than one collection here has this name, so CouchNight can't tell which one to add to.\u202C"
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "\u200F\u202EMore than one profile on the account here has this name, so Silo can't tell which one it is.\u202C"
+      "value": "\u200F\u202EMore than one profile on the account here has this name, so CouchNight can't tell which one it is.\u202C"
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -18624,7 +18660,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't save a backup of this server first, so nothing was restored.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't save a backup of this server first, so nothing was restored.\u202C"
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -18688,7 +18724,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "\u200F\u202ETakes about a minute. Silo backs up this server first.\u202C"
+      "value": "\u200F\u202ETakes about a minute. CouchNight backs up this server first.\u202C"
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -18712,7 +18748,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo didn't start the restore. \u202C"
+      "value": "\u200F\u202ECouchNight didn't start the restore. \u202C"
     },
     {
       "type": 1,
@@ -18740,7 +18776,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo can't confirm this backup is unchanged: it was written with a different SECRET_KEY, so anyone who could write to its storage could have changed it.\u202C"
+      "value": "\u200F\u202ECouchNight can't confirm this backup is unchanged: it was written with a different SECRET_KEY, so anyone who could write to its storage could have changed it.\u202C"
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -19188,7 +19224,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo backs up this server first.\u202C"
+      "value": "\u200F\u202ECouchNight backs up this server first.\u202C"
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -19512,7 +19548,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo stops after the item it's working on. Items already restored stay restored, and the report lists them. Running the same restore again later is safe.\u202C"
+      "value": "\u200F\u202ECouchNight stops after the item it's working on. Items already restored stay restored, and the report lists them. Running the same restore again later is safe.\u202C"
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -19806,7 +19842,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "\u200F\u202EIt was uploaded, or written under a different SECRET_KEY, or by a version of Silo that didn't record what checking it needs. Anyone who could change the file could have changed what it restores. Open it only if you trust where it came from. Settings that connect to outside services and plugin settings are never restored from it.\u202C"
+      "value": "\u200F\u202EIt was uploaded, or written under a different SECRET_KEY, or by a version of CouchNight that didn't record what checking it needs. Anyone who could change the file could have changed what it restores. Open it only if you trust where it came from. Settings that connect to outside services and plugin settings are never restored from it.\u202C"
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -20110,7 +20146,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202ESilo keeps the newest copy.\u202C"
+              "value": "\u200F\u202ECouchNight keeps the newest copy.\u202C"
             }
           ]
         },
@@ -20118,7 +20154,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202ESilo keeps the \u202C"
+              "value": "\u200F\u202ECouchNight keeps the \u202C"
             },
             {
               "type": 1,
@@ -20842,7 +20878,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "\u200F\u202ECouldn't read the backup settings. Check that Silo is running, then try again.\u202C"
+      "value": "\u200F\u202ECouldn't read the backup settings. Check that CouchNight is running, then try again.\u202C"
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -21064,7 +21100,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo version\u202C"
+      "value": "\u200F\u202ECouchNight version\u202C"
     }
   ],
   "web.admin.backups.table.size": [
@@ -21200,7 +21236,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EUse a restore set file. Get one from Download on any Silo server's Backups page.\u202C"
+      "value": "\u200F\u202EUse a restore set file. Get one from Download on any CouchNight server's Backups page.\u202C"
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -21382,7 +21418,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe server didn't answer. Check that Silo is running.\u202C"
+      "value": "\u200F\u202EThe server didn't answer. Check that CouchNight is running.\u202C"
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -21438,7 +21474,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E, Silo \u202C"
+      "value": "\u202E, CouchNight \u202C"
     },
     {
       "type": 1,
@@ -21514,13 +21550,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis backup is from a newer Silo\u202C"
+      "value": "\u200F\u202EThis backup is from a newer CouchNight\u202C"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "\u200F\u202EUse the restore-set.tar file from Download on a Silo server's Backups page.\u202C"
+      "value": "\u200F\u202EUse the restore-set.tar file from Download on a CouchNight server's Backups page.\u202C"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -21698,7 +21734,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo \u202C"
+      "value": "\u200F\u202ECouchNight \u202C"
     },
     {
       "type": 1,
@@ -23306,7 +23342,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will load the selected seed directly from the configured operational S3 bucket.\u202C"
+      "value": "\u200F\u202ECouchNight will load the selected seed directly from the configured operational S3 bucket.\u202C"
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -23396,7 +23432,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E catalog seed URL. Silo will download it server-side before importing.\u202C"
+      "value": "\u202E catalog seed URL. CouchNight will download it server-side before importing.\u202C"
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -24744,7 +24780,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E will sign in with this provider account. As a break-glass account it keeps its Silo password.\u202C"
+              "value": "\u202E will sign in with this provider account. As a break-glass account it keeps its CouchNight password.\u202C"
             }
           ]
         },
@@ -24756,7 +24792,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E will sign in with this provider account. It keeps its Silo password too.\u202C"
+              "value": "\u202E will sign in with this provider account. It keeps its CouchNight password too.\u202C"
             }
           ]
         },
@@ -24866,7 +24902,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe provider's exact ID for the person, as Silo stores it. OpenID Connect: the issuer and subject joined by | (Entra ID: tenant ID and object ID). LDAP: the directory's unique ID, such as entryUUID or objectGUID. Silo never matches on a name or email.\u202C"
+      "value": "\u200F\u202EThe provider's exact ID for the person, as CouchNight stores it. OpenID Connect: the issuer and subject joined by | (Entra ID: tenant ID and object ID). LDAP: the directory's unique ID, such as entryUUID or objectGUID. CouchNight never matches on a name or email.\u202C"
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -24904,7 +24940,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E can't sign in with a Silo password.\u202C"
+      "value": "\u202E can't sign in with a CouchNight password.\u202C"
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -24918,7 +24954,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E can sign in with a Silo password.\u202C"
+      "value": "\u202E can sign in with a CouchNight password.\u202C"
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -24970,7 +25006,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E can't sign in with a Silo password until it's back on.\u202C"
+      "value": "\u202E can't sign in with a CouchNight password until it's back on.\u202C"
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -25025,6 +25061,91 @@
               "value": "\u202E can no longer sign in with this provider account.\u202C"
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": "\u202E can no longer sign in with this provider account. \u202C"
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": "\u202E won’t be able to sign in until you set a password or connect a provider again.\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": "\u202E can no longer sign in with this provider account.\u202C"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": "\u202E’s CouchNight app keys tied to this provider account are removed, and those devices are signed out.\u202C"
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u202E Any of \u202C"
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": "\u202E’s CouchNight app keys tied to this provider account are removed, and those devices are signed out.\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -25472,7 +25593,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E-dimension vectors; Silo stores 1 to \u202C"
+      "value": "\u202E-dimension vectors; CouchNight stores 1 to \u202C"
     },
     {
       "type": 1,
@@ -25558,7 +25679,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E dimensions; Silo stores at most \u202C"
+      "value": "\u202E dimensions; CouchNight stores at most \u202C"
     },
     {
       "type": 1,
@@ -25626,7 +25747,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "\u200F\u202ESpeech-to-text model does not return timestamped segments, which Silo needs to make subtitles. Choose a model that supports segment timestamps, such as whisper-1 on OpenAI.\u202C"
+      "value": "\u200F\u202ESpeech-to-text model does not return timestamped segments, which CouchNight needs to make subtitles. Choose a model that supports segment timestamps, such as whisper-1 on OpenAI.\u202C"
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -25754,13 +25875,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo could not reach the text AI provider. Check the provider's base URL and that this server can connect to it.\u202C"
+      "value": "\u200F\u202ECouchNight could not reach the text AI provider. Check the provider's base URL and that this server can connect to it.\u202C"
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "\u200F\u202EText model returned a response Silo cannot use. Choose another model.\u202C"
+      "value": "\u200F\u202EText model returned a response CouchNight cannot use. Choose another model.\u202C"
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -27425,6 +27546,18 @@
       "value": "\u200F\u202EMakes the thumbnails players show while seeking, in the configured public asset storage. Files are processed in the background at low priority. Turning this off deletes the library's previews.\u202C"
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EGenerate missing previews with FFmpeg\u202C"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EExisting .trickplay and .bif sidecars next to media files are used first. Turn this off to ingest sidecars only and skip FFmpeg generation.\u202C"
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -27452,7 +27585,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "\u200F\u202EBox sets appear once Silo has looked up your movies' collections, which runs in the background after you save.\u202C"
+      "value": "\u200F\u202EBox sets appear once CouchNight has looked up your movies' collections, which runs in the background after you save.\u202C"
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -28294,7 +28427,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo scans these folders for media and watches them for changes.\u202C"
+      "value": "\u200F\u202ECouchNight scans these folders for media and watches them for changes.\u202C"
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -29760,7 +29893,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will shut down. It comes back on its own only if a service manager such as Docker or systemd restarts it; otherwise, start it again yourself. Active streams will be interrupted.\u202C"
+      "value": "\u200F\u202ECouchNight will shut down. It comes back on its own only if a service manager such as Docker or systemd restarts it; otherwise, start it again yourself. Active streams will be interrupted.\u202C"
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -29778,7 +29911,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo is shutting down to restart.\u202C"
+      "value": "\u200F\u202ECouchNight is shutting down to restart.\u202C"
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -31651,6 +31784,48 @@
       "value": "\u200F\u202EAdmin Users\u202C"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E awaiting sidecar\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E awaiting sidecar\u202C"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -31805,6 +31980,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "\u200F\u202Esidecars only\u202C"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -31989,6 +32170,42 @@
     {
       "type": 0,
       "value": "\u200F\u202EPlayers keep the current previews until the new ones are ready.\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAwaiting sidecar\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EInvalid sidecar\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESidecar stale\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EGenerated\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESidecar (.bif)\u202C"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESidecar (.trickplay)\u202C"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -33968,7 +34185,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E. Their other devices stay signed in. The client can sign in again with the account's password.\u202C"
+      "value": "\u202E. Their other devices stay signed in. The client can sign in again.\u202C"
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -35886,7 +36103,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo process\u202C"
+      "value": "\u200F\u202ECouchNight process\u202C"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -39436,7 +39653,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EThe Silo app on the \u202C"
+              "value": "\u200F\u202EThe CouchNight app on the \u202C"
             },
             {
               "type": 1,
@@ -39452,7 +39669,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EThe Silo app on the \u202C"
+              "value": "\u200F\u202EThe CouchNight app on the \u202C"
             },
             {
               "type": 1,
@@ -39478,7 +39695,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EThe Silo app on \u202C"
+              "value": "\u200F\u202EThe CouchNight app on \u202C"
             },
             {
               "type": 1,
@@ -39502,7 +39719,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EThe Silo app on \u202C"
+              "value": "\u200F\u202EThe CouchNight app on \u202C"
             },
             {
               "type": 1,
@@ -40451,7 +40668,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E stored now. Over budget, Silo deletes cached files early, least recently used first. Files a device is still waiting on stay.\u202C"
+      "value": "\u202E stored now. Over budget, CouchNight deletes cached files early, least recently used first. Files a device is still waiting on stay.\u202C"
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -43837,7 +44054,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EA device is still waiting on it. If you delete it, Silo prepares it again for those devices. To free the space for good, revoke the downloads on the Device copies tab instead.\u202C"
+              "value": "\u200F\u202EA device is still waiting on it. If you delete it, CouchNight prepares it again for those devices. To free the space for good, revoke the downloads on the Device copies tab instead.\u202C"
             }
           ]
         },
@@ -43845,7 +44062,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u200F\u202EDevices are still waiting on them. If you delete them, Silo prepares them again for those devices. To free the space for good, revoke the downloads on the Device copies tab instead.\u202C"
+              "value": "\u200F\u202EDevices are still waiting on them. If you delete them, CouchNight prepares them again for those devices. To free the space for good, revoke the downloads on the Device copies tab instead.\u202C"
             }
           ]
         }
@@ -45161,7 +45378,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo has no record of these files, so clean-up never removes them.\u202C"
+      "value": "\u200F\u202ECouchNight has no record of these files, so clean-up never removes them.\u202C"
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -45401,7 +45618,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo's records show \u202C"
+      "value": "\u200F\u202ECouchNight's records show \u202C"
     },
     {
       "type": 1,
@@ -45423,13 +45640,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "\u200F\u202EOn disk matches Silo's records\u202C"
+      "value": "\u200F\u202EOn disk matches CouchNight's records\u202C"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "\u200F\u202EOn disk matches Silo's records · measured \u202C"
+      "value": "\u200F\u202EOn disk matches CouchNight's records · measured \u202C"
     },
     {
       "type": 1,
@@ -45439,7 +45656,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo's records show \u202C"
+      "value": "\u200F\u202ECouchNight's records show \u202C"
     },
     {
       "type": 1,
@@ -45881,7 +46098,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "\u200F\u202Enot in Silo's records\u202C"
+      "value": "\u200F\u202Enot in CouchNight's records\u202C"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -45933,7 +46150,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E file at the last check. Silo lists the directory again first and only deletes files no prepared-file record accounts for and that nothing has written to for an hour.\u202C"
+              "value": "\u202E file at the last check. CouchNight lists the directory again first and only deletes files no prepared-file record accounts for and that nothing has written to for an hour.\u202C"
             }
           ]
         },
@@ -45957,7 +46174,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E files at the last check. Silo lists the directory again first and only deletes files no prepared-file record accounts for and that nothing has written to for an hour.\u202C"
+              "value": "\u202E files at the last check. CouchNight lists the directory again first and only deletes files no prepared-file record accounts for and that nothing has written to for an hour.\u202C"
             }
           ]
         }
@@ -46530,6 +46747,12 @@
       "value": "\u200F\u202EProfile\u202C"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EProgress\u202C"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -46564,6 +46787,12 @@
     {
       "type": 0,
       "value": "\u200F\u202ESession logs\u202C"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EBack to combined play\u202C"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -46674,6 +46903,12 @@
       "value": "\u200F\u202EWatch time\u202C"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EInspect\u202C"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -46758,6 +46993,12 @@
       "value": "\u200F\u202EWhy it didn’t direct play\u202C"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESessions in this play\u202C"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -46768,6 +47009,94 @@
     {
       "type": 0,
       "value": "\u200F\u202ETiming & watch progress\u202C"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EShowing the first \u202C"
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": "\u202E of \u202C"
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": "\u202E sessions in this play.\u202C"
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F\u202EThis play has \u202C"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E session. Stream, device, and route details below reflect it.\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F\u202EThis play spans \u202C"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E sessions. Stream, device, and route details below reflect its primary session; pick any session below to inspect it individually.\u202C"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEnded\u202C"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EMethod\u202C"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EStarted\u202C"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWatched\u202C"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -47008,6 +47337,12 @@
       "value": "\u200F\u202EAll networks\u202C"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAll media\u202C"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -47044,6 +47379,24 @@
       "value": "\u200F\u202ECompleted\u202C"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEpisodes\u202C"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EHide <30s\u202C"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EHide unfinished sessions under 30 seconds\u202C"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -47054,6 +47407,12 @@
     {
       "type": 0,
       "value": "\u200F\u202ERemote\u202C"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EMovies\u202C"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -47262,6 +47621,12 @@
       "value": "\u200F\u202ERecent Playback\u202C"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESubtitles burned into video\u202C"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -47282,6 +47647,48 @@
     {
       "type": 0,
       "value": "\u200F\u202EEstimated (recorded before exact watch time was tracked)\u202C"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F\u202ECombined from \u202C"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E session\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F\u202ECombined from \u202C"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E sessions\u202C"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -47318,6 +47725,12 @@
       "value": "\u200F\u202EPartial\u202C"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPlayback progress\u202C"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -47328,16 +47741,104 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E account\u202C"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "\u200F"
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": "\u202E accounts\u202C"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "\u200F\u202ECompleted\u202C"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": "\u202E completed · \u202C"
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": "\u202E partial\u202C"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "\u200F\u202EPartial\u202C"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ETotal plays\u202C"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ETotal sessions\u202C"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EUnique profiles\u202C"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EUnique titles\u202C"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -47356,6 +47857,24 @@
     {
       "type": 0,
       "value": "\u200F\u202EPlayback History\u202C"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EHistory view\u202C"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPlays\u202C"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAll sessions\u202C"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -47441,7 +47960,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E to a Silo user and profile:\u202C"
+      "value": "\u202E to a CouchNight user and profile:\u202C"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -47503,7 +48022,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo user\u202C"
+      "value": "\u200F\u202ECouchNight user\u202C"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -47683,7 +48202,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo user\u202C"
+      "value": "\u200F\u202ECouchNight user\u202C"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -47839,7 +48358,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EImport watch history from external servers into Silo user profiles.\u202C"
+      "value": "\u200F\u202EImport watch history from external servers into CouchNight user profiles.\u202C"
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -47857,7 +48376,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo reads this server's play history, which records each title a person played through, and when. It can't see anything else, so these are not imported:\u202C"
+      "value": "\u200F\u202ECouchNight reads this server's play history, which records each title a person played through, and when. It can't see anything else, so these are not imported:\u202C"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -48771,7 +49290,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis key is used to discover users on the server and import their watch history into Silo.\u202C"
+      "value": "\u200F\u202EThis key is used to discover users on the server and import their watch history into CouchNight.\u202C"
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -49007,7 +49526,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "\u200F\u202EPut back the rows Silo starts with on this page.\u202C"
+      "value": "\u200F\u202EPut back the rows CouchNight starts with on this page.\u202C"
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -49377,7 +49896,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E: it may have been restored, but Silo couldn't confirm it. Reload it to check.\u202C"
+      "value": "\u202E: it may have been restored, but CouchNight couldn't confirm it. Reload it to check.\u202C"
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -51053,19 +51572,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo apps\u202C"
+      "value": "\u200F\u202ECouchNight apps\u202C"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202ESessions from Silo’s own apps and from apps that connect through Jellyfin compatibility\u202C"
+      "value": "\u200F\u202ESessions from CouchNight’s own apps and from apps that connect through Jellyfin compatibility\u202C"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo apps vs Jellyfin apps\u202C"
+      "value": "\u200F\u202ECouchNight apps vs Jellyfin apps\u202C"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -54285,7 +54804,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo won't try to match it again. You can restore it from the Ignored view.\u202C"
+      "value": "\u200F\u202ECouchNight won't try to match it again. You can restore it from the Ignored view.\u202C"
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -54517,7 +55036,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EIt's back on the unmatched list, and Silo will try to match it again.\u202C"
+      "value": "\u200F\u202EIt's back on the unmatched list, and CouchNight will try to match it again.\u202C"
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -54623,7 +55142,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EMark this item as intentionally unmatched: Silo stops trying to match it and moves it to the Ignored view\u202C"
+      "value": "\u200F\u202EMark this item as intentionally unmatched: CouchNight stops trying to match it and moves it to the Ignored view\u202C"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -54645,7 +55164,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EPut this item back on the unmatched list so Silo tries to match it again\u202C"
+      "value": "\u200F\u202EPut this item back on the unmatched list so CouchNight tries to match it again\u202C"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -57891,13 +58410,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo process RAM\u202C"
+      "value": "\u200F\u202ECouchNight process RAM\u202C"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EResident memory of this Silo process, including native allocations and shared mappings. Child process memory is separate; subtracting Go heap does not give exact native memory.\u202C"
+      "value": "\u200F\u202EResident memory of this CouchNight process, including native allocations and shared mappings. Child process memory is separate; subtracting Go heap does not give exact native memory.\u202C"
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -58964,7 +59483,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis plugin isn't installed, and Silo couldn't read the catalog to look it up.\u202C"
+      "value": "\u200F\u202EThis plugin isn't installed, and CouchNight couldn't read the catalog to look it up.\u202C"
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -58988,7 +59507,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't read the installed plugins. Try again in a moment.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't read the installed plugins. Try again in a moment.\u202C"
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -59090,7 +59609,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis plugin isn't installed and isn't in any catalog Silo can see.\u202C"
+      "value": "\u200F\u202EThis plugin isn't installed and isn't in any catalog CouchNight can see.\u202C"
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -59134,7 +59653,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E Approved community plugins are turned off, so Silo doesn't look for new versions of \u202C"
+      "value": "\u202E Approved community plugins are turned off, so CouchNight doesn't look for new versions of \u202C"
     },
     {
       "type": 1,
@@ -59218,7 +59737,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E, is disabled, so Silo doesn't look for new versions of \u202C"
+      "value": "\u202E, is disabled, so CouchNight doesn't look for new versions of \u202C"
     },
     {
       "type": 1,
@@ -59294,7 +59813,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E Its repository is disabled, so Silo doesn't look for new versions of \u202C"
+      "value": "\u202E Its repository is disabled, so CouchNight doesn't look for new versions of \u202C"
     },
     {
       "type": 1,
@@ -59416,7 +59935,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59450,7 +59969,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59494,7 +60013,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59536,7 +60055,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59588,7 +60107,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59622,7 +60141,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E Silo has restarted it \u202C"
+              "value": "\u202E CouchNight has restarted it \u202C"
             },
             {
               "type": 1,
@@ -59660,7 +60179,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E Silo tries again the next time it needs the plugin.\u202C"
+      "value": "\u202E CouchNight tries again the next time it needs the plugin.\u202C"
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -59700,7 +60219,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will stop the plugin, then remove its installation, configuration, and installed files. This cannot be undone.\u202C"
+      "value": "\u200F\u202ECouchNight will stop the plugin, then remove its installation, configuration, and installed files. This cannot be undone.\u202C"
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -59740,7 +60259,7 @@
       "children": [
         {
           "type": 0,
-          "value": "\u202ESilo couldn't update \u202C"
+          "value": "\u202ECouchNight couldn't update \u202C"
         },
         {
           "type": 1,
@@ -60292,7 +60811,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EAdd metadata sources, playback markers, request routing, and watch sync to Silo.\u202C"
+      "value": "\u200F\u202EAdd metadata sources, playback markers, request routing, and watch sync to CouchNight.\u202C"
     }
   ],
   "web.admin.plugins.page.title": [
@@ -60516,7 +61035,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhere Silo finds plugins.\u202C"
+      "value": "\u200F\u202EWhere CouchNight finds plugins.\u202C"
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -60816,7 +61335,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "\u200F\u202EIt isn't linked to any of your catalogs, so Silo can't verify it or check it for updates. Only run it if you trust its source. To update it, upload the new version.\u202C"
+      "value": "\u200F\u202EIt isn't linked to any of your catalogs, so CouchNight can't verify it or check it for updates. Only run it if you trust its source. To update it, upload the new version.\u202C"
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -61298,7 +61817,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "\u200F\u202ERun the Embeddings job first so Silo has library vectors to compare against.\u202C"
+      "value": "\u200F\u202ERun the Embeddings job first so CouchNight has library vectors to compare against.\u202C"
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -61744,7 +62263,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo locks to the first embedding model it uses so all stored embeddings stay compatible.\u202C"
+      "value": "\u200F\u202ECouchNight locks to the first embedding model it uses so all stored embeddings stay compatible.\u202C"
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -63660,7 +64179,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis is the default layout, which follows Silo's defaults until you change it.\u202C"
+      "value": "\u200F\u202EThis is the default layout, which follows CouchNight's defaults until you change it.\u202C"
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -63742,13 +64261,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EEveryone's Discover page goes back to the rows Silo starts with.\u202C"
+      "value": "\u200F\u202EEveryone's Discover page goes back to the rows CouchNight starts with.\u202C"
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe page follows Silo's defaults again until you change it.\u202C"
+      "value": "\u200F\u202EThe page follows CouchNight's defaults again until you change it.\u202C"
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -64936,7 +65455,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "\u200F\u202EPaste a public list from themoviedb.org. Silo reads it again about every 12 hours.\u202C"
+      "value": "\u200F\u202EPaste a public list from themoviedb.org. CouchNight reads it again about every 12 hours.\u202C"
     }
   ],
   "web.admin.requests.target.failed": [
@@ -65722,7 +66241,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "\u200F\u202EPause could not reach the player directly. Silo will end the session shortly instead.\u202C"
+      "value": "\u200F\u202EPause could not reach the player directly. CouchNight will end the session shortly instead.\u202C"
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -65780,7 +66299,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EYour earlier pause request was already accepted. Silo could not reach the player and scheduled the session to end. Choose pause again to send a new command.\u202C"
+              "value": "\u202EYour earlier pause request was already accepted. CouchNight could not reach the player and scheduled the session to end. Choose pause again to send a new command.\u202C"
             }
           ]
         },
@@ -65788,7 +66307,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EYour earlier resume request was already accepted. Silo could not reach the player and scheduled the session to end. Choose resume again to send a new command.\u202C"
+              "value": "\u202EYour earlier resume request was already accepted. CouchNight could not reach the player and scheduled the session to end. Choose resume again to send a new command.\u202C"
             }
           ]
         },
@@ -65796,7 +66315,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EYour earlier stop request was already accepted. Silo could not reach the player and scheduled the session to end. Choose stop again to send a new command.\u202C"
+              "value": "\u202EYour earlier stop request was already accepted. CouchNight could not reach the player and scheduled the session to end. Choose stop again to send a new command.\u202C"
             }
           ]
         }
@@ -65806,7 +66325,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "\u200F\u202EResume could not reach the player directly. Silo will end the session shortly instead.\u202C"
+      "value": "\u200F\u202EResume could not reach the player directly. CouchNight will end the session shortly instead.\u202C"
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -65818,7 +66337,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "\u200F\u202EStop could not reach the player directly. Silo will end the session shortly instead.\u202C"
+      "value": "\u200F\u202EStop could not reach the player directly. CouchNight will end the session shortly instead.\u202C"
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -65830,7 +66349,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "\u200F\u202ETerminate could not reach the player directly. Silo will end the session shortly instead.\u202C"
+      "value": "\u200F\u202ETerminate could not reach the player directly. CouchNight will end the session shortly instead.\u202C"
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -66080,7 +66599,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "\u200F\u202EFinish within ten minutes. Silo stores the connected account’s credentials securely on your server.\u202C"
+      "value": "\u200F\u202EFinish within ten minutes. CouchNight stores the connected account’s credentials securely on your server.\u202C"
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -66136,7 +66655,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "\u200F\u202ERemoved from Silo, but ChatGPT couldn’t confirm disconnect. Check ChatGPT usage settings to revoke access there.\u202C"
+      "value": "\u200F\u202ERemoved from CouchNight, but ChatGPT couldn’t confirm disconnect. Check ChatGPT usage settings to revoke access there.\u202C"
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -66228,7 +66747,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "\u200F\u202EOpen ChatGPT and allow Silo to use your plan.\u202C"
+      "value": "\u200F\u202EOpen ChatGPT and allow CouchNight to use your plan.\u202C"
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -66268,7 +66787,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EEligible text AI requests in Silo use your ChatGPT plan. You can manage Silo’s access and usage limits in ChatGPT settings.\u202C"
+      "value": "\u200F\u202EEligible text AI requests in CouchNight use your ChatGPT plan. You can manage CouchNight’s access and usage limits in ChatGPT settings.\u202C"
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -66694,7 +67213,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "\u200F\u202EUse a URL Silo can reach. In Docker, localhost refers to the Silo container itself.\u202C"
+      "value": "\u200F\u202EUse a URL CouchNight can reach. In Docker, localhost refers to the CouchNight container itself.\u202C"
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -67810,7 +68329,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EResets server-wide badge defaults to Silo’s built-in settings. Your main badge toggle stays unchanged, and nothing applies until you save.\u202C"
+      "value": "\u200F\u202EResets server-wide badge defaults to CouchNight’s built-in settings. Your main badge toggle stays unchanged, and nothing applies until you save.\u202C"
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -68016,7 +68535,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe default is the folder Silo manages.\u202C"
+      "value": "\u200F\u202EThe default is the folder CouchNight manages.\u202C"
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -68634,7 +69153,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo sends invitations, password resets, and notification emails through it.\u202C"
+      "value": "\u200F\u202ECouchNight sends invitations, password resets, and notification emails through it.\u202C"
     }
   ],
   "web.admin.settings.email.password": [
@@ -68806,7 +69325,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ELets Silo apps on the same network find this server automatically. Requires multicast networking (use host mode in Docker, not the default bridge).\u202C"
+      "value": "\u200F\u202ELets CouchNight apps on the same network find this server automatically. Requires multicast networking (use host mode in Docker, not the default bridge).\u202C"
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -68830,7 +69349,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe HTTPS address used to reach Silo. Needed for WebSocket connections, sign-in redirects, and email links.\u202C"
+      "value": "\u200F\u202EThe HTTPS address used to reach CouchNight. Needed for WebSocket connections, sign-in redirects, and email links.\u202C"
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -69408,7 +69927,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo emails the link. You can copy it too.\u202C"
+      "value": "\u200F\u202ECouchNight emails the link. You can copy it too.\u202C"
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -70388,7 +70907,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "\u200F\u202ECouldn’t reach the provider; Silo will retry at the next refresh\u202C"
+      "value": "\u200F\u202ECouldn’t reach the provider; CouchNight will retry at the next refresh\u202C"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -70436,7 +70955,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "\u200F\u202EThat provider account is already connected to another Silo account. Unlink it there first.\u202C"
+      "value": "\u200F\u202EThat provider account is already connected to another CouchNight account. Unlink it there first.\u202C"
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -70578,7 +71097,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EHow many artwork images Silo encodes at once. 0 uses one per CPU core.\u202C"
+      "value": "\u200F\u202EHow many artwork images CouchNight encodes at once. 0 uses one per CPU core.\u202C"
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -70602,7 +71121,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EHow many items Silo matches against metadata providers at once.\u202C"
+      "value": "\u200F\u202EHow many items CouchNight matches against metadata providers at once.\u202C"
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -70644,7 +71163,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EHow many files Silo reads at once.\u202C"
+      "value": "\u200F\u202EHow many files CouchNight reads at once.\u202C"
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -70984,7 +71503,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo uses the marker with the highest confidence. When two providers are equally confident, it prefers the lower number.\u202C"
+      "value": "\u200F\u202ECouchNight uses the marker with the highest confidence. When two providers are equally confident, it prefers the lower number.\u202C"
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -72140,7 +72659,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EAccess Silo through your \u202C"
+      "value": "\u200F\u202EAccess CouchNight through your \u202C"
     },
     {
       "type": 1,
@@ -72364,7 +72883,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo defaults\u202C"
+      "value": "\u200F\u202ECouchNight defaults\u202C"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -72472,7 +72991,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EChoose where Silo sends notifications. You can configure any channel before turning it on.\u202C"
+      "value": "\u200F\u202EChoose where CouchNight sends notifications. You can configure any channel before turning it on.\u202C"
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -72678,7 +73197,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E — Silo never connects to the gateway; it only sends DMs.\u202C"
+      "value": "\u202E — CouchNight never connects to the gateway; it only sends DMs.\u202C"
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -73026,7 +73545,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "\u200F\u202ENo mail server is configured yet. Silo can’t send emails until you set one up in \u202C"
+      "value": "\u200F\u202ENo mail server is configured yet. CouchNight can’t send emails until you set one up in \u202C"
     },
     {
       "type": 8,
@@ -73228,13 +73747,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "\u200F\u202ECredential expiration unknown. Silo refreshes it automatically.\u202C"
+      "value": "\u200F\u202ECredential expiration unknown. CouchNight refreshes it automatically.\u202C"
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "\u200F\u202ECredential expired. Silo renews it before the next push.\u202C"
+      "value": "\u200F\u202ECredential expired. CouchNight renews it before the next push.\u202C"
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -73248,7 +73767,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E. Silo renews it automatically.\u202C"
+      "value": "\u202E. CouchNight renews it automatically.\u202C"
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -73260,7 +73779,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "\u200F\u202ENot registered yet. Silo registers automatically on the first push.\u202C"
+      "value": "\u200F\u202ENot registered yet. CouchNight registers automatically on the first push.\u202C"
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -73468,7 +73987,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will stop posting server events to this channel. This can’t be undone.\u202C"
+      "value": "\u200F\u202ECouchNight will stop posting server events to this channel. This can’t be undone.\u202C"
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -74076,7 +74595,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EUnlinked accounts show their Silo username instead.\u202C"
+      "value": "\u200F\u202EUnlinked accounts show their CouchNight username instead.\u202C"
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -74302,7 +74821,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EAuto picks the best device. If GPU transcoding fails to start, Silo tries CPU decoding with GPU encoding before falling back to software.\u202C"
+      "value": "\u200F\u202EAuto picks the best device. If GPU transcoding fails to start, CouchNight tries CPU decoding with GPU encoding before falling back to software.\u202C"
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -74392,7 +74911,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E needs Silo running natively on macOS, not in Docker\u202C"
+      "value": "\u202E needs CouchNight running natively on macOS, not in Docker\u202C"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -74584,7 +75103,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EOnline markers take priority — Silo skips local detection when an online intro or credits marker is already saved. Local detection uses CPU.\u202C"
+      "value": "\u200F\u202EOnline markers take priority — CouchNight skips local detection when an online intro or credits marker is already saved. Local detection uses CPU.\u202C"
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -74620,7 +75139,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo saves markers from enabled providers such as TheIntroDB. The Sync online markers task fetches missing markers and refreshes saved markers daily at 03:00 (server time) by default.\u202C"
+      "value": "\u200F\u202ECouchNight saves markers from enabled providers such as TheIntroDB. The Sync online markers task fetches missing markers and refreshes saved markers daily at 03:00 (server time) by default.\u202C"
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -74656,7 +75175,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EEnds paused video sessions in Silo apps to free streams and transcodes; playback resumes from the same spot. Doesn’t affect Watch Together, casting, or audiobooks. 0–1440 (0 turns this off).\u202C"
+      "value": "\u200F\u202EEnds paused video sessions in CouchNight apps to free streams and transcodes; playback resumes from the same spot. Doesn’t affect Watch Together, casting, or audiobooks. 0–1440 (0 turns this off).\u202C"
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -75048,7 +75567,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhen off, Silo never re-encodes video. It still repackages files and converts audio when a device needs it.\u202C"
+      "value": "\u200F\u202EWhen off, CouchNight never re-encodes video. It still repackages files and converts audio when a device needs it.\u202C"
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -75402,7 +75921,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E and removes its saved credentials. After saving, Silo shows whether this server applied the change; other servers may still use older settings.\u202C"
+      "value": "\u202E and removes its saved credentials. After saving, CouchNight shows whether this server applied the change; other servers may still use older settings.\u202C"
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -75770,7 +76289,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EOverrides the URL’s database number. Each Silo server sharing Redis needs its own.\u202C"
+      "value": "\u200F\u202EOverrides the URL’s database number. Each CouchNight server sharing Redis needs its own.\u202C"
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -78962,7 +79481,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EChoose how Silo picks the server for each request. Changes save right away.\u202C"
+      "value": "\u200F\u202EChoose how CouchNight picks the server for each request. Changes save right away.\u202C"
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -79094,7 +79613,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E Silo is using your Advanced rules until you switch to Advanced or remove a server.\u202C"
+      "value": "\u202E CouchNight is using your Advanced rules until you switch to Advanced or remove a server.\u202C"
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -79266,7 +79785,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo will stop sending requests to this server, and any Autoscan connections sharing it will lose their connection details.\u202C"
+      "value": "\u200F\u202ECouchNight will stop sending requests to this server, and any Autoscan connections sharing it will lose their connection details.\u202C"
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -79282,7 +79801,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202ESilo will stop sending requests to this server, and shared Autoscan connections will lose their connection details. This also clears “Everything else” for series, so unmatched requests won’t be routed until you add another server.\u202C"
+              "value": "\u202ECouchNight will stop sending requests to this server, and shared Autoscan connections will lose their connection details. This also clears “Everything else” for series, so unmatched requests won’t be routed until you add another server.\u202C"
             }
           ]
         },
@@ -79290,7 +79809,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202ESilo will stop sending requests to this server, and shared Autoscan connections will lose their connection details. This also clears “Everything else” for movies, so unmatched requests won’t be routed until you add another server.\u202C"
+              "value": "\u202ECouchNight will stop sending requests to this server, and shared Autoscan connections will lose their connection details. This also clears “Everything else” for movies, so unmatched requests won’t be routed until you add another server.\u202C"
             }
           ]
         }
@@ -79326,7 +79845,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo sends approved requests here based on your routing settings.\u202C"
+      "value": "\u200F\u202ECouchNight sends approved requests here based on your routing settings.\u202C"
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -80748,7 +81267,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo public URL\u202C"
+      "value": "\u200F\u202ECouchNight public URL\u202C"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -80970,7 +81489,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EOnly needed when Silo servers share one Meilisearch.\u202C"
+      "value": "\u200F\u202EOnly needed when CouchNight servers share one Meilisearch.\u202C"
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -81018,7 +81537,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "\u200F\u202EEnabling this changes the index format. After you save and restart, Silo rebuilds the index automatically. Keyword search stays available while it rebuilds.\u202C"
+      "value": "\u200F\u202EEnabling this changes the index format. After you save and restart, CouchNight rebuilds the index automatically. Keyword search stays available while it rebuilds.\u202C"
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -81902,7 +82421,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo passwords and signups, single sign-on, and network sign-in.\u202C"
+      "value": "\u200F\u202ECouchNight passwords and signups, single sign-on, and network sign-in.\u202C"
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -82016,7 +82535,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo passwords\u202C"
+      "value": "\u200F\u202ECouchNight passwords\u202C"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -82972,7 +83491,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E users get a Silo account at first sign-in.\u202C"
+      "value": "\u202E users get a CouchNight account at first sign-in.\u202C"
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -83056,7 +83575,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E for a Silo admin, \u202C"
+      "value": "\u202E for a CouchNight admin, \u202C"
     },
     {
       "type": 8,
@@ -83070,7 +83589,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E for a regular user. Anyone who can edit the policy can make themselves a Silo admin. Removing a grant leaves roles unchanged; grant \u202C"
+      "value": "\u202E for a regular user. Anyone who can edit the policy can make themselves a CouchNight admin. Removing a grant leaves roles unchanged; grant \u202C"
     },
     {
       "type": 8,
@@ -83264,7 +83783,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe account every visitor of a public demo signs in to. While demo mode is on, failed sign-ins with this account's names and its Silo password don't count toward the per-name limit, which every visitor would otherwise share. Request limits by address are unchanged. Leave empty to name none.\u202C"
+      "value": "\u200F\u202EThe account every visitor of a public demo signs in to. While demo mode is on, failed sign-ins with this account's names and its CouchNight password don't count toward the per-name limit, which every visitor would otherwise share. Request limits by address are unchanged. Leave empty to name none.\u202C"
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -83296,7 +83815,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EOn first sign-in, connects to an existing Silo account with the same email when the provider marks it as verified. Admin, owner, and break-glass accounts are never matched.\u202C"
+      "value": "\u200F\u202EOn first sign-in, connects to an existing CouchNight account with the same email when the provider marks it as verified. Admin, owner, and break-glass accounts are never matched.\u202C"
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -83308,13 +83827,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "\u200F\u202EAnyone who controls an email at your provider can take over the Silo account that first registered or set it (Silo doesn’t verify emails). Matching signs that account out everywhere and deletes its API keys. Turn this on only if your provider verifies every email and people can’t change their own.\u202C"
+      "value": "\u200F\u202EAnyone who controls an email at your provider can take over the CouchNight account that first registered or set it (CouchNight doesn’t verify emails). Matching signs that account out everywhere and deletes its API keys. Turn this on only if your provider verifies every email and people can’t change their own.\u202C"
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "\u200F\u202EExternal sign-in isn’t available on this server. People can only sign in with Silo passwords.\u202C"
+      "value": "\u200F\u202EExternal sign-in isn’t available on this server. People can only sign in with CouchNight passwords.\u202C"
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -83460,7 +83979,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo passwords\u202C"
+      "value": "\u200F\u202ECouchNight passwords\u202C"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -83616,7 +84135,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E confirms one of these emails at sign-in, Silo connects that person to their account.\u202C"
+      "value": "\u202E confirms one of these emails at sign-in, CouchNight connects that person to their account.\u202C"
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -83782,7 +84301,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EAutomatically creates a Silo account the first time someone signs in through your provider. When off, only already-connected Silo accounts can sign in.\u202C"
+      "value": "\u200F\u202EAutomatically creates a CouchNight account the first time someone signs in through your provider. When off, only already-connected CouchNight accounts can sign in.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -83844,7 +84363,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E won’t be able to sign in until you turn it back on. Their Silo accounts and \u202C"
+      "value": "\u202E won’t be able to sign in until you turn it back on. Their CouchNight accounts and \u202C"
     },
     {
       "type": 1,
@@ -83866,7 +84385,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E is back on. Silo accounts and their \u202C"
+      "value": "\u202E is back on. CouchNight accounts and their \u202C"
     },
     {
       "type": 1,
@@ -83902,7 +84421,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E is off. People can sign in with Silo passwords only.\u202C"
+      "value": "\u202E is off. People can sign in with CouchNight passwords only.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -84140,13 +84659,13 @@
     },
     {
       "type": 0,
-      "value": "\u202E is on. Turn it off to sign in with Silo passwords only.\u202C"
+      "value": "\u202E is on. Turn it off to sign in with CouchNight passwords only.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ENo sign-in provider is on, so people sign in with Silo passwords. Pick a provider above to set it up.\u202C"
+      "value": "\u200F\u202ENo sign-in provider is on, so people sign in with CouchNight passwords. Pick a provider above to set it up.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -84162,7 +84681,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ECreate a confidential client for Silo and add this redirect URI to it.\u202C"
+      "value": "\u200F\u202ECreate a confidential client for CouchNight and add this redirect URI to it.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -84224,7 +84743,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "\u200F\u202ERegister Silo at your provider\u202C"
+      "value": "\u200F\u202ERegister CouchNight at your provider\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -84284,7 +84803,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "\u200F\u202EOnly Silo passwords.\u202C"
+      "value": "\u200F\u202EOnly CouchNight passwords.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -84410,7 +84929,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "\u200F\u202EEnter a username to preview that person’s groups and Silo role. No password is needed.\u202C"
+      "value": "\u200F\u202EEnter a username to preview that person’s groups and CouchNight role. No password is needed.\u202C"
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -84622,7 +85141,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhere Silo stores artwork, subtitles, and other library files.\u202C"
+      "value": "\u200F\u202EWhere CouchNight stores artwork, subtitles, and other library files.\u202C"
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -84682,7 +85201,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo verifies and copies your selected files before switching. If public storage changes, library artwork links update in the background after restart. Your old storage is never deleted automatically.\u202C"
+      "value": "\u200F\u202ECouchNight verifies and copies your selected files before switching. If public storage changes, library artwork links update in the background after restart. Your old storage is never deleted automatically.\u202C"
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -84918,7 +85437,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "\u200F\u202EYour new storage settings are saved, but Silo couldn’t restart automatically. Restart the server to use the new storage.\u202C"
+      "value": "\u200F\u202EYour new storage settings are saved, but CouchNight couldn’t restart automatically. Restart the server to use the new storage.\u202C"
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -85296,25 +85815,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "\u200F\u202ESaving opens a storage migration. You can start fresh or copy profile avatars, diagnostic bundles, and catalog job files; Silo verifies both locations before switching.\u202C"
+      "value": "\u200F\u202ESaving opens a storage migration. You can start fresh or copy profile avatars, diagnostic bundles, and catalog job files; CouchNight verifies both locations before switching.\u202C"
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "\u200F\u202ESaving opens a storage migration. You can start fresh or copy files from your current S3 location; Silo verifies both locations before switching.\u202C"
+      "value": "\u200F\u202ESaving opens a storage migration. You can start fresh or copy files from your current S3 location; CouchNight verifies both locations before switching.\u202C"
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo locks a configured private bucket at startup. Choose it before storing profile avatars, diagnostic bundles, or catalog job files; changing it later requires a storage migration.\u202C"
+      "value": "\u200F\u202ECouchNight locks a configured private bucket at startup. Choose it before storing profile avatars, diagnostic bundles, or catalog job files; changing it later requires a storage migration.\u202C"
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis location locks once Silo stores its first artwork. Uploaded posters, collection artwork, and branding can’t be re-downloaded, so choose your bucket before scanning.\u202C"
+      "value": "\u200F\u202EThis location locks once CouchNight stores its first artwork. Uploaded posters, collection artwork, and branding can’t be re-downloaded, so choose your bucket before scanning.\u202C"
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -87608,7 +88127,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ERe-reads the header of MKV files with ASS subtitles scanned before Silo left embedded fonts out of the bitrate, so they are not transcoded for a bitrate they do not stream.\u202C"
+      "value": "\u200F\u202ERe-reads the header of MKV files with ASS subtitles scanned before CouchNight left embedded fonts out of the bitrate, so they are not transcoded for a bitrate they do not stream.\u202C"
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -87632,7 +88151,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EReads the first frame of HDR video scanned before Silo detected HDR10+, once per file, so HDR10+ files are labeled HDR10+ instead of HDR10.\u202C"
+      "value": "\u200F\u202EReads the first frame of HDR video scanned before CouchNight detected HDR10+, once per file, so HDR10+ files are labeled HDR10+ instead of HDR10.\u202C"
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -87644,7 +88163,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EReads the track list of MKV files with text subtitles scanned before Silo recorded subtitle track numbers, once per file, so apps can show embedded subtitles without server extraction.\u202C"
+      "value": "\u200F\u202EReads the track list of MKV files with text subtitles scanned before CouchNight recorded subtitle track numbers, once per file, so apps can show embedded subtitles without server extraction.\u202C"
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -88052,7 +88571,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EChecks approved and active media requests against Radarr, Sonarr, and the Silo catalog\u202C"
+      "value": "\u200F\u202EChecks approved and active media requests against Radarr, Sonarr, and the CouchNight catalog\u202C"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -90873,6 +91392,234 @@
     {
       "type": 1,
       "value": "count"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E won’t be able to sign in to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s account. If it was theirs, they add it again in the CouchNight app.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove key\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDevices already signed in keep working until you remove them. No new device can be added with this key, and devices it added that are still waiting are denied. \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s CouchNight app sets up a new key the next time they add a device while signed in.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s account key?\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemoving \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E signs it out of \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s account now and stops its key: it can’t sign in with it again. To use it again, \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E adds it again in the CouchNight app.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E won’t be able to use this approval to sign in to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s account.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDevices and apps that sign in to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s account with the CouchNight app, without a password.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo devices use the CouchNight app on this account.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t load devices.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app sign-in is off on this server, so these devices can’t sign in. You can still remove them.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOnly the server owner can change another admin’s or the owner’s devices.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe CouchNight app uses this key to add \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s new devices. Set up \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo account key. \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s CouchNight app sets one up the next time they add a device while signed in.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove account key\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAccount key removed\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign-ins \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E approved for a device that hasn’t connected yet.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EA new device on an admin account waits until \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E approves it from a device they’re signed in on. You can deny it here.\u202C"
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWaiting for approval\u202C"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -94659,6 +95406,12 @@
       "value": "\u200F\u202EThe account is at its profile limit\u202C"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChanged here\u202C"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -94860,6 +95613,672 @@
     {
       "type": 0,
       "value": "\u200F\u202ESave PIN\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAllow again\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELet \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E come back on this server\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ETheir app can add \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E back the next time it syncs, as a new profile without its history on this server, if its profiles still include \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E and this account has room for another profile.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAllow \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E again?\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThat change was already cleared, or \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E changed it again. The list is up to date.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChanged by \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis change was updated after you opened it, so nothing was cleared. Read it again in the list, then clear it if you still want to.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe profiles changed while this ran, so nothing was changed. The list is up to date; try again if you still want to.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EClear\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EClear and remove PIN\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EClear the change to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t clear the change.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E goes back to what \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E inherits now, as their app asks. Changes from their app apply to it again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E stays as it is until their app next sends it. After that, changes from their app apply to it again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E goes back to the value from their app now, and changes from their app apply to it again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E goes back to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": "\u202E, the value from their app, now. Changes from their app apply to it again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E keeps the PIN you set until their app next sends one. After that, changes from their app apply to it again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ETheir app sends \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E without a PIN, so clearing removes the PIN you set, now. Anyone using this account can then open \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E without a PIN.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EClear the change to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E?\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "\u200F\u202Ea deleted account\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThese profiles come from \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s app. A change you make here stays on this server until you clear it. It isn’t a lock: \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E can change the same thing here too.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDismiss\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDismiss the note about \u202C"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t dismiss the note.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EKids profile\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAge limit\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EContent rating limit\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EName\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPicture\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPIN\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERequests\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERequire an age rating\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "\u202E: \u202C"
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemoved on this server by \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "\u202E. Their app won’t add it back until you allow it.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t load the changes made on this server.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E can’t go back to the name \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E from their app, because another profile here has that name. Rename that profile first, then clear this again.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E can come back the next time \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s app syncs, if its profiles still include it.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "\u202E can come back when their app next syncs, if its profiles still include it. \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s phone has been asked to sync.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECleared. It reaches \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s app the next time it syncs.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECleared. \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E’s phone has been asked to sync.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemoved by \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis replaced the value you set.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESet by \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "\u202E changed this on \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "\u202E; the value you set no longer applies.\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChanged on this server\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": "\u202E (inherited)\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo picture\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENone\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOff\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOn\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECustom picture\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo PIN\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPIN set\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAllowed\u202C"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EBlocked\u202C"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -95482,7 +96901,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EManage access, defaults, and invite flow for the people using Silo.\u202C"
+      "value": "\u200F\u202EManage access, defaults, and invite flow for the people using CouchNight.\u202C"
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -95854,7 +97273,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "\u200F\u202ESet the Silo public URL to create reset links. \u202C"
+      "value": "\u200F\u202ESet the CouchNight public URL to create reset links. \u202C"
     },
     {
       "type": 8,
@@ -96008,7 +97427,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E can't sign in with a Silo password now. Setting one turns password sign-in back on for this account. A connected sign-in provider keeps working.\u202C"
+      "value": "\u202E can't sign in with a CouchNight password now. Setting one turns password sign-in back on for this account. A connected sign-in provider keeps working.\u202C"
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -96022,7 +97441,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E can't sign in with a Silo password now. Setting one turns password sign-in back on for this account. A connected sign-in provider keeps working. Password sign-in is off for the server, so the password works only once it's turned back on in Settings → Sign-in.\u202C"
+      "value": "\u202E can't sign in with a CouchNight password now. Setting one turns password sign-in back on for this account. A connected sign-in provider keeps working. Password sign-in is off for the server, so the password works only once it's turned back on in Settings → Sign-in.\u202C"
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -96143,6 +97562,144 @@
     {
       "type": 0,
       "value": "\u200F\u202ESet a password\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECreate sign-in link\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELost every device\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EA single-use link for \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E if they lost every device. It opens a page that gives them a code for the CouchNight app, or lets them choose a password. It works for 24 hours, and a new link replaces the last one.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEmail it\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECreate the link to copy and send it yourself, or email it to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECreate the link, then copy it and send it yourself. This account has no email address to send it to.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECreate the link, then copy it and send it yourself. Set up email in Settings to send it from here.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESent the link to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "\u202E. It expires \u202C"
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe mail server did not confirm delivery. The link below still works: copy it and send it another way.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECould not create a sign-in link.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESend this link only to \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E. Anyone who has it can sign in to this account until it is used or expires \u202C"
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELocal password sign-in is off on this server, so a sign-in link would skip its sign-in provider. Ask \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "\u202E to sign in with the provider on this server's site, then use Open in CouchNight in their account settings.\u202C"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign-in link for \u202C"
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -97218,7 +98775,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "\u200F\u202ESaved to your profile for every Silo app\u202C"
+      "value": "\u200F\u202ESaved to your profile for every CouchNight app\u202C"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -97788,7 +99345,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis request comes from the Silo app that sent playback to this TV. Approve it in that app.\u202C"
+      "value": "\u200F\u202EThis request comes from the CouchNight app that sent playback to this TV. Approve it in that app.\u202C"
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -97930,13 +99487,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis request was approved in the Silo app.\u202C"
+      "value": "\u200F\u202EThis request was approved in the CouchNight app.\u202C"
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "\u200F\u202EThe TV stopped waiting. Send playback from the Silo app again.\u202C"
+      "value": "\u200F\u202EThe TV stopped waiting. Send playback from the CouchNight app again.\u202C"
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -97948,7 +99505,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis request expired. Send playback from the Silo app again.\u202C"
+      "value": "\u200F\u202EThis request expired. Send playback from the CouchNight app again.\u202C"
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -98057,6 +99614,120 @@
     {
       "type": 0,
       "value": "\u200F\u202EApprove sign-in\u202C"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECode\u202C"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECode copied\u202C"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECopy code\u202C"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t copy the code. Select it and copy it by hand.\u202C"
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis code has expired.\u202C"
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight couldn’t make a code. Try again.\u202C"
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EPress Open CouchNight to continue in the CouchNight app on this device. If the app isn’t installed, install it, come back to this tab and press Open CouchNight again.\u202C"
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis server’s address is too long for a scan code. Type the server address and code in the CouchNight app, or copy the code and paste it there.\u202C"
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOpen CouchNight\u202C"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EGet a new code\u202C"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EScan code for the CouchNight app\u202C"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EA scan code can’t be shown for this server. Type the server address and code in the CouchNight app, or copy the code and paste it there.\u202C"
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EScan this with the scanner in the CouchNight app, or type or copy the server address and code below.\u202C"
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EServer address\u202C"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis code works once and expires after a few minutes.\u202C"
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOpen CouchNight\u202C"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EIn the CouchNight app on your phone or tablet, add this server by its address and type this code to create your account. Anyone with the code can join in your place, so don’t share it.\u202C"
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EJoin with this code\u202C"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOpen with the siloserver.org link instead\u202C"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -98261,10 +99932,50 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EYour account will use \u202C"
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EContinue\u202C"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWith an email address, this server can send you a sign-in link if you lose your devices.\u202C"
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "\u200F\u202ENothing happens? The app isn't installed — just continue below.\u202C"
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": "\u202E adds people through its sign-in provider. Sign in with it on this site, then open CouchNight from your account settings.\u202C"
     }
   ],
   "web.auth.invite.created": [
@@ -98293,6 +100004,18 @@
       "value": "\u200F\u202EEnter your email address and choose a password. You'll sign in with your email address.\u202C"
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EJoin with the CouchNight app on your phone or tablet, or choose a password to sign in.\u202C"
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEmail (optional)\u202C"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -98313,6 +100036,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EJoin with the CouchNight app\u202C"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EJoin with the CouchNight app instead\u202C"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -98413,6 +100148,30 @@
     {
       "type": 0,
       "value": "\u200F\u202EInvitation unavailable\u202C"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EUse a password instead\u202C"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EA username with @ must be the email address you enter below.\u202C"
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChoose a username.\u202C"
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThat username is already in use. Choose another.\u202C"
     }
   ],
   "web.auth.languagePicker.label": [
@@ -98664,7 +100423,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "\u200F\u202EAutomatic: accounts with a Silo password sign in with it, everyone else with the directory.\u202C"
+      "value": "\u200F\u202EAutomatic: accounts with a CouchNight password sign in with it, everyone else with the directory.\u202C"
     }
   ],
   "web.auth.login.providerLabel": [
@@ -99002,7 +100761,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "\u200F\u202EOpen in the Silo app\u202C"
+      "value": "\u200F\u202EOpen in the CouchNight app\u202C"
     }
   ],
   "web.auth.password": [
@@ -99369,6 +101128,126 @@
     {
       "type": 0,
       "value": "\u200F\u202ESign in\u202C"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EBack to the code\u202C"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAsk an administrator of this server for a new link to get another code.\u202C"
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign-in link\u202C"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight couldn’t open this link. Try again.\u202C"
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe link works once, and the code lasts a few minutes. Install the CouchNight app on your phone or tablet first, then press Continue.\u202C"
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAn admin sent you this link so you can sign in again. Continue to get a code for the CouchNight app, or to choose a password.\u202C"
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EKeep this page open until you’re done. The link is used up, so reloading or leaving loses what it gave you.\u202C"
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELeave\u202C"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe link is used up. If you leave, the code for the CouchNight app and the chance to set a password are gone, and you’ll need a new link.\u202C"
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELeave this page?\u202C"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis is an administrator’s account, so this link only sets a password. Set one, sign in on this server’s site, then open the CouchNight app from your account settings there.\u202C"
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThe CouchNight app can’t sign in on this server right now, so this link only sets a password.\u202C"
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESaving signs this account out on every device. Devices signed in with the CouchNight app sign back in by themselves.\u202C"
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EYour password is saved. Sign in with it.\u202C"
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELost devices that used the CouchNight app can still sign in until you remove them. After you sign in, remove them from your devices in your account settings.\u202C"
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChoose a password\u202C"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis server signs people in through its sign-in provider, so this link doesn’t work. Sign in with the provider instead.\u202C"
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESet a password instead\u202C"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EGet back into your account\u202C"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis link was already used, replaced by a newer one, or expired. Ask an administrator of this server for a new one.\u202C"
     }
   ],
   "web.auth.signup.closed": [
@@ -114021,7 +115900,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo signs webhooks with this secret so your service can verify them. Save it now — it’s shown only once, but you can rotate it if lost.\u202C"
+      "value": "\u200F\u202ECouchNight signs webhooks with this secret so your service can verify them. Save it now — it’s shown only once, but you can rotate it if lost.\u202C"
     }
   ],
   "web.common.signingSecret.saved": [
@@ -121377,7 +123256,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo recommendations\u202C"
+      "value": "\u200F\u202ECouchNight recommendations\u202C"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -121847,7 +123726,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ELoad a layout exported from another profile or another Silo server. You'll see what changes before anything is saved.\u202C"
+      "value": "\u200F\u202ELoad a layout exported from another profile or another CouchNight server. You'll see what changes before anything is saved.\u202C"
     }
   ],
   "web.home.layout.fileLabel": [
@@ -122169,7 +124048,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis export comes from a newer version of Silo.\u202C"
+      "value": "\u200F\u202EThis export comes from a newer version of CouchNight.\u202C"
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -122181,7 +124060,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis isn't a Silo home layout export.\u202C"
+      "value": "\u200F\u202EThis isn't a CouchNight home layout export.\u202C"
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -122533,7 +124412,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E for everyone. If Silo made a collection just for this row, it removes that collection too when nothing else uses it.\u202C"
+      "value": "\u202E for everyone. If CouchNight made a collection just for this row, it removes that collection too when nothing else uses it.\u202C"
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -122599,7 +124478,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E for everyone. If Silo made a collection just for one of them, it removes that collection too when nothing else uses it.\u202C"
+              "value": "\u202E for everyone. If CouchNight made a collection just for one of them, it removes that collection too when nothing else uses it.\u202C"
             }
           ]
         },
@@ -122615,7 +124494,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E for everyone. If Silo made a collection just for one of them, it removes that collection too when nothing else uses it.\u202C"
+              "value": "\u202E for everyone. If CouchNight made a collection just for one of them, it removes that collection too when nothing else uses it.\u202C"
             }
           ]
         }
@@ -125928,7 +127807,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E) also go back to Silo's default rows, and their collection rows are removed.\u202C"
+      "value": "\u202E) also go back to CouchNight's default rows, and their collection rows are removed.\u202C"
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -125942,7 +127821,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E) also go back to Silo's default rows, and their collection rows are removed. Home doesn't change.\u202C"
+      "value": "\u202E) also go back to CouchNight's default rows, and their collection rows are removed. Home doesn't change.\u202C"
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -125962,7 +127841,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E go back to Silo's default rows too.\u202C"
+      "value": "\u202E go back to CouchNight's default rows too.\u202C"
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -126024,7 +127903,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EHome goes back to the rows Silo starts with.\u202C"
+              "value": "\u202EHome goes back to the rows CouchNight starts with.\u202C"
             }
           ]
         },
@@ -126040,7 +127919,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E page goes back to the rows Silo starts with.\u202C"
+              "value": "\u202E page goes back to the rows CouchNight starts with.\u202C"
             }
           ]
         },
@@ -126048,7 +127927,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EHome and every library page go back to the rows Silo starts with.\u202C"
+              "value": "\u202EHome and every library page go back to the rows CouchNight starts with.\u202C"
             }
           ]
         },
@@ -126056,7 +127935,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EEvery library page goes back to the rows Silo starts with.\u202C"
+              "value": "\u202EEvery library page goes back to the rows CouchNight starts with.\u202C"
             }
           ]
         }
@@ -126343,7 +128222,7 @@
                     },
                     {
                       "type": 0,
-                      "value": "\u202E row on Home is replaced by Silo's default rows.\u202C"
+                      "value": "\u202E row on Home is replaced by CouchNight's default rows.\u202C"
                     }
                   ]
                 },
@@ -126358,7 +128237,7 @@
                     },
                     {
                       "type": 0,
-                      "value": "\u202E rows on Home are replaced by Silo's default rows.\u202C"
+                      "value": "\u202E rows on Home are replaced by CouchNight's default rows.\u202C"
                     }
                   ]
                 }
@@ -126393,7 +128272,7 @@
                     },
                     {
                       "type": 0,
-                      "value": "\u202E page is replaced by Silo's default rows.\u202C"
+                      "value": "\u202E page is replaced by CouchNight's default rows.\u202C"
                     }
                   ]
                 },
@@ -126416,7 +128295,7 @@
                     },
                     {
                       "type": 0,
-                      "value": "\u202E page are replaced by Silo's default rows.\u202C"
+                      "value": "\u202E page are replaced by CouchNight's default rows.\u202C"
                     }
                   ]
                 }
@@ -126442,7 +128321,7 @@
           "value": [
             {
               "type": 0,
-              "value": "\u202EHome gets Silo's default rows.\u202C"
+              "value": "\u202EHome gets CouchNight's default rows.\u202C"
             }
           ]
         },
@@ -126458,7 +128337,7 @@
             },
             {
               "type": 0,
-              "value": "\u202E page gets Silo's default rows.\u202C"
+              "value": "\u202E page gets CouchNight's default rows.\u202C"
             }
           ]
         }
@@ -133434,7 +135313,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo can't convert this file into something this device can play.\u202C"
+      "value": "\u200F\u202ECouchNight can't convert this file into something this device can play.\u202C"
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -133530,7 +135409,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't find a way to play this file on this device. Try another version if one is available.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't find a way to play this file on this device. Try another version if one is available.\u202C"
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -133618,13 +135497,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo could not start playback right now. Please try again.\u202C"
+      "value": "\u200F\u202ECouchNight could not start playback right now. Please try again.\u202C"
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo could not update playback right now. Please try again.\u202C"
+      "value": "\u200F\u202ECouchNight could not update playback right now. Please try again.\u202C"
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -133648,7 +135527,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo doesn't know enough about this file yet to plan playback. Try again once the scan finishes.\u202C"
+      "value": "\u200F\u202ECouchNight doesn't know enough about this file yet to plan playback. Try again once the scan finishes.\u202C"
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -133672,7 +135551,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't read this file. It appears to be empty or damaged. Replace the file, then rescan the library.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't read this file. It appears to be empty or damaged. Replace the file, then rescan the library.\u202C"
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -133696,7 +135575,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't prepare the selected subtitles for this device. Try a different track.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't prepare the selected subtitles for this device. Try a different track.\u202C"
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -135230,7 +137109,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo couldn't read this file. It appears to be empty or damaged.\u202C"
+      "value": "\u200F\u202ECouchNight couldn't read this file. It appears to be empty or damaged.\u202C"
     }
   ],
   "web.player.upNext.autoplay": [
@@ -135526,7 +137405,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo could not start playback.\u202C"
+      "value": "\u200F\u202ECouchNight could not start playback.\u202C"
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -139018,7 +140897,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo or the download automation hit an error. You can remove it if nothing was delivered.\u202C"
+      "value": "\u200F\u202ECouchNight or the download automation hit an error. You can remove it if nothing was delivered.\u202C"
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -140536,7 +142415,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EOther browsers and apps must sign in again with the new password. This browser stays signed in, and API keys keep working.\u202C"
+      "value": "\u200F\u202EOther browsers and apps are signed out. This browser stays signed in, and API keys keep working.\u202C"
     }
   ],
   "web.settings.account.password.title": [
@@ -140638,7 +142517,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E anymore. Afterwards, sign in with your Silo password. The server only allows this while your account can still sign in another way.\u202C"
+      "value": "\u202E anymore. Afterwards, sign in with your CouchNight password. The server only allows this while your account can still sign in another way.\u202C"
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -140716,7 +142595,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E is the only way to sign in to your account, so it can't be disconnected. Ask an admin to set a Silo password for you first.\u202C"
+      "value": "\u202E is the only way to sign in to your account, so it can't be disconnected. Ask an admin to set a CouchNight password for you first.\u202C"
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -140744,7 +142623,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "\u200F\u202EYour account has no Silo password to confirm this with. Ask an admin to connect the provider for you.\u202C"
+      "value": "\u200F\u202EYour account has no CouchNight password to confirm this with. Ask an admin to connect the provider for you.\u202C"
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -140808,7 +142687,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "\u200F\u202EThat isn't your current Silo password.\u202C"
+      "value": "\u200F\u202EThat isn't your current CouchNight password.\u202C"
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -140856,7 +142735,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "\u200F\u202EConfirm your Silo password, then enter your \u202C"
+      "value": "\u200F\u202EConfirm your CouchNight password, then enter your \u202C"
     },
     {
       "type": 1,
@@ -140872,13 +142751,13 @@
     },
     {
       "type": 0,
-      "value": "\u202E instead of your Silo password.\u202C"
+      "value": "\u202E instead of your CouchNight password.\u202C"
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "\u200F\u202EConfirm your Silo password to connect the \u202C"
+      "value": "\u200F\u202EConfirm your CouchNight password to connect the \u202C"
     },
     {
       "type": 1,
@@ -140894,13 +142773,13 @@
     },
     {
       "type": 0,
-      "value": "\u202E instead of your Silo password.\u202C"
+      "value": "\u202E instead of your CouchNight password.\u202C"
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "\u200F\u202EConfirm your Silo password to connect \u202C"
+      "value": "\u200F\u202EConfirm your CouchNight password to connect \u202C"
     },
     {
       "type": 1,
@@ -140924,13 +142803,13 @@
     },
     {
       "type": 0,
-      "value": "\u202E instead of your Silo password.\u202C"
+      "value": "\u202E instead of your CouchNight password.\u202C"
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "\u200F\u202EConfirm your Silo password, then sign in at \u202C"
+      "value": "\u200F\u202EConfirm your CouchNight password, then sign in at \u202C"
     },
     {
       "type": 1,
@@ -140946,7 +142825,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E instead of your Silo password.\u202C"
+      "value": "\u202E instead of your CouchNight password.\u202C"
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -141010,7 +142889,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo password\u202C"
+      "value": "\u200F\u202ECouchNight password\u202C"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -141352,7 +143231,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EKeys let scripts and apps read and update your Silo data without your password.\u202C"
+      "value": "\u200F\u202EKeys let scripts and apps read and update your CouchNight data without your password.\u202C"
     }
   ],
   "web.settings.apiKeys.title": [
@@ -141413,6 +143292,512 @@
     {
       "type": 0,
       "value": "\u200F\u202EHow to use this key\u202C"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t make that change. Try again.\u202C"
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOnly the household’s main profile can approve a device. Switch to it to approve.\u202C"
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E approved\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApprove device\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E will be able to sign in to your account with the CouchNight app until you remove it. Approve it only if you just set it up.\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApprove \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E?\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDeny device\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E won’t be able to sign in to your account. If it was yours, add it again in the CouchNight app.\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDeny \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E?\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove device\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemoving \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E signs it out now and stops its key: it can’t sign in with it again. To use it again, add it again in the CouchNight app.\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E?\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWithdraw approval\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E won’t be able to use this approval to sign in to your account.\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWithdraw the approval for \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E?\u202C"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESaving…\u202C"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E denied\u202C"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDevices and apps that sign in to your account with the CouchNight app, without a password.\u202C"
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDevices\u202C"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo devices use the CouchNight app on your account.\u202C"
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemoving a device signs it out and stops its key working. Signing out a session doesn’t remove the device: it signs back in with its key.\u202C"
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t load your devices.\u202C"
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELoading devices…\u202C"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app sign-in is off on this server, so these devices can’t sign in and waiting devices can’t be approved. You can still remove them.\u202C"
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EYour CouchNight app uses this key to add your new devices. Set up \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "\u202E.\u202C"
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENo account key. Your CouchNight app sets one up the next time you add a device while signed in.\u202C"
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAccount key\u202C"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEnter the main profile’s PIN to approve this device.\u202C"
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign-ins you approved for a device that hasn’t connected yet.\u202C"
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t load the sign-ins approved in advance.\u202C"
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApproved in advance\u202C"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERefresh CouchNight app devices\u202C"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "\u200F"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "\u202E removed\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAllowed by \u202C"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApprove\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApprove \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDeny\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDeny \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EFrom \u202C"
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECan’t sign in: its sign-in provider account is no longer linked\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOther app\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ELast signed in \u202C"
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ENot signed in with its key yet\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApproved in advance · expires \u202C"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EChecked with the sign-in provider\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ERemove \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAdded with a one-time code from the server’s web page\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAdded by the CouchNight app on another device\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EAdded while signed in\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWaiting for approval until \u202C"
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWithdraw\u202C"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWithdraw the approval for \u202C"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EDevices signed in with the CouchNight app sign back in by themselves. \u202C"
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "\u202ERemove a device\u202C"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": "\u202E to stop it.\u202C"
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app devices\u202C"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app sign-in isn’t available on this server, so these devices can’t sign in. You can still remove them.\u202C"
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EA new device asked to sign in to your account with the CouchNight app. Approve it only if you just set it up.\u202C"
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EWaiting for your approval\u202C"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EApproval withdrawn\u202C"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -141620,7 +144005,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo app or website\u202C"
+      "value": "\u200F\u202ECouchNight app or website\u202C"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -141714,7 +144099,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "\u200F\u202EJellyfin apps offer only two boxes and never prompt for a profile, so the profile name and PIN are appended here. This format is rejected on a Silo sign-in screen.\u202C"
+      "value": "\u200F\u202EJellyfin apps offer only two boxes and never prompt for a profile, so the profile name and PIN are appended here. This format is rejected on a CouchNight sign-in screen.\u202C"
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -141748,19 +144133,19 @@
     },
     {
       "type": 0,
-      "value": "\u202E and choose Continue as on the sign-in screen. There's no Silo password to type.\u202C"
+      "value": "\u202E and choose Continue as on the sign-in screen. There's no CouchNight password to type.\u202C"
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "\u200F\u202EIt signs in through an external provider rather than a Silo password, and the compatibility API only accepts Silo passwords. Use a Silo app, or ask an administrator about an account with password sign-in.\u202C"
+      "value": "\u200F\u202EIt signs in through an external provider rather than a CouchNight password, and the compatibility API only accepts CouchNight passwords. Use a CouchNight app, or ask an administrator about an account with password sign-in.\u202C"
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "\u200F\u202EAn administrator turned off password sign-in on this server, and the compatibility API only accepts Silo passwords. Use a Silo app instead.\u202C"
+      "value": "\u200F\u202EAn administrator turned off password sign-in on this server, and the compatibility API only accepts CouchNight passwords. Use a CouchNight app instead.\u202C"
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -141772,13 +144157,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo's sign-in screens don't offer a password sign-in it can use, and it isn't connected to a sign-in provider. Connect one in Settings → Account, or ask an administrator.\u202C"
+      "value": "\u200F\u202ECouchNight's sign-in screens don't offer a password sign-in it can use, and it isn't connected to a sign-in provider. Connect one in Settings → Account, or ask an administrator.\u202C"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "\u200F\u202EPassword sign-in is off on this server, so Silo's apps and TVs hide the password form. As a recovery account, this one can still use its password on this website at \u202C"
+      "value": "\u200F\u202EPassword sign-in is off on this server, so CouchNight's apps and TVs hide the password form. As a recovery account, this one can still use its password on this website at \u202C"
     },
     {
       "type": 8,
@@ -141812,7 +144197,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo's phone apps don't offer this account a way to sign in\u202C"
+      "value": "\u200F\u202ECouchNight's phone apps don't offer this account a way to sign in\u202C"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -141832,7 +144217,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E password, not a Silo one. The profile PIN is asked for separately, in the app.\u202C"
+      "value": "\u202E password, not a CouchNight one. The profile PIN is asked for separately, in the app.\u202C"
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -141910,7 +144295,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E on the sign-in screen and sign in there. There's no Silo password to type.\u202C"
+      "value": "\u202E on the sign-in screen and sign in there. There's no CouchNight password to type.\u202C"
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -141950,7 +144335,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "\u200F\u202EInfuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. These credentials will not work on a Silo sign-in screen.\u202C"
+      "value": "\u200F\u202EInfuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. These credentials will not work on a CouchNight sign-in screen.\u202C"
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -141962,19 +144347,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo for iPhone, Apple TV, Android, Android TV, and this website.\u202C"
+      "value": "\u200F\u202ECouchNight for iPhone, Apple TV, Android, Android TV, and this website.\u202C"
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo for iPhone, Apple TV, Android, Android TV, and this website. Don't add a # to either field here.\u202C"
+      "value": "\u200F\u202ECouchNight for iPhone, Apple TV, Android, Android TV, and this website. Don't add a # to either field here.\u202C"
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EFor Silo's own apps\u202C"
+      "value": "\u200F\u202EFor CouchNight's own apps\u202C"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -142022,7 +144407,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "\u200F\u202EType it in full and append #PIN anyway. Silo splits at the last # only.\u202C"
+      "value": "\u200F\u202EType it in full and append #PIN anyway. CouchNight splits at the last # only.\u202C"
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -142084,7 +144469,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "\u200F\u202EYou used the Silo app's address\u202C"
+      "value": "\u200F\u202EYou used the CouchNight app's address\u202C"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -142196,7 +144581,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "\u200F\u202EDevice controls stay unavailable until Silo confirms which settings this server supports.\u202C"
+      "value": "\u200F\u202EDevice controls stay unavailable until CouchNight confirms which settings this server supports.\u202C"
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -142400,7 +144785,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E This page shows how Silo is set up on each device — not what anyone watched. Viewing history stays private to each profile.\u202C"
+      "value": "\u202E This page shows how CouchNight is set up on each device — not what anyone watched. Viewing history stays private to each profile.\u202C"
     }
   ],
   "web.settings.device.rename": [
@@ -143998,7 +146383,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "\u200F\u202EImport watch history from an external media server into a Silo profile.\u202C"
+      "value": "\u200F\u202EImport watch history from an external media server into a CouchNight profile.\u202C"
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -144578,7 +146963,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EPoster size and the menu can be changed once your server runs a newer version of Silo.\u202C"
+      "value": "\u200F\u202EPoster size and the menu can be changed once your server runs a newer version of CouchNight.\u202C"
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -145034,7 +147419,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ESign-in details for Silo and Jellyfin-compatible apps.\u202C"
+      "value": "\u200F\u202ESign-in details for CouchNight and Jellyfin-compatible apps.\u202C"
     }
   ],
   "web.settings.nav.devices.description": [
@@ -145670,7 +148055,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EAccount-wide: the Silo bot sends direct messages covering every profile on this account. You must share a Discord server with the bot.\u202C"
+      "value": "\u200F\u202EAccount-wide: the CouchNight bot sends direct messages covering every profile on this account. You must share a Discord server with the bot.\u202C"
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -146637,6 +149022,54 @@
     {
       "type": 0,
       "value": "\u200F\u202EYou're offline, so this change wasn't saved\u202C"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EGet a code for the CouchNight app\u202C"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EIn the CouchNight app on your phone or tablet, add this server by its address and type this code. Anyone with the code can sign in to this account, so don’t share it.\u202C"
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECode for the CouchNight app\u202C"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign the CouchNight app on your phone or tablet in to this account, without a password.\u202C"
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouldn’t check whether this browser can get a code for the CouchNight app.\u202C"
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EOnly the household’s main profile can get a code for the CouchNight app. Switch to it and try again.\u202C"
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EEnter the main profile’s PIN to get a code for the CouchNight app.\u202C"
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ECouchNight app\u202C"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -148048,7 +150481,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ECap how much bandwidth playback may use. No limit means Silo picks for the chosen resolution.\u202C"
+      "value": "\u200F\u202ECap how much bandwidth playback may use. No limit means CouchNight picks for the chosen resolution.\u202C"
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -148162,7 +150595,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EHow far rewind and fast-forward jump. These belong to the active profile and follow it across supported Silo apps.\u202C"
+      "value": "\u200F\u202EHow far rewind and fast-forward jump. These belong to the active profile and follow it across supported CouchNight apps.\u202C"
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -148300,13 +150733,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "\u200F\u202EAvailable once Silo has checked what this server supports.\u202C"
+      "value": "\u200F\u202EAvailable once CouchNight has checked what this server supports.\u202C"
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESkip 'previously on…' recaps automatically when Silo can detect them.\u202C"
+      "value": "\u200F\u202ESkip 'previously on…' recaps automatically when CouchNight can detect them.\u202C"
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -149655,6 +152088,12 @@
       "value": "\u200F\u202ESigned in\u202C"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EThis device signs back in by itself\u202C"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 0,
@@ -149745,6 +152184,24 @@
     {
       "type": 0,
       "value": "\u200F\u202ESettings\u202C"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign in again\u202C"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "\u200F\u202ESign in again to manage your devices\u202C"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "\u200F\u202EManage your devices in the CouchNight app.\u202C"
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -149936,7 +152393,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhich subtitles Silo picks for this profile.\u202C"
+      "value": "\u200F\u202EWhich subtitles CouchNight picks for this profile.\u202C"
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -151522,7 +153979,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EOrder your Silo watchlist to match its \u202C"
+      "value": "\u200F\u202EOrder your CouchNight watchlist to match its \u202C"
     },
     {
       "type": 1,
@@ -151588,7 +154045,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "\u200F\u202ECreate a provider-specific webhook endpoint and choose the default Silo profile.\u202C"
+      "value": "\u200F\u202ECreate a provider-specific webhook endpoint and choose the default CouchNight profile.\u202C"
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -152096,7 +154553,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "\u200F\u202EMap each external user to a Silo profile. Unmapped users are ignored.\u202C"
+      "value": "\u200F\u202EMap each external user to a CouchNight profile. Unmapped users are ignored.\u202C"
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -152364,7 +154821,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "\u200F\u202ESyncs favorites to the mapped Silo profile.\u202C"
+      "value": "\u200F\u202ESyncs favorites to the mapped CouchNight profile.\u202C"
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -152376,7 +154833,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo only records completion, not in-progress state.\u202C"
+      "value": "\u200F\u202ECouchNight only records completion, not in-progress state.\u202C"
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -152654,7 +155111,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E for items marked played or unplayed. User Data Saved also fires during playback; Silo ignores those deliveries. Leave \u202C"
+      "value": "\u202E for items marked played or unplayed. User Data Saved also fires during playback; CouchNight ignores those deliveries. Leave \u202C"
     },
     {
       "type": 8,
@@ -152668,7 +155125,7 @@
     },
     {
       "type": 0,
-      "value": "\u202E off — Silo ignores it and it generates heavy traffic.\u202C"
+      "value": "\u202E off — CouchNight ignores it and it generates heavy traffic.\u202C"
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -152746,7 +155203,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "\u200F\u202EPlex sends no webhook when someone marks an item watched or unwatched by hand, so only playback reaches Silo.\u202C"
+      "value": "\u200F\u202EPlex sends no webhook when someone marks an item watched or unwatched by hand, so only playback reaches CouchNight.\u202C"
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -152842,7 +155299,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis file isn't a profile export from Silo, or it's from a newer version of Silo.\u202C"
+      "value": "\u200F\u202EThis file isn't a profile export from CouchNight, or it's from a newer version of CouchNight.\u202C"
     }
   ],
   "web.settings.yourData.import.title": [
@@ -153066,13 +155523,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo's own apps for iOS, Android, and TV work out of the box. It can also answer to apps built for Jellyfin.\u202C"
+      "value": "\u200F\u202ECouchNight's own apps for iOS, Android, and TV work out of the box. It can also answer to apps built for Jellyfin.\u202C"
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "\u200F\u202EInfuse, Findroid, VidHub, Swiftfin, and others sign in and play through Silo's compatibility API.\u202C"
+      "value": "\u200F\u202EInfuse, Findroid, VidHub, Swiftfin, and others sign in and play through CouchNight's compatibility API.\u202C"
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -153090,7 +155547,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo apps only\u202C"
+      "value": "\u200F\u202ECouchNight apps only\u202C"
     }
   ],
   "web.setup.connect.title": [
@@ -153108,7 +155565,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "\u200F\u202EAdd a library from the admin area when you're ready and Silo will start scanning.\u202C"
+      "value": "\u200F\u202EAdd a library from the admin area when you're ready and CouchNight will start scanning.\u202C"
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -153144,7 +155601,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "\u200F\u202EStart using Silo\u202C"
+      "value": "\u200F\u202EStart using CouchNight\u202C"
     }
   ],
   "web.setup.done.starting": [
@@ -153156,7 +155613,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo is ready\u202C"
+      "value": "\u200F\u202ECouchNight is ready\u202C"
     }
   ],
   "web.setup.features.downloads": [
@@ -153324,7 +155781,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo saves markers from enabled providers such as TheIntroDB. The Sync online markers task fetches missing markers and refreshes saved markers daily at 03:00 (server time) by default.\u202C"
+      "value": "\u200F\u202ECouchNight saves markers from enabled providers such as TheIntroDB. The Sync online markers task fetches missing markers and refreshes saved markers daily at 03:00 (server time) by default.\u202C"
     }
   ],
   "web.setup.features.summaryNone": [
@@ -153390,7 +155847,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ERemoves the library and everything Silo learned about it. Your files on disk are not touched.\u202C"
+      "value": "\u200F\u202ERemoves the library and everything CouchNight learned about it. Your files on disk are not touched.\u202C"
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -153454,7 +155911,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "\u200F\u202EPoint Silo at the folders your files live in. Each library holds one kind of media and scans on its own schedule.\u202C"
+      "value": "\u200F\u202EPoint CouchNight at the folders your files live in. Each library holds one kind of media and scans on its own schedule.\u202C"
     }
   ],
   "web.setup.library.listTitle": [
@@ -153648,7 +156105,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhen a device can't play a file as-is, Silo converts it on the fly. A GPU makes that cheap; without one it runs on the CPU.\u202C"
+      "value": "\u200F\u202EWhen a device can't play a file as-is, CouchNight converts it on the fly. A GPU makes that cheap; without one it runs on the CPU.\u202C"
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -153684,7 +156141,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "\u200F\u202EConverts HDR video to SDR for screens that can't show HDR. Each path has to be allowed before Silo will use it.\u202C"
+      "value": "\u200F\u202EConverts HDR video to SDR for screens that can't show HDR. Each path has to be allowed before CouchNight will use it.\u202C"
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -153716,7 +156173,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EOff never re-encodes video. Silo still repackages files and converts audio for devices that need it.\u202C"
+      "value": "\u200F\u202EOff never re-encodes video. CouchNight still repackages files and converts audio for devices that need it.\u202C"
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -153842,7 +156299,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo reads the real client address from these proxy ranges. Leave blank to trust private networks only.\u202C"
+      "value": "\u200F\u202ECouchNight reads the real client address from these proxy ranges. Leave blank to trust private networks only.\u202C"
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -153860,7 +156317,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo is restarting to use the new storage. Setup continues when it’s back.\u202C"
+      "value": "\u200F\u202ECouchNight is restarting to use the new storage. Setup continues when it’s back.\u202C"
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -153896,7 +156353,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhere Silo keeps artwork, subtitles, and other library assets.\u202C"
+      "value": "\u200F\u202EWhere CouchNight keeps artwork, subtitles, and other library assets.\u202C"
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -154052,7 +156509,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "\u200F\u202ELocked: Silo records a configured private bucket at startup, even when empty. Stored library assets also lock this location. Change it from Admin › Server › Storage.\u202C"
+      "value": "\u200F\u202ELocked: CouchNight records a configured private bucket at startup, even when empty. Stored library assets also lock this location. Change it from Admin › Server › Storage.\u202C"
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -154148,13 +156605,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo comes back on its own only if Docker, Kubernetes or systemd is set to restart it. Otherwise, start Silo again yourself. Setup continues when it’s back.\u202C"
+      "value": "\u200F\u202ECouchNight comes back on its own only if Docker, Kubernetes or systemd is set to restart it. Otherwise, start CouchNight again yourself. Setup continues when it’s back.\u202C"
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "\u200F\u202ESilo hasn’t restarted yet\u202C"
+      "value": "\u200F\u202ECouchNight hasn’t restarted yet\u202C"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -154278,7 +156735,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "\u200F\u202EWhen a file has no subtitles in the language someone wants, Silo can fetch them. Each source needs its own free account or API key.\u202C"
+      "value": "\u200F\u202EWhen a file has no subtitles in the language someone wants, CouchNight can fetch them. Each source needs its own free account or API key.\u202C"
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -155270,7 +157727,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "\u200F\u202EThis video has no audio Silo can read.\u202C"
+      "value": "\u200F\u202EThis video has no audio CouchNight can read.\u202C"
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -157792,7 +160249,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "\u200F\u202EOpen this invitation in the Silo app, or continue in the browser.\u202C"
+      "value": "\u200F\u202EOpen this invitation in the CouchNight app, or continue in the browser.\u202C"
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -157816,7 +160273,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "\u200F\u202EOpen in the Silo app\u202C"
+      "value": "\u200F\u202EOpen in the CouchNight app\u202C"
     }
   ],
   "web.watchTogether.invite.title": [

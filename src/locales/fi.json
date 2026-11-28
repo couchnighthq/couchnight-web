@@ -215,6 +215,12 @@
       "value": "Se on jo linkitetty tähän tiliin."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Tämä koodi on tuntematon, käytetty tai vanhentunut. Hae uusi koodi palvelimen sivulta."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Tämän arvon tyyppi on väärä."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Tämä avain on jo käytössä tällä palvelimella."
     }
   ],
   "error.field.malformed_form": [
@@ -2521,6 +2533,30 @@
     {
       "type": 0,
       "value": "Automaattinen"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Vaihtoehto Vain suora käyttää silti lähiverkkoyhteyttä, kun sellainen on saatavilla."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Yhteysreitti"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automaattinen"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Vain suora"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5264,7 +5300,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Nämä säännöt tulevat jokaisen Silo-julkaisun mukana ja ovat aina voimassa — Silon päivittäminen päivittää ne koskematta ohituksiisi. Alla on yhteenvedot; kunkin kortin alla oleva Rego-lähdekoodi on määräävä versio."
+      "value": "Nämä säännöt tulevat jokaisen CouchNight-julkaisun mukana ja ovat aina voimassa — CouchNightin päivittäminen päivittää ne koskematta ohituksiisi. Alla on yhteenvedot; kunkin kortin alla oleva Rego-lähdekoodi on määräävä versio."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5804,7 +5840,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Tämä ohitus on pois käytöstä: Silon perustaso on voimassa muuttumattomana, kunnes ohitus otetaan uudelleen käyttöön ohitusluettelosta."
+      "value": "Tämä ohitus on pois käytöstä: CouchNightin perustaso on voimassa muuttumattomana, kunnes ohitus otetaan uudelleen käyttöön ohitusluettelosta."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6402,7 +6438,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo määrittää perustason"
+      "value": "CouchNight määrittää perustason"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6674,7 +6710,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Kotitalouden käyttösäännöt: mitä Silo sallii oletuksena ja missä tiukennat sitä."
+      "value": "Kotitalouden käyttösäännöt: mitä CouchNight sallii oletuksena ja missä tiukennat sitä."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9482,7 +9518,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Mikään Silo-kirjaston kansio ei sisällä tätä polkua. Lisää tälle lähteelle polkumääritys tai tarkista kirjaston kansiot."
+      "value": "Mikään CouchNight-kirjaston kansio ei sisällä tätä polkua. Lisää tälle lähteelle polkumääritys tai tarkista kirjaston kansiot."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9506,7 +9542,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo ei voinut tarkastaa tätä polkua."
+      "value": "CouchNight ei voinut tarkastaa tätä polkua."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9518,7 +9554,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silolla ei ole oikeutta lukea tätä polkua."
+      "value": "CouchNightilla ei ole oikeutta lukea tätä polkua."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10348,7 +10384,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silolla on jo nämä tunnistetiedot — niitä ei tarvitse antaa uudelleen."
+      "value": "CouchNightilla on jo nämä tunnistetiedot — niitä ei tarvitse antaa uudelleen."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10400,7 +10436,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo skannaa kirjaston uudelleen heti, kun jokin muuttuu, eikä odota seuraavaa ajoitettua skannausta. Lisää lähde jokaiselle kohteelle, jota haluat seurata."
+      "value": "CouchNight skannaa kirjaston uudelleen heti, kun jokin muuttuu, eikä odota seuraavaa ajoitettua skannausta. Lisää lähde jokaiselle kohteelle, jota haluat seurata."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10436,7 +10472,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Tarvitaan vain, kun tämä lähde ilmoittaa polkuja, jotka eroavat Silon näkemistä poluista, esimerkiksi kun Sonarr toimii toisessa säilössä. Jätä tyhjäksi, kun molemmat puolet vastaavat toisiaan."
+      "value": "Tarvitaan vain, kun tämä lähde ilmoittaa polkuja, jotka eroavat CouchNightin näkemistä poluista, esimerkiksi kun Sonarr toimii toisessa säilössä. Jätä tyhjäksi, kun molemmat puolet vastaavat toisiaan."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10510,7 +10546,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Silon käyttämä polku"
+      "value": "CouchNightin käyttämä polku"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10530,7 +10566,7 @@
     },
     {
       "type": 0,
-      "value": " polun — polku on niiden juurikansiossa, ei latausohjelman työkansiossa. Jos tämä juuri poikkeaa polusta, jonka Silo näkee, määritä vastaavuus tässä. Sama polku molemmilla puolilla? Syötä se kahdesti."
+      "value": " polun — polku on niiden juurikansiossa, ei latausohjelman työkansiossa. Jos tämä juuri poikkeaa polusta, jonka CouchNight näkee, määritä vastaavuus tässä. Sama polku molemmilla puolilla? Syötä se kahdesti."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10668,7 +10704,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Ei vastinetta Silossa ("
+      "value": "Ei vastinetta CouchNightissa ("
     },
     {
       "type": 1,
@@ -10688,7 +10724,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Valitse, mitä Silo seuraa. Kukin lähde kysyy vain sen, mitä se oikeasti tarvitsee."
+      "value": "Valitse, mitä CouchNight seuraa. Kukin lähde kysyy vain sen, mitä se oikeasti tarvitsee."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10736,13 +10772,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo kysyy aikataulun mukaan. Toimii muuttamatta mitään lähdepalvelussa."
+      "value": "CouchNight kysyy aikataulun mukaan. Toimii muuttamatta mitään lähdepalvelussa."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo tarkistaa palvelun"
+      "value": "CouchNight tarkistaa palvelun"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10754,13 +10790,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Palvelu ilmoittaa Silolle"
+      "value": "Palvelu ilmoittaa CouchNightille"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Miten Silo saa tiedon muutoksista?"
+      "value": "Miten CouchNight saa tiedon muutoksista?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10932,7 +10968,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Mitä Silon pitäisi seurata?"
+      "value": "Mitä CouchNightin pitäisi seurata?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11750,7 +11786,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Jätä kaikki muut laukaisimet valitsematta — Silo ohittaa ne."
+      "value": "Jätä kaikki muut laukaisimet valitsematta — CouchNight ohittaa ne."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11810,7 +11846,7 @@
     },
     {
       "type": 0,
-      "value": " — Silo hyväksyy testitoimitukset ja näyttää toimituksen tässä lähteessä."
+      "value": " — CouchNight hyväksyy testitoimitukset ja näyttää toimituksen tässä lähteessä."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11872,19 +11908,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Se, jonka palvelusi tarjoaa — antaa Silon poistaa tiedostot, jotka olet poistanut."
+      "value": "Se, jonka palvelusi tarjoaa — antaa CouchNightin poistaa tiedostot, jotka olet poistanut."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Se, jonka palvelusi tarjoaa — antaa Silon poistaa nimikkeet, jotka olet poistanut tiedostoineen."
+      "value": "Se, jonka palvelusi tarjoaa — antaa CouchNightin poistaa nimikkeet, jotka olet poistanut tiedostoineen."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Antaa Silon poistaa jaksot, jotka olet poistanut, eikä jätä kuolleita merkintöjä."
+      "value": "Antaa CouchNightin poistaa jaksot, jotka olet poistanut, eikä jätä kuolleita merkintöjä."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11902,25 +11938,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Antaa Silon poistaa elokuvan, jonka olet poistanut tiedostoineen."
+      "value": "Antaa CouchNightin poistaa elokuvan, jonka olet poistanut tiedostoineen."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Antaa Silon poistaa elokuvat, jotka olet poistanut, eikä jätä kuolleita merkintöjä."
+      "value": "Antaa CouchNightin poistaa elokuvat, jotka olet poistanut, eikä jätä kuolleita merkintöjä."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Laukeaa, kun tiedostoja nimetään uudelleen, jotta Silo ei kadota niitä."
+      "value": "Laukeaa, kun tiedostoja nimetään uudelleen, jotta CouchNight ei kadota niitä."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Antaa Silon poistaa sarjan, jonka olet poistanut tiedostoineen."
+      "value": "Antaa CouchNightin poistaa sarjan, jonka olet poistanut tiedostoineen."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12070,7 +12106,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Korvaa koko tietokannan, joten pysäytä Silo ennen tämän komennon suorittamista."
+      "value": "Korvaa koko tietokannan, joten pysäytä CouchNight ennen tämän komennon suorittamista."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12148,7 +12184,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Kasvattaa jokaista kopiota. Ilman niitä Silo analysoi kauden uudelleen, kun sen seuraava jakso saapuu."
+      "value": "Kasvattaa jokaista kopiota. Ilman niitä CouchNight analysoi kauden uudelleen, kun sen seuraava jakso saapuu."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12652,7 +12688,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Palvelin ei vastannut. Tarkista, että Silo on käynnissä, ja yritä sitten uudelleen."
+      "value": "Palvelin ei vastannut. Tarkista, että CouchNight on käynnissä, ja yritä sitten uudelleen."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12664,7 +12700,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Silo tallentaa joka yö tietokantansa ja käyttäjien lähettämät tiedostot."
+      "value": "CouchNight tallentaa joka yö tietokantansa ja käyttäjien lähettämät tiedostot."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12744,7 +12780,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Varmuuskopion palauttaminen vaatii tämän palvelimen SECRET_KEY-avaimen. Silo ei koskaan näytä avainta eikä säilytä siitä kopiota missään muualla. Jos avain on vain tämän palvelimen .env-tiedostossa ja levy hajoaa, näitä varmuuskopioita ei voi palauttaa, eikä kukaan voi pelastaa niitä."
+      "value": "Varmuuskopion palauttaminen vaatii tämän palvelimen SECRET_KEY-avaimen. CouchNight ei koskaan näytä avainta eikä säilytä siitä kopiota missään muualla. Jos avain on vain tämän palvelimen .env-tiedostossa ja levy hajoaa, näitä varmuuskopioita ei voi palauttaa, eikä kukaan voi pelastaa niitä."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13170,7 +13206,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Käyttää Silon yksityistä S3-säilöä (yhteinen profiilikuvien ja diagnostiikkapakettien kanssa) ja salaa varmuuskopiot SECRET_KEY-avaimellasi."
+      "value": "Käyttää CouchNightin yksityistä S3-säilöä (yhteinen profiilikuvien ja diagnostiikkapakettien kanssa) ja salaa varmuuskopiot SECRET_KEY-avaimellasi."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13188,7 +13224,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Silon datakansiossa, samalla levyllä kuin tietokanta. Suojaa epäonnistuneilta päivityksiltä ja virheiltä, ei levyn hajoamiselta."
+      "value": "CouchNightin datakansiossa, samalla levyllä kuin tietokanta. Suojaa epäonnistuneilta päivityksiltä ja virheiltä, ei levyn hajoamiselta."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -15028,7 +15064,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Ennen muutoksia Silo tallentaa varmuuskopion tämän palvelimen nykytilasta. Kopio toimii palautuspisteenä täydelle palautukselle."
+      "value": "Ennen muutoksia CouchNight tallentaa varmuuskopion tämän palvelimen nykytilasta. Kopio toimii palautuspisteenä täydelle palautukselle."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15112,7 +15148,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo tekee seuraavaa"
+      "value": "CouchNight tekee seuraavaa"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15550,7 +15586,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "Silon versiolla "
+      "value": "CouchNightin versiolla "
     },
     {
       "type": 1,
@@ -17290,19 +17326,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Useampi kuin yksi tili täällä vastaa sen käyttäjänimeä tai sähköpostiosoitetta, joten Silo ei voi tietää, mikä niistä se on."
+      "value": "Useampi kuin yksi tili täällä vastaa sen käyttäjänimeä tai sähköpostiosoitetta, joten CouchNight ei voi tietää, mikä niistä se on."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Useammalla kuin yhdellä kokoelmalla täällä on tämä nimi, joten Silo ei voi tietää, mihin niistä lisätä."
+      "value": "Useammalla kuin yhdellä kokoelmalla täällä on tämä nimi, joten CouchNight ei voi tietää, mihin niistä lisätä."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Useammalla kuin yhdellä tämän tilin profiililla on tämä nimi, joten Silo ei voi tietää, mikä niistä se on."
+      "value": "Useammalla kuin yhdellä tämän tilin profiililla on tämä nimi, joten CouchNight ei voi tietää, mikä niistä se on."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17636,7 +17672,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo ei voinut ensin tallentaa varmuuskopiota tästä palvelimesta, joten mitään ei palautettu."
+      "value": "CouchNight ei voinut ensin tallentaa varmuuskopiota tästä palvelimesta, joten mitään ei palautettu."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17696,7 +17732,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Kestää noin minuutin. Silo varmuuskopioi ensin tämän palvelimen."
+      "value": "Kestää noin minuutin. CouchNight varmuuskopioi ensin tämän palvelimen."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -17720,7 +17756,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo ei aloittanut palautusta. "
+      "value": "CouchNight ei aloittanut palautusta. "
     },
     {
       "type": 1,
@@ -17748,7 +17784,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo ei voi vahvistaa, että tämä varmuuskopio on muuttumaton: se kirjoitettiin eri SECRET_KEY-avaimella, joten kuka tahansa, jolla oli kirjoitusoikeus sen tallennustilaan, on voinut muuttaa sitä."
+      "value": "CouchNight ei voi vahvistaa, että tämä varmuuskopio on muuttumaton: se kirjoitettiin eri SECRET_KEY-avaimella, joten kuka tahansa, jolla oli kirjoitusoikeus sen tallennustilaan, on voinut muuttaa sitä."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18168,7 +18204,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo varmuuskopioi ensin tämän palvelimen."
+      "value": "CouchNight varmuuskopioi ensin tämän palvelimen."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18476,7 +18512,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo pysähtyy käsiteltävänä olevan kohteen jälkeen. Jo palautetut kohteet pysyvät palautettuina, ja raportti luettelee ne. Saman palautuksen suorittaminen myöhemmin uudelleen on turvallista."
+      "value": "CouchNight pysähtyy käsiteltävänä olevan kohteen jälkeen. Jo palautetut kohteet pysyvät palautettuina, ja raportti luettelee ne. Saman palautuksen suorittaminen myöhemmin uudelleen on turvallista."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -18746,7 +18782,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Se on lähetetty palvelimelle, kirjoitettu eri SECRET_KEY-avaimella tai luotu Silon versiolla, joka ei tallentanut, mitä sen tarkistaminen vaatii. Kuka tahansa, joka pystyi muuttamaan tiedostoa, on voinut muuttaa sitä, mitä se palauttaa. Avaa se vain, jos luotat sen alkuperään. Ulkoisiin palveluihin yhteyden muodostavia asetuksia ja laajennusten asetuksia ei koskaan palauteta siitä."
+      "value": "Se on lähetetty palvelimelle, kirjoitettu eri SECRET_KEY-avaimella tai luotu CouchNightin versiolla, joka ei tallentanut, mitä sen tarkistaminen vaatii. Kuka tahansa, joka pystyi muuttamaan tiedostoa, on voinut muuttaa sitä, mitä se palauttaa. Avaa se vain, jos luotat sen alkuperään. Ulkoisiin palveluihin yhteyden muodostavia asetuksia ja laajennusten asetuksia ei koskaan palauteta siitä."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -19034,7 +19070,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo säilyttää uusimman kopion."
+              "value": "CouchNight säilyttää uusimman kopion."
             }
           ]
         },
@@ -19042,7 +19078,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo säilyttää "
+              "value": "CouchNight säilyttää "
             },
             {
               "type": 1,
@@ -19730,7 +19766,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Varmuuskopioasetusten lukeminen epäonnistui. Tarkista, että Silo on käynnissä, ja yritä uudelleen."
+      "value": "Varmuuskopioasetusten lukeminen epäonnistui. Tarkista, että CouchNight on käynnissä, ja yritä uudelleen."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -19956,7 +19992,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo-versio"
+      "value": "CouchNight-versio"
     }
   ],
   "web.admin.backups.table.size": [
@@ -20088,7 +20124,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Käytä palautusjoukkotiedostoa. Saat sellaisen minkä tahansa Silo-palvelimen Varmuuskopiot-sivulta Lataa-painikkeella."
+      "value": "Käytä palautusjoukkotiedostoa. Saat sellaisen minkä tahansa CouchNight-palvelimen Varmuuskopiot-sivulta Lataa-painikkeella."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20266,7 +20302,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Palvelin ei vastannut. Tarkista, että Silo on käynnissä."
+      "value": "Palvelin ei vastannut. Tarkista, että CouchNight on käynnissä."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20322,7 +20358,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20394,13 +20430,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Varmuuskopio on tehty uudemmalla Silo-versiolla"
+      "value": "Varmuuskopio on tehty uudemmalla CouchNight-versiolla"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Käytä restore-set.tar-tiedostoa, jonka saat Silo-palvelimen Varmuuskopiot-sivulta Lataa-painikkeella."
+      "value": "Käytä restore-set.tar-tiedostoa, jonka saat CouchNight-palvelimen Varmuuskopiot-sivulta Lataa-painikkeella."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20570,7 +20606,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -21946,7 +21982,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo lataa valitun katalogipohjan suoraan määritetystä operatiivisesta S3-säilöstä."
+      "value": "CouchNight lataa valitun katalogipohjan suoraan määritetystä operatiivisesta S3-säilöstä."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -22036,7 +22072,7 @@
     },
     {
       "type": 0,
-      "value": "-katalogipohjan URL. Silo lataa sen palvelimella ennen tuontia."
+      "value": "-katalogipohjan URL. CouchNight lataa sen palvelimella ennen tuontia."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23324,7 +23360,7 @@
             },
             {
               "type": 0,
-              "value": " kirjautuu tällä palvelun tilillä. Hätätilinä tili säilyttää Silo-salasanansa."
+              "value": " kirjautuu tällä palvelun tilillä. Hätätilinä tili säilyttää CouchNight-salasanansa."
             }
           ]
         },
@@ -23340,7 +23376,7 @@
             },
             {
               "type": 0,
-              "value": " kirjautuu tällä palvelun tilillä. Myös tilin Silo-salasana säilyy."
+              "value": " kirjautuu tällä palvelun tilillä. Myös tilin CouchNight-salasana säilyy."
             }
           ]
         },
@@ -23454,7 +23490,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Palvelun tarkka tunniste henkilölle siinä muodossa kuin Silo sen tallentaa. OpenID Connect: myöntäjä (issuer) ja subject yhdistettyinä merkillä | (Entra ID: vuokraajan tunnus ja objektin tunnus). LDAP: hakemiston yksilöllinen tunniste, kuten entryUUID tai objectGUID. Silo ei koskaan tunnista henkilöä nimen tai sähköpostin perusteella."
+      "value": "Palvelun tarkka tunniste henkilölle siinä muodossa kuin CouchNight sen tallentaa. OpenID Connect: myöntäjä (issuer) ja subject yhdistettyinä merkillä | (Entra ID: vuokraajan tunnus ja objektin tunnus). LDAP: hakemiston yksilöllinen tunniste, kuten entryUUID tai objectGUID. CouchNight ei koskaan tunnista henkilöä nimen tai sähköpostin perusteella."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23492,7 +23528,7 @@
     },
     {
       "type": 0,
-      "value": " ei voi kirjautua Silo-salasanalla."
+      "value": " ei voi kirjautua CouchNight-salasanalla."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23506,7 +23542,7 @@
     },
     {
       "type": 0,
-      "value": " voi kirjautua Silo-salasanalla."
+      "value": " voi kirjautua CouchNight-salasanalla."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23558,7 +23594,7 @@
     },
     {
       "type": 0,
-      "value": " ei voi kirjautua Silo-salasanalla, ennen kuin se otetaan uudelleen käyttöön."
+      "value": " ei voi kirjautua CouchNight-salasanalla, ennen kuin se otetaan uudelleen käyttöön."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23609,6 +23645,87 @@
               "value": " ei voi enää kirjautua tällä palvelun tilillä."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei voi enää kirjautua tällä palvelun tilillä. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei voi kirjautua, ennen kuin asetat salasanan tai yhdistät palvelun uudelleen."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " ei voi enää kirjautua tällä palvelun tilillä."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Käyttäjän "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " tähän palvelun tiliin sidotut CouchNight-sovelluksen avaimet poistetaan, ja näiden laitteiden kirjautuminen päättyy."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Mahdolliset käyttäjän "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " tähän palvelun tiliin sidotut CouchNight-sovelluksen avaimet poistetaan, ja näiden laitteiden kirjautuminen päättyy."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -24052,7 +24169,7 @@
     },
     {
       "type": 0,
-      "value": " ulottuvuutta; Silo tallentaa 1–"
+      "value": " ulottuvuutta; CouchNight tallentaa 1–"
     },
     {
       "type": 1,
@@ -24138,7 +24255,7 @@
     },
     {
       "type": 0,
-      "value": " ulottuvuutta; Silo tallentaa enintään "
+      "value": " ulottuvuutta; CouchNight tallentaa enintään "
     },
     {
       "type": 1,
@@ -24206,7 +24323,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Puheentunnistusmalli ei palauta aikaleimattuja segmenttejä, joita Silo tarvitsee tekstitysten luomiseen. Valitse malli, joka tukee segmenttien aikaleimoja, kuten OpenAI:n whisper-1."
+      "value": "Puheentunnistusmalli ei palauta aikaleimattuja segmenttejä, joita CouchNight tarvitsee tekstitysten luomiseen. Valitse malli, joka tukee segmenttien aikaleimoja, kuten OpenAI:n whisper-1."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24334,13 +24451,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo ei saanut yhteyttä tekstitekoälypalveluun. Tarkista palvelun perus-URL ja se, että tämä palvelin voi muodostaa siihen yhteyden."
+      "value": "CouchNight ei saanut yhteyttä tekstitekoälypalveluun. Tarkista palvelun perus-URL ja se, että tämä palvelin voi muodostaa siihen yhteyden."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Tekstimalli palautti vastauksen, jota Silo ei voi käyttää. Valitse toinen malli."
+      "value": "Tekstimalli palautti vastauksen, jota CouchNight ei voi käyttää. Valitse toinen malli."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -25905,6 +26022,18 @@
       "value": "Luo pikkukuvat, joita soittimet näyttävät kelattaessa, määritettyyn julkiseen resurssitallennustilaan. Tiedostot käsitellään taustalla matalalla prioriteetilla. Kun tämä poistetaan käytöstä, kirjaston esikatselukuvat poistetaan."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Puuttuvien esikatselujen luonti FFmpegillä"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Mediatiedostojen vieressä olevia .trickplay- ja .bif-sivutiedostoja käytetään ensin. Poista tämä käytöstä, jos haluat tuoda vain sivutiedostot ja ohittaa FFmpegillä luomisen."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -25932,7 +26061,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Elokuvasarjat tulevat näkyviin, kun Silo on hakenut elokuviesi kokoelmat. Haku tehdään taustalla tallentamisen jälkeen."
+      "value": "Elokuvasarjat tulevat näkyviin, kun CouchNight on hakenut elokuviesi kokoelmat. Haku tehdään taustalla tallentamisen jälkeen."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -26770,7 +26899,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo etsii näistä kansioista mediaa ja valvoo niiden muutoksia."
+      "value": "CouchNight etsii näistä kansioista mediaa ja valvoo niiden muutoksia."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -28160,7 +28289,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo sammuu. Se käynnistyy itsestään uudelleen vain, jos palvelunhallinta, kuten Docker tai systemd, käynnistää sen; muuten käynnistä se itse. Käynnissä olevat suoratoistot keskeytyvät."
+      "value": "CouchNight sammuu. Se käynnistyy itsestään uudelleen vain, jos palvelunhallinta, kuten Docker tai systemd, käynnistää sen; muuten käynnistä se itse. Käynnissä olevat suoratoistot keskeytyvät."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -28178,7 +28307,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo sammuu ja käynnistyy uudelleen."
+      "value": "CouchNight sammuu ja käynnistyy uudelleen."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -29963,6 +30092,40 @@
       "value": "Hallinta – Käyttäjät"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " odottaa sivutiedostoa"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " odottaa sivutiedostoa"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -30093,6 +30256,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "vain sivutiedostot"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30257,6 +30426,42 @@
     {
       "type": 0,
       "value": "Soittimet käyttävät nykyisiä esikatseluja, kunnes uudet ovat valmiita."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Odottaa sivutiedostoa"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Virheellinen sivutiedosto"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Vanhentunut sivutiedosto"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Luotu"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Sivutiedosto (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Sivutiedosto (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -32108,7 +32313,7 @@
     },
     {
       "type": 0,
-      "value": ". Tilin muut laitteet pysyvät kirjautuneina. Asiakasohjelma voi kirjautua uudelleen tilin salasanalla."
+      "value": ". Tilin muut laitteet pysyvät kirjautuneina. Asiakasohjelma voi kirjautua uudelleen."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -33942,7 +34147,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo-prosessi"
+      "value": "CouchNight-prosessi"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -37268,7 +37473,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-sovellus poistaa sen laitteesta "
+              "value": "CouchNight-sovellus poistaa sen laitteesta "
             },
             {
               "type": 1,
@@ -37284,7 +37489,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-sovellus poistaa ne laitteesta "
+              "value": "CouchNight-sovellus poistaa ne laitteesta "
             },
             {
               "type": 1,
@@ -37310,7 +37515,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-sovellus poistaa sen laitteesta "
+              "value": "CouchNight-sovellus poistaa sen laitteesta "
             },
             {
               "type": 1,
@@ -37334,7 +37539,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo-sovellus poistaa ne laitteesta "
+              "value": "CouchNight-sovellus poistaa ne laitteesta "
             },
             {
               "type": 1,
@@ -38239,7 +38444,7 @@
     },
     {
       "type": 0,
-      "value": ". Kun kiintiö ylittyy, Silo poistaa välimuistissa olevia tiedostoja etuajassa, pisimpään käyttämättömät ensin. Tiedostot, joita jokin laite vielä odottaa, säilyvät."
+      "value": ". Kun kiintiö ylittyy, CouchNight poistaa välimuistissa olevia tiedostoja etuajassa, pisimpään käyttämättömät ensin. Tiedostot, joita jokin laite vielä odottaa, säilyvät."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -41397,7 +41602,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Laite odottaa sitä yhä. Jos poistat sen, Silo valmistelee sen uudelleen näille laitteille. Jos haluat vapauttaa tilan pysyvästi, peru lataukset Laitekopiot-välilehdellä."
+              "value": "Laite odottaa sitä yhä. Jos poistat sen, CouchNight valmistelee sen uudelleen näille laitteille. Jos haluat vapauttaa tilan pysyvästi, peru lataukset Laitekopiot-välilehdellä."
             }
           ]
         },
@@ -41405,7 +41610,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Laitteet odottavat niitä yhä. Jos poistat ne, Silo valmistelee ne uudelleen näille laitteille. Jos haluat vapauttaa tilan pysyvästi, peru lataukset Laitekopiot-välilehdellä."
+              "value": "Laitteet odottavat niitä yhä. Jos poistat ne, CouchNight valmistelee ne uudelleen näille laitteille. Jos haluat vapauttaa tilan pysyvästi, peru lataukset Laitekopiot-välilehdellä."
             }
           ]
         }
@@ -42581,7 +42786,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silolla ei ole tietoa näistä tiedostoista, joten siivous ei koskaan poista niitä."
+      "value": "CouchNightilla ei ole tietoa näistä tiedostoista, joten siivous ei koskaan poista niitä."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -42801,7 +43006,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Silon tiedoissa on "
+      "value": "CouchNightin tiedoissa on "
     },
     {
       "type": 1,
@@ -42823,13 +43028,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Levyn sisältö vastaa Silon tietoja"
+      "value": "Levyn sisältö vastaa CouchNightin tietoja"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Levyn sisältö vastaa Silon tietoja · mitattu "
+      "value": "Levyn sisältö vastaa CouchNightin tietoja · mitattu "
     },
     {
       "type": 1,
@@ -42839,7 +43044,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Silon tiedoissa "
+      "value": "CouchNightin tiedoissa "
     },
     {
       "type": 1,
@@ -43245,7 +43450,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "ei Silon tiedoissa"
+      "value": "ei CouchNightin tiedoissa"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -43293,7 +43498,7 @@
             },
             {
               "type": 0,
-              "value": " tiedostossa viime tarkistuksessa. Silo listaa hakemiston ensin uudelleen ja poistaa vain tiedostot, joita mikään valmistellun tiedoston tietue ei kata ja joihin mikään ei ole kirjoittanut tuntiin."
+              "value": " tiedostossa viime tarkistuksessa. CouchNight listaa hakemiston ensin uudelleen ja poistaa vain tiedostot, joita mikään valmistellun tiedoston tietue ei kata ja joihin mikään ei ole kirjoittanut tuntiin."
             }
           ]
         },
@@ -43313,7 +43518,7 @@
             },
             {
               "type": 0,
-              "value": " tiedostossa viime tarkistuksessa. Silo listaa hakemiston ensin uudelleen ja poistaa vain tiedostot, joita mikään valmistellun tiedoston tietue ei kata ja joihin mikään ei ole kirjoittanut tuntiin."
+              "value": " tiedostossa viime tarkistuksessa. CouchNight listaa hakemiston ensin uudelleen ja poistaa vain tiedostot, joita mikään valmistellun tiedoston tietue ei kata ja joihin mikään ei ole kirjoittanut tuntiin."
             }
           ]
         }
@@ -43874,6 +44079,12 @@
       "value": "Profiili"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Edistyminen"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -43908,6 +44119,12 @@
     {
       "type": 0,
       "value": "Istunnon lokit"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Takaisin yhdistettyyn toistokertaan"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -44018,6 +44235,12 @@
       "value": "Katseluaika"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Tarkastele"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -44102,6 +44325,12 @@
       "value": "Miksi suoraa toistoa ei käytetty"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Tämän toistokerran istunnot"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -44112,6 +44341,94 @@
     {
       "type": 0,
       "value": "Ajoitus ja katselun edistyminen"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Näytetään tämän toistokerran istunnoista ensimmäiset "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " / "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Tässä toistokerrassa on "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " istunto. Alla olevat suoratoisto-, laite- ja reittitiedot koskevat sitä."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Tämä toistokerta koostuu "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " istunnosta. Alla olevat suoratoisto-, laite- ja reittitiedot koskevat sen ensisijaista istuntoa; valitse mikä tahansa alla olevista istunnoista, niin voit tarkastella sitä erikseen."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Päättyi"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Tapa"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Alkoi"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Katsottu"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -44340,6 +44657,12 @@
       "value": "Kaikki verkot"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Kaikki mediat"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -44376,6 +44699,24 @@
       "value": "Valmiit"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Jaksot"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Piilota <30 s"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Piilota keskeneräiset alle 30 sekunnin istunnot"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -44386,6 +44727,12 @@
     {
       "type": 0,
       "value": "Etä"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Elokuvat"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44582,6 +44929,12 @@
       "value": "Viimeisimmät toistot"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Tekstitys poltettu videokuvaan"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -44602,6 +44955,48 @@
     {
       "type": 0,
       "value": "Arvioitu (tallennettu ennen tarkan katseluajan mittaamista)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Yhdistetty "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " istunnosta"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Yhdistetty "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " istunnosta"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -44634,6 +45029,12 @@
       "value": "Osittainen"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Toiston edistyminen"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -44644,16 +45045,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " tili"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " tiliä"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Valmiit"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 0,
+      "value": "Valmiit: "
+    },
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " · osittaiset: "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Osittaiset"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Toistokertoja yhteensä"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Istuntoja yhteensä"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Eri profiilit"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Eri nimikkeet"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -44672,6 +45149,24 @@
     {
       "type": 0,
       "value": "Toistohistoria"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Historianäkymä"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Toistokerrat"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Kaikki istunnot"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -44757,7 +45252,7 @@
     },
     {
       "type": 0,
-      "value": " vastaava Silo-käyttäjä ja profiili:"
+      "value": " vastaava CouchNight-käyttäjä ja profiili:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -44819,7 +45314,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo-käyttäjä"
+      "value": "CouchNight-käyttäjä"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -44995,7 +45490,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo-käyttäjä"
+      "value": "CouchNight-käyttäjä"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -45151,7 +45646,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Tuo katseluhistoria ulkoisilta palvelimilta Silon käyttäjäprofiileihin."
+      "value": "Tuo katseluhistoria ulkoisilta palvelimilta CouchNightin käyttäjäprofiileihin."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -45169,7 +45664,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo lukee tämän palvelimen toistohistorian, johon tallentuu jokainen loppuun asti toistettu nimike ja toiston ajankohta. Muuta Silo ei näe, joten näitä ei tuoda:"
+      "value": "CouchNight lukee tämän palvelimen toistohistorian, johon tallentuu jokainen loppuun asti toistettu nimike ja toiston ajankohta. Muuta CouchNight ei näe, joten näitä ei tuoda:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -46031,7 +46526,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Tällä avaimella löydetään palvelimen käyttäjät ja tuodaan heidän katseluhistoriansa Siloon."
+      "value": "Tällä avaimella löydetään palvelimen käyttäjät ja tuodaan heidän katseluhistoriansa CouchNightiin."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -46251,7 +46746,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Palauta tälle sivulle Silon alkuperäiset rivit."
+      "value": "Palauta tälle sivulle CouchNightin alkuperäiset rivit."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -46581,7 +47076,7 @@
     },
     {
       "type": 0,
-      "value": ": sivu on ehkä palautettu, mutta Silo ei voinut vahvistaa sitä. Tarkista lataamalla sivu uudelleen."
+      "value": ": sivu on ehkä palautettu, mutta CouchNight ei voinut vahvistaa sitä. Tarkista lataamalla sivu uudelleen."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -48145,19 +48640,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo-sovellukset"
+      "value": "CouchNight-sovellukset"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Istunnot Silon omista sovelluksista ja Jellyfin-yhteensopivuuden kautta yhdistävistä sovelluksista"
+      "value": "Istunnot CouchNightin omista sovelluksista ja Jellyfin-yhteensopivuuden kautta yhdistävistä sovelluksista"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo-sovellukset vs. Jellyfin-sovellukset"
+      "value": "CouchNight-sovellukset vs. Jellyfin-sovellukset"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -51177,7 +51672,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo ei enää yritä tunnistaa sitä. Voit palauttaa sen Ohitetut-näkymästä."
+      "value": "CouchNight ei enää yritä tunnistaa sitä. Voit palauttaa sen Ohitetut-näkymästä."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -51397,7 +51892,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Kohde on taas tunnistamattomien luettelossa, ja Silo yrittää tunnistaa sen uudelleen."
+      "value": "Kohde on taas tunnistamattomien luettelossa, ja CouchNight yrittää tunnistaa sen uudelleen."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -51503,7 +51998,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Merkitse kohde tarkoituksella tunnistamattomaksi: Silo lopettaa sen tunnistamisyritykset ja siirtää sen Ohitetut-näkymään"
+      "value": "Merkitse kohde tarkoituksella tunnistamattomaksi: CouchNight lopettaa sen tunnistamisyritykset ja siirtää sen Ohitetut-näkymään"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51525,7 +52020,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Palauta kohde tunnistamattomien luetteloon, jotta Silo yrittää tunnistaa sen uudelleen"
+      "value": "Palauta kohde tunnistamattomien luetteloon, jotta CouchNight yrittää tunnistaa sen uudelleen"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -54603,13 +55098,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "Silo-prosessin RAM"
+      "value": "CouchNight-prosessin RAM"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Tämän Silo-prosessin muistinkäyttö (resident), mukaan lukien natiivit varaukset ja jaetut muistikartoitukset. Aliprosessien muisti on erillinen. Go-keon vähentäminen ei anna tarkkaa natiivin muistin määrää."
+      "value": "Tämän CouchNight-prosessin muistinkäyttö (resident), mukaan lukien natiivit varaukset ja jaetut muistikartoitukset. Aliprosessien muisti on erillinen. Go-keon vähentäminen ei anna tarkkaa natiivin muistin määrää."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -55628,7 +56123,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Tätä laajennusta ei ole asennettu, eikä Silo pystynyt lukemaan luetteloa sen hakemiseksi."
+      "value": "Tätä laajennusta ei ole asennettu, eikä CouchNight pystynyt lukemaan luetteloa sen hakemiseksi."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -55652,7 +56147,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo ei pystynyt lukemaan asennettuja laajennuksia. Yritä hetken kuluttua uudelleen."
+      "value": "CouchNight ei pystynyt lukemaan asennettuja laajennuksia. Yritä hetken kuluttua uudelleen."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -55742,7 +56237,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Tätä laajennusta ei ole asennettu, eikä se ole missään Silon näkemässä luettelossa."
+      "value": "Tätä laajennusta ei ole asennettu, eikä se ole missään CouchNightin näkemässä luettelossa."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -55782,7 +56277,7 @@
     },
     {
       "type": 0,
-      "value": " Hyväksytyt yhteisölaajennukset on poistettu käytöstä, joten Silo ei etsi laajennuksen "
+      "value": " Hyväksytyt yhteisölaajennukset on poistettu käytöstä, joten CouchNight ei etsi laajennuksen "
     },
     {
       "type": 1,
@@ -55862,7 +56357,7 @@
     },
     {
       "type": 0,
-      "value": " on poistettu käytöstä, joten Silo ei etsi laajennuksen "
+      "value": " on poistettu käytöstä, joten CouchNight ei etsi laajennuksen "
     },
     {
       "type": 1,
@@ -55934,7 +56429,7 @@
     },
     {
       "type": 0,
-      "value": " Laajennuksen repositorio on poistettu käytöstä, joten Silo ei etsi laajennuksen "
+      "value": " Laajennuksen repositorio on poistettu käytöstä, joten CouchNight ei etsi laajennuksen "
     },
     {
       "type": 1,
@@ -56052,7 +56547,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56082,7 +56577,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56122,7 +56617,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56160,7 +56655,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56208,7 +56703,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56238,7 +56733,7 @@
             },
             {
               "type": 0,
-              "value": " Silo on käynnistänyt sen uudelleen "
+              "value": " CouchNight on käynnistänyt sen uudelleen "
             },
             {
               "type": 1,
@@ -56276,7 +56771,7 @@
     },
     {
       "type": 0,
-      "value": " Silo yrittää uudelleen, kun se seuraavan kerran tarvitsee laajennusta."
+      "value": " CouchNight yrittää uudelleen, kun se seuraavan kerran tarvitsee laajennusta."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -56312,7 +56807,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo pysäyttää laajennuksen ja poistaa sitten sen asennuksen, asetukset ja asennetut tiedostot. Tätä ei voi kumota."
+      "value": "CouchNight pysäyttää laajennuksen ja poistaa sitten sen asennuksen, asetukset ja asennetut tiedostot. Tätä ei voi kumota."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -56348,7 +56843,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo ei pystynyt päivittämään laajennusta "
+          "value": "CouchNight ei pystynyt päivittämään laajennusta "
         },
         {
           "type": 1,
@@ -56884,7 +57379,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Lisää Siloon metatietolähteitä, toistomerkkejä, pyyntöjen reititystä ja katseluhistorian synkronointia."
+      "value": "Lisää CouchNightiin metatietolähteitä, toistomerkkejä, pyyntöjen reititystä ja katseluhistorian synkronointia."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -57108,7 +57603,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Paikat, joista Silo löytää laajennukset."
+      "value": "Paikat, joista CouchNight löytää laajennukset."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -57404,7 +57899,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Sitä ei ole liitetty mihinkään luetteloistasi, joten Silo ei voi vahvistaa sitä eikä tarkistaa sen päivityksiä. Käytä sitä vain, jos luotat sen lähteeseen. Päivitä se lähettämällä uusi versio."
+      "value": "Sitä ei ole liitetty mihinkään luetteloistasi, joten CouchNight ei voi vahvistaa sitä eikä tarkistaa sen päivityksiä. Käytä sitä vain, jos luotat sen lähteeseen. Päivitä se lähettämällä uusi versio."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -57866,7 +58361,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Suorita ensin Upotukset-työ, jotta Silolla on kirjaston vektoreita vertailua varten."
+      "value": "Suorita ensin Upotukset-työ, jotta CouchNightilla on kirjaston vektoreita vertailua varten."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -58268,7 +58763,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo lukittuu ensimmäiseen käyttämäänsä upotusmalliin, jotta kaikki tallennetut upotukset pysyvät yhteensopivina."
+      "value": "CouchNight lukittuu ensimmäiseen käyttämäänsä upotusmalliin, jotta kaikki tallennetut upotukset pysyvät yhteensopivina."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -60068,7 +60563,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Tämä on oletusasettelu, joka seuraa Silon oletuksia, kunnes muutat sitä."
+      "value": "Tämä on oletusasettelu, joka seuraa CouchNightin oletuksia, kunnes muutat sitä."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -60150,13 +60645,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Jokaisen Tutustu-sivu palautuu Silon alkuperäisiin riveihin."
+      "value": "Jokaisen Tutustu-sivu palautuu CouchNightin alkuperäisiin riveihin."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Sivu seuraa taas Silon oletuksia, kunnes muutat sitä."
+      "value": "Sivu seuraa taas CouchNightin oletuksia, kunnes muutat sitä."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -61336,7 +61831,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Liitä julkinen lista sivustolta themoviedb.org. Silo lukee sen uudelleen noin 12 tunnin välein."
+      "value": "Liitä julkinen lista sivustolta themoviedb.org. CouchNight lukee sen uudelleen noin 12 tunnin välein."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -62074,7 +62569,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Keskeytyskomento ei tavoittanut soitinta suoraan. Silo lopettaa sen sijaan istunnon pian."
+      "value": "Keskeytyskomento ei tavoittanut soitinta suoraan. CouchNight lopettaa sen sijaan istunnon pian."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -62124,7 +62619,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Aiempi keskeytyspyyntösi hyväksyttiin jo. Silo ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Keskeytä uudelleen."
+              "value": "Aiempi keskeytyspyyntösi hyväksyttiin jo. CouchNight ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Keskeytä uudelleen."
             }
           ]
         },
@@ -62132,7 +62627,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Aiempi jatkamispyyntösi hyväksyttiin jo. Silo ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Jatka uudelleen."
+              "value": "Aiempi jatkamispyyntösi hyväksyttiin jo. CouchNight ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Jatka uudelleen."
             }
           ]
         },
@@ -62140,7 +62635,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Aiempi pysäytyspyyntösi hyväksyttiin jo. Silo ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Pysäytä uudelleen."
+              "value": "Aiempi pysäytyspyyntösi hyväksyttiin jo. CouchNight ei tavoittanut soitinta ja ajoitti istunnon päättymään. Lähetä uusi komento valitsemalla Pysäytä uudelleen."
             }
           ]
         }
@@ -62150,7 +62645,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Jatkamiskomento ei tavoittanut soitinta suoraan. Silo lopettaa sen sijaan istunnon pian."
+      "value": "Jatkamiskomento ei tavoittanut soitinta suoraan. CouchNight lopettaa sen sijaan istunnon pian."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -62162,7 +62657,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Pysäytyskomento ei tavoittanut soitinta suoraan. Silo lopettaa sen sijaan istunnon pian."
+      "value": "Pysäytyskomento ei tavoittanut soitinta suoraan. CouchNight lopettaa sen sijaan istunnon pian."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -62174,7 +62669,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Lopetuskomento ei tavoittanut soitinta suoraan. Silo lopettaa sen sijaan istunnon pian."
+      "value": "Lopetuskomento ei tavoittanut soitinta suoraan. CouchNight lopettaa sen sijaan istunnon pian."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -62416,7 +62911,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Viimeistele kymmenen minuutin kuluessa. Silo tallentaa yhdistetyn tilin tunnistetiedot turvallisesti palvelimellesi."
+      "value": "Viimeistele kymmenen minuutin kuluessa. CouchNight tallentaa yhdistetyn tilin tunnistetiedot turvallisesti palvelimellesi."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -62480,7 +62975,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Poistettu Silosta, mutta ChatGPT ei voinut vahvistaa yhteyden katkaisua. Tarkista ChatGPT:n käyttöasetukset ja kumoa käyttöoikeus siellä."
+      "value": "Poistettu CouchNightista, mutta ChatGPT ei voinut vahvistaa yhteyden katkaisua. Tarkista ChatGPT:n käyttöasetukset ja kumoa käyttöoikeus siellä."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -62580,7 +63075,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Avaa ChatGPT ja salli Silon käyttää tilaustasi."
+      "value": "Avaa ChatGPT ja salli CouchNightin käyttää tilaustasi."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -62620,7 +63115,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Silon kelvolliset tekstiä käsittelevät tekoälypyynnöt käyttävät ChatGPT-tilaustasi. Voit hallita Silon käyttöoikeutta ja käyttörajoja ChatGPT:n asetuksissa."
+      "value": "CouchNightin kelvolliset tekstiä käsittelevät tekoälypyynnöt käyttävät ChatGPT-tilaustasi. Voit hallita CouchNightin käyttöoikeutta ja käyttörajoja ChatGPT:n asetuksissa."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -63030,7 +63525,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Käytä URL-osoitetta, jonka Silo tavoittaa. Dockerissa localhost viittaa itse Silo-säilöön."
+      "value": "Käytä URL-osoitetta, jonka CouchNight tavoittaa. Dockerissa localhost viittaa itse CouchNight-säilöön."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -64090,7 +64585,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Palauttaa koko palvelimen merkkioletukset Silon sisäänrakennettuihin asetuksiin. Merkkien pääkytkin pysyy ennallaan, eikä mikään tule voimaan ennen kuin tallennat."
+      "value": "Palauttaa koko palvelimen merkkioletukset CouchNightin sisäänrakennettuihin asetuksiin. Merkkien pääkytkin pysyy ennallaan, eikä mikään tule voimaan ennen kuin tallennat."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -64288,7 +64783,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Oletus on Silon hallinnoima kansio."
+      "value": "Oletus on CouchNightin hallinnoima kansio."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -64902,7 +65397,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo lähettää sen kautta kutsut, salasanan palautukset ja ilmoitussähköpostit."
+      "value": "CouchNight lähettää sen kautta kutsut, salasanan palautukset ja ilmoitussähköpostit."
     }
   ],
   "web.admin.settings.email.password": [
@@ -65070,7 +65565,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Antaa samassa verkossa olevien Silo-sovellusten löytää tämän palvelimen automaattisesti. Vaatii multicast-verkon (käytä Dockerissa host-tilaa oletusarvoisen bridge-tilan sijaan)."
+      "value": "Antaa samassa verkossa olevien CouchNight-sovellusten löytää tämän palvelimen automaattisesti. Vaatii multicast-verkon (käytä Dockerissa host-tilaa oletusarvoisen bridge-tilan sijaan)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -65094,7 +65589,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "HTTPS-osoite, josta Silo tavoitetaan. Tarvitaan WebSocket-yhteyksiin, kirjautumisen uudelleenohjauksiin ja sähköpostilinkkeihin."
+      "value": "HTTPS-osoite, josta CouchNight tavoitetaan. Tarvitaan WebSocket-yhteyksiin, kirjautumisen uudelleenohjauksiin ja sähköpostilinkkeihin."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -65664,7 +66159,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo lähettää linkin sähköpostitse. Voit myös kopioida sen."
+      "value": "CouchNight lähettää linkin sähköpostitse. Voit myös kopioida sen."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -66628,7 +67123,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Palveluun ei saatu yhteyttä; Silo yrittää uudelleen seuraavassa päivityksessä"
+      "value": "Palveluun ei saatu yhteyttä; CouchNight yrittää uudelleen seuraavassa päivityksessä"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -66676,7 +67171,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Palvelun tili on jo yhdistetty toiseen Silo-tiliin. Pura yhdistäminen ensin siellä."
+      "value": "Palvelun tili on jo yhdistetty toiseen CouchNight-tiliin. Pura yhdistäminen ensin siellä."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -66818,7 +67313,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Kuinka monta kuvaa Silo koodaa kerralla. 0 käyttää yhtä suoritinydintä kohden."
+      "value": "Kuinka monta kuvaa CouchNight koodaa kerralla. 0 käyttää yhtä suoritinydintä kohden."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -66842,7 +67337,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Kuinka monta kohdetta Silo täsmää metatietopalveluihin kerrallaan."
+      "value": "Kuinka monta kohdetta CouchNight täsmää metatietopalveluihin kerrallaan."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -66884,7 +67379,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Kuinka monta tiedostoa Silo lukee kerralla."
+      "value": "Kuinka monta tiedostoa CouchNight lukee kerralla."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -67224,7 +67719,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo käyttää merkintää, jonka varmuus on suurin. Kun kaksi palvelua on yhtä varmoja, se suosii pienempää numeroa."
+      "value": "CouchNight käyttää merkintää, jonka varmuus on suurin. Kun kaksi palvelua on yhtä varmoja, se suosii pienempää numeroa."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -68336,7 +68831,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Käytä Siloa verkon "
+      "value": "Käytä CouchNightia verkon "
     },
     {
       "type": 1,
@@ -68560,7 +69055,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silon oletukset"
+      "value": "CouchNightin oletukset"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -68664,7 +69159,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Valitse, minne Silo lähettää ilmoituksia. Voit määrittää minkä tahansa kanavan ennen sen käyttöönottoa."
+      "value": "Valitse, minne CouchNight lähettää ilmoituksia. Voit määrittää minkä tahansa kanavan ennen sen käyttöönottoa."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -68870,7 +69365,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo ei koskaan yhdistä Gateway-rajapintaan; se lähettää vain yksityisviestejä."
+      "value": " – CouchNight ei koskaan yhdistä Gateway-rajapintaan; se lähettää vain yksityisviestejä."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -69210,7 +69705,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Sähköpostipalvelinta ei ole vielä määritetty. Silo ei voi lähettää sähköposteja, ennen kuin määrität sellaisen kohdassa "
+      "value": "Sähköpostipalvelinta ei ole vielä määritetty. CouchNight ei voi lähettää sähköposteja, ennen kuin määrität sellaisen kohdassa "
     },
     {
       "type": 8,
@@ -69412,13 +69907,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Tunnistetiedon vanhenemisaika on tuntematon. Silo päivittää sen automaattisesti."
+      "value": "Tunnistetiedon vanhenemisaika on tuntematon. CouchNight päivittää sen automaattisesti."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Tunnistetieto on vanhentunut. Silo uusii sen ennen seuraavaa push-ilmoitusta."
+      "value": "Tunnistetieto on vanhentunut. CouchNight uusii sen ennen seuraavaa push-ilmoitusta."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -69432,7 +69927,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo uusii sen automaattisesti."
+      "value": ". CouchNight uusii sen automaattisesti."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -69444,7 +69939,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Ei vielä rekisteröity. Silo rekisteröityy automaattisesti ensimmäisen push-ilmoituksen yhteydessä."
+      "value": "Ei vielä rekisteröity. CouchNight rekisteröityy automaattisesti ensimmäisen push-ilmoituksen yhteydessä."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -69656,7 +70151,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo lopettaa palvelimen tapahtumien julkaisemisen tälle kanavalle. Tätä ei voi kumota."
+      "value": "CouchNight lopettaa palvelimen tapahtumien julkaisemisen tälle kanavalle. Tätä ei voi kumota."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -70240,7 +70735,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Linkittämättömistä tileistä näytetään sen sijaan Silo-käyttäjänimi."
+      "value": "Linkittämättömistä tileistä näytetään sen sijaan CouchNight-käyttäjänimi."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -70458,7 +70953,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Automaattinen valitsee parhaan laitteen. Jos GPU-transkoodauksen käynnistäminen epäonnistuu, Silo kokeilee CPU-dekoodausta ja GPU-koodausta ennen siirtymistä ohjelmistokoodaukseen."
+      "value": "Automaattinen valitsee parhaan laitteen. Jos GPU-transkoodauksen käynnistäminen epäonnistuu, CouchNight kokeilee CPU-dekoodausta ja GPU-koodausta ennen siirtymistä ohjelmistokoodaukseen."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -70544,7 +71039,7 @@
     },
     {
       "type": 0,
-      "value": " vaatii, että Silo toimii suoraan macOS:ssä eikä Dockerissa"
+      "value": " vaatii, että CouchNight toimii suoraan macOS:ssä eikä Dockerissa"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -70720,7 +71215,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Verkkomerkinnät ovat etusijalla – Silo ohittaa paikallisen tunnistuksen, kun alkutunnuksen tai lopputekstien verkkomerkintä on jo tallennettu. Paikallinen tunnistus käyttää suoritinta."
+      "value": "Verkkomerkinnät ovat etusijalla – CouchNight ohittaa paikallisen tunnistuksen, kun alkutunnuksen tai lopputekstien verkkomerkintä on jo tallennettu. Paikallinen tunnistus käyttää suoritinta."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -70756,7 +71251,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo tallentaa merkinnät käytössä olevista palveluista, kuten TheIntroDB:stä. Tehtävä Synkronoi verkkomerkinnät hakee puuttuvat merkinnät ja päivittää tallennetut merkinnät oletuksena päivittäin klo 03:00 (palvelimen aikaa)."
+      "value": "CouchNight tallentaa merkinnät käytössä olevista palveluista, kuten TheIntroDB:stä. Tehtävä Synkronoi verkkomerkinnät hakee puuttuvat merkinnät ja päivittää tallennetut merkinnät oletuksena päivittäin klo 03:00 (palvelimen aikaa)."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -70792,7 +71287,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Lopettaa tauolla olevat videoistunnot Silo-sovelluksissa suoratoistojen ja transkoodausten vapauttamiseksi; toisto jatkuu samasta kohdasta. Ei vaikuta Katso yhdessä -toimintoon, toiseen laitteeseen lähettämiseen eikä äänikirjoihin. 0–1440 (0 poistaa käytöstä)."
+      "value": "Lopettaa tauolla olevat videoistunnot CouchNight-sovelluksissa suoratoistojen ja transkoodausten vapauttamiseksi; toisto jatkuu samasta kohdasta. Ei vaikuta Katso yhdessä -toimintoon, toiseen laitteeseen lähettämiseen eikä äänikirjoihin. 0–1440 (0 poistaa käytöstä)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -71184,7 +71679,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Kun asetus on pois, Silo ei koskaan koodaa videota uudelleen. Se pakkaa tiedostot silti uudelleen ja muuntaa äänen, kun laite sitä tarvitsee."
+      "value": "Kun asetus on pois, CouchNight ei koskaan koodaa videota uudelleen. Se pakkaa tiedostot silti uudelleen ja muuntaa äänen, kun laite sitä tarvitsee."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -71538,7 +72033,7 @@
     },
     {
       "type": 0,
-      "value": " pois päältä ja poistaa sen tallennetut tunnistetiedot. Tallennuksen jälkeen Silo näyttää, ottiko tämä palvelin muutoksen käyttöön; muut palvelimet voivat yhä käyttää vanhempia asetuksia."
+      "value": " pois päältä ja poistaa sen tallennetut tunnistetiedot. Tallennuksen jälkeen CouchNight näyttää, ottiko tämä palvelin muutoksen käyttöön; muut palvelimet voivat yhä käyttää vanhempia asetuksia."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -71910,7 +72405,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Korvaa URL-osoitteen tietokantanumeron. Jokainen samaa Redisiä jakava Silo-palvelin tarvitsee omansa."
+      "value": "Korvaa URL-osoitteen tietokantanumeron. Jokainen samaa Redisiä jakava CouchNight-palvelin tarvitsee omansa."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -74898,7 +75393,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Valitse, miten Silo valitsee palvelimen kullekin pyynnölle. Muutokset tallentuvat heti."
+      "value": "Valitse, miten CouchNight valitsee palvelimen kullekin pyynnölle. Muutokset tallentuvat heti."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -75022,7 +75517,7 @@
     },
     {
       "type": 0,
-      "value": " Silo käyttää Edistynyt-tilan sääntöjäsi, kunnes vaihdat tilaan Edistynyt tai poistat palvelimen."
+      "value": " CouchNight käyttää Edistynyt-tilan sääntöjäsi, kunnes vaihdat tilaan Edistynyt tai poistat palvelimen."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -75194,7 +75689,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja kaikki sitä käyttävät Autoscan-yhteydet menettävät yhteystietonsa."
+      "value": "CouchNight lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja kaikki sitä käyttävät Autoscan-yhteydet menettävät yhteystietonsa."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -75206,7 +75701,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja jaetut Autoscan-yhteydet menettävät yhteystietonsa. Tämä tyhjentää myös sarjojen ”Kaikki muu” -reitin, joten pyyntöjä, joihin mikään sääntö ei osu, ei reititetä, ennen kuin lisäät toisen palvelimen."
+              "value": "CouchNight lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja jaetut Autoscan-yhteydet menettävät yhteystietonsa. Tämä tyhjentää myös sarjojen ”Kaikki muu” -reitin, joten pyyntöjä, joihin mikään sääntö ei osu, ei reititetä, ennen kuin lisäät toisen palvelimen."
             }
           ]
         },
@@ -75214,7 +75709,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja jaetut Autoscan-yhteydet menettävät yhteystietonsa. Tämä tyhjentää myös elokuvien ”Kaikki muu” -reitin, joten pyyntöjä, joihin mikään sääntö ei osu, ei reititetä, ennen kuin lisäät toisen palvelimen."
+              "value": "CouchNight lakkaa lähettämästä pyyntöjä tälle palvelimelle, ja jaetut Autoscan-yhteydet menettävät yhteystietonsa. Tämä tyhjentää myös elokuvien ”Kaikki muu” -reitin, joten pyyntöjä, joihin mikään sääntö ei osu, ei reititetä, ennen kuin lisäät toisen palvelimen."
             }
           ]
         }
@@ -75250,7 +75745,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo lähettää hyväksytyt pyynnöt tänne reititysasetustesi perusteella."
+      "value": "CouchNight lähettää hyväksytyt pyynnöt tänne reititysasetustesi perusteella."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -76636,7 +77131,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Silon julkinen URL"
+      "value": "CouchNightin julkinen URL"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -76858,7 +77353,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Tarvitaan vain, kun useat Silo-palvelimet käyttävät samaa Meilisearchia."
+      "value": "Tarvitaan vain, kun useat CouchNight-palvelimet käyttävät samaa Meilisearchia."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -76906,7 +77401,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Tämän ottaminen käyttöön muuttaa indeksin muotoa. Kun tallennat ja käynnistät uudelleen, Silo rakentaa indeksin automaattisesti uudelleen. Avainsanahaku on käytettävissä uudelleenrakentamisen aikana."
+      "value": "Tämän ottaminen käyttöön muuttaa indeksin muotoa. Kun tallennat ja käynnistät uudelleen, CouchNight rakentaa indeksin automaattisesti uudelleen. Avainsanahaku on käytettävissä uudelleenrakentamisen aikana."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -77790,7 +78285,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silon salasanat ja rekisteröitymiset, kertakirjautuminen ja verkkokirjautuminen."
+      "value": "CouchNightin salasanat ja rekisteröitymiset, kertakirjautuminen ja verkkokirjautuminen."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -77904,7 +78399,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silon salasanat"
+      "value": "CouchNightin salasanat"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -78852,7 +79347,7 @@
     },
     {
       "type": 0,
-      "value": " uudet käyttäjät saavat Silo-tilin ensimmäisellä kirjautumiskerralla."
+      "value": " uudet käyttäjät saavat CouchNight-tilin ensimmäisellä kirjautumiskerralla."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -78936,7 +79431,7 @@
     },
     {
       "type": 0,
-      "value": " tekee henkilöstä Silon ylläpitäjän ja "
+      "value": " tekee henkilöstä CouchNightin ylläpitäjän ja "
     },
     {
       "type": 8,
@@ -78950,7 +79445,7 @@
     },
     {
       "type": 0,
-      "value": " tavallisen käyttäjän. Kuka tahansa, joka voi muokata käytäntöä, voi tehdä itsestään Silon ylläpitäjän. Myönnön poistaminen jättää roolit ennalleen; alenna ylläpitäjä myöntämällä "
+      "value": " tavallisen käyttäjän. Kuka tahansa, joka voi muokata käytäntöä, voi tehdä itsestään CouchNightin ylläpitäjän. Myönnön poistaminen jättää roolit ennalleen; alenna ylläpitäjä myöntämällä "
     },
     {
       "type": 8,
@@ -79148,7 +79643,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Tili, johon jokainen julkisen demon vierailija kirjautuu. Kun demotila on päällä, tämän tilin nimillä ja sen Silo-salasanalla tehtyjä epäonnistuneita kirjautumisia ei lasketa nimikohtaiseen rajaan, jonka kaikki vierailijat muuten jakaisivat. Osoitekohtaiset pyyntörajat eivät muutu. Jätä tyhjäksi, jos et halua nimetä tiliä."
+      "value": "Tili, johon jokainen julkisen demon vierailija kirjautuu. Kun demotila on päällä, tämän tilin nimillä ja sen CouchNight-salasanalla tehtyjä epäonnistuneita kirjautumisia ei lasketa nimikohtaiseen rajaan, jonka kaikki vierailijat muuten jakaisivat. Osoitekohtaiset pyyntörajat eivät muutu. Jätä tyhjäksi, jos et halua nimetä tiliä."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -79180,7 +79675,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Ensimmäisellä kirjautumiskerralla yhdistetään olemassa olevaan Silo-tiliin, jolla on sama sähköpostiosoite, kun palvelu merkitsee sen vahvistetuksi. Ylläpitäjä-, omistaja- ja hätätilejä ei koskaan yhdistetä."
+      "value": "Ensimmäisellä kirjautumiskerralla yhdistetään olemassa olevaan CouchNight-tiliin, jolla on sama sähköpostiosoite, kun palvelu merkitsee sen vahvistetuksi. Ylläpitäjä-, omistaja- ja hätätilejä ei koskaan yhdistetä."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -79192,13 +79687,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Kuka tahansa, joka hallitsee sähköpostiosoitetta palvelussasi, voi ottaa haltuunsa Silo-tilin, joka rekisteröi tai asetti osoitteen ensimmäisenä (Silo ei vahvista sähköpostiosoitteita). Yhdistäminen kirjaa kyseisen tilin ulos kaikkialta ja poistaa sen API-avaimet. Ota tämä käyttöön vain, jos palvelusi vahvistaa jokaisen sähköpostiosoitteen eivätkä käyttäjät voi muuttaa omaansa."
+      "value": "Kuka tahansa, joka hallitsee sähköpostiosoitetta palvelussasi, voi ottaa haltuunsa CouchNight-tilin, joka rekisteröi tai asetti osoitteen ensimmäisenä (CouchNight ei vahvista sähköpostiosoitteita). Yhdistäminen kirjaa kyseisen tilin ulos kaikkialta ja poistaa sen API-avaimet. Ota tämä käyttöön vain, jos palvelusi vahvistaa jokaisen sähköpostiosoitteen eivätkä käyttäjät voi muuttaa omaansa."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Ulkoinen kirjautuminen ei ole käytettävissä tällä palvelimella. Sisään voi kirjautua vain Silo-salasanoilla."
+      "value": "Ulkoinen kirjautuminen ei ole käytettävissä tällä palvelimella. Sisään voi kirjautua vain CouchNight-salasanoilla."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -79344,7 +79839,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo-salasanat"
+      "value": "CouchNight-salasanat"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -79492,7 +79987,7 @@
     },
     {
       "type": 0,
-      "value": " vahvistaa jonkin näistä sähköpostiosoitteista kirjautumisen yhteydessä, Silo yhdistää henkilön hänen tiliinsä."
+      "value": " vahvistaa jonkin näistä sähköpostiosoitteista kirjautumisen yhteydessä, CouchNight yhdistää henkilön hänen tiliinsä."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -79650,7 +80145,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Luo automaattisesti Silo-tilin, kun henkilö kirjautuu ensimmäisen kerran palvelusi kautta. Kun asetus on pois päältä, vain jo yhdistetyt Silo-tilit voivat kirjautua sisään."
+      "value": "Luo automaattisesti CouchNight-tilin, kun henkilö kirjautuu ensimmäisen kerran palvelusi kautta. Kun asetus on pois päältä, vain jo yhdistetyt CouchNight-tilit voivat kirjautua sisään."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -79712,7 +80207,7 @@
     },
     {
       "type": 0,
-      "value": " käyttävät eivät voi kirjautua sisään, ennen kuin otat sen takaisin käyttöön. Heidän Silo-tilinsä ja yhteytensä palveluun "
+      "value": " käyttävät eivät voi kirjautua sisään, ennen kuin otat sen takaisin käyttöön. Heidän CouchNight-tilinsä ja yhteytensä palveluun "
     },
     {
       "type": 1,
@@ -79734,7 +80229,7 @@
     },
     {
       "type": 0,
-      "value": " on taas käytössä. Silo-tilit ja niiden yhteydet palveluun "
+      "value": " on taas käytössä. CouchNight-tilit ja niiden yhteydet palveluun "
     },
     {
       "type": 1,
@@ -79766,7 +80261,7 @@
     },
     {
       "type": 0,
-      "value": " on pois käytöstä. Sisään voi kirjautua vain Silo-salasanoilla."
+      "value": " on pois käytöstä. Sisään voi kirjautua vain CouchNight-salasanoilla."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -79988,13 +80483,13 @@
     },
     {
       "type": 0,
-      "value": " on käytössä. Poista se käytöstä, jos haluat kirjautua sisään vain Silo-salasanoilla."
+      "value": " on käytössä. Poista se käytöstä, jos haluat kirjautua sisään vain CouchNight-salasanoilla."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Mikään kirjautumispalvelu ei ole käytössä, joten käyttäjät kirjautuvat sisään Silo-salasanoilla. Valitse palvelu yltä, jotta voit määrittää sen."
+      "value": "Mikään kirjautumispalvelu ei ole käytössä, joten käyttäjät kirjautuvat sisään CouchNight-salasanoilla. Valitse palvelu yltä, jotta voit määrittää sen."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -80014,7 +80509,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Luo Silolle luottamuksellinen asiakas ja lisää siihen tämä uudelleenohjaus-URI."
+      "value": "Luo CouchNightille luottamuksellinen asiakas ja lisää siihen tämä uudelleenohjaus-URI."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -80076,7 +80571,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Rekisteröi Silo tunnistautumispalveluusi"
+      "value": "Rekisteröi CouchNight tunnistautumispalveluusi"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -80136,7 +80631,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Vain Silon salasanat."
+      "value": "Vain CouchNightin salasanat."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -80258,7 +80753,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Anna käyttäjänimi esikatsellaksesi kyseisen henkilön ryhmiä ja Silo-roolia. Salasanaa ei tarvita."
+      "value": "Anna käyttäjänimi esikatsellaksesi kyseisen henkilön ryhmiä ja CouchNight-roolia. Salasanaa ei tarvita."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -80462,7 +80957,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Mihin Silo tallentaa kuvat, tekstitykset ja muut kirjaston tiedostot."
+      "value": "Mihin CouchNight tallentaa kuvat, tekstitykset ja muut kirjaston tiedostot."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -80522,7 +81017,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo tarkistaa ja kopioi valitsemasi tiedostot ennen vaihtoa. Jos julkinen tallennustila muuttuu, kirjaston kuvituslinkit päivittyvät taustalla uudelleenkäynnistyksen jälkeen. Vanhaa tallennustilaa ei koskaan poisteta automaattisesti."
+      "value": "CouchNight tarkistaa ja kopioi valitsemasi tiedostot ennen vaihtoa. Jos julkinen tallennustila muuttuu, kirjaston kuvituslinkit päivittyvät taustalla uudelleenkäynnistyksen jälkeen. Vanhaa tallennustilaa ei koskaan poisteta automaattisesti."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -80754,7 +81249,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Uudet tallennustilan asetukset on tallennettu, mutta Silo ei voinut käynnistyä uudelleen automaattisesti. Ota uusi tallennustila käyttöön käynnistämällä palvelin uudelleen."
+      "value": "Uudet tallennustilan asetukset on tallennettu, mutta CouchNight ei voinut käynnistyä uudelleen automaattisesti. Ota uusi tallennustila käyttöön käynnistämällä palvelin uudelleen."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -81132,25 +81627,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Tallentaminen avaa tallennustilan siirron. Voit aloittaa alusta tai kopioida profiilikuvat, diagnostiikkapaketit ja luettelotöiden tiedostot; Silo tarkistaa molemmat sijainnit ennen vaihtoa."
+      "value": "Tallentaminen avaa tallennustilan siirron. Voit aloittaa alusta tai kopioida profiilikuvat, diagnostiikkapaketit ja luettelotöiden tiedostot; CouchNight tarkistaa molemmat sijainnit ennen vaihtoa."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Tallentaminen avaa tallennustilan siirron. Voit aloittaa alusta tai kopioida tiedostot nykyisestä S3-sijainnistasi; Silo tarkistaa molemmat sijainnit ennen vaihtoa."
+      "value": "Tallentaminen avaa tallennustilan siirron. Voit aloittaa alusta tai kopioida tiedostot nykyisestä S3-sijainnistasi; CouchNight tarkistaa molemmat sijainnit ennen vaihtoa."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo lukitsee määritetyn yksityisen bucketin käynnistyksen yhteydessä. Valitse se ennen profiilikuvien, diagnostiikkapakettien tai luettelotöiden tiedostojen tallentamista; sen muuttaminen myöhemmin vaatii tallennustilan siirron."
+      "value": "CouchNight lukitsee määritetyn yksityisen bucketin käynnistyksen yhteydessä. Valitse se ennen profiilikuvien, diagnostiikkapakettien tai luettelotöiden tiedostojen tallentamista; sen muuttaminen myöhemmin vaatii tallennustilan siirron."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Tämä sijainti lukittuu, kun Silo tallentaa ensimmäisen kuvituksen. Lähetettyjä julisteita, kokoelmien kuvitusta ja brändäyskuvia ei voi ladata uudelleen, joten valitse bucket ennen skannausta."
+      "value": "Tämä sijainti lukittuu, kun CouchNight tallentaa ensimmäisen kuvituksen. Lähetettyjä julisteita, kokoelmien kuvitusta ja brändäyskuvia ei voi ladata uudelleen, joten valitse bucket ennen skannausta."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -83340,7 +83835,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Lukee uudelleen otsaketiedot MKV-tiedostoista, joissa on ASS-tekstitys ja jotka on skannattu ennen kuin Silo jätti upotetut fontit pois bittinopeudesta, jotta niitä ei transkoodata sellaisen bittinopeuden takia, jota ne eivät suoratoistossa käytä."
+      "value": "Lukee uudelleen otsaketiedot MKV-tiedostoista, joissa on ASS-tekstitys ja jotka on skannattu ennen kuin CouchNight jätti upotetut fontit pois bittinopeudesta, jotta niitä ei transkoodata sellaisen bittinopeuden takia, jota ne eivät suoratoistossa käytä."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -83364,7 +83859,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Lukee kerran tiedostoa kohden ensimmäisen ruudun HDR-videoista, jotka on skannattu ennen kuin Silo tunnisti HDR10+:n, jotta HDR10+-tiedostot merkitään HDR10+:ksi eikä HDR10:ksi."
+      "value": "Lukee kerran tiedostoa kohden ensimmäisen ruudun HDR-videoista, jotka on skannattu ennen kuin CouchNight tunnisti HDR10+:n, jotta HDR10+-tiedostot merkitään HDR10+:ksi eikä HDR10:ksi."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -83376,7 +83871,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Lukee kerran tiedostoa kohden raitaluettelon MKV-tiedostoista, joissa on tekstimuotoinen tekstitys ja jotka on skannattu ennen kuin Silo tallensi tekstitysraitojen numerot, jotta sovellukset voivat näyttää upotetut tekstitykset ilman palvelimella tehtävää purkua."
+      "value": "Lukee kerran tiedostoa kohden raitaluettelon MKV-tiedostoista, joissa on tekstimuotoinen tekstitys ja jotka on skannattu ennen kuin CouchNight tallensi tekstitysraitojen numerot, jotta sovellukset voivat näyttää upotetut tekstitykset ilman palvelimella tehtävää purkua."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -83784,7 +84279,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Tarkistaa hyväksytyt ja aktiiviset mediapyynnöt Radarria, Sonarria ja Silon katalogia vasten"
+      "value": "Tarkistaa hyväksytyt ja aktiiviset mediapyynnöt Radarria, Sonarria ja CouchNightin katalogia vasten"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -86417,6 +86912,234 @@
     {
       "type": 1,
       "value": "count"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei voi kirjautua käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tilille. Jos laite oli käyttäjän oma, hän lisää sen uudelleen CouchNight-sovelluksessa."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Poista avain"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Jo kirjautuneet laitteet toimivat edelleen, kunnes poistat ne. Tällä avaimella ei voi enää lisätä uusia laitteita, ja sen lisäämät vielä odottavat laitteet hylätään. Käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight-sovellus luo uuden avaimen, kun hän seuraavan kerran lisää laitteen kirjautuneena."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Poistetaanko käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tiliavain?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Laitteen "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " poistaminen kirjaa sen heti ulos käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tililtä ja mitätöi sen avaimen: laite ei voi enää kirjautua sillä. Jotta laitetta voi käyttää uudelleen, käyttäjä "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " lisää sen uudelleen CouchNight-sovelluksessa."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei voi käyttää tätä hyväksyntää kirjautuakseen käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tilille."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Laitteet ja sovellukset, jotka kirjautuvat käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tilille CouchNight-sovelluksella ilman salasanaa."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Mikään laite ei käytä CouchNight-sovellusta tällä tilillä."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Laitteiden lataaminen epäonnistui."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksella kirjautuminen on poistettu käytöstä tällä palvelimella, joten nämä laitteet eivät voi kirjautua. Voit silti poistaa ne."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Vain palvelimen omistaja voi muuttaa toisen ylläpitäjän tai omistajan laitteita."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovellus lisää käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " uudet laitteet tällä avaimella. Luotu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Ei tiliavainta. Käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight-sovellus luo avaimen, kun hän seuraavan kerran lisää laitteen kirjautuneena."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Poista tiliavain"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Tiliavain poistettu"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Kirjautumiset, jotka käyttäjä "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " on hyväksynyt laitteelle, joka ei ole vielä muodostanut yhteyttä."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Ylläpitäjän tilin uusi laite odottaa, kunnes käyttäjä "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " hyväksyy sen laitteelta, jolla hän on kirjautuneena. Voit hylätä sen täällä."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Odottaa hyväksyntää"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -89975,6 +90698,12 @@
       "value": "Tili on saavuttanut profiilien enimmäismäärän"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Muutettu täällä"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -90176,6 +90905,676 @@
     {
       "type": 0,
       "value": "Tallenna PIN-koodi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Salli uudelleen"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Salli profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " palata tälle palvelimelle"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Käyttäjän sovellus voi lisätä profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " takaisin seuraavan synkronoinnin yhteydessä uutena profiilina ilman sen historiaa tällä palvelimella, jos sovelluksen profiileissa on yhä profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ja tälle tilille mahtuu vielä yksi profiili."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Sallitaanko profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " uudelleen?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Muutos oli jo tyhjennetty, tai "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " muutti sitä uudelleen. Luettelo on ajan tasalla."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Muutettu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " (muuttaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Tätä muutosta päivitettiin sen jälkeen, kun avasit sen, joten mitään ei tyhjennetty. Lue se uudelleen luettelosta ja tyhjennä se sitten, jos haluat yhä."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Profiilit muuttuivat toiminnon aikana, joten mitään ei muutettu. Luettelo on ajan tasalla; yritä uudelleen, jos haluat yhä."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Tyhjennä"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Tyhjennä ja poista PIN-koodi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Tyhjennä kentän "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " muutos profiilissa "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Muutoksen tyhjentäminen epäonnistui."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "Profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " asetus "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " palaa arvoon, jonka profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " nyt perii, kuten käyttäjän sovellus pyytää. Sovelluksen muutokset koskevat sitä taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "Kenttä "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " pysyy ennallaan, kunnes käyttäjän sovellus seuraavan kerran lähettää sen. Sen jälkeen sovelluksen muutokset koskevat sitä taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " palaa heti käyttäjän sovelluksesta tulevaan arvoon, ja sovelluksen muutokset koskevat sitä taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "Profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " kenttä "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " palaa heti arvoon "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", joka tulee käyttäjän sovelluksesta. Sovelluksen muutokset koskevat sitä taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " säilyttää asettamasi PIN-koodin, kunnes käyttäjän sovellus seuraavan kerran lähettää PIN-koodin. Sen jälkeen sovelluksen muutokset koskevat sitä taas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Käyttäjän sovellus lähettää profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ilman PIN-koodia, joten tyhjentäminen poistaa asettamasi PIN-koodin heti. Kuka tahansa tämän tilin käyttäjä voi sen jälkeen avata profiilin "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ilman PIN-koodia."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Tyhjennetäänkö kentän "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " muutos profiilissa "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "poistettu tili"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Nämä profiilit tulevat käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " sovelluksesta. Täällä tekemäsi muutos säilyy tällä palvelimella, kunnes tyhjennät sen. Se ei ole lukitus: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " voi myös muuttaa saman asian täällä."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Kuittaa"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Kuittaa huomautus kentästä "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " profiilissa "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Huomautuksen kuittaaminen epäonnistui."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Lasten profiili"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Ikäraja"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Sisältöluokituksen raja"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Nimi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Kuva"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Pyynnöt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Ikäraja pakollinen"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Poistettu tältä palvelimelta "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " (poistaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "). Käyttäjän sovellus ei lisää sitä takaisin, ennen kuin sallit sen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Tällä palvelimella tehtyjen muutosten lataaminen epäonnistui."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Profiilia "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " ei voi palauttaa käyttäjän sovelluksen käyttämään nimeen "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", koska toisella profiililla täällä on jo tämä nimi. Nimeä ensin kyseinen profiili uudelleen ja tyhjennä tämä sitten uudelleen."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " voi palata, kun käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " sovellus seuraavan kerran synkronoi, jos sovelluksen profiileissa on se yhä."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "Profiili "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " voi palata, kun käyttäjän sovellus seuraavan kerran synkronoi, jos sovelluksen profiileissa on se yhä. Käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " puhelinta on pyydetty synkronoimaan."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Tyhjennetty. Muutos välittyy käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " sovellukseen seuraavan synkronoinnin yhteydessä."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Tyhjennetty. Käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " puhelinta on pyydetty synkronoimaan."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Poistettu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " (poistaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Tämä korvasi asettamasi arvon."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Asetettu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " (asettaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 0,
+      "value": "Muutettu "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " (muuttaja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "); asettamasi arvo ei ole enää voimassa."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Muutettu tällä palvelimella"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (peritty)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Ei kuvaa"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Ei rajaa"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Pois"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Päällä"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Mukautettu kuva"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Ei PIN-koodia"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN-koodi asetettu"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Sallittu"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Estetty"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -90782,7 +92181,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Hallitse Silon käyttäjien käyttöoikeuksia, oletuksia ja kutsuprosessia."
+      "value": "Hallitse CouchNightin käyttäjien käyttöoikeuksia, oletuksia ja kutsuprosessia."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -91146,7 +92545,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Aseta Silon julkinen URL-osoite, jotta voit luoda palautuslinkkejä. "
+      "value": "Aseta CouchNightin julkinen URL-osoite, jotta voit luoda palautuslinkkejä. "
     },
     {
       "type": 8,
@@ -91300,7 +92699,7 @@
     },
     {
       "type": 0,
-      "value": " ei voi nyt kirjautua sisään Silo-salasanalla. Salasanan asettaminen ottaa salasanalla kirjautumisen taas käyttöön tälle tilille. Yhdistetty kirjautumispalvelu toimii edelleen."
+      "value": " ei voi nyt kirjautua sisään CouchNight-salasanalla. Salasanan asettaminen ottaa salasanalla kirjautumisen taas käyttöön tälle tilille. Yhdistetty kirjautumispalvelu toimii edelleen."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -91310,7 +92709,7 @@
     },
     {
       "type": 0,
-      "value": " ei voi nyt kirjautua sisään Silo-salasanalla. Salasanan asettaminen ottaa salasanalla kirjautumisen taas käyttöön tälle tilille. Yhdistetty kirjautumispalvelu toimii edelleen. Salasanalla kirjautuminen on poistettu käytöstä palvelimelta, joten salasana toimii vasta, kun se otetaan taas käyttöön kohdassa Asetukset → Kirjautuminen."
+      "value": " ei voi nyt kirjautua sisään CouchNight-salasanalla. Salasanan asettaminen ottaa salasanalla kirjautumisen taas käyttöön tälle tilille. Yhdistetty kirjautumispalvelu toimii edelleen. Salasanalla kirjautuminen on poistettu käytöstä palvelimelta, joten salasana toimii vasta, kun se otetaan taas käyttöön kohdassa Asetukset → Kirjautuminen."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -91423,6 +92822,144 @@
     {
       "type": 0,
       "value": "Aseta salasana"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Luo kirjautumislinkki"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Kaikki laitteet kadonneet"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Kertakäyttöinen linkki käyttäjälle "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", jos hän on kadottanut kaikki laitteensa. Linkki avaa sivun, joka antaa hänelle koodin CouchNight-sovellusta varten tai jolla hän voi valita salasanan. Linkki toimii 24 tuntia, ja uusi linkki korvaa edellisen."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Lähetä sähköpostilla"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Luo linkki, kopioi se ja lähetä se itse, tai lähetä se sähköpostilla osoitteeseen "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Luo linkki, kopioi se ja lähetä se itse. Tällä tilillä ei ole sähköpostiosoitetta, johon sen voisi lähettää."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Luo linkki, kopioi se ja lähetä se itse. Määritä sähköposti kohdassa Asetukset, jotta voit lähettää sen täältä."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Linkki lähetettiin osoitteeseen "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Se vanhenee "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Sähköpostipalvelin ei vahvistanut toimitusta. Alla oleva linkki toimii silti: kopioi se ja lähetä se muulla tavalla."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Kirjautumislinkin luominen epäonnistui."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Lähetä tämä linkki vain käyttäjälle "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Kuka tahansa, jolla linkki on, voi kirjautua tälle tilille, kunnes linkki on käytetty tai se vanhenee "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Paikallinen salasanalla kirjautuminen on poistettu käytöstä tällä palvelimella, joten kirjautumislinkki ohittaisi palvelimen kirjautumispalvelun. Pyydä käyttäjää "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kirjautumaan sisään kirjautumispalvelun kautta tämän palvelimen sivustolla ja käyttämään sitten tiliasetusten toimintoa Avaa CouchNightissa."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Kirjautumislinkki käyttäjälle "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -92406,7 +93943,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Tallennettu profiiliisi kaikkiin Silo-sovelluksiin"
+      "value": "Tallennettu profiiliisi kaikkiin CouchNight-sovelluksiin"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -92936,7 +94473,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Tämä pyyntö tulee Silo-sovelluksesta, joka lähetti toiston tähän tv:hen. Hyväksy se siinä sovelluksessa."
+      "value": "Tämä pyyntö tulee CouchNight-sovelluksesta, joka lähetti toiston tähän tv:hen. Hyväksy se siinä sovelluksessa."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -93074,13 +94611,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Tämä pyyntö hyväksyttiin Silo-sovelluksessa."
+      "value": "Tämä pyyntö hyväksyttiin CouchNight-sovelluksessa."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "Tv lopetti odottamisen. Lähetä toisto uudelleen Silo-sovelluksesta."
+      "value": "Tv lopetti odottamisen. Lähetä toisto uudelleen CouchNight-sovelluksesta."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -93092,7 +94629,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Tämä pyyntö vanheni. Lähetä toisto uudelleen Silo-sovelluksesta."
+      "value": "Tämä pyyntö vanheni. Lähetä toisto uudelleen CouchNight-sovelluksesta."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -93201,6 +94738,120 @@
     {
       "type": 0,
       "value": "Hyväksy kirjautuminen"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Koodi"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Koodi kopioitu"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kopioi koodi"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Koodin kopioiminen epäonnistui. Valitse se ja kopioi käsin."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Tämä koodi on vanhentunut."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight ei voinut luoda koodia. Yritä uudelleen."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Jatka tämän laitteen CouchNight-sovelluksessa valitsemalla Avaa CouchNight. Jos sovellusta ei ole asennettu, asenna se, palaa tähän välilehteen ja valitse Avaa CouchNight uudelleen."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Tämän palvelimen osoite on liian pitkä skannauskoodiin. Kirjoita palvelimen osoite ja koodi CouchNight-sovellukseen tai kopioi koodi ja liitä se sinne."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Avaa CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Hae uusi koodi"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Skannauskoodi CouchNight-sovellukselle"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Tälle palvelimelle ei voi näyttää skannauskoodia. Kirjoita palvelimen osoite ja koodi CouchNight-sovellukseen tai kopioi koodi ja liitä se sinne."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Skannaa tämä CouchNight-sovelluksen skannerilla tai kirjoita tai kopioi alla oleva palvelimen osoite ja koodi."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Palvelimen osoite"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Tämä koodi toimii kerran ja vanhenee muutaman minuutin kuluttua."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Avaa CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "Lisää tämä palvelin sen osoitteella puhelimesi tai tablettisi CouchNight-sovellukseen ja luo tilisi kirjoittamalla tämä koodi. Kuka tahansa, jolla on koodi, voi liittyä sinun sijastasi, joten älä jaa sitä."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Liity tällä koodilla"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Avaa sen sijaan siloserver.org-linkillä"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -93405,10 +95056,50 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Tilisi käyttää osoitetta "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Jatka"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Kun annat sähköpostiosoitteen, tämä palvelin voi lähettää sinulle kirjautumislinkin, jos kadotat laitteesi."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Eikö mitään tapahdu? Sovellusta ei ole asennettu – jatka alla."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 0,
+      "value": "Palvelin "
+    },
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " lisää käyttäjät kirjautumispalvelunsa kautta. Kirjaudu sisään sen kautta tällä sivustolla ja avaa sitten CouchNight tilisi asetuksista."
     }
   ],
   "web.auth.invite.created": [
@@ -93437,6 +95128,18 @@
       "value": "Anna sähköpostiosoitteesi ja valitse salasana. Kirjaudut sisään sähköpostiosoitteellasi."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Liity puhelimesi tai tablettisi CouchNight-sovelluksella tai valitse salasana, jolla kirjaudut sisään."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "Sähköposti (valinnainen)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -93457,6 +95160,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Liity CouchNight-sovelluksella"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Liity sen sijaan CouchNight-sovelluksella"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -93557,6 +95272,30 @@
     {
       "type": 0,
       "value": "Kutsu ei ole käytettävissä"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Käytä sen sijaan salasanaa"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Jos käyttäjänimessä on @, sen on oltava alla antamasi sähköpostiosoite."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Valitse käyttäjänimi."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Käyttäjänimi on jo käytössä. Valitse toinen."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -93808,7 +95547,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automaattinen: tilit, joilla on Silo-salasana, kirjautuvat sillä, muut hakemiston kautta."
+      "value": "Automaattinen: tilit, joilla on CouchNight-salasana, kirjautuvat sillä, muut hakemiston kautta."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -94142,7 +95881,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Avaa Silo-sovelluksessa"
+      "value": "Avaa CouchNight-sovelluksessa"
     }
   ],
   "web.auth.password": [
@@ -94509,6 +96248,126 @@
     {
       "type": 0,
       "value": "Kirjaudu sisään"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Takaisin koodiin"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Saat uuden koodin pyytämällä tämän palvelimen ylläpitäjältä uutta linkkiä."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Kirjautumislinkki"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight ei voinut avata tätä linkkiä. Yritä uudelleen."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Linkki toimii kerran, ja koodi on voimassa muutaman minuutin. Asenna ensin CouchNight-sovellus puhelimeesi tai tablettiisi ja valitse sitten Jatka."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Ylläpitäjä lähetti sinulle tämän linkin, jotta voit kirjautua uudelleen sisään. Jatka saadaksesi koodin CouchNight-sovellukseen tai valitaksesi salasanan."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Pidä tämä sivu auki, kunnes olet valmis. Linkki on käytetty, joten jos lataat sivun uudelleen tai poistut, menetät sen, mitä linkki antoi."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Poistu"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Linkki on käytetty. Jos poistut, CouchNight-sovelluksen koodi ja mahdollisuus asettaa salasana menetetään, ja tarvitset uuden linkin."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Poistutaanko tältä sivulta?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Tämä on ylläpitäjän tili, joten tällä linkillä voi vain asettaa salasanan. Aseta salasana, kirjaudu sisään tämän palvelimen sivustolla ja avaa sitten CouchNight-sovellus siellä tilisi asetuksista."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovellus ei voi juuri nyt kirjautua sisään tällä palvelimella, joten tällä linkillä voi vain asettaa salasanan."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Tallentaminen kirjaa tämän tilin ulos kaikilla laitteilla. CouchNight-sovelluksella kirjautuneet laitteet kirjautuvat takaisin sisään itsestään."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Salasanasi on tallennettu. Kirjaudu sisään sillä."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Kadonneet laitteet, jotka käyttivät CouchNight-sovellusta, voivat yhä kirjautua sisään, kunnes poistat ne. Kun olet kirjautunut sisään, poista ne laitteistasi tilisi asetuksissa."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Valitse salasana"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Tämä palvelin kirjaa käyttäjät sisään kirjautumispalvelunsa kautta, joten tämä linkki ei toimi. Kirjaudu sen sijaan sisään palvelun kautta."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Aseta sen sijaan salasana"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Palaa tilillesi"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Tämä linkki on jo käytetty, korvattu uudemmalla tai vanhentunut. Pyydä tämän palvelimen ylläpitäjältä uusi linkki."
     }
   ],
   "web.auth.signup.closed": [
@@ -108525,7 +110384,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo allekirjoittaa webhookit tällä salaisuudella, jotta palvelusi voi varmentaa ne. Tallenna se nyt – se näytetään vain kerran, mutta voit vaihtaa sen, jos se katoaa."
+      "value": "CouchNight allekirjoittaa webhookit tällä salaisuudella, jotta palvelusi voi varmentaa ne. Tallenna se nyt – se näytetään vain kerran, mutta voit vaihtaa sen, jos se katoaa."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -115587,7 +117446,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silon suositukset"
+      "value": "CouchNightin suositukset"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -116037,7 +117896,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Lataa asettelu, joka on viety toisesta profiilista tai toiselta Silo-palvelimelta. Näet muutokset ennen kuin mitään tallennetaan."
+      "value": "Lataa asettelu, joka on viety toisesta profiilista tai toiselta CouchNight-palvelimelta. Näet muutokset ennen kuin mitään tallennetaan."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -116339,7 +118198,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Tämä vienti on peräisin Silon uudemmasta versiosta."
+      "value": "Tämä vienti on peräisin CouchNightin uudemmasta versiosta."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -116351,7 +118210,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Tämä ei ole Silon etusivun asettelun vienti."
+      "value": "Tämä ei ole CouchNightin etusivun asettelun vienti."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -116703,7 +118562,7 @@
     },
     {
       "type": 0,
-      "value": " kaikilta. Jos Silo loi kokoelman vain tätä riviä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
+      "value": " kaikilta. Jos CouchNight loi kokoelman vain tätä riviä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -116769,7 +118628,7 @@
             },
             {
               "type": 0,
-              "value": " kaikilta. Jos Silo loi kokoelman vain tätä riviä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
+              "value": " kaikilta. Jos CouchNight loi kokoelman vain tätä riviä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
             }
           ]
         },
@@ -116785,7 +118644,7 @@
             },
             {
               "type": 0,
-              "value": " kaikilta. Jos Silo loi kokoelman vain jotakin niistä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
+              "value": " kaikilta. Jos CouchNight loi kokoelman vain jotakin niistä varten, se poistaa myös kokoelman, kun mikään muu ei käytä sitä."
             }
           ]
         }
@@ -120010,7 +121869,7 @@
     },
     {
       "type": 0,
-      "value": ") palautetaan Silon oletusriveihin, ja niiden kokoelmarivit poistetaan."
+      "value": ") palautetaan CouchNightin oletusriveihin, ja niiden kokoelmarivit poistetaan."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -120024,7 +121883,7 @@
     },
     {
       "type": 0,
-      "value": ") palautetaan Silon oletusriveihin, ja niiden kokoelmarivit poistetaan. Etusivu ei muutu."
+      "value": ") palautetaan CouchNightin oletusriveihin, ja niiden kokoelmarivit poistetaan. Etusivu ei muutu."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -120044,7 +121903,7 @@
     },
     {
       "type": 0,
-      "value": " sivut palautetaan Silon oletusriveihin."
+      "value": " sivut palautetaan CouchNightin oletusriveihin."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -120102,7 +121961,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Etusivu palautuu riveihin, joilla Silo aloittaa."
+              "value": "Etusivu palautuu riveihin, joilla CouchNight aloittaa."
             }
           ]
         },
@@ -120118,7 +121977,7 @@
             },
             {
               "type": 0,
-              "value": " sivu palautuu riveihin, joilla Silo aloittaa."
+              "value": " sivu palautuu riveihin, joilla CouchNight aloittaa."
             }
           ]
         },
@@ -120126,7 +121985,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Etusivu ja kaikki kirjastosivut palautuvat riveihin, joilla Silo aloittaa."
+              "value": "Etusivu ja kaikki kirjastosivut palautuvat riveihin, joilla CouchNight aloittaa."
             }
           ]
         },
@@ -120134,7 +121993,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Kaikki kirjastosivut palautuvat riveihin, joilla Silo aloittaa."
+              "value": "Kaikki kirjastosivut palautuvat riveihin, joilla CouchNight aloittaa."
             }
           ]
         }
@@ -120397,7 +122256,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rivi korvataan Silon oletusriveillä."
+                      "value": " rivi korvataan CouchNightin oletusriveillä."
                     }
                   ]
                 },
@@ -120412,7 +122271,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " riviä korvataan Silon oletusriveillä."
+                      "value": " riviä korvataan CouchNightin oletusriveillä."
                     }
                   ]
                 }
@@ -120447,7 +122306,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rivi korvataan Silon oletusriveillä."
+                      "value": " rivi korvataan CouchNightin oletusriveillä."
                     }
                   ]
                 },
@@ -120470,7 +122329,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " riviä korvataan Silon oletusriveillä."
+                      "value": " riviä korvataan CouchNightin oletusriveillä."
                     }
                   ]
                 }
@@ -120492,7 +122351,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Etusivu saa Silon oletusrivit."
+              "value": "Etusivu saa CouchNightin oletusrivit."
             }
           ]
         },
@@ -120508,7 +122367,7 @@
             },
             {
               "type": 0,
-              "value": " sivu saa Silon oletusrivit."
+              "value": " sivu saa CouchNightin oletusrivit."
             }
           ]
         }
@@ -127156,7 +129015,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo ei voi muuntaa tätä tiedostoa muotoon, jota tämä laite voi toistaa."
+      "value": "CouchNight ei voi muuntaa tätä tiedostoa muotoon, jota tämä laite voi toistaa."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -127252,7 +129111,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo ei löytänyt tapaa toistaa tätä tiedostoa tällä laitteella. Kokeile toista versiota, jos sellainen on saatavilla."
+      "value": "CouchNight ei löytänyt tapaa toistaa tätä tiedostoa tällä laitteella. Kokeile toista versiota, jos sellainen on saatavilla."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -127340,13 +129199,13 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo ei voinut aloittaa toistoa juuri nyt. Yritä uudelleen."
+      "value": "CouchNight ei voinut aloittaa toistoa juuri nyt. Yritä uudelleen."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo ei voinut päivittää toistoa juuri nyt. Yritä uudelleen."
+      "value": "CouchNight ei voinut päivittää toistoa juuri nyt. Yritä uudelleen."
     }
   ],
   "web.player.error.serverUnreachable": [
@@ -127370,7 +129229,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo ei vielä tiedä tästä tiedostosta tarpeeksi toiston suunnitteluun. Yritä uudelleen, kun skannaus on valmis."
+      "value": "CouchNight ei vielä tiedä tästä tiedostosta tarpeeksi toiston suunnitteluun. Yritä uudelleen, kun skannaus on valmis."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -127394,7 +129253,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo ei voinut lukea tätä tiedostoa. Se näyttää olevan tyhjä tai vioittunut. Korvaa tiedosto ja skannaa sitten kirjasto uudelleen."
+      "value": "CouchNight ei voinut lukea tätä tiedostoa. Se näyttää olevan tyhjä tai vioittunut. Korvaa tiedosto ja skannaa sitten kirjasto uudelleen."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -127418,7 +129277,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo ei voinut valmistella valittua tekstitystä tälle laitteelle. Kokeile toista raitaa."
+      "value": "CouchNight ei voinut valmistella valittua tekstitystä tälle laitteelle. Kokeile toista raitaa."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -128872,7 +130731,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo ei voinut lukea tätä tiedostoa. Se vaikuttaa tyhjältä tai vioittuneelta."
+      "value": "CouchNight ei voinut lukea tätä tiedostoa. Se vaikuttaa tyhjältä tai vioittuneelta."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -129156,7 +131015,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo ei voinut aloittaa toistoa."
+      "value": "CouchNight ei voinut aloittaa toistoa."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -132516,7 +134375,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silossa tai latausautomaatiossa tapahtui virhe. Voit poistaa sen, jos mitään ei toimitettu."
+      "value": "CouchNightissa tai latausautomaatiossa tapahtui virhe. Voit poistaa sen, jos mitään ei toimitettu."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -133986,7 +135845,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Muiden selainten ja sovellusten on kirjauduttava uudelleen sisään uudella salasanalla. Tämä selain pysyy kirjautuneena, ja API-avaimet toimivat edelleen."
+      "value": "Muut selaimet ja sovellukset kirjataan ulos. Tämä selain pysyy kirjautuneena, ja API-avaimet toimivat edelleen."
     }
   ],
   "web.settings.account.password.title": [
@@ -134084,7 +135943,7 @@
     },
     {
       "type": 0,
-      "value": " kautta. Kirjaudu sen jälkeen Silo-salasanallasi. Palvelin sallii tämän vain, jos tilisi voi yhä kirjautua muulla tavalla."
+      "value": " kautta. Kirjaudu sen jälkeen CouchNight-salasanallasi. Palvelin sallii tämän vain, jos tilisi voi yhä kirjautua muulla tavalla."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -134158,7 +136017,7 @@
     },
     {
       "type": 0,
-      "value": " on ainoa tapa kirjautua tiliisi, joten yhteyttä ei voi katkaista. Pyydä ylläpitäjää asettamaan sinulle ensin Silo-salasana."
+      "value": " on ainoa tapa kirjautua tiliisi, joten yhteyttä ei voi katkaista. Pyydä ylläpitäjää asettamaan sinulle ensin CouchNight-salasana."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -134186,7 +136045,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Tililläsi ei ole Silo-salasanaa, jolla tämän voisi vahvistaa. Pyydä ylläpitäjää yhdistämään palvelu puolestasi."
+      "value": "Tililläsi ei ole CouchNight-salasanaa, jolla tämän voisi vahvistaa. Pyydä ylläpitäjää yhdistämään palvelu puolestasi."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -134246,7 +136105,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Tämä ei ole nykyinen Silo-salasanasi."
+      "value": "Tämä ei ole nykyinen CouchNight-salasanasi."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -134294,7 +136153,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Vahvista Silo-salasanasi ja anna sitten palvelun "
+      "value": "Vahvista CouchNight-salasanasi ja anna sitten palvelun "
     },
     {
       "type": 1,
@@ -134310,13 +136169,13 @@
     },
     {
       "type": 0,
-      "value": " kautta Silo-salasanan sijaan."
+      "value": " kautta CouchNight-salasanan sijaan."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Vahvista Silo-salasanasi yhdistääksesi palvelun "
+      "value": "Vahvista CouchNight-salasanasi yhdistääksesi palvelun "
     },
     {
       "type": 1,
@@ -134332,13 +136191,13 @@
     },
     {
       "type": 0,
-      "value": " kautta Silo-salasanan sijaan."
+      "value": " kautta CouchNight-salasanan sijaan."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Vahvista Silo-salasanasi yhdistääksesi tällä laitteella palvelun "
+      "value": "Vahvista CouchNight-salasanasi yhdistääksesi tällä laitteella palvelun "
     },
     {
       "type": 1,
@@ -134362,13 +136221,13 @@
     },
     {
       "type": 0,
-      "value": " kautta Silo-salasanan sijaan."
+      "value": " kautta CouchNight-salasanan sijaan."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Vahvista Silo-salasanasi ja kirjaudu sitten sisään palvelussa "
+      "value": "Vahvista CouchNight-salasanasi ja kirjaudu sitten sisään palvelussa "
     },
     {
       "type": 1,
@@ -134384,7 +136243,7 @@
     },
     {
       "type": 0,
-      "value": " kautta Silo-salasanan sijaan."
+      "value": " kautta CouchNight-salasanan sijaan."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -134448,7 +136307,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo-salasana"
+      "value": "CouchNight-salasana"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -134786,7 +136645,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Avaimilla skriptit ja sovellukset voivat lukea ja päivittää Silo-tietojasi ilman salasanaasi."
+      "value": "Avaimilla skriptit ja sovellukset voivat lukea ja päivittää CouchNight-tietojasi ilman salasanaasi."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -134847,6 +136706,524 @@
     {
       "type": 0,
       "value": "Avaimen käyttö"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Muutoksen tekeminen epäonnistui. Yritä uudelleen."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Vain kotitalouden pääprofiili voi hyväksyä laitteen. Vaihda siihen, niin voit hyväksyä laitteen."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " hyväksytty"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Hyväksy laite"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " voi kirjautua sisään tilillesi CouchNight-sovelluksella, kunnes poistat sen. Hyväksy se vain, jos otit sen juuri käyttöön."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Hyväksytäänkö laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Hylkää laite"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei voi kirjautua sisään tilillesi. Jos laite oli sinun, lisää se uudelleen CouchNight-sovelluksessa."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Hylätäänkö laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Poista laite"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Laitteen "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " poistaminen kirjaa sen heti ulos ja lopettaa sen avaimen toiminnan: laite ei voi enää kirjautua sisään sillä. Jos haluat käyttää laitetta uudelleen, lisää se uudelleen CouchNight-sovelluksessa."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Poistetaanko laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Peru hyväksyntä"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " ei voi käyttää tätä hyväksyntää kirjautuakseen sisään tilillesi."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Perutaanko laitteen "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " hyväksyntä?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Tallennetaan…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " hylätty"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Laitteet ja sovellukset, jotka kirjautuvat sisään tilillesi CouchNight-sovelluksella ilman salasanaa."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Laitteet"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Tililläsi ei ole laitteita, jotka käyttävät CouchNight-sovellusta."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Laitteen poistaminen kirjaa sen ulos ja lopettaa sen avaimen toiminnan. Istunnon uloskirjaus ei poista laitetta: laite kirjautuu takaisin sisään avaimellaan."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Laitteidesi lataaminen epäonnistui."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Ladataan laitteita…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksella kirjautuminen on poissa käytöstä tällä palvelimella, joten nämä laitteet eivät voi kirjautua sisään eikä odottavia laitteita voi hyväksyä. Voit silti poistaa ne."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksesi lisää uudet laitteesi tällä avaimella. Otettu käyttöön "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Ei tiliavainta. CouchNight-sovelluksesi luo sellaisen, kun seuraavan kerran lisäät laitteen sisäänkirjautuneena."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Tiliavain"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Hyväksy tämä laite antamalla pääprofiilin PIN-koodi."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Kirjautumiset, jotka hyväksyit laitteelle, joka ei ole vielä muodostanut yhteyttä."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Etukäteen hyväksyttyjen kirjautumisten lataaminen epäonnistui."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Hyväksytty etukäteen"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Päivitä CouchNight-sovelluksen laitteet"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " poistettu"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Käyttäjän "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " sallima"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Hyväksy"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Hyväksy laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Hylkää"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Hylkää laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Osoitteesta "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Ei voi kirjautua sisään: sen kirjautumispalvelun tiliä ei ole enää linkitetty"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Muu sovellus"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovellus"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Viimeksi kirjautunut sisään "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Ei vielä kirjautunut sisään avaimellaan"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Hyväksytty etukäteen · vanhenee "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Tarkistettu kirjautumispalvelussa"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Poista"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Poista laite "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Lisätty palvelimen verkkosivun kertakäyttökoodilla"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Lisätty toisen laitteen CouchNight-sovelluksella"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Lisätty sisäänkirjautuneena"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Odottaa hyväksyntää "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    },
+    {
+      "type": 0,
+      "value": " asti"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Peru"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Peru laitteen "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " hyväksyntä"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksella kirjautuneet laitteet kirjautuvat takaisin sisään itsestään. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Poista laite"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": ", jos haluat estää sen."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksen laitteet"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovelluksella kirjautuminen ei ole käytettävissä tällä palvelimella, joten nämä laitteet eivät voi kirjautua sisään. Voit silti poistaa ne."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Uusi laite pyysi lupaa kirjautua sisään tilillesi CouchNight-sovelluksella. Hyväksy se vain, jos otit sen juuri käyttöön."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Odottaa hyväksyntääsi"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Hyväksyntä peruttu"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -135050,7 +137427,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo-sovellus tai -verkkosivusto"
+      "value": "CouchNight-sovellus tai -verkkosivusto"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -135144,7 +137521,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Jellyfin-sovelluksissa on vain kaksi kenttää, eivätkä ne koskaan kysy profiilia, joten profiilin nimi ja PIN-koodi lisätään tässä perään. Silon kirjautumisnäyttö hylkää tämän muodon."
+      "value": "Jellyfin-sovelluksissa on vain kaksi kenttää, eivätkä ne koskaan kysy profiilia, joten profiilin nimi ja PIN-koodi lisätään tässä perään. CouchNightin kirjautumisnäyttö hylkää tämän muodon."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -135178,19 +137555,19 @@
     },
     {
       "type": 0,
-      "value": ", ja valitse kirjautumisnäytössä Jatka käyttäjänä. Silo-salasanaa ei tarvitse kirjoittaa."
+      "value": ", ja valitse kirjautumisnäytössä Jatka käyttäjänä. CouchNight-salasanaa ei tarvitse kirjoittaa."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Tili kirjautuu ulkoisen palvelun kautta eikä Silo-salasanalla, ja yhteensopivuusrajapinta hyväksyy vain Silo-salasanoja. Käytä Silo-sovellusta tai kysy ylläpitäjältä tiliä, jolla voi kirjautua salasanalla."
+      "value": "Tili kirjautuu ulkoisen palvelun kautta eikä CouchNight-salasanalla, ja yhteensopivuusrajapinta hyväksyy vain CouchNight-salasanoja. Käytä CouchNight-sovellusta tai kysy ylläpitäjältä tiliä, jolla voi kirjautua salasanalla."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Ylläpitäjä on poistanut salasanakirjautumisen käytöstä tällä palvelimella, ja yhteensopivuusrajapinta hyväksyy vain Silo-salasanoja. Käytä sen sijaan Silo-sovellusta."
+      "value": "Ylläpitäjä on poistanut salasanakirjautumisen käytöstä tällä palvelimella, ja yhteensopivuusrajapinta hyväksyy vain CouchNight-salasanoja. Käytä sen sijaan CouchNight-sovellusta."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -135202,13 +137579,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Silon kirjautumisnäytöissä ei ole salasanakirjautumista, jota tili voisi käyttää, eikä tiliä ole yhdistetty kirjautumispalveluun. Yhdistä palvelu kohdassa Asetukset → Tili tai kysy ylläpitäjältä."
+      "value": "CouchNightin kirjautumisnäytöissä ei ole salasanakirjautumista, jota tili voisi käyttää, eikä tiliä ole yhdistetty kirjautumispalveluun. Yhdistä palvelu kohdassa Asetukset → Tili tai kysy ylläpitäjältä."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Salasanakirjautuminen on pois käytöstä tällä palvelimella, joten Silon sovellukset ja tv:t piilottavat salasanalomakkeen. Palautustilinä tämä tili voi silti käyttää salasanaansa tällä verkkosivustolla osoitteessa "
+      "value": "Salasanakirjautuminen on pois käytöstä tällä palvelimella, joten CouchNightin sovellukset ja tv:t piilottavat salasanalomakkeen. Palautustilinä tämä tili voi silti käyttää salasanaansa tällä verkkosivustolla osoitteessa "
     },
     {
       "type": 8,
@@ -135242,7 +137619,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Silon puhelinsovelluksissa ei ole tälle tilille kirjautumistapaa"
+      "value": "CouchNightin puhelinsovelluksissa ei ole tälle tilille kirjautumistapaa"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -135262,7 +137639,7 @@
     },
     {
       "type": 0,
-      "value": " salasanasi, ei Silo-salasana. Profiilin PIN-koodia kysytään erikseen sovelluksessa."
+      "value": " salasanasi, ei CouchNight-salasana. Profiilin PIN-koodia kysytään erikseen sovelluksessa."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -135340,7 +137717,7 @@
     },
     {
       "type": 0,
-      "value": " ja kirjaudu sisään siellä. Silo-salasanaa ei tarvitse kirjoittaa."
+      "value": " ja kirjaudu sisään siellä. CouchNight-salasanaa ei tarvitse kirjoittaa."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -135380,7 +137757,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Nämä tunnistetiedot eivät toimi Silon kirjautumisnäytössä."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Nämä tunnistetiedot eivät toimi CouchNightin kirjautumisnäytössä."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -135392,19 +137769,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo-sovellukset iPhonelle, Apple TV:lle, Androidille ja Android TV:lle sekä tämä verkkosivusto."
+      "value": "CouchNight-sovellukset iPhonelle, Apple TV:lle, Androidille ja Android TV:lle sekä tämä verkkosivusto."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo-sovellukset iPhonelle, Apple TV:lle, Androidille ja Android TV:lle sekä tämä verkkosivusto. Älä lisää #-merkkiä kumpaankaan kenttään tässä."
+      "value": "CouchNight-sovellukset iPhonelle, Apple TV:lle, Androidille ja Android TV:lle sekä tämä verkkosivusto. Älä lisää #-merkkiä kumpaankaan kenttään tässä."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Silon omille sovelluksille"
+      "value": "CouchNightin omille sovelluksille"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -135452,7 +137829,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Kirjoita se kokonaan ja lisää perään silti #PIN. Silo jakaa vain viimeisen #-merkin kohdalta."
+      "value": "Kirjoita se kokonaan ja lisää perään silti #PIN. CouchNight jakaa vain viimeisen #-merkin kohdalta."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -135514,7 +137891,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Käytit Silo-sovelluksen osoitetta"
+      "value": "Käytit CouchNight-sovelluksen osoitetta"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -135626,7 +138003,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Laitteen asetuksia ei voi muuttaa, ennen kuin Silo varmistaa, mitä asetuksia tämä palvelin tukee."
+      "value": "Laitteen asetuksia ei voi muuttaa, ennen kuin CouchNight varmistaa, mitä asetuksia tämä palvelin tukee."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -135814,7 +138191,7 @@
     },
     {
       "type": 0,
-      "value": " Tämä sivu näyttää, miten Silo on määritetty kullakin laitteella – ei sitä, mitä kukaan on katsonut. Katseluhistoria pysyy kunkin profiilin omana tietona."
+      "value": " Tämä sivu näyttää, miten CouchNight on määritetty kullakin laitteella – ei sitä, mitä kukaan on katsonut. Katseluhistoria pysyy kunkin profiilin omana tietona."
     }
   ],
   "web.settings.device.rename": [
@@ -137312,7 +139689,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Tuo katseluhistoria ulkoiselta mediapalvelimelta Silo-profiiliin."
+      "value": "Tuo katseluhistoria ulkoiselta mediapalvelimelta CouchNight-profiiliin."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -137860,7 +140237,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Julisteiden kokoa ja valikkoa voi muuttaa, kun palvelimellasi on uudempi Silo-versio."
+      "value": "Julisteiden kokoa ja valikkoa voi muuttaa, kun palvelimellasi on uudempi CouchNight-versio."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -138316,7 +140693,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Kirjautumistiedot Silo- ja Jellyfin-yhteensopiville sovelluksille."
+      "value": "Kirjautumistiedot CouchNight- ja Jellyfin-yhteensopiville sovelluksille."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -138944,7 +141321,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Koko tilille: Silo-botti lähettää yksityisviestejä, jotka kattavat kaikki tämän tilin profiilit. Sinun on oltava samalla Discord-palvelimella botin kanssa."
+      "value": "Koko tilille: CouchNight-botti lähettää yksityisviestejä, jotka kattavat kaikki tämän tilin profiilit. Sinun on oltava samalla Discord-palvelimella botin kanssa."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -139895,6 +142272,54 @@
     {
       "type": 0,
       "value": "Olet offline-tilassa, joten muutosta ei tallennettu"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Hae koodi CouchNight-sovellukselle"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Lisää tämä palvelin sen osoitteella puhelimesi tai tablettisi CouchNight-sovelluksessa ja kirjoita tämä koodi. Kuka tahansa, jolla on koodi, voi kirjautua sisään tälle tilille, joten älä jaa sitä."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Koodi CouchNight-sovellukselle"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Kirjaudu puhelimesi tai tablettisi CouchNight-sovellukseen tällä tilillä ilman salasanaa."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Ei voitu tarkistaa, voiko tämä selain hakea koodin CouchNight-sovellukselle."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Vain kotitalouden pääprofiili voi hakea koodin CouchNight-sovellukselle. Vaihda siihen ja yritä uudelleen."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Hae koodi CouchNight-sovellukselle antamalla pääprofiilin PIN-koodi."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight-sovellus"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -141278,7 +143703,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Rajoita, kuinka paljon kaistaa toisto saa käyttää. Kun valintana on ”Ei rajaa”, Silo valitsee bittinopeuden valitun resoluution mukaan."
+      "value": "Rajoita, kuinka paljon kaistaa toisto saa käyttää. Kun valintana on ”Ei rajaa”, CouchNight valitsee bittinopeuden valitun resoluution mukaan."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -141392,7 +143817,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Kuinka pitkälle kelaus taakse- ja eteenpäin siirtyy. Nämä kuuluvat aktiiviselle profiilille ja seuraavat sitä tuetuissa Silo-sovelluksissa."
+      "value": "Kuinka pitkälle kelaus taakse- ja eteenpäin siirtyy. Nämä kuuluvat aktiiviselle profiilille ja seuraavat sitä tuetuissa CouchNight-sovelluksissa."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -141522,13 +143947,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Käytettävissä, kun Silo on tarkistanut, mitä tämä palvelin tukee."
+      "value": "Käytettävissä, kun CouchNight on tarkistanut, mitä tämä palvelin tukee."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Ohita ”aiemmin tapahtunutta…” -kertaukset automaattisesti, kun Silo tunnistaa ne."
+      "value": "Ohita ”aiemmin tapahtunutta…” -kertaukset automaattisesti, kun CouchNight tunnistaa ne."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -142849,6 +145274,12 @@
       "value": "Kirjautunut sisään"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Tämä laite kirjautuu takaisin sisään itsestään"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -142931,6 +145362,24 @@
     {
       "type": 0,
       "value": "Asetukset"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Kirjaudu uudelleen sisään"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Kirjaudu uudelleen sisään hallitaksesi laitteitasi"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Hallitse laitteitasi CouchNight-sovelluksessa."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -143122,7 +145571,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Mitkä tekstitykset Silo valitsee tälle profiilille."
+      "value": "Mitkä tekstitykset CouchNight valitsee tälle profiilille."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -144628,7 +147077,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Järjestää Silon katselulistasi palvelun "
+      "value": "Järjestää CouchNightin katselulistasi palvelun "
     },
     {
       "type": 1,
@@ -144690,7 +147139,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Luo palvelukohtainen webhook-päätepiste ja valitse Silon oletusprofiili."
+      "value": "Luo palvelukohtainen webhook-päätepiste ja valitse CouchNightin oletusprofiili."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -145174,7 +147623,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Yhdistä jokainen ulkoinen käyttäjä Silo-profiiliin. Yhdistämättömät käyttäjät ohitetaan."
+      "value": "Yhdistä jokainen ulkoinen käyttäjä CouchNight-profiiliin. Yhdistämättömät käyttäjät ohitetaan."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -145422,7 +147871,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Synkronoi suosikit yhdistettyyn Silo-profiiliin."
+      "value": "Synkronoi suosikit yhdistettyyn CouchNight-profiiliin."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -145434,7 +147883,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo kirjaa vain loppuun katsomisen, ei keskeneräistä tilaa."
+      "value": "CouchNight kirjaa vain loppuun katsomisen, ei keskeneräistä tilaa."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -145708,7 +148157,7 @@
     },
     {
       "type": 0,
-      "value": " katsotuiksi tai katsomattomiksi merkittyjä kohteita varten. User Data Saved laukeaa myös toiston aikana; Silo ohittaa nämä lähetykset. Jätä "
+      "value": " katsotuiksi tai katsomattomiksi merkittyjä kohteita varten. User Data Saved laukeaa myös toiston aikana; CouchNight ohittaa nämä lähetykset. Jätä "
     },
     {
       "type": 8,
@@ -145722,7 +148171,7 @@
     },
     {
       "type": 0,
-      "value": " pois päältä — Silo ohittaa sen, ja se tuottaa runsaasti liikennettä."
+      "value": " pois päältä — CouchNight ohittaa sen, ja se tuottaa runsaasti liikennettä."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -145800,7 +148249,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex ei lähetä webhookia, kun joku merkitsee kohteen katsotuksi tai katsomattomaksi käsin, joten vain toisto välittyy Siloon."
+      "value": "Plex ei lähetä webhookia, kun joku merkitsee kohteen katsotuksi tai katsomattomaksi käsin, joten vain toisto välittyy CouchNightiin."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -145896,7 +148345,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Tämä tiedosto ei ole Silon profiilivienti, tai se on Silon uudemmasta versiosta."
+      "value": "Tämä tiedosto ei ole CouchNightin profiilivienti, tai se on CouchNightin uudemmasta versiosta."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -146116,13 +148565,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Silon omat iOS-, Android- ja tv-sovellukset toimivat suoraan. Silo voi vastata myös Jellyfinille tehdyille sovelluksille."
+      "value": "CouchNightin omat iOS-, Android- ja tv-sovellukset toimivat suoraan. CouchNight voi vastata myös Jellyfinille tehdyille sovelluksille."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin ja muut kirjautuvat sisään ja toistavat Silon yhteensopivuusrajapinnan kautta."
+      "value": "Infuse, Findroid, VidHub, Swiftfin ja muut kirjautuvat sisään ja toistavat CouchNightin yhteensopivuusrajapinnan kautta."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -146140,7 +148589,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Vain Silo-sovellukset"
+      "value": "Vain CouchNight-sovellukset"
     }
   ],
   "web.setup.connect.title": [
@@ -146158,7 +148607,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Lisää kirjasto ylläpidossa, kun olet valmis, niin Silo aloittaa skannauksen."
+      "value": "Lisää kirjasto ylläpidossa, kun olet valmis, niin CouchNight aloittaa skannauksen."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -146194,7 +148643,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Aloita Silon käyttö"
+      "value": "Aloita CouchNightin käyttö"
     }
   ],
   "web.setup.done.starting": [
@@ -146206,7 +148655,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo on valmis"
+      "value": "CouchNight on valmis"
     }
   ],
   "web.setup.features.downloads": [
@@ -146374,7 +148823,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo tallentaa merkinnät käytössä olevista palveluista, kuten TheIntroDB:stä. Tehtävä Synkronoi verkkomerkinnät hakee puuttuvat merkinnät ja päivittää tallennetut merkinnät oletuksena päivittäin klo 03.00 (palvelimen aikaa)."
+      "value": "CouchNight tallentaa merkinnät käytössä olevista palveluista, kuten TheIntroDB:stä. Tehtävä Synkronoi verkkomerkinnät hakee puuttuvat merkinnät ja päivittää tallennetut merkinnät oletuksena päivittäin klo 03.00 (palvelimen aikaa)."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -146440,7 +148889,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Poistaa kirjaston ja kaiken, mitä Silo on oppinut siitä. Levyllä oleviin tiedostoihisi ei kosketa."
+      "value": "Poistaa kirjaston ja kaiken, mitä CouchNight on oppinut siitä. Levyllä oleviin tiedostoihisi ei kosketa."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -146504,7 +148953,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Kerro Silolle, missä kansioissa tiedostosi ovat. Jokainen kirjasto sisältää yhdenlaista mediaa ja skannataan omalla aikataulullaan."
+      "value": "Kerro CouchNightille, missä kansioissa tiedostosi ovat. Jokainen kirjasto sisältää yhdenlaista mediaa ja skannataan omalla aikataulullaan."
     }
   ],
   "web.setup.library.listTitle": [
@@ -146686,7 +149135,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Kun laite ei pysty toistamaan tiedostoa sellaisenaan, Silo muuntaa sen lennossa. Näytönohjaimella se on kevyttä; ilman sitä muunnos tehdään suorittimella."
+      "value": "Kun laite ei pysty toistamaan tiedostoa sellaisenaan, CouchNight muuntaa sen lennossa. Näytönohjaimella se on kevyttä; ilman sitä muunnos tehdään suorittimella."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -146722,7 +149171,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Muuntaa HDR-videon SDR-muotoon näytöille, jotka eivät pysty näyttämään HDR:ää. Kukin tapa on sallittava, ennen kuin Silo käyttää sitä."
+      "value": "Muuntaa HDR-videon SDR-muotoon näytöille, jotka eivät pysty näyttämään HDR:ää. Kukin tapa on sallittava, ennen kuin CouchNight käyttää sitä."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -146754,7 +149203,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Kun asetus on Pois, videota ei koskaan koodata uudelleen. Silo pakkaa silti tiedostot uudelleen ja muuntaa äänen laitteille, jotka sitä tarvitsevat."
+      "value": "Kun asetus on Pois, videota ei koskaan koodata uudelleen. CouchNight pakkaa silti tiedostot uudelleen ja muuntaa äänen laitteille, jotka sitä tarvitsevat."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -146880,7 +149329,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo lukee asiakkaan todellisen osoitteen näiltä välityspalvelinten osoitealueilta. Jätä tyhjäksi, niin luotetaan vain yksityisiin verkkoihin."
+      "value": "CouchNight lukee asiakkaan todellisen osoitteen näiltä välityspalvelinten osoitealueilta. Jätä tyhjäksi, niin luotetaan vain yksityisiin verkkoihin."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -146898,7 +149347,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo käynnistyy uudelleen ottaakseen uuden tallennustilan käyttöön. Määritys jatkuu, kun Silo on taas käytettävissä."
+      "value": "CouchNight käynnistyy uudelleen ottaakseen uuden tallennustilan käyttöön. Määritys jatkuu, kun CouchNight on taas käytettävissä."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -146934,7 +149383,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Paikka, johon Silo tallentaa kuvitukset, tekstitykset ja muut kirjaston resurssit."
+      "value": "Paikka, johon CouchNight tallentaa kuvitukset, tekstitykset ja muut kirjaston resurssit."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -147090,7 +149539,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Lukittu: Silo kirjaa määritetyn yksityisen säilön käynnistyksen yhteydessä, vaikka se olisi tyhjä. Myös tallennetut kirjaston resurssit lukitsevat tämän sijainnin. Vaihda se kohdassa Ylläpito › Palvelin › Tallennustila."
+      "value": "Lukittu: CouchNight kirjaa määritetyn yksityisen säilön käynnistyksen yhteydessä, vaikka se olisi tyhjä. Myös tallennetut kirjaston resurssit lukitsevat tämän sijainnin. Vaihda se kohdassa Ylläpito › Palvelin › Tallennustila."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -147186,13 +149635,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo käynnistyy uudelleen itsestään vain, jos Docker, Kubernetes tai systemd on määritetty käynnistämään se uudelleen. Muussa tapauksessa käynnistä Silo itse uudelleen. Määritys jatkuu, kun Silo on taas käytettävissä."
+      "value": "CouchNight käynnistyy uudelleen itsestään vain, jos Docker, Kubernetes tai systemd on määritetty käynnistämään se uudelleen. Muussa tapauksessa käynnistä CouchNight itse uudelleen. Määritys jatkuu, kun CouchNight on taas käytettävissä."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo ei ole vielä käynnistynyt uudelleen"
+      "value": "CouchNight ei ole vielä käynnistynyt uudelleen"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -147320,7 +149769,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Kun tiedostossa ei ole tekstitystä halutulla kielellä, Silo voi hakea sen. Jokainen lähde vaatii oman ilmaisen tilin tai API-avaimen."
+      "value": "Kun tiedostossa ei ole tekstitystä halutulla kielellä, CouchNight voi hakea sen. Jokainen lähde vaatii oman ilmaisen tilin tai API-avaimen."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -148260,7 +150709,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Tässä videossa ei ole ääntä, jota Silo voi lukea."
+      "value": "Tässä videossa ei ole ääntä, jota CouchNight voi lukea."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -150642,7 +153091,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Avaa tämä kutsu Silo-sovelluksessa tai jatka selaimessa."
+      "value": "Avaa tämä kutsu CouchNight-sovelluksessa tai jatka selaimessa."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -150666,7 +153115,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Avaa Silo-sovelluksessa"
+      "value": "Avaa CouchNight-sovelluksessa"
     }
   ],
   "web.watchTogether.invite.title": [
