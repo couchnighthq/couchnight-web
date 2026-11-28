@@ -94,3 +94,17 @@ Unchanged on purpose:
 - `PUSH_RELAY_TITLE` "Silo Push Relay", `https://push.siloserver.org` and `PUSH_RELAY_SOURCE_URL` (Silo's own hosted service); `X-Silo-*` header names, `siloserver.org/cap/silo`, problem-type URLs, `silo-*` storage keys, code identifiers.
 - `src/lib/settingsContract.ts` — generated from the server's settings manifest; its English descriptions still say Silo but the UI shows the catalog strings (`settingsManifest.*`).
 
+
+## Branding pass (Silo artwork → CouchNight artwork)
+
+Contents replaced at the same paths (same size and colour mode); sources in `~/couchnight/brand/generated/`.
+
+- `public/favicon.ico` — CouchNight favicon (16/32/48).
+- `public/apple-touch-icon.png` — CouchNight icon 180×180.
+- `public/web-app-icon-192.png`, `public/web-app-icon-512.png` — CouchNight full-bleed icon.
+- `public/maskable-icon-512.png` — CouchNight maskable icon (mark inside the safe zone).
+- `public/silo-icon-1024.png` — default mark → CouchNight icon master (file name kept).
+- `public/silo-wordmark-sidebar.png` — default wordmark → CouchNight two-tone wordmark (file name kept).
+- `public/notification-badge-96.png` — new file: white play silhouette for the notification badge.
+- `public/sw.js` — notification `badge` → `/notification-badge-96.png` (was the full-colour app icon).
+- `public/site.webmanifest` — `theme_color` / `background_color` Silo blue `#1718c9` → CouchNight Indigo `#1D1238`.
