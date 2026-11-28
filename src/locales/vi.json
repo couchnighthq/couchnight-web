@@ -215,6 +215,12 @@
       "value": "Mục đó đã được liên kết với tài khoản này."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Mã này không tồn tại, đã được dùng hoặc đã hết hạn. Lấy mã mới từ trang của máy chủ."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Giá trị này sai kiểu."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Khóa này đã được dùng trên máy chủ này."
     }
   ],
   "error.field.malformed_form": [
@@ -2521,6 +2533,30 @@
     {
       "type": 0,
       "value": "Tự động"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Tùy chọn Chỉ trực tiếp vẫn dùng kết nối mạng cục bộ khi có."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Đường kết nối"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Tự động"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Chỉ trực tiếp"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5260,7 +5296,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Các quy tắc này đi kèm mỗi bản phát hành Silo và luôn được áp dụng — nâng cấp Silo sẽ cập nhật chúng mà không ảnh hưởng đến các mục ghi đè của bạn. Bên dưới là phần tóm tắt; mã nguồn Rego dưới mỗi thẻ mới là phiên bản chính thức."
+      "value": "Các quy tắc này đi kèm mỗi bản phát hành CouchNight và luôn được áp dụng — nâng cấp CouchNight sẽ cập nhật chúng mà không ảnh hưởng đến các mục ghi đè của bạn. Bên dưới là phần tóm tắt; mã nguồn Rego dưới mỗi thẻ mới là phiên bản chính thức."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -5800,7 +5836,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Quy tắc ghi đè này đang tắt: mức cơ sở của Silo được áp dụng nguyên vẹn cho đến khi bật lại quy tắc từ danh sách quy tắc ghi đè."
+      "value": "Quy tắc ghi đè này đang tắt: mức cơ sở của CouchNight được áp dụng nguyên vẹn cho đến khi bật lại quy tắc từ danh sách quy tắc ghi đè."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6398,7 +6434,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo đặt mức cơ sở"
+      "value": "CouchNight đặt mức cơ sở"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6670,7 +6706,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Quy tắc truy cập của gia đình: những gì Silo cho phép theo mặc định và nơi bạn siết chặt thêm."
+      "value": "Quy tắc truy cập của gia đình: những gì CouchNight cho phép theo mặc định và nơi bạn siết chặt thêm."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9474,7 +9510,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Không có thư mục thư viện Silo nào chứa đường dẫn này. Thêm ánh xạ đường dẫn cho nguồn này hoặc kiểm tra các thư mục thư viện."
+      "value": "Không có thư mục thư viện CouchNight nào chứa đường dẫn này. Thêm ánh xạ đường dẫn cho nguồn này hoặc kiểm tra các thư mục thư viện."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9498,7 +9534,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo không thể kiểm tra đường dẫn này."
+      "value": "CouchNight không thể kiểm tra đường dẫn này."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9510,7 +9546,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo không có quyền đọc đường dẫn này."
+      "value": "CouchNight không có quyền đọc đường dẫn này."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10372,7 +10408,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo đã có thông tin xác thực này — không cần nhập lại."
+      "value": "CouchNight đã có thông tin xác thực này — không cần nhập lại."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10424,7 +10460,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo quét lại thư viện ngay khi có thay đổi, thay vì chờ lượt quét theo lịch tiếp theo. Thêm một nguồn cho mỗi thứ bạn muốn theo dõi."
+      "value": "CouchNight quét lại thư viện ngay khi có thay đổi, thay vì chờ lượt quét theo lịch tiếp theo. Thêm một nguồn cho mỗi thứ bạn muốn theo dõi."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10460,7 +10496,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Chỉ cần khi nguồn này báo đường dẫn khác với đường dẫn Silo thấy, ví dụ khi Sonarr chạy trong một container khác. Để trống khi hai bên khớp nhau."
+      "value": "Chỉ cần khi nguồn này báo đường dẫn khác với đường dẫn CouchNight thấy, ví dụ khi Sonarr chạy trong một container khác. Để trống khi hai bên khớp nhau."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -10534,7 +10570,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Đường dẫn Silo dùng"
+      "value": "Đường dẫn CouchNight dùng"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -10554,7 +10590,7 @@
     },
     {
       "type": 0,
-      "value": " — thư mục gốc của chúng, không phải thư mục làm việc của trình tải xuống. Nếu thư mục gốc đó khác với đường dẫn Silo thấy, hãy ánh xạ tại đây. Đường dẫn giống nhau ở cả hai bên? Nhập hai lần."
+      "value": " — thư mục gốc của chúng, không phải thư mục làm việc của trình tải xuống. Nếu thư mục gốc đó khác với đường dẫn CouchNight thấy, hãy ánh xạ tại đây. Đường dẫn giống nhau ở cả hai bên? Nhập hai lần."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -10692,7 +10728,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Không khớp với Silo ("
+      "value": "Không khớp với CouchNight ("
     },
     {
       "type": 1,
@@ -10712,7 +10748,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Chọn những gì bạn muốn Silo theo dõi. Mỗi nguồn chỉ yêu cầu những gì thực sự cần."
+      "value": "Chọn những gì bạn muốn CouchNight theo dõi. Mỗi nguồn chỉ yêu cầu những gì thực sự cần."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -10760,13 +10796,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo kiểm tra theo lịch. Hoạt động mà không cần thay đổi gì ở phía dịch vụ."
+      "value": "CouchNight kiểm tra theo lịch. Hoạt động mà không cần thay đổi gì ở phía dịch vụ."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo kiểm tra dịch vụ"
+      "value": "CouchNight kiểm tra dịch vụ"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -10778,13 +10814,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Dịch vụ báo cho Silo"
+      "value": "Dịch vụ báo cho CouchNight"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Silo nhận thông tin thay đổi bằng cách nào?"
+      "value": "CouchNight nhận thông tin thay đổi bằng cách nào?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -10956,7 +10992,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Silo nên theo dõi gì?"
+      "value": "CouchNight nên theo dõi gì?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -11754,7 +11790,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Để trống mọi trigger khác — Silo bỏ qua chúng."
+      "value": "Để trống mọi trigger khác — CouchNight bỏ qua chúng."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -11814,7 +11850,7 @@
     },
     {
       "type": 0,
-      "value": " của nó — Silo chấp nhận dữ liệu thử và sẽ hiển thị lần gửi trên nguồn này."
+      "value": " của nó — CouchNight chấp nhận dữ liệu thử và sẽ hiển thị lần gửi trên nguồn này."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -11876,19 +11912,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Tùy dịch vụ của bạn có mục nào — cho phép Silo gỡ các tệp bạn đã xóa."
+      "value": "Tùy dịch vụ của bạn có mục nào — cho phép CouchNight gỡ các tệp bạn đã xóa."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Tùy dịch vụ của bạn có mục nào — cho phép Silo gỡ các nội dung bạn đã xóa cùng với tệp của chúng."
+      "value": "Tùy dịch vụ của bạn có mục nào — cho phép CouchNight gỡ các nội dung bạn đã xóa cùng với tệp của chúng."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Cho phép Silo gỡ các tập bạn đã xóa, thay vì để lại mục không còn tồn tại."
+      "value": "Cho phép CouchNight gỡ các tập bạn đã xóa, thay vì để lại mục không còn tồn tại."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -11906,25 +11942,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Cho phép Silo gỡ một bộ phim bạn đã xóa cùng với tệp của nó."
+      "value": "Cho phép CouchNight gỡ một bộ phim bạn đã xóa cùng với tệp của nó."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Cho phép Silo gỡ các phim bạn đã xóa, thay vì để lại mục không còn tồn tại."
+      "value": "Cho phép CouchNight gỡ các phim bạn đã xóa, thay vì để lại mục không còn tồn tại."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Kích hoạt khi tệp được đổi tên, để Silo không mất dấu chúng."
+      "value": "Kích hoạt khi tệp được đổi tên, để CouchNight không mất dấu chúng."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Cho phép Silo gỡ một phim bộ bạn đã xóa cùng với tệp của nó."
+      "value": "Cho phép CouchNight gỡ một phim bộ bạn đã xóa cùng với tệp của nó."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12074,7 +12110,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Thay thế toàn bộ cơ sở dữ liệu, vì vậy cần dừng Silo trước khi chạy lệnh này."
+      "value": "Thay thế toàn bộ cơ sở dữ liệu, vì vậy cần dừng CouchNight trước khi chạy lệnh này."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12152,7 +12188,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Làm mỗi bản sao lớn hơn. Nếu không có, Silo sẽ phân tích lại một mùa khi tập tiếp theo của mùa đó xuất hiện."
+      "value": "Làm mỗi bản sao lớn hơn. Nếu không có, CouchNight sẽ phân tích lại một mùa khi tập tiếp theo của mùa đó xuất hiện."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -12656,7 +12692,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Máy chủ không phản hồi. Kiểm tra xem Silo có đang chạy không, rồi thử lại."
+      "value": "Máy chủ không phản hồi. Kiểm tra xem CouchNight có đang chạy không, rồi thử lại."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -12668,7 +12704,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Mỗi đêm, Silo lưu cơ sở dữ liệu và các tệp mọi người đã tải lên."
+      "value": "Mỗi đêm, CouchNight lưu cơ sở dữ liệu và các tệp mọi người đã tải lên."
     }
   ],
   "web.admin.backups.header.title": [
@@ -12748,7 +12784,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Để khôi phục một bản sao lưu cần SECRET_KEY của máy chủ này. Silo không bao giờ hiển thị khóa và không lưu bản sao nào của khóa ở nơi khác. Nếu khóa chỉ có trong tệp .env của máy chủ này và ổ đĩa bị hỏng, các bản sao lưu này sẽ không thể khôi phục, và không ai có thể lấy lại chúng."
+      "value": "Để khôi phục một bản sao lưu cần SECRET_KEY của máy chủ này. CouchNight không bao giờ hiển thị khóa và không lưu bản sao nào của khóa ở nơi khác. Nếu khóa chỉ có trong tệp .env của máy chủ này và ổ đĩa bị hỏng, các bản sao lưu này sẽ không thể khôi phục, và không ai có thể lấy lại chúng."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13190,7 +13226,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Sử dụng bucket S3 riêng tư của Silo (dùng chung với ảnh đại diện và gói chẩn đoán), được mã hóa bằng SECRET_KEY của bạn."
+      "value": "Sử dụng bucket S3 riêng tư của CouchNight (dùng chung với ảnh đại diện và gói chẩn đoán), được mã hóa bằng SECRET_KEY của bạn."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13208,7 +13244,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Trong thư mục dữ liệu của Silo, trên cùng ổ đĩa với cơ sở dữ liệu. Phòng trường hợp nâng cấp lỗi và thao tác nhầm, không phòng được ổ đĩa hỏng."
+      "value": "Trong thư mục dữ liệu của CouchNight, trên cùng ổ đĩa với cơ sở dữ liệu. Phòng trường hợp nâng cấp lỗi và thao tác nhầm, không phòng được ổ đĩa hỏng."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -15040,7 +15076,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Trước khi thay đổi bất cứ điều gì, Silo lưu một bản sao lưu của máy chủ này ở trạng thái hiện tại. Bản sao đó là điểm khôi phục cho việc khôi phục toàn bộ."
+      "value": "Trước khi thay đổi bất cứ điều gì, CouchNight lưu một bản sao lưu của máy chủ này ở trạng thái hiện tại. Bản sao đó là điểm khôi phục cho việc khôi phục toàn bộ."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -15124,7 +15160,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo sẽ"
+      "value": "CouchNight sẽ"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -15558,7 +15594,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "bằng Silo "
+      "value": "bằng CouchNight "
     },
     {
       "type": 1,
@@ -17306,19 +17342,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Có nhiều tài khoản tại đây khớp với tên người dùng hoặc email của tài khoản này, nên Silo không thể xác định đúng tài khoản."
+      "value": "Có nhiều tài khoản tại đây khớp với tên người dùng hoặc email của tài khoản này, nên CouchNight không thể xác định đúng tài khoản."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Có nhiều bộ sưu tập tại đây cùng tên này, nên Silo không thể xác định cần thêm vào bộ sưu tập nào."
+      "value": "Có nhiều bộ sưu tập tại đây cùng tên này, nên CouchNight không thể xác định cần thêm vào bộ sưu tập nào."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Có nhiều hồ sơ trong tài khoản tại đây cùng tên này, nên Silo không thể xác định đúng hồ sơ."
+      "value": "Có nhiều hồ sơ trong tài khoản tại đây cùng tên này, nên CouchNight không thể xác định đúng hồ sơ."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -17652,7 +17688,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo không thể sao lưu máy chủ này trước, nên chưa khôi phục mục nào."
+      "value": "CouchNight không thể sao lưu máy chủ này trước, nên chưa khôi phục mục nào."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -17712,7 +17748,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Mất khoảng một phút. Silo sẽ sao lưu máy chủ này trước."
+      "value": "Mất khoảng một phút. CouchNight sẽ sao lưu máy chủ này trước."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -17736,7 +17772,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo không bắt đầu khôi phục. "
+      "value": "CouchNight không bắt đầu khôi phục. "
     },
     {
       "type": 1,
@@ -17764,7 +17800,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo không thể xác nhận bản sao lưu này chưa bị thay đổi: bản sao lưu được ghi bằng một SECRET_KEY khác, nên bất kỳ ai có quyền ghi vào nơi lưu trữ của nó đều có thể đã thay đổi nó."
+      "value": "CouchNight không thể xác nhận bản sao lưu này chưa bị thay đổi: bản sao lưu được ghi bằng một SECRET_KEY khác, nên bất kỳ ai có quyền ghi vào nơi lưu trữ của nó đều có thể đã thay đổi nó."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -18180,7 +18216,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo sẽ sao lưu máy chủ này trước."
+      "value": "CouchNight sẽ sao lưu máy chủ này trước."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -18488,7 +18524,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ dừng sau mục đang xử lý. Các mục đã khôi phục vẫn được giữ nguyên và có trong báo cáo. Sau này chạy lại đúng lần khôi phục này vẫn an toàn."
+      "value": "CouchNight sẽ dừng sau mục đang xử lý. Các mục đã khôi phục vẫn được giữ nguyên và có trong báo cáo. Sau này chạy lại đúng lần khôi phục này vẫn an toàn."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -18758,7 +18794,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Bản sao lưu này đã được tải lên, hoặc được ghi bằng một SECRET_KEY khác, hoặc bởi một phiên bản Silo không ghi lại thông tin cần để kiểm tra. Bất kỳ ai có thể thay đổi tệp đều có thể đã thay đổi nội dung được khôi phục. Chỉ mở nếu bạn tin tưởng nguồn gốc của bản này. Cài đặt kết nối với dịch vụ bên ngoài và cài đặt plugin không bao giờ được khôi phục từ bản này."
+      "value": "Bản sao lưu này đã được tải lên, hoặc được ghi bằng một SECRET_KEY khác, hoặc bởi một phiên bản CouchNight không ghi lại thông tin cần để kiểm tra. Bất kỳ ai có thể thay đổi tệp đều có thể đã thay đổi nội dung được khôi phục. Chỉ mở nếu bạn tin tưởng nguồn gốc của bản này. Cài đặt kết nối với dịch vụ bên ngoài và cài đặt plugin không bao giờ được khôi phục từ bản này."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -19034,7 +19070,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo giữ bản sao mới nhất."
+              "value": "CouchNight giữ bản sao mới nhất."
             }
           ]
         },
@@ -19042,7 +19078,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo giữ "
+              "value": "CouchNight giữ "
             },
             {
               "type": 1,
@@ -19742,7 +19778,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Không thể đọc cài đặt sao lưu. Kiểm tra xem Silo có đang chạy không, rồi thử lại."
+      "value": "Không thể đọc cài đặt sao lưu. Kiểm tra xem CouchNight có đang chạy không, rồi thử lại."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -19964,7 +20000,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Phiên bản Silo"
+      "value": "Phiên bản CouchNight"
     }
   ],
   "web.admin.backups.table.size": [
@@ -20096,7 +20132,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Dùng tệp bộ khôi phục. Lấy tệp này từ Tải xuống trên trang Sao lưu của bất kỳ máy chủ Silo nào."
+      "value": "Dùng tệp bộ khôi phục. Lấy tệp này từ Tải xuống trên trang Sao lưu của bất kỳ máy chủ CouchNight nào."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -20274,7 +20310,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Máy chủ không phản hồi. Kiểm tra xem Silo có đang chạy không."
+      "value": "Máy chủ không phản hồi. Kiểm tra xem CouchNight có đang chạy không."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -20330,7 +20366,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -20402,13 +20438,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Bản sao lưu này được tạo từ phiên bản Silo mới hơn"
+      "value": "Bản sao lưu này được tạo từ phiên bản CouchNight mới hơn"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Dùng tệp restore-set.tar từ Tải xuống trên trang Sao lưu của một máy chủ Silo."
+      "value": "Dùng tệp restore-set.tar từ Tải xuống trên trang Sao lưu của một máy chủ CouchNight."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -20582,7 +20618,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -21970,7 +22006,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo sẽ tải seed đã chọn trực tiếp từ bucket S3 vận hành đã cấu hình."
+      "value": "CouchNight sẽ tải seed đã chọn trực tiếp từ bucket S3 vận hành đã cấu hình."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -22060,7 +22096,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo sẽ tải tệp xuống trên máy chủ trước khi nhập."
+      "value": ". CouchNight sẽ tải tệp xuống trên máy chủ trước khi nhập."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -23364,7 +23400,7 @@
             },
             {
               "type": 0,
-              "value": " sẽ đăng nhập bằng tài khoản này của nhà cung cấp. Là tài khoản khẩn cấp, tài khoản vẫn giữ mật khẩu Silo."
+              "value": " sẽ đăng nhập bằng tài khoản này của nhà cung cấp. Là tài khoản khẩn cấp, tài khoản vẫn giữ mật khẩu CouchNight."
             }
           ]
         },
@@ -23376,7 +23412,7 @@
             },
             {
               "type": 0,
-              "value": " sẽ đăng nhập bằng tài khoản này của nhà cung cấp. Tài khoản cũng vẫn giữ mật khẩu Silo."
+              "value": " sẽ đăng nhập bằng tài khoản này của nhà cung cấp. Tài khoản cũng vẫn giữ mật khẩu CouchNight."
             }
           ]
         },
@@ -23482,7 +23518,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "ID chính xác của nhà cung cấp cho người này, đúng như Silo lưu trữ. OpenID Connect: issuer và subject nối với nhau bằng | (Entra ID: tenant ID và object ID). LDAP: ID duy nhất của thư mục, chẳng hạn entryUUID hoặc objectGUID. Silo không bao giờ đối chiếu theo tên hay email."
+      "value": "ID chính xác của nhà cung cấp cho người này, đúng như CouchNight lưu trữ. OpenID Connect: issuer và subject nối với nhau bằng | (Entra ID: tenant ID và object ID). LDAP: ID duy nhất của thư mục, chẳng hạn entryUUID hoặc objectGUID. CouchNight không bao giờ đối chiếu theo tên hay email."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -23520,7 +23556,7 @@
     },
     {
       "type": 0,
-      "value": " không thể đăng nhập bằng mật khẩu Silo."
+      "value": " không thể đăng nhập bằng mật khẩu CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -23534,7 +23570,7 @@
     },
     {
       "type": 0,
-      "value": " có thể đăng nhập bằng mật khẩu Silo."
+      "value": " có thể đăng nhập bằng mật khẩu CouchNight."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -23586,7 +23622,7 @@
     },
     {
       "type": 0,
-      "value": " không thể đăng nhập bằng mật khẩu Silo cho đến khi tính năng này được bật lại."
+      "value": " không thể đăng nhập bằng mật khẩu CouchNight cho đến khi tính năng này được bật lại."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -23637,6 +23673,87 @@
               "value": " sẽ không thể đăng nhập bằng tài khoản này của nhà cung cấp nữa."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " sẽ không thể đăng nhập bằng tài khoản này của nhà cung cấp nữa. "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " sẽ không thể đăng nhập cho đến khi bạn đặt mật khẩu hoặc kết nối lại nhà cung cấp."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " sẽ không thể đăng nhập bằng tài khoản này của nhà cung cấp nữa."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Các khóa ứng dụng CouchNight của "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " gắn với tài khoản này của nhà cung cấp sẽ bị xóa, và các thiết bị đó sẽ bị đăng xuất."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Mọi khóa ứng dụng CouchNight của "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " gắn với tài khoản này của nhà cung cấp, nếu có, sẽ bị xóa, và các thiết bị đó sẽ bị đăng xuất."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -24080,7 +24197,7 @@
     },
     {
       "type": 0,
-      "value": " chiều; Silo lưu từ 1 đến "
+      "value": " chiều; CouchNight lưu từ 1 đến "
     },
     {
       "type": 1,
@@ -24166,7 +24283,7 @@
     },
     {
       "type": 0,
-      "value": " chiều; Silo lưu tối đa "
+      "value": " chiều; CouchNight lưu tối đa "
     },
     {
       "type": 1,
@@ -24234,7 +24351,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Mô hình chuyển giọng nói thành văn bản không trả về các đoạn có dấu thời gian, vốn cần thiết để Silo tạo phụ đề. Chọn mô hình hỗ trợ dấu thời gian theo đoạn, chẳng hạn whisper-1 trên OpenAI."
+      "value": "Mô hình chuyển giọng nói thành văn bản không trả về các đoạn có dấu thời gian, vốn cần thiết để CouchNight tạo phụ đề. Chọn mô hình hỗ trợ dấu thời gian theo đoạn, chẳng hạn whisper-1 trên OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -24362,13 +24479,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo không thể kết nối với nhà cung cấp AI văn bản. Kiểm tra URL cơ sở của nhà cung cấp và xem máy chủ này có thể kết nối với nhà cung cấp không."
+      "value": "CouchNight không thể kết nối với nhà cung cấp AI văn bản. Kiểm tra URL cơ sở của nhà cung cấp và xem máy chủ này có thể kết nối với nhà cung cấp không."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Mô hình văn bản đã trả về phản hồi mà Silo không thể sử dụng. Chọn mô hình khác."
+      "value": "Mô hình văn bản đã trả về phản hồi mà CouchNight không thể sử dụng. Chọn mô hình khác."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -25937,6 +26054,18 @@
       "value": "Tạo hình thu nhỏ mà trình phát hiển thị khi tua, trong bộ nhớ tài nguyên công khai đã cấu hình. Tệp được xử lý trong nền với mức ưu tiên thấp. Tắt tùy chọn này sẽ xóa bản xem trước của thư viện."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Tạo bản xem trước còn thiếu bằng FFmpeg"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Các tệp đi kèm .trickplay và .bif có sẵn bên cạnh tệp đa phương tiện sẽ được dùng trước. Tắt tùy chọn này để chỉ nhập tệp đi kèm và bỏ qua việc tạo bằng FFmpeg."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -25964,7 +26093,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Loạt phim sẽ xuất hiện khi Silo đã tra cứu bộ sưu tập của các phim, việc này chạy trong nền sau khi bạn lưu."
+      "value": "Loạt phim sẽ xuất hiện khi CouchNight đã tra cứu bộ sưu tập của các phim, việc này chạy trong nền sau khi bạn lưu."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -26798,7 +26927,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo quét các thư mục này để tìm nội dung và theo dõi thay đổi trong đó."
+      "value": "CouchNight quét các thư mục này để tìm nội dung và theo dõi thay đổi trong đó."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -28192,7 +28321,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ tắt. Silo chỉ tự chạy lại nếu một trình quản lý dịch vụ như Docker hoặc systemd khởi động lại; nếu không, bạn cần tự khởi động lại. Các luồng đang phát sẽ bị gián đoạn."
+      "value": "CouchNight sẽ tắt. CouchNight chỉ tự chạy lại nếu một trình quản lý dịch vụ như Docker hoặc systemd khởi động lại; nếu không, bạn cần tự khởi động lại. Các luồng đang phát sẽ bị gián đoạn."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -28210,7 +28339,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo đang tắt để khởi động lại."
+      "value": "CouchNight đang tắt để khởi động lại."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -29999,6 +30128,40 @@
       "value": "Quản trị người dùng"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " đang chờ tệp đi kèm"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " đang chờ tệp đi kèm"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -30129,6 +30292,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "chỉ tệp đi kèm"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -30293,6 +30462,42 @@
     {
       "type": 0,
       "value": "Trình phát vẫn dùng bản xem trước hiện tại cho đến khi bản mới sẵn sàng."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Đang chờ tệp đi kèm"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Tệp đi kèm không hợp lệ"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Tệp đi kèm đã cũ"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Đã tạo"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Tệp đi kèm (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Tệp đi kèm (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -32160,7 +32365,7 @@
     },
     {
       "type": 0,
-      "value": ". Các thiết bị khác của họ vẫn được đăng nhập. Ứng dụng khách có thể đăng nhập lại bằng mật khẩu của tài khoản."
+      "value": ". Các thiết bị khác của họ vẫn được đăng nhập. Ứng dụng khách có thể đăng nhập lại."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -33986,7 +34191,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Tiến trình Silo"
+      "value": "Tiến trình CouchNight"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -37304,7 +37509,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ứng dụng Silo trên "
+              "value": "Ứng dụng CouchNight trên "
             },
             {
               "type": 1,
@@ -37320,7 +37525,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ứng dụng Silo trên "
+              "value": "Ứng dụng CouchNight trên "
             },
             {
               "type": 1,
@@ -37346,7 +37551,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ứng dụng Silo trên "
+              "value": "Ứng dụng CouchNight trên "
             },
             {
               "type": 1,
@@ -37370,7 +37575,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ứng dụng Silo trên "
+              "value": "Ứng dụng CouchNight trên "
             },
             {
               "type": 1,
@@ -38267,7 +38472,7 @@
     },
     {
       "type": 0,
-      "value": ". Khi vượt hạn mức, Silo xóa sớm các tệp trong bộ nhớ đệm, bắt đầu từ tệp lâu chưa dùng nhất. Các tệp mà thiết bị vẫn đang chờ sẽ được giữ lại."
+      "value": ". Khi vượt hạn mức, CouchNight xóa sớm các tệp trong bộ nhớ đệm, bắt đầu từ tệp lâu chưa dùng nhất. Các tệp mà thiết bị vẫn đang chờ sẽ được giữ lại."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -41469,7 +41674,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Vẫn có thiết bị đang chờ tệp này. Nếu bạn xóa, Silo sẽ chuẩn bị lại tệp cho các thiết bị đó. Để giải phóng dung lượng vĩnh viễn, hãy thu hồi các lượt tải xuống trong thẻ Bản sao trên thiết bị."
+              "value": "Vẫn có thiết bị đang chờ tệp này. Nếu bạn xóa, CouchNight sẽ chuẩn bị lại tệp cho các thiết bị đó. Để giải phóng dung lượng vĩnh viễn, hãy thu hồi các lượt tải xuống trong thẻ Bản sao trên thiết bị."
             }
           ]
         },
@@ -41477,7 +41682,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Vẫn có thiết bị đang chờ các tệp này. Nếu bạn xóa, Silo sẽ chuẩn bị lại các tệp cho những thiết bị đó. Để giải phóng dung lượng vĩnh viễn, hãy thu hồi các lượt tải xuống trong thẻ Bản sao trên thiết bị."
+              "value": "Vẫn có thiết bị đang chờ các tệp này. Nếu bạn xóa, CouchNight sẽ chuẩn bị lại các tệp cho những thiết bị đó. Để giải phóng dung lượng vĩnh viễn, hãy thu hồi các lượt tải xuống trong thẻ Bản sao trên thiết bị."
             }
           ]
         }
@@ -42677,7 +42882,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo không có bản ghi nào về các tệp này, nên dọn dẹp không bao giờ xóa chúng."
+      "value": "CouchNight không có bản ghi nào về các tệp này, nên dọn dẹp không bao giờ xóa chúng."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -42901,7 +43106,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Bản ghi của Silo ghi nhận "
+      "value": "Bản ghi của CouchNight ghi nhận "
     },
     {
       "type": 1,
@@ -42923,13 +43128,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Dữ liệu trên ổ đĩa khớp với bản ghi của Silo"
+      "value": "Dữ liệu trên ổ đĩa khớp với bản ghi của CouchNight"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Dữ liệu trên ổ đĩa khớp với bản ghi của Silo · đo "
+      "value": "Dữ liệu trên ổ đĩa khớp với bản ghi của CouchNight · đo "
     },
     {
       "type": 1,
@@ -42939,7 +43144,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Bản ghi của Silo ghi nhận "
+      "value": "Bản ghi của CouchNight ghi nhận "
     },
     {
       "type": 1,
@@ -43341,7 +43546,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "không có trong bản ghi của Silo"
+      "value": "không có trong bản ghi của CouchNight"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -43389,7 +43594,7 @@
             },
             {
               "type": 0,
-              "value": " tệp ở lần kiểm tra trước. Silo sẽ liệt kê lại thư mục trước, và chỉ xóa những tệp không có bản ghi tệp đã chuẩn bị nào tương ứng và không có gì ghi vào trong một giờ qua."
+              "value": " tệp ở lần kiểm tra trước. CouchNight sẽ liệt kê lại thư mục trước, và chỉ xóa những tệp không có bản ghi tệp đã chuẩn bị nào tương ứng và không có gì ghi vào trong một giờ qua."
             }
           ]
         },
@@ -43409,7 +43614,7 @@
             },
             {
               "type": 0,
-              "value": " tệp ở lần kiểm tra trước. Silo sẽ liệt kê lại thư mục trước, và chỉ xóa những tệp không có bản ghi tệp đã chuẩn bị nào tương ứng và không có gì ghi vào trong một giờ qua."
+              "value": " tệp ở lần kiểm tra trước. CouchNight sẽ liệt kê lại thư mục trước, và chỉ xóa những tệp không có bản ghi tệp đã chuẩn bị nào tương ứng và không có gì ghi vào trong một giờ qua."
             }
           ]
         }
@@ -43978,6 +44183,12 @@
       "value": "Hồ sơ"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Tiến độ"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -44012,6 +44223,12 @@
     {
       "type": 0,
       "value": "Nhật ký phiên"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Quay lại lượt phát gộp"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -44122,6 +44339,12 @@
       "value": "Thời gian xem"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Xem chi tiết"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -44206,6 +44429,12 @@
       "value": "Lý do không phát trực tiếp"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Các phiên trong lượt phát này"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -44216,6 +44445,94 @@
     {
       "type": 0,
       "value": "Thời gian và tiến độ xem"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Đang hiển thị "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " phiên đầu tiên trong tổng số "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": " phiên của lượt phát này."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Lượt phát này có "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " phiên. Chi tiết luồng, thiết bị và tuyến bên dưới phản ánh phiên đó."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Lượt phát này gồm "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " phiên. Chi tiết luồng, thiết bị và tuyến bên dưới phản ánh phiên chính; chọn một phiên bất kỳ bên dưới để xem riêng phiên đó."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Kết thúc"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Phương thức"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Bắt đầu"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Đã xem"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -44444,6 +44761,12 @@
       "value": "Tất cả mạng"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Tất cả nội dung"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -44480,6 +44803,24 @@
       "value": "Hoàn tất"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Tập"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Ẩn <30 giây"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Ẩn phiên chưa hoàn tất dưới 30 giây"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -44490,6 +44831,12 @@
     {
       "type": 0,
       "value": "Từ xa"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Phim"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -44686,6 +45033,12 @@
       "value": "Lượt phát gần đây"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Phụ đề đã ghi vào video"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -44706,6 +45059,48 @@
     {
       "type": 0,
       "value": "Ước tính (ghi lại trước khi theo dõi thời gian xem chính xác)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Gộp từ "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " phiên"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Gộp từ "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " phiên"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -44738,6 +45133,12 @@
       "value": "Một phần"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Tiến độ phát"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -44748,16 +45149,92 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " tài khoản"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " tài khoản"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Hoàn tất"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " hoàn tất · "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    },
+    {
+      "type": 0,
+      "value": " một phần"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Một phần"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Tổng lượt phát"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Tổng số phiên"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Số hồ sơ riêng biệt"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Số tiêu đề riêng biệt"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -44776,6 +45253,24 @@
     {
       "type": 0,
       "value": "Lịch sử phát"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Chế độ xem lịch sử"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Lượt phát"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Tất cả phiên"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -44861,7 +45356,7 @@
     },
     {
       "type": 0,
-      "value": " tới người dùng và hồ sơ Silo:"
+      "value": " tới người dùng và hồ sơ CouchNight:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -44923,7 +45418,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Người dùng Silo"
+      "value": "Người dùng CouchNight"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -45099,7 +45594,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Người dùng Silo"
+      "value": "Người dùng CouchNight"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -45255,7 +45750,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Nhập lịch sử xem từ máy chủ bên ngoài vào hồ sơ người dùng Silo."
+      "value": "Nhập lịch sử xem từ máy chủ bên ngoài vào hồ sơ người dùng CouchNight."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -45273,7 +45768,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo đọc lịch sử phát của máy chủ này, nơi ghi lại từng nội dung mà mỗi người đã xem hết và thời điểm xem. Silo không thấy được gì khác, nên những mục sau sẽ không được nhập:"
+      "value": "CouchNight đọc lịch sử phát của máy chủ này, nơi ghi lại từng nội dung mà mỗi người đã xem hết và thời điểm xem. CouchNight không thấy được gì khác, nên những mục sau sẽ không được nhập:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -46135,7 +46630,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Khóa này được dùng để khám phá người dùng trên máy chủ và nhập lịch sử xem của họ vào Silo."
+      "value": "Khóa này được dùng để khám phá người dùng trên máy chủ và nhập lịch sử xem của họ vào CouchNight."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -46355,7 +46850,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Đưa trang này về các hàng ban đầu của Silo."
+      "value": "Đưa trang này về các hàng ban đầu của CouchNight."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -46685,7 +47180,7 @@
     },
     {
       "type": 0,
-      "value": ": có thể đã được khôi phục, nhưng Silo không thể xác nhận. Tải lại trang để kiểm tra."
+      "value": ": có thể đã được khôi phục, nhưng CouchNight không thể xác nhận. Tải lại trang để kiểm tra."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -48297,19 +48792,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Ứng dụng Silo"
+      "value": "Ứng dụng CouchNight"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Phiên từ ứng dụng của chính Silo và từ các ứng dụng kết nối qua chế độ tương thích Jellyfin"
+      "value": "Phiên từ ứng dụng của chính CouchNight và từ các ứng dụng kết nối qua chế độ tương thích Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Ứng dụng Silo so với ứng dụng Jellyfin"
+      "value": "Ứng dụng CouchNight so với ứng dụng Jellyfin"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -51321,7 +51816,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ không thử khớp mục này nữa. Bạn có thể khôi phục mục này từ chế độ xem Đã bỏ qua."
+      "value": "CouchNight sẽ không thử khớp mục này nữa. Bạn có thể khôi phục mục này từ chế độ xem Đã bỏ qua."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -51537,7 +52032,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Mục này đã trở lại danh sách chưa khớp và Silo sẽ thử khớp lại."
+      "value": "Mục này đã trở lại danh sách chưa khớp và CouchNight sẽ thử khớp lại."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -51643,7 +52138,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Đánh dấu mục này là cố ý không khớp: Silo ngừng thử khớp và chuyển mục này sang chế độ xem Đã bỏ qua"
+      "value": "Đánh dấu mục này là cố ý không khớp: CouchNight ngừng thử khớp và chuyển mục này sang chế độ xem Đã bỏ qua"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -51665,7 +52160,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Đưa mục này trở lại danh sách chưa khớp để Silo thử khớp lại"
+      "value": "Đưa mục này trở lại danh sách chưa khớp để CouchNight thử khớp lại"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -54763,13 +55258,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "RAM tiến trình Silo"
+      "value": "RAM tiến trình CouchNight"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Bộ nhớ thường trú của tiến trình Silo này, bao gồm cả bộ nhớ cấp phát native và các ánh xạ dùng chung. Bộ nhớ của tiến trình con được tính riêng; lấy giá trị này trừ heap Go không cho ra chính xác bộ nhớ native."
+      "value": "Bộ nhớ thường trú của tiến trình CouchNight này, bao gồm cả bộ nhớ cấp phát native và các ánh xạ dùng chung. Bộ nhớ của tiến trình con được tính riêng; lấy giá trị này trừ heap Go không cho ra chính xác bộ nhớ native."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -55780,7 +56275,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Plugin này chưa được cài đặt và Silo không thể đọc danh mục để tra cứu."
+      "value": "Plugin này chưa được cài đặt và CouchNight không thể đọc danh mục để tra cứu."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -55804,7 +56299,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo không thể đọc các plugin đã cài đặt. Vui lòng thử lại sau giây lát."
+      "value": "CouchNight không thể đọc các plugin đã cài đặt. Vui lòng thử lại sau giây lát."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -55894,7 +56389,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Plugin này chưa được cài đặt và không có trong danh mục nào mà Silo thấy được."
+      "value": "Plugin này chưa được cài đặt và không có trong danh mục nào mà CouchNight thấy được."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -55934,7 +56429,7 @@
     },
     {
       "type": 0,
-      "value": " Plugin cộng đồng đã phê duyệt đang tắt, nên Silo không tìm phiên bản mới của "
+      "value": " Plugin cộng đồng đã phê duyệt đang tắt, nên CouchNight không tìm phiên bản mới của "
     },
     {
       "type": 1,
@@ -56014,7 +56509,7 @@
     },
     {
       "type": 0,
-      "value": ", đang tắt, nên Silo không tìm phiên bản mới của "
+      "value": ", đang tắt, nên CouchNight không tìm phiên bản mới của "
     },
     {
       "type": 1,
@@ -56086,7 +56581,7 @@
     },
     {
       "type": 0,
-      "value": " Kho lưu trữ của plugin đang tắt, nên Silo không tìm phiên bản mới của "
+      "value": " Kho lưu trữ của plugin đang tắt, nên CouchNight không tìm phiên bản mới của "
     },
     {
       "type": 1,
@@ -56204,7 +56699,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56234,7 +56729,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56274,7 +56769,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56312,7 +56807,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56360,7 +56855,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56390,7 +56885,7 @@
             },
             {
               "type": 0,
-              "value": " Silo đã khởi động lại plugin "
+              "value": " CouchNight đã khởi động lại plugin "
             },
             {
               "type": 1,
@@ -56428,7 +56923,7 @@
     },
     {
       "type": 0,
-      "value": " Silo sẽ thử lại vào lần tới cần dùng plugin."
+      "value": " CouchNight sẽ thử lại vào lần tới cần dùng plugin."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -56464,7 +56959,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ dừng plugin, sau đó xóa bản cài đặt, cấu hình và các tệp đã cài đặt của plugin. Không thể hoàn tác thao tác này."
+      "value": "CouchNight sẽ dừng plugin, sau đó xóa bản cài đặt, cấu hình và các tệp đã cài đặt của plugin. Không thể hoàn tác thao tác này."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -56500,7 +56995,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo không thể cập nhật "
+          "value": "CouchNight không thể cập nhật "
         },
         {
           "type": 1,
@@ -57036,7 +57531,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Thêm nguồn siêu dữ liệu, điểm đánh dấu phát, định tuyến yêu cầu và đồng bộ lịch sử xem vào Silo."
+      "value": "Thêm nguồn siêu dữ liệu, điểm đánh dấu phát, định tuyến yêu cầu và đồng bộ lịch sử xem vào CouchNight."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -57260,7 +57755,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Nơi Silo tìm plugin."
+      "value": "Nơi CouchNight tìm plugin."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -57556,7 +58051,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Plugin này không liên kết với danh mục nào của bạn, vì vậy Silo không thể xác minh hoặc kiểm tra bản cập nhật cho plugin. Chỉ chạy nếu bạn tin tưởng nguồn của nó. Để cập nhật, hãy tải lên phiên bản mới."
+      "value": "Plugin này không liên kết với danh mục nào của bạn, vì vậy CouchNight không thể xác minh hoặc kiểm tra bản cập nhật cho plugin. Chỉ chạy nếu bạn tin tưởng nguồn của nó. Để cập nhật, hãy tải lên phiên bản mới."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -58022,7 +58517,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Chạy công việc Embedding trước để Silo có vector thư viện dùng để so sánh."
+      "value": "Chạy công việc Embedding trước để CouchNight có vector thư viện dùng để so sánh."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -58424,7 +58919,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo khóa vào mô hình embedding đầu tiên được sử dụng để mọi embedding đã lưu luôn tương thích."
+      "value": "CouchNight khóa vào mô hình embedding đầu tiên được sử dụng để mọi embedding đã lưu luôn tương thích."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -60224,7 +60719,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Đây là bố cục mặc định, theo mặc định của Silo cho đến khi bạn thay đổi."
+      "value": "Đây là bố cục mặc định, theo mặc định của CouchNight cho đến khi bạn thay đổi."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -60306,13 +60801,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Trang Khám phá của mọi người sẽ trở về các hàng ban đầu của Silo."
+      "value": "Trang Khám phá của mọi người sẽ trở về các hàng ban đầu của CouchNight."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Trang sẽ lại theo mặc định của Silo cho đến khi bạn thay đổi."
+      "value": "Trang sẽ lại theo mặc định của CouchNight cho đến khi bạn thay đổi."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -61492,7 +61987,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Dán một danh sách công khai từ themoviedb.org. Silo đọc lại danh sách khoảng mỗi 12 giờ."
+      "value": "Dán một danh sách công khai từ themoviedb.org. CouchNight đọc lại danh sách khoảng mỗi 12 giờ."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -62302,7 +62797,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Không thể gửi lệnh tạm dừng trực tiếp đến trình phát. Thay vào đó, Silo sẽ sớm kết thúc phiên."
+      "value": "Không thể gửi lệnh tạm dừng trực tiếp đến trình phát. Thay vào đó, CouchNight sẽ sớm kết thúc phiên."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -62352,7 +62847,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Yêu cầu tạm dừng trước đó của bạn đã được chấp nhận. Silo không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Tạm dừng lần nữa để gửi lệnh mới."
+              "value": "Yêu cầu tạm dừng trước đó của bạn đã được chấp nhận. CouchNight không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Tạm dừng lần nữa để gửi lệnh mới."
             }
           ]
         },
@@ -62360,7 +62855,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Yêu cầu tiếp tục trước đó của bạn đã được chấp nhận. Silo không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Tiếp tục lần nữa để gửi lệnh mới."
+              "value": "Yêu cầu tiếp tục trước đó của bạn đã được chấp nhận. CouchNight không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Tiếp tục lần nữa để gửi lệnh mới."
             }
           ]
         },
@@ -62368,7 +62863,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Yêu cầu dừng trước đó của bạn đã được chấp nhận. Silo không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Dừng lần nữa để gửi lệnh mới."
+              "value": "Yêu cầu dừng trước đó của bạn đã được chấp nhận. CouchNight không thể liên lạc với trình phát và đã lên lịch kết thúc phiên. Chọn Dừng lần nữa để gửi lệnh mới."
             }
           ]
         }
@@ -62378,7 +62873,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Không thể gửi lệnh tiếp tục trực tiếp đến trình phát. Thay vào đó, Silo sẽ sớm kết thúc phiên."
+      "value": "Không thể gửi lệnh tiếp tục trực tiếp đến trình phát. Thay vào đó, CouchNight sẽ sớm kết thúc phiên."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -62390,7 +62885,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Không thể gửi lệnh dừng trực tiếp đến trình phát. Thay vào đó, Silo sẽ sớm kết thúc phiên."
+      "value": "Không thể gửi lệnh dừng trực tiếp đến trình phát. Thay vào đó, CouchNight sẽ sớm kết thúc phiên."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -62402,7 +62897,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Không thể gửi lệnh chấm dứt trực tiếp đến trình phát. Thay vào đó, Silo sẽ sớm kết thúc phiên."
+      "value": "Không thể gửi lệnh chấm dứt trực tiếp đến trình phát. Thay vào đó, CouchNight sẽ sớm kết thúc phiên."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -62644,7 +63139,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Hoàn tất trong vòng mười phút. Silo lưu trữ an toàn thông tin xác thực của tài khoản đã kết nối trên máy chủ của bạn."
+      "value": "Hoàn tất trong vòng mười phút. CouchNight lưu trữ an toàn thông tin xác thực của tài khoản đã kết nối trên máy chủ của bạn."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -62700,7 +63195,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Đã gỡ khỏi Silo, nhưng ChatGPT không thể xác nhận ngắt kết nối. Kiểm tra cài đặt sử dụng ChatGPT để thu hồi quyền truy cập tại đó."
+      "value": "Đã gỡ khỏi CouchNight, nhưng ChatGPT không thể xác nhận ngắt kết nối. Kiểm tra cài đặt sử dụng ChatGPT để thu hồi quyền truy cập tại đó."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -62792,7 +63287,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Mở ChatGPT và cho phép Silo dùng gói của bạn."
+      "value": "Mở ChatGPT và cho phép CouchNight dùng gói của bạn."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -62832,7 +63327,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Các yêu cầu AI văn bản đủ điều kiện trong Silo sẽ dùng gói ChatGPT của bạn. Bạn có thể quản lý quyền truy cập và giới hạn sử dụng của Silo trong cài đặt ChatGPT."
+      "value": "Các yêu cầu AI văn bản đủ điều kiện trong CouchNight sẽ dùng gói ChatGPT của bạn. Bạn có thể quản lý quyền truy cập và giới hạn sử dụng của CouchNight trong cài đặt ChatGPT."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -63242,7 +63737,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Dùng URL mà Silo có thể truy cập. Trong Docker, localhost trỏ đến chính container Silo."
+      "value": "Dùng URL mà CouchNight có thể truy cập. Trong Docker, localhost trỏ đến chính container CouchNight."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -64318,7 +64813,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Đặt lại mặc định huy hiệu toàn máy chủ về cài đặt tích hợp sẵn của Silo. Công tắc huy hiệu chính vẫn giữ nguyên và không có gì được áp dụng cho đến khi bạn lưu."
+      "value": "Đặt lại mặc định huy hiệu toàn máy chủ về cài đặt tích hợp sẵn của CouchNight. Công tắc huy hiệu chính vẫn giữ nguyên và không có gì được áp dụng cho đến khi bạn lưu."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -64516,7 +65011,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Mặc định là thư mục do Silo quản lý."
+      "value": "Mặc định là thư mục do CouchNight quản lý."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -65126,7 +65621,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Silo gửi lời mời, email đặt lại mật khẩu và email thông báo qua máy chủ này."
+      "value": "CouchNight gửi lời mời, email đặt lại mật khẩu và email thông báo qua máy chủ này."
     }
   ],
   "web.admin.settings.email.password": [
@@ -65294,7 +65789,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Cho phép ứng dụng Silo trên cùng mạng tự động tìm thấy máy chủ này. Cần mạng multicast (dùng chế độ host trong Docker, không dùng bridge mặc định)."
+      "value": "Cho phép ứng dụng CouchNight trên cùng mạng tự động tìm thấy máy chủ này. Cần mạng multicast (dùng chế độ host trong Docker, không dùng bridge mặc định)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -65318,7 +65813,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "Địa chỉ HTTPS dùng để truy cập Silo. Cần cho kết nối WebSocket, chuyển hướng đăng nhập và liên kết trong email."
+      "value": "Địa chỉ HTTPS dùng để truy cập CouchNight. Cần cho kết nối WebSocket, chuyển hướng đăng nhập và liên kết trong email."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -65888,7 +66383,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo gửi liên kết qua email. Bạn cũng có thể sao chép liên kết."
+      "value": "CouchNight gửi liên kết qua email. Bạn cũng có thể sao chép liên kết."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -66852,7 +67347,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Không thể kết nối với nhà cung cấp; Silo sẽ thử lại ở lần làm mới tiếp theo"
+      "value": "Không thể kết nối với nhà cung cấp; CouchNight sẽ thử lại ở lần làm mới tiếp theo"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -66900,7 +67395,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Tài khoản nhà cung cấp đó đã được kết nối với một tài khoản Silo khác. Hãy hủy liên kết ở đó trước."
+      "value": "Tài khoản nhà cung cấp đó đã được kết nối với một tài khoản CouchNight khác. Hãy hủy liên kết ở đó trước."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -67042,7 +67537,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Số ảnh minh họa Silo mã hóa cùng lúc. 0 dùng một worker cho mỗi nhân CPU."
+      "value": "Số ảnh minh họa CouchNight mã hóa cùng lúc. 0 dùng một worker cho mỗi nhân CPU."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -67066,7 +67561,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Số mục Silo so khớp với các nhà cung cấp siêu dữ liệu cùng lúc."
+      "value": "Số mục CouchNight so khớp với các nhà cung cấp siêu dữ liệu cùng lúc."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -67108,7 +67603,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Số tệp Silo đọc cùng lúc."
+      "value": "Số tệp CouchNight đọc cùng lúc."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -67448,7 +67943,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo dùng điểm đánh dấu có độ tin cậy cao nhất. Khi hai nhà cung cấp có độ tin cậy ngang nhau, Silo ưu tiên số nhỏ hơn."
+      "value": "CouchNight dùng điểm đánh dấu có độ tin cậy cao nhất. Khi hai nhà cung cấp có độ tin cậy ngang nhau, CouchNight ưu tiên số nhỏ hơn."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -68560,7 +69055,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Truy cập Silo qua mạng "
+      "value": "Truy cập CouchNight qua mạng "
     },
     {
       "type": 1,
@@ -68784,7 +69279,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Mặc định của Silo"
+      "value": "Mặc định của CouchNight"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -68888,7 +69383,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Chọn nơi Silo gửi thông báo. Bạn có thể cấu hình bất kỳ kênh nào trước khi bật."
+      "value": "Chọn nơi CouchNight gửi thông báo. Bạn có thể cấu hình bất kỳ kênh nào trước khi bật."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -69094,7 +69589,7 @@
     },
     {
       "type": 0,
-      "value": " — Silo không bao giờ kết nối với gateway; Silo chỉ gửi tin nhắn trực tiếp."
+      "value": " — CouchNight không bao giờ kết nối với gateway; CouchNight chỉ gửi tin nhắn trực tiếp."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -69434,7 +69929,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Chưa cấu hình máy chủ thư nào. Silo không thể gửi email cho đến khi bạn thiết lập trong "
+      "value": "Chưa cấu hình máy chủ thư nào. CouchNight không thể gửi email cho đến khi bạn thiết lập trong "
     },
     {
       "type": 8,
@@ -69636,13 +70131,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Không rõ thời hạn thông tin xác thực. Silo sẽ tự động làm mới."
+      "value": "Không rõ thời hạn thông tin xác thực. CouchNight sẽ tự động làm mới."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Thông tin xác thực đã hết hạn. Silo sẽ gia hạn trước lần gửi thông báo đẩy tiếp theo."
+      "value": "Thông tin xác thực đã hết hạn. CouchNight sẽ gia hạn trước lần gửi thông báo đẩy tiếp theo."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -69656,7 +70151,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo sẽ tự động gia hạn."
+      "value": ". CouchNight sẽ tự động gia hạn."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -69668,7 +70163,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Chưa đăng ký. Silo sẽ tự động đăng ký ở lần gửi thông báo đẩy đầu tiên."
+      "value": "Chưa đăng ký. CouchNight sẽ tự động đăng ký ở lần gửi thông báo đẩy đầu tiên."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -69876,7 +70371,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ ngừng đăng sự kiện máy chủ lên kênh này. Thao tác này không thể hoàn tác."
+      "value": "CouchNight sẽ ngừng đăng sự kiện máy chủ lên kênh này. Thao tác này không thể hoàn tác."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -70460,7 +70955,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Tài khoản chưa liên kết sẽ hiển thị tên người dùng Silo thay thế."
+      "value": "Tài khoản chưa liên kết sẽ hiển thị tên người dùng CouchNight thay thế."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -70678,7 +71173,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Tự động chọn thiết bị tốt nhất. Nếu chuyển mã bằng GPU không khởi động được, Silo sẽ thử giải mã bằng CPU kết hợp mã hóa bằng GPU trước khi chuyển sang phần mềm."
+      "value": "Tự động chọn thiết bị tốt nhất. Nếu chuyển mã bằng GPU không khởi động được, CouchNight sẽ thử giải mã bằng CPU kết hợp mã hóa bằng GPU trước khi chuyển sang phần mềm."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -70764,7 +71259,7 @@
     },
     {
       "type": 0,
-      "value": " cần Silo chạy trực tiếp trên macOS, không phải trong Docker"
+      "value": " cần CouchNight chạy trực tiếp trên macOS, không phải trong Docker"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -70948,7 +71443,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Điểm đánh dấu trực tuyến được ưu tiên — Silo bỏ qua việc phát hiện cục bộ khi điểm đánh dấu đoạn mở đầu hoặc danh đề cuối trực tuyến đã được lưu. Phát hiện cục bộ dùng CPU."
+      "value": "Điểm đánh dấu trực tuyến được ưu tiên — CouchNight bỏ qua việc phát hiện cục bộ khi điểm đánh dấu đoạn mở đầu hoặc danh đề cuối trực tuyến đã được lưu. Phát hiện cục bộ dùng CPU."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -70984,7 +71479,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo lưu điểm đánh dấu từ các nhà cung cấp đã bật như TheIntroDB. Theo mặc định, tác vụ Đồng bộ điểm đánh dấu trực tuyến tải các điểm đánh dấu còn thiếu và làm mới các điểm đánh dấu đã lưu hằng ngày lúc 03:00 (giờ máy chủ)."
+      "value": "CouchNight lưu điểm đánh dấu từ các nhà cung cấp đã bật như TheIntroDB. Theo mặc định, tác vụ Đồng bộ điểm đánh dấu trực tuyến tải các điểm đánh dấu còn thiếu và làm mới các điểm đánh dấu đã lưu hằng ngày lúc 03:00 (giờ máy chủ)."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -71020,7 +71515,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Kết thúc các phiên video đang tạm dừng trong ứng dụng Silo để giải phóng luồng và tác vụ chuyển mã; việc phát sẽ tiếp tục từ đúng vị trí đó. Không ảnh hưởng đến Xem cùng nhau, truyền tới thiết bị khác hay sách nói. 0–1440 (0 để tắt)."
+      "value": "Kết thúc các phiên video đang tạm dừng trong ứng dụng CouchNight để giải phóng luồng và tác vụ chuyển mã; việc phát sẽ tiếp tục từ đúng vị trí đó. Không ảnh hưởng đến Xem cùng nhau, truyền tới thiết bị khác hay sách nói. 0–1440 (0 để tắt)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -71412,7 +71907,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Khi tắt, Silo không bao giờ mã hóa lại video. Silo vẫn đóng gói lại tệp và chuyển đổi âm thanh khi thiết bị cần."
+      "value": "Khi tắt, CouchNight không bao giờ mã hóa lại video. CouchNight vẫn đóng gói lại tệp và chuyển đổi âm thanh khi thiết bị cần."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -71766,7 +72261,7 @@
     },
     {
       "type": 0,
-      "value": " và xóa thông tin xác thực đã lưu. Sau khi lưu, Silo sẽ cho biết máy chủ này đã áp dụng thay đổi hay chưa; các máy chủ khác có thể vẫn dùng cài đặt cũ."
+      "value": " và xóa thông tin xác thực đã lưu. Sau khi lưu, CouchNight sẽ cho biết máy chủ này đã áp dụng thay đổi hay chưa; các máy chủ khác có thể vẫn dùng cài đặt cũ."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -72134,7 +72629,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Ghi đè số cơ sở dữ liệu trong URL. Mỗi máy chủ Silo dùng chung Redis cần một số riêng."
+      "value": "Ghi đè số cơ sở dữ liệu trong URL. Mỗi máy chủ CouchNight dùng chung Redis cần một số riêng."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -75154,7 +75649,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Chọn cách Silo chọn máy chủ cho mỗi yêu cầu. Thay đổi được lưu ngay."
+      "value": "Chọn cách CouchNight chọn máy chủ cho mỗi yêu cầu. Thay đổi được lưu ngay."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -75278,7 +75773,7 @@
     },
     {
       "type": 0,
-      "value": " Silo đang dùng các quy tắc Nâng cao của bạn cho đến khi bạn chuyển sang Nâng cao hoặc gỡ bớt một máy chủ."
+      "value": " CouchNight đang dùng các quy tắc Nâng cao của bạn cho đến khi bạn chuyển sang Nâng cao hoặc gỡ bớt một máy chủ."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -75450,7 +75945,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và mọi kết nối Autoscan dùng chung máy chủ này sẽ mất thông tin kết nối."
+      "value": "CouchNight sẽ ngừng gửi yêu cầu đến máy chủ này, và mọi kết nối Autoscan dùng chung máy chủ này sẽ mất thông tin kết nối."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -75462,7 +75957,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim bộ, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác."
+              "value": "CouchNight sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim bộ, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác."
             }
           ]
         },
@@ -75470,7 +75965,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác."
+              "value": "CouchNight sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác."
             }
           ]
         }
@@ -75506,7 +76001,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo gửi các yêu cầu đã phê duyệt đến đây dựa trên cài đặt định tuyến của bạn."
+      "value": "CouchNight gửi các yêu cầu đã phê duyệt đến đây dựa trên cài đặt định tuyến của bạn."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -76876,7 +77371,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "URL công khai của Silo"
+      "value": "URL công khai của CouchNight"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -77098,7 +77593,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Chỉ cần khi các máy chủ Silo dùng chung một Meilisearch."
+      "value": "Chỉ cần khi các máy chủ CouchNight dùng chung một Meilisearch."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -77146,7 +77641,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Bật tùy chọn này sẽ thay đổi định dạng chỉ mục. Sau khi bạn lưu và khởi động lại, Silo sẽ tự động xây dựng lại chỉ mục. Tìm kiếm theo từ khóa vẫn dùng được trong lúc xây dựng lại."
+      "value": "Bật tùy chọn này sẽ thay đổi định dạng chỉ mục. Sau khi bạn lưu và khởi động lại, CouchNight sẽ tự động xây dựng lại chỉ mục. Tìm kiếm theo từ khóa vẫn dùng được trong lúc xây dựng lại."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -78030,7 +78525,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Mật khẩu Silo và đăng ký, đăng nhập một lần, và đăng nhập qua mạng."
+      "value": "Mật khẩu CouchNight và đăng ký, đăng nhập một lần, và đăng nhập qua mạng."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -78144,7 +78639,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Mật khẩu Silo"
+      "value": "Mật khẩu CouchNight"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -79092,7 +79587,7 @@
     },
     {
       "type": 0,
-      "value": " mới sẽ có tài khoản Silo ở lần đăng nhập đầu tiên."
+      "value": " mới sẽ có tài khoản CouchNight ở lần đăng nhập đầu tiên."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -79176,7 +79671,7 @@
     },
     {
       "type": 0,
-      "value": " cho quản trị viên Silo, "
+      "value": " cho quản trị viên CouchNight, "
     },
     {
       "type": 8,
@@ -79190,7 +79685,7 @@
     },
     {
       "type": 0,
-      "value": " cho người dùng thường. Bất kỳ ai có thể chỉnh sửa chính sách đều có thể tự biến mình thành quản trị viên Silo. Gỡ quyền cấp sẽ giữ nguyên vai trò; cấp "
+      "value": " cho người dùng thường. Bất kỳ ai có thể chỉnh sửa chính sách đều có thể tự biến mình thành quản trị viên CouchNight. Gỡ quyền cấp sẽ giữ nguyên vai trò; cấp "
     },
     {
       "type": 8,
@@ -79384,7 +79879,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Tài khoản mà mọi khách truy cập bản demo công khai đều đăng nhập vào. Khi bật chế độ demo, các lần đăng nhập không thành công bằng tên của tài khoản này và mật khẩu Silo của tài khoản không được tính vào giới hạn theo từng tên đăng nhập; nếu không, mọi khách truy cập sẽ phải dùng chung giới hạn đó. Giới hạn yêu cầu theo địa chỉ không thay đổi. Để trống nếu không chỉ định tài khoản nào."
+      "value": "Tài khoản mà mọi khách truy cập bản demo công khai đều đăng nhập vào. Khi bật chế độ demo, các lần đăng nhập không thành công bằng tên của tài khoản này và mật khẩu CouchNight của tài khoản không được tính vào giới hạn theo từng tên đăng nhập; nếu không, mọi khách truy cập sẽ phải dùng chung giới hạn đó. Giới hạn yêu cầu theo địa chỉ không thay đổi. Để trống nếu không chỉ định tài khoản nào."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -79416,7 +79911,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Ở lần đăng nhập đầu tiên, kết nối với tài khoản Silo hiện có cùng email khi nhà cung cấp đánh dấu email đó đã được xác minh. Tài khoản quản trị viên, chủ sở hữu và tài khoản khẩn cấp không bao giờ được khớp."
+      "value": "Ở lần đăng nhập đầu tiên, kết nối với tài khoản CouchNight hiện có cùng email khi nhà cung cấp đánh dấu email đó đã được xác minh. Tài khoản quản trị viên, chủ sở hữu và tài khoản khẩn cấp không bao giờ được khớp."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -79428,13 +79923,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Bất kỳ ai kiểm soát một email tại nhà cung cấp của bạn đều có thể chiếm quyền tài khoản Silo đã đăng ký hoặc đặt email đó trước tiên (Silo không xác minh email). Việc khớp sẽ đăng xuất tài khoản đó ở mọi nơi và xóa các khóa API của tài khoản đó. Chỉ bật tùy chọn này nếu nhà cung cấp của bạn xác minh mọi email và người dùng không thể tự thay đổi email của mình."
+      "value": "Bất kỳ ai kiểm soát một email tại nhà cung cấp của bạn đều có thể chiếm quyền tài khoản CouchNight đã đăng ký hoặc đặt email đó trước tiên (CouchNight không xác minh email). Việc khớp sẽ đăng xuất tài khoản đó ở mọi nơi và xóa các khóa API của tài khoản đó. Chỉ bật tùy chọn này nếu nhà cung cấp của bạn xác minh mọi email và người dùng không thể tự thay đổi email của mình."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Đăng nhập bên ngoài không khả dụng trên máy chủ này. Mọi người chỉ có thể đăng nhập bằng mật khẩu Silo."
+      "value": "Đăng nhập bên ngoài không khả dụng trên máy chủ này. Mọi người chỉ có thể đăng nhập bằng mật khẩu CouchNight."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -79580,7 +80075,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Mật khẩu Silo"
+      "value": "Mật khẩu CouchNight"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -79732,7 +80227,7 @@
     },
     {
       "type": 0,
-      "value": " xác nhận một trong các email này lúc đăng nhập, Silo sẽ kết nối người đó với tài khoản của họ."
+      "value": " xác nhận một trong các email này lúc đăng nhập, CouchNight sẽ kết nối người đó với tài khoản của họ."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -79882,7 +80377,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Tự động tạo tài khoản Silo ở lần đầu tiên có người đăng nhập qua nhà cung cấp của bạn. Khi tắt, chỉ những tài khoản Silo đã kết nối mới có thể đăng nhập."
+      "value": "Tự động tạo tài khoản CouchNight ở lần đầu tiên có người đăng nhập qua nhà cung cấp của bạn. Khi tắt, chỉ những tài khoản CouchNight đã kết nối mới có thể đăng nhập."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -79944,7 +80439,7 @@
     },
     {
       "type": 0,
-      "value": " sẽ không thể đăng nhập cho đến khi bạn bật lại. Tài khoản Silo và các kết nối "
+      "value": " sẽ không thể đăng nhập cho đến khi bạn bật lại. Tài khoản CouchNight và các kết nối "
     },
     {
       "type": 1,
@@ -79966,7 +80461,7 @@
     },
     {
       "type": 0,
-      "value": " được bật lại. Tài khoản Silo và các kết nối "
+      "value": " được bật lại. Tài khoản CouchNight và các kết nối "
     },
     {
       "type": 1,
@@ -79998,7 +80493,7 @@
     },
     {
       "type": 0,
-      "value": " đã tắt. Mọi người chỉ có thể đăng nhập bằng mật khẩu Silo."
+      "value": " đã tắt. Mọi người chỉ có thể đăng nhập bằng mật khẩu CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -80244,13 +80739,13 @@
     },
     {
       "type": 0,
-      "value": " để chỉ đăng nhập bằng mật khẩu Silo."
+      "value": " để chỉ đăng nhập bằng mật khẩu CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Không có nhà cung cấp đăng nhập nào đang bật, nên mọi người đăng nhập bằng mật khẩu Silo. Chọn một nhà cung cấp ở trên để thiết lập."
+      "value": "Không có nhà cung cấp đăng nhập nào đang bật, nên mọi người đăng nhập bằng mật khẩu CouchNight. Chọn một nhà cung cấp ở trên để thiết lập."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -80266,7 +80761,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Tạo một ứng dụng khách bảo mật (confidential client) cho Silo và thêm URI chuyển hướng này vào đó."
+      "value": "Tạo một ứng dụng khách bảo mật (confidential client) cho CouchNight và thêm URI chuyển hướng này vào đó."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -80328,7 +80823,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Đăng ký Silo tại nhà cung cấp của bạn"
+      "value": "Đăng ký CouchNight tại nhà cung cấp của bạn"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -80388,7 +80883,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Chỉ dùng mật khẩu Silo."
+      "value": "Chỉ dùng mật khẩu CouchNight."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -80510,7 +81005,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Nhập tên người dùng để xem trước các nhóm và vai trò Silo của người đó. Không cần mật khẩu."
+      "value": "Nhập tên người dùng để xem trước các nhóm và vai trò CouchNight của người đó. Không cần mật khẩu."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -80706,7 +81201,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Nơi Silo lưu ảnh minh họa, phụ đề và các tệp thư viện khác."
+      "value": "Nơi CouchNight lưu ảnh minh họa, phụ đề và các tệp thư viện khác."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -80766,7 +81261,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Silo sẽ xác minh và sao chép các tệp bạn đã chọn trước khi chuyển. Nếu bộ nhớ công khai thay đổi, các liên kết ảnh minh họa của thư viện sẽ cập nhật trong nền sau khi khởi động lại. Bộ nhớ lưu trữ cũ của bạn không bao giờ bị xóa tự động."
+      "value": "CouchNight sẽ xác minh và sao chép các tệp bạn đã chọn trước khi chuyển. Nếu bộ nhớ công khai thay đổi, các liên kết ảnh minh họa của thư viện sẽ cập nhật trong nền sau khi khởi động lại. Bộ nhớ lưu trữ cũ của bạn không bao giờ bị xóa tự động."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -80998,7 +81493,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Cài đặt lưu trữ mới của bạn đã được lưu, nhưng Silo không thể tự động khởi động lại. Khởi động lại máy chủ để sử dụng bộ nhớ lưu trữ mới."
+      "value": "Cài đặt lưu trữ mới của bạn đã được lưu, nhưng CouchNight không thể tự động khởi động lại. Khởi động lại máy chủ để sử dụng bộ nhớ lưu trữ mới."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -81376,25 +81871,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Lưu sẽ mở quá trình di chuyển lưu trữ. Bạn có thể bắt đầu từ đầu hoặc sao chép ảnh đại diện hồ sơ, gói chẩn đoán và tệp công việc danh mục; Silo xác minh cả hai vị trí trước khi chuyển."
+      "value": "Lưu sẽ mở quá trình di chuyển lưu trữ. Bạn có thể bắt đầu từ đầu hoặc sao chép ảnh đại diện hồ sơ, gói chẩn đoán và tệp công việc danh mục; CouchNight xác minh cả hai vị trí trước khi chuyển."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Lưu sẽ mở quá trình di chuyển lưu trữ. Bạn có thể bắt đầu từ đầu hoặc sao chép tệp từ vị trí S3 hiện tại của bạn; Silo xác minh cả hai vị trí trước khi chuyển."
+      "value": "Lưu sẽ mở quá trình di chuyển lưu trữ. Bạn có thể bắt đầu từ đầu hoặc sao chép tệp từ vị trí S3 hiện tại của bạn; CouchNight xác minh cả hai vị trí trước khi chuyển."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo khóa bucket riêng tư đã cấu hình khi khởi động. Chọn bucket trước khi lưu ảnh đại diện hồ sơ, gói chẩn đoán hoặc tệp công việc danh mục; thay đổi sau này cần di chuyển lưu trữ."
+      "value": "CouchNight khóa bucket riêng tư đã cấu hình khi khởi động. Chọn bucket trước khi lưu ảnh đại diện hồ sơ, gói chẩn đoán hoặc tệp công việc danh mục; thay đổi sau này cần di chuyển lưu trữ."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Vị trí này sẽ được khóa ngay khi Silo lưu ảnh minh họa đầu tiên. Áp phích đã tải lên, ảnh minh họa bộ sưu tập và hình ảnh thương hiệu không thể tải xuống lại, vì vậy hãy chọn bucket của bạn trước khi quét."
+      "value": "Vị trí này sẽ được khóa ngay khi CouchNight lưu ảnh minh họa đầu tiên. Áp phích đã tải lên, ảnh minh họa bộ sưu tập và hình ảnh thương hiệu không thể tải xuống lại, vì vậy hãy chọn bucket của bạn trước khi quét."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -83620,7 +84115,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Đọc lại phần đầu của các tệp MKV có phụ đề ASS được quét trước khi Silo loại phông chữ nhúng ra khỏi tốc độ bit, để các tệp này không bị chuyển mã vì một tốc độ bit mà chúng không thực sự phát trực tuyến."
+      "value": "Đọc lại phần đầu của các tệp MKV có phụ đề ASS được quét trước khi CouchNight loại phông chữ nhúng ra khỏi tốc độ bit, để các tệp này không bị chuyển mã vì một tốc độ bit mà chúng không thực sự phát trực tuyến."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -83644,7 +84139,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Đọc khung hình đầu tiên của video HDR được quét trước khi Silo phát hiện HDR10+, một lần cho mỗi tệp, để các tệp HDR10+ được gắn nhãn HDR10+ thay vì HDR10."
+      "value": "Đọc khung hình đầu tiên của video HDR được quét trước khi CouchNight phát hiện HDR10+, một lần cho mỗi tệp, để các tệp HDR10+ được gắn nhãn HDR10+ thay vì HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -83656,7 +84151,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Đọc danh sách track của các tệp MKV có phụ đề dạng văn bản được quét trước khi Silo ghi lại số track phụ đề, một lần cho mỗi tệp, để ứng dụng có thể hiển thị phụ đề nhúng mà không cần máy chủ trích xuất."
+      "value": "Đọc danh sách track của các tệp MKV có phụ đề dạng văn bản được quét trước khi CouchNight ghi lại số track phụ đề, một lần cho mỗi tệp, để ứng dụng có thể hiển thị phụ đề nhúng mà không cần máy chủ trích xuất."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -84064,7 +84559,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Kiểm tra các yêu cầu nội dung đã phê duyệt và đang hoạt động với Radarr, Sonarr và danh mục Silo"
+      "value": "Kiểm tra các yêu cầu nội dung đã phê duyệt và đang hoạt động với Radarr, Sonarr và danh mục CouchNight"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -86797,6 +87292,226 @@
     {
       "type": 1,
       "value": "count"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ không thể đăng nhập vào tài khoản của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Nếu đó là thiết bị của họ, họ cần thêm lại thiết bị trong ứng dụng CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Xóa khóa"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Các thiết bị đã đăng nhập vẫn hoạt động cho đến khi bạn gỡ chúng. Không thể thêm thiết bị mới bằng khóa này, và các thiết bị do khóa này thêm mà vẫn đang chờ sẽ bị từ chối. Ứng dụng CouchNight của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " sẽ thiết lập khóa mới vào lần tới họ thêm thiết bị trong khi đang đăng nhập."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Xóa khóa tài khoản của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Gỡ "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ đăng xuất thiết bị khỏi tài khoản của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " ngay lập tức và vô hiệu hóa khóa của thiết bị: thiết bị không thể đăng nhập lại bằng khóa đó. Để dùng lại thiết bị, "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " cần thêm lại thiết bị trong ứng dụng CouchNight."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ không thể dùng phê duyệt này để đăng nhập vào tài khoản của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Các thiết bị và ứng dụng đăng nhập vào tài khoản của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " bằng ứng dụng CouchNight, không cần mật khẩu."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Không có thiết bị nào dùng ứng dụng CouchNight trên tài khoản này."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Không thể tải thiết bị."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Đăng nhập bằng ứng dụng CouchNight đang tắt trên máy chủ này, nên các thiết bị này không thể đăng nhập. Bạn vẫn có thể gỡ chúng."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Chỉ chủ sở hữu máy chủ mới có thể thay đổi thiết bị của quản trị viên khác hoặc của chủ sở hữu."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Ứng dụng CouchNight dùng khóa này để thêm thiết bị mới của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Thiết lập lúc "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Không có khóa tài khoản. Ứng dụng CouchNight của "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " sẽ thiết lập khóa vào lần tới họ thêm thiết bị trong khi đang đăng nhập."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Xóa khóa tài khoản"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Đã xóa khóa tài khoản"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Các lượt đăng nhập mà "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " đã phê duyệt cho một thiết bị chưa kết nối."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Thiết bị mới trên tài khoản quản trị viên sẽ chờ cho đến khi "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " phê duyệt từ một thiết bị mà họ đang đăng nhập. Bạn có thể từ chối thiết bị tại đây."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Đang chờ phê duyệt"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -90323,6 +91038,12 @@
       "value": "Tài khoản đã đạt giới hạn hồ sơ"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Đã thay đổi tại đây"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -90520,6 +91241,612 @@
     {
       "type": 0,
       "value": "Lưu PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Cho phép lại"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Cho phép hồ sơ "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " quay lại máy chủ này"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Ứng dụng của họ có thể thêm lại "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " vào lần đồng bộ tiếp theo, dưới dạng hồ sơ mới không có lịch sử trên máy chủ này, nếu danh sách hồ sơ của ứng dụng vẫn có "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " và tài khoản này còn chỗ cho thêm một hồ sơ."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Cho phép lại "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Thay đổi đó đã được xóa, hoặc "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã thay đổi lại. Danh sách đã được cập nhật."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã thay đổi vào "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Thay đổi này đã được cập nhật sau khi bạn mở, nên chưa có gì được xóa. Đọc lại thay đổi trong danh sách, rồi xóa nếu bạn vẫn muốn."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Các hồ sơ đã thay đổi trong khi thao tác này chạy, nên không có gì được thay đổi. Danh sách đã được cập nhật; hãy thử lại nếu bạn vẫn muốn."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Xóa"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Xóa và gỡ PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Xóa thay đổi đối với "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " trên hồ sơ "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Không thể xóa thay đổi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " trên "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " sẽ trở về giá trị mà "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " hiện thừa hưởng, theo yêu cầu của ứng dụng của họ. Thay đổi từ ứng dụng của họ sẽ lại áp dụng cho mục này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " giữ nguyên cho đến khi ứng dụng của họ gửi lại giá trị này. Sau đó, thay đổi từ ứng dụng của họ sẽ lại áp dụng cho mục này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " sẽ trở về giá trị từ ứng dụng của họ ngay bây giờ, và thay đổi từ ứng dụng của họ sẽ lại áp dụng cho hồ sơ này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " trên "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " sẽ trở về "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": ", giá trị từ ứng dụng của họ, ngay bây giờ. Thay đổi từ ứng dụng của họ sẽ lại áp dụng cho mục này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " giữ mã PIN bạn đã đặt cho đến khi ứng dụng của họ gửi mã PIN vào lần tới. Sau đó, thay đổi từ ứng dụng của họ sẽ lại áp dụng cho mã này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Ứng dụng của họ gửi "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " mà không có PIN, nên khi xóa thay đổi, mã PIN bạn đã đặt sẽ bị gỡ ngay bây giờ. Sau đó, bất kỳ ai dùng tài khoản này đều có thể mở "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " mà không cần PIN."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Xóa thay đổi đối với "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " trên "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "một tài khoản đã bị xóa"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Các hồ sơ này đến từ ứng dụng của "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ". Thay đổi bạn thực hiện tại đây sẽ được giữ trên máy chủ này cho đến khi bạn xóa. Thay đổi này không khóa mục đó: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " cũng có thể thay đổi chính mục đó tại đây."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Bỏ qua"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Bỏ qua ghi chú về "
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": " trên "
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Không thể bỏ qua ghi chú."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Hồ sơ trẻ em"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Giới hạn độ tuổi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Giới hạn phân loại nội dung"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Tên"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Ảnh"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Yêu cầu"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Bắt buộc có phân loại độ tuổi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã xóa khỏi máy chủ này vào "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Ứng dụng của họ sẽ không thêm lại cho đến khi bạn cho phép."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Không thể tải các thay đổi đã thực hiện trên máy chủ này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " không thể trở về tên "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " từ ứng dụng của họ vì một hồ sơ khác tại đây đã dùng tên đó. Đổi tên hồ sơ đó trước, rồi xóa lại thay đổi này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " có thể quay lại vào lần tới ứng dụng của "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đồng bộ, nếu danh sách hồ sơ của ứng dụng vẫn có hồ sơ này."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": " có thể quay lại vào lần đồng bộ tiếp theo của ứng dụng của họ, nếu danh sách hồ sơ của ứng dụng vẫn có hồ sơ này. Đã yêu cầu điện thoại của "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đồng bộ."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Đã xóa. Thay đổi sẽ đến ứng dụng của "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " vào lần đồng bộ tiếp theo."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Đã xóa. Đã yêu cầu điện thoại của "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đồng bộ."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã xóa vào "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Thay đổi này đã thay thế giá trị bạn đặt."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã đặt vào "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " đã thay đổi mục này vào "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "; giá trị bạn đặt không còn áp dụng."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Đã thay đổi trên máy chủ này"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (thừa hưởng)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Không có ảnh"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Không có"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Tắt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Bật"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Ảnh tùy chỉnh"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Không có PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "Đã đặt PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Được phép"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Bị chặn"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -91122,7 +92449,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Quản lý quyền truy cập, mặc định và quy trình mời cho những người dùng Silo."
+      "value": "Quản lý quyền truy cập, mặc định và quy trình mời cho những người dùng CouchNight."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -91478,7 +92805,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Đặt URL công khai của Silo để tạo liên kết đặt lại. "
+      "value": "Đặt URL công khai của CouchNight để tạo liên kết đặt lại. "
     },
     {
       "type": 8,
@@ -91632,7 +92959,7 @@
     },
     {
       "type": 0,
-      "value": " không thể đăng nhập bằng mật khẩu Silo. Đặt mật khẩu sẽ bật lại tính năng đăng nhập bằng mật khẩu cho tài khoản này. Nhà cung cấp đăng nhập đã kết nối vẫn tiếp tục hoạt động."
+      "value": " không thể đăng nhập bằng mật khẩu CouchNight. Đặt mật khẩu sẽ bật lại tính năng đăng nhập bằng mật khẩu cho tài khoản này. Nhà cung cấp đăng nhập đã kết nối vẫn tiếp tục hoạt động."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -91646,7 +92973,7 @@
     },
     {
       "type": 0,
-      "value": " không thể đăng nhập bằng mật khẩu Silo. Đặt mật khẩu sẽ bật lại tính năng đăng nhập bằng mật khẩu cho tài khoản này. Nhà cung cấp đăng nhập đã kết nối vẫn tiếp tục hoạt động. Đăng nhập bằng mật khẩu đang tắt trên máy chủ, nên mật khẩu chỉ có hiệu lực sau khi được bật lại trong Cài đặt → Đăng nhập."
+      "value": " không thể đăng nhập bằng mật khẩu CouchNight. Đặt mật khẩu sẽ bật lại tính năng đăng nhập bằng mật khẩu cho tài khoản này. Nhà cung cấp đăng nhập đã kết nối vẫn tiếp tục hoạt động. Đăng nhập bằng mật khẩu đang tắt trên máy chủ, nên mật khẩu chỉ có hiệu lực sau khi được bật lại trong Cài đặt → Đăng nhập."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -91759,6 +93086,144 @@
     {
       "type": 0,
       "value": "Đặt mật khẩu"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Tạo liên kết đăng nhập"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Đã mất mọi thiết bị"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Liên kết dùng một lần cho "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " nếu họ đã mất mọi thiết bị. Liên kết mở một trang cung cấp mã cho ứng dụng CouchNight, hoặc cho phép họ chọn mật khẩu. Liên kết có hiệu lực trong 24 giờ, và liên kết mới sẽ thay thế liên kết trước đó."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Gửi qua email"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Tạo liên kết để tự sao chép và gửi, hoặc gửi qua email đến "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Tạo liên kết, rồi tự sao chép và gửi đi. Tài khoản này không có địa chỉ email để gửi."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Tạo liên kết, rồi tự sao chép và gửi đi. Thiết lập email trong Cài đặt để gửi từ đây."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Đã gửi liên kết đến "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Liên kết hết hạn lúc "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Máy chủ thư không xác nhận đã gửi. Liên kết bên dưới vẫn dùng được: sao chép và gửi theo cách khác."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Không thể tạo liên kết đăng nhập."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Chỉ gửi liên kết này cho "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Bất kỳ ai có liên kết đều có thể đăng nhập vào tài khoản này cho đến khi liên kết được dùng hoặc hết hạn lúc "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Đăng nhập bằng mật khẩu cục bộ đang tắt trên máy chủ này, nên liên kết đăng nhập sẽ bỏ qua nhà cung cấp đăng nhập của máy chủ. Đề nghị "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " đăng nhập bằng nhà cung cấp trên trang web của máy chủ này, rồi dùng Mở trong CouchNight trong cài đặt tài khoản của họ."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Liên kết đăng nhập cho "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -92746,7 +94211,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Đã lưu vào hồ sơ của bạn cho mọi ứng dụng Silo"
+      "value": "Đã lưu vào hồ sơ của bạn cho mọi ứng dụng CouchNight"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -93308,7 +94773,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Yêu cầu này đến từ ứng dụng Silo đã gửi nội dung phát tới TV này. Phê duyệt yêu cầu trong ứng dụng đó."
+      "value": "Yêu cầu này đến từ ứng dụng CouchNight đã gửi nội dung phát tới TV này. Phê duyệt yêu cầu trong ứng dụng đó."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -93446,13 +94911,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Yêu cầu này đã được phê duyệt trong ứng dụng Silo."
+      "value": "Yêu cầu này đã được phê duyệt trong ứng dụng CouchNight."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "TV đã ngừng chờ. Gửi lại nội dung phát từ ứng dụng Silo."
+      "value": "TV đã ngừng chờ. Gửi lại nội dung phát từ ứng dụng CouchNight."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -93464,7 +94929,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Yêu cầu này đã hết hạn. Gửi lại nội dung phát từ ứng dụng Silo."
+      "value": "Yêu cầu này đã hết hạn. Gửi lại nội dung phát từ ứng dụng CouchNight."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -93573,6 +95038,120 @@
     {
       "type": 0,
       "value": "Phê duyệt đăng nhập"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Mã"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Đã sao chép mã"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Sao chép mã"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Không thể sao chép mã. Chọn mã và tự sao chép."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Mã này đã hết hạn."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight không thể tạo mã. Vui lòng thử lại."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Nhấn Mở CouchNight để tiếp tục trong ứng dụng CouchNight trên thiết bị này. Nếu chưa cài ứng dụng, cài ứng dụng, quay lại thẻ này rồi nhấn Mở CouchNight lần nữa."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Địa chỉ của máy chủ này quá dài để tạo mã quét. Nhập địa chỉ máy chủ và mã trong ứng dụng CouchNight, hoặc sao chép mã rồi dán vào đó."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Mở CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Lấy mã mới"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Mã quét cho ứng dụng CouchNight"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Không thể hiển thị mã quét cho máy chủ này. Nhập địa chỉ máy chủ và mã trong ứng dụng CouchNight, hoặc sao chép mã rồi dán vào đó."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Quét mã này bằng trình quét trong ứng dụng CouchNight, hoặc nhập hay sao chép địa chỉ máy chủ và mã bên dưới."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Địa chỉ máy chủ"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Mã này chỉ dùng được một lần và hết hạn sau vài phút."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Mở CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "Trong ứng dụng CouchNight trên điện thoại hoặc máy tính bảng, thêm máy chủ này bằng địa chỉ của máy chủ và nhập mã này để tạo tài khoản. Bất kỳ ai có mã đều có thể tham gia thay bạn, vì vậy đừng chia sẻ mã."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Tham gia bằng mã này"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Thay vào đó, mở bằng liên kết siloserver.org"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -93777,10 +95356,46 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Tài khoản của bạn sẽ dùng "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Tiếp tục"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Khi có địa chỉ email, máy chủ này có thể gửi cho bạn liên kết đăng nhập nếu bạn mất thiết bị."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Không có gì xảy ra? Ứng dụng chưa được cài đặt — chỉ cần tiếp tục bên dưới."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " thêm người dùng qua nhà cung cấp đăng nhập của máy chủ. Đăng nhập bằng nhà cung cấp đó trên trang này, rồi mở CouchNight từ cài đặt tài khoản của bạn."
     }
   ],
   "web.auth.invite.created": [
@@ -93809,6 +95424,18 @@
       "value": "Nhập địa chỉ email và chọn mật khẩu. Bạn sẽ đăng nhập bằng địa chỉ email của mình."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Tham gia bằng ứng dụng CouchNight trên điện thoại hoặc máy tính bảng, hoặc chọn mật khẩu để đăng nhập."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "Email (không bắt buộc)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -93829,6 +95456,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Tham gia bằng ứng dụng CouchNight"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Thay vào đó, tham gia bằng ứng dụng CouchNight"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -93929,6 +95568,30 @@
     {
       "type": 0,
       "value": "Lời mời không khả dụng"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Thay vào đó, dùng mật khẩu"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Tên người dùng có @ phải là địa chỉ email bạn nhập bên dưới."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Chọn tên người dùng."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Tên người dùng đó đã được dùng. Chọn tên khác."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -94176,7 +95839,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Tự động: tài khoản có mật khẩu Silo sẽ đăng nhập bằng mật khẩu đó, mọi tài khoản khác đăng nhập bằng thư mục."
+      "value": "Tự động: tài khoản có mật khẩu CouchNight sẽ đăng nhập bằng mật khẩu đó, mọi tài khoản khác đăng nhập bằng thư mục."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -94510,7 +96173,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Mở trong ứng dụng Silo"
+      "value": "Mở trong ứng dụng CouchNight"
     }
   ],
   "web.auth.password": [
@@ -94873,6 +96536,126 @@
     {
       "type": 0,
       "value": "Đăng nhập"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Quay lại mã"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Yêu cầu quản trị viên của máy chủ này gửi liên kết mới để nhận mã khác."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Liên kết đăng nhập"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight không thể mở liên kết này. Vui lòng thử lại."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Liên kết chỉ dùng được một lần và mã có hiệu lực trong vài phút. Cài ứng dụng CouchNight trên điện thoại hoặc máy tính bảng trước, rồi nhấn Tiếp tục."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Quản trị viên đã gửi cho bạn liên kết này để bạn có thể đăng nhập lại. Tiếp tục để nhận mã cho ứng dụng CouchNight hoặc để chọn mật khẩu."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Giữ trang này mở cho đến khi hoàn tất. Liên kết đã được dùng, nên nếu tải lại hoặc rời trang, bạn sẽ mất những gì liên kết đã cung cấp."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Rời đi"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Liên kết đã được dùng. Nếu rời đi, bạn sẽ mất mã cho ứng dụng CouchNight và cơ hội đặt mật khẩu, và sẽ cần liên kết mới."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Rời trang này?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Đây là tài khoản quản trị viên, nên liên kết này chỉ đặt mật khẩu. Đặt mật khẩu, đăng nhập trên trang web của máy chủ này, rồi mở ứng dụng CouchNight từ cài đặt tài khoản tại đó."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "Hiện ứng dụng CouchNight không thể đăng nhập trên máy chủ này, nên liên kết này chỉ đặt mật khẩu."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Khi lưu, tài khoản này sẽ được đăng xuất trên mọi thiết bị. Các thiết bị đăng nhập bằng ứng dụng CouchNight sẽ tự đăng nhập lại."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Đã lưu mật khẩu. Đăng nhập bằng mật khẩu đó."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Các thiết bị bị mất từng dùng ứng dụng CouchNight vẫn có thể đăng nhập cho đến khi bạn gỡ chúng. Sau khi đăng nhập, gỡ chúng khỏi danh sách thiết bị trong cài đặt tài khoản."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Chọn mật khẩu"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Máy chủ này cho người dùng đăng nhập qua nhà cung cấp đăng nhập của máy chủ, nên liên kết này không hoạt động. Thay vào đó, đăng nhập bằng nhà cung cấp."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Thay vào đó, đặt mật khẩu"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Truy cập lại tài khoản"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Liên kết này đã được dùng, đã được thay bằng liên kết mới hơn hoặc đã hết hạn. Yêu cầu quản trị viên của máy chủ này gửi liên kết mới."
     }
   ],
   "web.auth.signup.closed": [
@@ -108775,7 +110558,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo ký webhook bằng khóa bí mật này để dịch vụ của bạn có thể xác minh. Lưu khóa ngay bây giờ — khóa chỉ hiển thị một lần, nhưng bạn có thể đổi khóa mới nếu bị mất."
+      "value": "CouchNight ký webhook bằng khóa bí mật này để dịch vụ của bạn có thể xác minh. Lưu khóa ngay bây giờ — khóa chỉ hiển thị một lần, nhưng bạn có thể đổi khóa mới nếu bị mất."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -115795,7 +117578,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Đề xuất của Silo"
+      "value": "Đề xuất của CouchNight"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -116253,7 +118036,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Tải bố cục đã xuất từ một hồ sơ khác hoặc một máy chủ Silo khác. Bạn sẽ thấy những gì thay đổi trước khi có bất cứ thứ gì được lưu."
+      "value": "Tải bố cục đã xuất từ một hồ sơ khác hoặc một máy chủ CouchNight khác. Bạn sẽ thấy những gì thay đổi trước khi có bất cứ thứ gì được lưu."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -116555,7 +118338,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Tệp xuất này đến từ một phiên bản Silo mới hơn."
+      "value": "Tệp xuất này đến từ một phiên bản CouchNight mới hơn."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -116567,7 +118350,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Đây không phải là tệp xuất bố cục Trang chủ của Silo."
+      "value": "Đây không phải là tệp xuất bố cục Trang chủ của CouchNight."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -116915,7 +118698,7 @@
     },
     {
       "type": 0,
-      "value": " đối với mọi người. Nếu Silo đã tạo một bộ sưu tập chỉ dành cho hàng này, Silo cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
+      "value": " đối với mọi người. Nếu CouchNight đã tạo một bộ sưu tập chỉ dành cho hàng này, CouchNight cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -116981,7 +118764,7 @@
             },
             {
               "type": 0,
-              "value": " đối với mọi người. Nếu Silo đã tạo một bộ sưu tập chỉ dành cho một hàng trong số đó, Silo cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
+              "value": " đối với mọi người. Nếu CouchNight đã tạo một bộ sưu tập chỉ dành cho một hàng trong số đó, CouchNight cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
             }
           ]
         },
@@ -116997,7 +118780,7 @@
             },
             {
               "type": 0,
-              "value": " đối với mọi người. Nếu Silo đã tạo một bộ sưu tập chỉ dành cho một hàng trong số đó, Silo cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
+              "value": " đối với mọi người. Nếu CouchNight đã tạo một bộ sưu tập chỉ dành cho một hàng trong số đó, CouchNight cũng sẽ xóa bộ sưu tập đó khi không còn gì khác sử dụng."
             }
           ]
         }
@@ -120226,7 +122009,7 @@
     },
     {
       "type": 0,
-      "value": ") cũng trở về các hàng mặc định của Silo và các hàng bộ sưu tập trên đó sẽ bị xóa."
+      "value": ") cũng trở về các hàng mặc định của CouchNight và các hàng bộ sưu tập trên đó sẽ bị xóa."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -120240,7 +122023,7 @@
     },
     {
       "type": 0,
-      "value": ") cũng trở về các hàng mặc định của Silo và các hàng bộ sưu tập trên đó sẽ bị xóa. Trang chủ không thay đổi."
+      "value": ") cũng trở về các hàng mặc định của CouchNight và các hàng bộ sưu tập trên đó sẽ bị xóa. Trang chủ không thay đổi."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -120256,7 +122039,7 @@
     },
     {
       "type": 0,
-      "value": " cũng trở về các hàng mặc định của Silo."
+      "value": " cũng trở về các hàng mặc định của CouchNight."
     }
   ],
   "web.home.rows.restore.alsoOtherLibraries": [
@@ -120310,7 +122093,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Trang chủ trở về các hàng ban đầu của Silo."
+              "value": "Trang chủ trở về các hàng ban đầu của CouchNight."
             }
           ]
         },
@@ -120326,7 +122109,7 @@
             },
             {
               "type": 0,
-              "value": " trở về các hàng ban đầu của Silo."
+              "value": " trở về các hàng ban đầu của CouchNight."
             }
           ]
         },
@@ -120334,7 +122117,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Trang chủ và mọi trang thư viện trở về các hàng ban đầu của Silo."
+              "value": "Trang chủ và mọi trang thư viện trở về các hàng ban đầu của CouchNight."
             }
           ]
         },
@@ -120342,7 +122125,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Mọi trang thư viện trở về các hàng ban đầu của Silo."
+              "value": "Mọi trang thư viện trở về các hàng ban đầu của CouchNight."
             }
           ]
         }
@@ -120601,7 +122384,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " hàng trên Trang chủ sẽ được thay bằng các hàng mặc định của Silo."
+                      "value": " hàng trên Trang chủ sẽ được thay bằng các hàng mặc định của CouchNight."
                     }
                   ]
                 },
@@ -120612,7 +122395,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " hàng trên Trang chủ sẽ được thay bằng các hàng mặc định của Silo."
+                      "value": " hàng trên Trang chủ sẽ được thay bằng các hàng mặc định của CouchNight."
                     }
                   ]
                 }
@@ -120643,7 +122426,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sẽ được thay bằng các hàng mặc định của Silo."
+                      "value": " sẽ được thay bằng các hàng mặc định của CouchNight."
                     }
                   ]
                 },
@@ -120662,7 +122445,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " sẽ được thay bằng các hàng mặc định của Silo."
+                      "value": " sẽ được thay bằng các hàng mặc định của CouchNight."
                     }
                   ]
                 }
@@ -120684,7 +122467,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Trang chủ sẽ nhận các hàng mặc định của Silo."
+              "value": "Trang chủ sẽ nhận các hàng mặc định của CouchNight."
             }
           ]
         },
@@ -120700,7 +122483,7 @@
             },
             {
               "type": 0,
-              "value": " sẽ nhận các hàng mặc định của Silo."
+              "value": " sẽ nhận các hàng mặc định của CouchNight."
             }
           ]
         }
@@ -127042,7 +128825,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo không thể kết nối lại với máy chủ."
+      "value": "CouchNight không thể kết nối lại với máy chủ."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -127372,7 +129155,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo đã mất kết nối với máy chủ và không thể kết nối lại. Kiểm tra kết nối, rồi thử lại để tiếp tục từ chỗ bạn đã dừng."
+      "value": "CouchNight đã mất kết nối với máy chủ và không thể kết nối lại. Kiểm tra kết nối, rồi thử lại để tiếp tục từ chỗ bạn đã dừng."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -127384,7 +129167,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo không thể chuyển đổi tệp này sang định dạng mà thiết bị này phát được."
+      "value": "CouchNight không thể chuyển đổi tệp này sang định dạng mà thiết bị này phát được."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -127480,7 +129263,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo không tìm được cách phát tệp này trên thiết bị này. Hãy thử phiên bản khác nếu có."
+      "value": "CouchNight không tìm được cách phát tệp này trên thiết bị này. Hãy thử phiên bản khác nếu có."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -127568,19 +129351,19 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo hiện không thể bắt đầu phát. Vui lòng thử lại."
+      "value": "CouchNight hiện không thể bắt đầu phát. Vui lòng thử lại."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo hiện không thể cập nhật quá trình phát. Vui lòng thử lại."
+      "value": "CouchNight hiện không thể cập nhật quá trình phát. Vui lòng thử lại."
     }
   ],
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo không thể kết nối với máy chủ. Kiểm tra kết nối, rồi thử lại."
+      "value": "CouchNight không thể kết nối với máy chủ. Kiểm tra kết nối, rồi thử lại."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -127598,7 +129381,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo chưa có đủ thông tin về tệp này để lên kế hoạch phát. Hãy thử lại khi quá trình quét hoàn tất."
+      "value": "CouchNight chưa có đủ thông tin về tệp này để lên kế hoạch phát. Hãy thử lại khi quá trình quét hoàn tất."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -127622,7 +129405,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo không thể đọc tệp này. Tệp có vẻ trống hoặc bị hỏng. Thay tệp, rồi quét lại thư viện."
+      "value": "CouchNight không thể đọc tệp này. Tệp có vẻ trống hoặc bị hỏng. Thay tệp, rồi quét lại thư viện."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -127646,7 +129429,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo không thể chuẩn bị phụ đề đã chọn cho thiết bị này. Hãy thử một bản phụ đề khác."
+      "value": "CouchNight không thể chuẩn bị phụ đề đã chọn cho thiết bị này. Hãy thử một bản phụ đề khác."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -129092,7 +130875,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo không thể đọc tệp này. Tệp có vẻ trống hoặc bị hỏng."
+      "value": "CouchNight không thể đọc tệp này. Tệp có vẻ trống hoặc bị hỏng."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -129380,7 +131163,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo không thể bắt đầu phát."
+      "value": "CouchNight không thể bắt đầu phát."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -132724,7 +134507,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo hoặc hệ thống tải xuống tự động gặp lỗi. Bạn có thể xóa yêu cầu nếu chưa nhận được nội dung nào."
+      "value": "CouchNight hoặc hệ thống tải xuống tự động gặp lỗi. Bạn có thể xóa yêu cầu nếu chưa nhận được nội dung nào."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -134198,7 +135981,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Các trình duyệt và ứng dụng khác phải đăng nhập lại bằng mật khẩu mới. Trình duyệt này vẫn giữ đăng nhập và các khóa API vẫn hoạt động."
+      "value": "Các trình duyệt và ứng dụng khác sẽ được đăng xuất. Trình duyệt này vẫn giữ đăng nhập và các khóa API vẫn hoạt động."
     }
   ],
   "web.settings.account.password.title": [
@@ -134308,7 +136091,7 @@
     },
     {
       "type": 0,
-      "value": " nữa. Sau đó, hãy đăng nhập bằng mật khẩu Silo. Máy chủ chỉ cho phép việc này khi tài khoản của bạn vẫn có thể đăng nhập bằng cách khác."
+      "value": " nữa. Sau đó, hãy đăng nhập bằng mật khẩu CouchNight. Máy chủ chỉ cho phép việc này khi tài khoản của bạn vẫn có thể đăng nhập bằng cách khác."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -134378,7 +136161,7 @@
     },
     {
       "type": 0,
-      "value": " là cách duy nhất để đăng nhập vào tài khoản của bạn, nên không thể ngắt kết nối. Trước tiên, hãy nhờ quản trị viên đặt mật khẩu Silo cho bạn."
+      "value": " là cách duy nhất để đăng nhập vào tài khoản của bạn, nên không thể ngắt kết nối. Trước tiên, hãy nhờ quản trị viên đặt mật khẩu CouchNight cho bạn."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -134406,7 +136189,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Tài khoản của bạn không có mật khẩu Silo để xác nhận việc này. Hãy nhờ quản trị viên kết nối nhà cung cấp cho bạn."
+      "value": "Tài khoản của bạn không có mật khẩu CouchNight để xác nhận việc này. Hãy nhờ quản trị viên kết nối nhà cung cấp cho bạn."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -134466,7 +136249,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Đó không phải mật khẩu Silo hiện tại của bạn."
+      "value": "Đó không phải mật khẩu CouchNight hiện tại của bạn."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -134514,7 +136297,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Xác nhận mật khẩu Silo, rồi nhập tên người dùng và mật khẩu "
+      "value": "Xác nhận mật khẩu CouchNight, rồi nhập tên người dùng và mật khẩu "
     },
     {
       "type": 1,
@@ -134530,13 +136313,13 @@
     },
     {
       "type": 0,
-      "value": " thay vì mật khẩu Silo."
+      "value": " thay vì mật khẩu CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Xác nhận mật khẩu Silo để kết nối tài khoản "
+      "value": "Xác nhận mật khẩu CouchNight để kết nối tài khoản "
     },
     {
       "type": 1,
@@ -134552,13 +136335,13 @@
     },
     {
       "type": 0,
-      "value": " thay vì mật khẩu Silo."
+      "value": " thay vì mật khẩu CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Xác nhận mật khẩu Silo để kết nối tài khoản "
+      "value": "Xác nhận mật khẩu CouchNight để kết nối tài khoản "
     },
     {
       "type": 1,
@@ -134582,13 +136365,13 @@
     },
     {
       "type": 0,
-      "value": " thay vì mật khẩu Silo."
+      "value": " thay vì mật khẩu CouchNight."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Xác nhận mật khẩu Silo, rồi đăng nhập tại "
+      "value": "Xác nhận mật khẩu CouchNight, rồi đăng nhập tại "
     },
     {
       "type": 1,
@@ -134604,7 +136387,7 @@
     },
     {
       "type": 0,
-      "value": " thay vì mật khẩu Silo."
+      "value": " thay vì mật khẩu CouchNight."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -134660,7 +136443,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Mật khẩu Silo"
+      "value": "Mật khẩu CouchNight"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -134994,7 +136777,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Khóa cho phép tập lệnh và ứng dụng đọc và cập nhật dữ liệu Silo của bạn mà không cần mật khẩu."
+      "value": "Khóa cho phép tập lệnh và ứng dụng đọc và cập nhật dữ liệu CouchNight của bạn mà không cần mật khẩu."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -135055,6 +136838,492 @@
     {
       "type": 0,
       "value": "Cách dùng khóa này"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Không thể thực hiện thay đổi đó. Vui lòng thử lại."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Chỉ hồ sơ chính của hộ gia đình mới có thể phê duyệt thiết bị. Chuyển sang hồ sơ đó để phê duyệt."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Đã phê duyệt "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Phê duyệt thiết bị"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ có thể đăng nhập vào tài khoản của bạn bằng ứng dụng CouchNight cho đến khi bạn gỡ thiết bị. Chỉ phê duyệt nếu bạn vừa thiết lập thiết bị này."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Phê duyệt "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Từ chối thiết bị"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ không thể đăng nhập vào tài khoản của bạn. Nếu đó là thiết bị của bạn, thêm lại thiết bị trong ứng dụng CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Từ chối "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Gỡ thiết bị"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Gỡ "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ đăng xuất thiết bị ngay và vô hiệu hóa khóa của thiết bị: thiết bị không thể đăng nhập lại bằng khóa đó. Để dùng lại, thêm lại thiết bị trong ứng dụng CouchNight."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Gỡ "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Rút lại phê duyệt"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": " sẽ không thể dùng phê duyệt này để đăng nhập vào tài khoản của bạn."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Rút lại phê duyệt cho "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Đang lưu…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Đã từ chối "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Các thiết bị và ứng dụng đăng nhập vào tài khoản của bạn bằng ứng dụng CouchNight, không cần mật khẩu."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Thiết bị"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Không có thiết bị nào dùng ứng dụng CouchNight trên tài khoản của bạn."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Gỡ thiết bị sẽ đăng xuất thiết bị đó và vô hiệu hóa khóa của thiết bị. Đăng xuất một phiên không gỡ thiết bị: thiết bị sẽ đăng nhập lại bằng khóa của mình."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Không thể tải các thiết bị của bạn."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Đang tải thiết bị…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Tính năng đăng nhập bằng ứng dụng CouchNight đang tắt trên máy chủ này, nên các thiết bị này không thể đăng nhập và không thể phê duyệt thiết bị đang chờ. Bạn vẫn có thể gỡ các thiết bị này."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Ứng dụng CouchNight của bạn dùng khóa này để thêm thiết bị mới của bạn. Đã thiết lập lúc "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Chưa có khóa tài khoản. Ứng dụng CouchNight của bạn sẽ thiết lập khóa vào lần tới bạn thêm thiết bị khi đang đăng nhập."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Khóa tài khoản"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Nhập mã PIN của hồ sơ chính để phê duyệt thiết bị này."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Các lượt đăng nhập bạn đã phê duyệt cho thiết bị chưa kết nối."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Không thể tải các lượt đăng nhập đã phê duyệt trước."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Đã phê duyệt trước"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Làm mới danh sách thiết bị dùng ứng dụng CouchNight"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Đã gỡ "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Được "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " cho phép"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Phê duyệt"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Phê duyệt "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Từ chối"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Từ chối "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "Từ "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Không thể đăng nhập: tài khoản nhà cung cấp đăng nhập của thiết bị không còn được liên kết"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Ứng dụng khác"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "Ứng dụng CouchNight"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Đăng nhập lần cuối lúc "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Chưa đăng nhập bằng khóa của thiết bị"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Đã phê duyệt trước · hết hạn lúc "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Được xác minh qua nhà cung cấp đăng nhập"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Gỡ"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Gỡ "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Được thêm bằng mã dùng một lần từ trang web của máy chủ"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Được ứng dụng CouchNight trên thiết bị khác thêm"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Được thêm khi đang đăng nhập"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Đang chờ phê duyệt đến "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Rút lại"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Rút lại phê duyệt cho "
+    },
+    {
+      "type": 1,
+      "value": "device"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Các thiết bị đăng nhập bằng ứng dụng CouchNight sẽ tự đăng nhập lại. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Gỡ thiết bị"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " để ngăn việc này."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "Thiết bị dùng ứng dụng CouchNight"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "Tính năng đăng nhập bằng ứng dụng CouchNight không khả dụng trên máy chủ này, nên các thiết bị này không thể đăng nhập. Bạn vẫn có thể gỡ các thiết bị này."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Một thiết bị mới đã yêu cầu đăng nhập vào tài khoản của bạn bằng ứng dụng CouchNight. Chỉ phê duyệt nếu bạn vừa thiết lập thiết bị này."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Đang chờ bạn phê duyệt"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Đã rút lại phê duyệt"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -135258,7 +137527,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Ứng dụng hoặc trang web Silo"
+      "value": "Ứng dụng hoặc trang web CouchNight"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -135352,7 +137621,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Ứng dụng Jellyfin chỉ có hai ô nhập và không bao giờ hỏi hồ sơ, nên tên hồ sơ và PIN được nối thêm vào đây. Màn hình đăng nhập Silo sẽ từ chối định dạng này."
+      "value": "Ứng dụng Jellyfin chỉ có hai ô nhập và không bao giờ hỏi hồ sơ, nên tên hồ sơ và PIN được nối thêm vào đây. Màn hình đăng nhập CouchNight sẽ từ chối định dạng này."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -135386,19 +137655,19 @@
     },
     {
       "type": 0,
-      "value": " và chọn Tiếp tục với tư cách trên màn hình đăng nhập. Không cần nhập mật khẩu Silo."
+      "value": " và chọn Tiếp tục với tư cách trên màn hình đăng nhập. Không cần nhập mật khẩu CouchNight."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Tài khoản này đăng nhập qua nhà cung cấp bên ngoài thay vì mật khẩu Silo, và API tương thích chỉ chấp nhận mật khẩu Silo. Dùng ứng dụng Silo, hoặc hỏi quản trị viên về tài khoản đăng nhập bằng mật khẩu."
+      "value": "Tài khoản này đăng nhập qua nhà cung cấp bên ngoài thay vì mật khẩu CouchNight, và API tương thích chỉ chấp nhận mật khẩu CouchNight. Dùng ứng dụng CouchNight, hoặc hỏi quản trị viên về tài khoản đăng nhập bằng mật khẩu."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Quản trị viên đã tắt đăng nhập bằng mật khẩu trên máy chủ này, và API tương thích chỉ chấp nhận mật khẩu Silo. Thay vào đó, dùng ứng dụng Silo."
+      "value": "Quản trị viên đã tắt đăng nhập bằng mật khẩu trên máy chủ này, và API tương thích chỉ chấp nhận mật khẩu CouchNight. Thay vào đó, dùng ứng dụng CouchNight."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -135410,13 +137679,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Màn hình đăng nhập của Silo không có cách đăng nhập bằng mật khẩu mà tài khoản này dùng được, và tài khoản chưa kết nối với nhà cung cấp đăng nhập nào. Kết nối một nhà cung cấp trong Cài đặt → Tài khoản, hoặc hỏi quản trị viên."
+      "value": "Màn hình đăng nhập của CouchNight không có cách đăng nhập bằng mật khẩu mà tài khoản này dùng được, và tài khoản chưa kết nối với nhà cung cấp đăng nhập nào. Kết nối một nhà cung cấp trong Cài đặt → Tài khoản, hoặc hỏi quản trị viên."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Đăng nhập bằng mật khẩu đang tắt trên máy chủ này, nên ứng dụng và TV Silo ẩn biểu mẫu mật khẩu. Là tài khoản khôi phục, tài khoản này vẫn có thể dùng mật khẩu trên trang web này tại "
+      "value": "Đăng nhập bằng mật khẩu đang tắt trên máy chủ này, nên ứng dụng và TV CouchNight ẩn biểu mẫu mật khẩu. Là tài khoản khôi phục, tài khoản này vẫn có thể dùng mật khẩu trên trang web này tại "
     },
     {
       "type": 8,
@@ -135450,7 +137719,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Ứng dụng Silo trên điện thoại không cung cấp cách đăng nhập cho tài khoản này"
+      "value": "Ứng dụng CouchNight trên điện thoại không cung cấp cách đăng nhập cho tài khoản này"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -135470,7 +137739,7 @@
     },
     {
       "type": 0,
-      "value": " của bạn, không phải mật khẩu Silo. PIN hồ sơ được hỏi riêng, trong ứng dụng."
+      "value": " của bạn, không phải mật khẩu CouchNight. PIN hồ sơ được hỏi riêng, trong ứng dụng."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -135540,7 +137809,7 @@
     },
     {
       "type": 0,
-      "value": " trên màn hình đăng nhập và đăng nhập tại đó. Không cần nhập mật khẩu Silo."
+      "value": " trên màn hình đăng nhập và đăng nhập tại đó. Không cần nhập mật khẩu CouchNight."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -135580,7 +137849,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Thông tin đăng nhập này sẽ không hoạt động trên màn hình đăng nhập Silo."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Thông tin đăng nhập này sẽ không hoạt động trên màn hình đăng nhập CouchNight."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -135592,19 +137861,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo cho iPhone, Apple TV, Android, Android TV và trang web này."
+      "value": "CouchNight cho iPhone, Apple TV, Android, Android TV và trang web này."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo cho iPhone, Apple TV, Android, Android TV và trang web này. Không thêm # vào ô nào ở đây."
+      "value": "CouchNight cho iPhone, Apple TV, Android, Android TV và trang web này. Không thêm # vào ô nào ở đây."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Dành cho ứng dụng của chính Silo"
+      "value": "Dành cho ứng dụng của chính CouchNight"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -135652,7 +137921,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Nhập đầy đủ mật khẩu và vẫn nối thêm #PIN. Silo chỉ tách tại dấu # cuối cùng."
+      "value": "Nhập đầy đủ mật khẩu và vẫn nối thêm #PIN. CouchNight chỉ tách tại dấu # cuối cùng."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -135714,7 +137983,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Bạn đã dùng địa chỉ của ứng dụng Silo"
+      "value": "Bạn đã dùng địa chỉ của ứng dụng CouchNight"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -135822,7 +138091,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Các điều khiển thiết bị sẽ không khả dụng cho đến khi Silo xác nhận máy chủ này hỗ trợ những cài đặt nào."
+      "value": "Các điều khiển thiết bị sẽ không khả dụng cho đến khi CouchNight xác nhận máy chủ này hỗ trợ những cài đặt nào."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -136010,7 +138279,7 @@
     },
     {
       "type": 0,
-      "value": " Trang này cho biết Silo được thiết lập thế nào trên từng thiết bị — không phải ai đã xem gì. Lịch sử xem luôn được giữ riêng tư cho từng hồ sơ."
+      "value": " Trang này cho biết CouchNight được thiết lập thế nào trên từng thiết bị — không phải ai đã xem gì. Lịch sử xem luôn được giữ riêng tư cho từng hồ sơ."
     }
   ],
   "web.settings.device.rename": [
@@ -137504,7 +139773,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Nhập lịch sử xem từ một máy chủ đa phương tiện bên ngoài vào một hồ sơ Silo."
+      "value": "Nhập lịch sử xem từ một máy chủ đa phương tiện bên ngoài vào một hồ sơ CouchNight."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -137838,7 +140107,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Các liên kết ở đầu Silo trong trình duyệt web của bạn. Tìm kiếm và hồ sơ của bạn luôn có ở đó."
+      "value": "Các liên kết ở đầu CouchNight trong trình duyệt web của bạn. Tìm kiếm và hồ sơ của bạn luôn có ở đó."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -138064,7 +140333,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Bạn có thể thay đổi kích thước áp phích và menu khi máy chủ của bạn chạy phiên bản Silo mới hơn."
+      "value": "Bạn có thể thay đổi kích thước áp phích và menu khi máy chủ của bạn chạy phiên bản CouchNight mới hơn."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -138118,7 +140387,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Tùy chỉnh Silo theo cách bạn thích."
+      "value": "Tùy chỉnh CouchNight theo cách bạn thích."
     }
   ],
   "web.settings.layout.title": [
@@ -138508,7 +140777,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Thông tin đăng nhập cho Silo và các ứng dụng tương thích với Jellyfin."
+      "value": "Thông tin đăng nhập cho CouchNight và các ứng dụng tương thích với Jellyfin."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -139136,7 +141405,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Áp dụng cho toàn tài khoản: bot Silo gửi tin nhắn trực tiếp cho mọi hồ sơ trên tài khoản này. Bạn phải ở chung một máy chủ Discord với bot."
+      "value": "Áp dụng cho toàn tài khoản: bot CouchNight gửi tin nhắn trực tiếp cho mọi hồ sơ trên tài khoản này. Bạn phải ở chung một máy chủ Discord với bot."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -139480,7 +141749,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Nhận thông báo ngay cả khi Silo đã đóng. Thông báo được mã hóa đầu cuối — dịch vụ đẩy của nhà cung cấp trình duyệt không bao giờ thấy được nội dung."
+      "value": "Nhận thông báo ngay cả khi CouchNight đã đóng. Thông báo được mã hóa đầu cuối — dịch vụ đẩy của nhà cung cấp trình duyệt không bao giờ thấy được nội dung."
     }
   ],
   "web.settings.notifications.push.disable": [
@@ -140087,6 +142356,54 @@
     {
       "type": 0,
       "value": "Bạn đang ngoại tuyến nên thay đổi này chưa được lưu"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Lấy mã cho ứng dụng CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "Trong ứng dụng CouchNight trên điện thoại hoặc máy tính bảng, thêm máy chủ này bằng địa chỉ của máy chủ rồi nhập mã này. Bất kỳ ai có mã đều có thể đăng nhập vào tài khoản này, vì vậy đừng chia sẻ mã."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Mã cho ứng dụng CouchNight"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Đăng nhập ứng dụng CouchNight trên điện thoại hoặc máy tính bảng vào tài khoản này, không cần mật khẩu."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Không thể kiểm tra liệu trình duyệt này có thể lấy mã cho ứng dụng CouchNight hay không."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Chỉ hồ sơ chính của hộ gia đình mới có thể lấy mã cho ứng dụng CouchNight. Chuyển sang hồ sơ đó rồi thử lại."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Nhập mã PIN của hồ sơ chính để lấy mã cho ứng dụng CouchNight."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "Ứng dụng CouchNight"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -141478,7 +143795,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Giới hạn băng thông mà việc phát có thể sử dụng. “Không giới hạn” nghĩa là Silo tự chọn theo độ phân giải đã chọn."
+      "value": "Giới hạn băng thông mà việc phát có thể sử dụng. “Không giới hạn” nghĩa là CouchNight tự chọn theo độ phân giải đã chọn."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -141592,7 +143909,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Khoảng nhảy khi tua lại và tua tới. Các giá trị này thuộc về hồ sơ đang dùng và đi theo hồ sơ trên các ứng dụng Silo được hỗ trợ."
+      "value": "Khoảng nhảy khi tua lại và tua tới. Các giá trị này thuộc về hồ sơ đang dùng và đi theo hồ sơ trên các ứng dụng CouchNight được hỗ trợ."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -141722,13 +144039,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Khả dụng sau khi Silo kiểm tra xong những gì máy chủ này hỗ trợ."
+      "value": "Khả dụng sau khi CouchNight kiểm tra xong những gì máy chủ này hỗ trợ."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Tự động bỏ qua đoạn tóm tắt “Tập trước…” khi Silo phát hiện được."
+      "value": "Tự động bỏ qua đoạn tóm tắt “Tập trước…” khi CouchNight phát hiện được."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -143045,6 +145362,12 @@
       "value": "Đã đăng nhập"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Thiết bị này tự đăng nhập lại"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -143131,6 +145454,24 @@
     {
       "type": 0,
       "value": "Cài đặt"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Đăng nhập lại"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Đăng nhập lại để quản lý thiết bị của bạn"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Quản lý thiết bị của bạn trong ứng dụng CouchNight."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -143322,7 +145663,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Phụ đề Silo chọn cho hồ sơ này."
+      "value": "Phụ đề CouchNight chọn cho hồ sơ này."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -144816,7 +147157,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Sắp xếp danh sách xem trên Silo theo thứ tự trên "
+      "value": "Sắp xếp danh sách xem trên CouchNight theo thứ tự trên "
     },
     {
       "type": 1,
@@ -144878,7 +147219,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Tạo endpoint webhook riêng cho từng nhà cung cấp và chọn hồ sơ Silo mặc định."
+      "value": "Tạo endpoint webhook riêng cho từng nhà cung cấp và chọn hồ sơ CouchNight mặc định."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -145358,7 +147699,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Ánh xạ từng người dùng bên ngoài với một hồ sơ Silo. Người dùng chưa được ánh xạ sẽ bị bỏ qua."
+      "value": "Ánh xạ từng người dùng bên ngoài với một hồ sơ CouchNight. Người dùng chưa được ánh xạ sẽ bị bỏ qua."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -145606,7 +147947,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Đồng bộ mục yêu thích sang hồ sơ Silo được liên kết."
+      "value": "Đồng bộ mục yêu thích sang hồ sơ CouchNight được liên kết."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -145618,7 +147959,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo chỉ ghi nhận việc xem hết, không ghi nhận trạng thái đang xem."
+      "value": "CouchNight chỉ ghi nhận việc xem hết, không ghi nhận trạng thái đang xem."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -145892,7 +148233,7 @@
     },
     {
       "type": 0,
-      "value": " cho các mục được đánh dấu đã xem hoặc chưa xem. User Data Saved cũng được gửi trong khi phát; Silo bỏ qua những lần gửi đó. Để "
+      "value": " cho các mục được đánh dấu đã xem hoặc chưa xem. User Data Saved cũng được gửi trong khi phát; CouchNight bỏ qua những lần gửi đó. Để "
     },
     {
       "type": 8,
@@ -145906,7 +148247,7 @@
     },
     {
       "type": 0,
-      "value": " tắt — Silo bỏ qua sự kiện này và nó tạo ra lưu lượng lớn."
+      "value": " tắt — CouchNight bỏ qua sự kiện này và nó tạo ra lưu lượng lớn."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -145984,7 +148325,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex không gửi webhook khi ai đó đánh dấu thủ công một mục là đã xem hoặc chưa xem, nên chỉ có hoạt động phát được gửi đến Silo."
+      "value": "Plex không gửi webhook khi ai đó đánh dấu thủ công một mục là đã xem hoặc chưa xem, nên chỉ có hoạt động phát được gửi đến CouchNight."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -146080,7 +148421,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Tệp này không phải bản xuất hồ sơ từ Silo, hoặc là từ phiên bản Silo mới hơn."
+      "value": "Tệp này không phải bản xuất hồ sơ từ CouchNight, hoặc là từ phiên bản CouchNight mới hơn."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -146300,13 +148641,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Các ứng dụng riêng của Silo cho iOS, Android và TV hoạt động ngay. Silo cũng có thể phản hồi các ứng dụng dành cho Jellyfin."
+      "value": "Các ứng dụng riêng của CouchNight cho iOS, Android và TV hoạt động ngay. CouchNight cũng có thể phản hồi các ứng dụng dành cho Jellyfin."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin và các ứng dụng khác đăng nhập và phát qua API tương thích của Silo."
+      "value": "Infuse, Findroid, VidHub, Swiftfin và các ứng dụng khác đăng nhập và phát qua API tương thích của CouchNight."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -146324,7 +148665,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Chỉ ứng dụng Silo"
+      "value": "Chỉ ứng dụng CouchNight"
     }
   ],
   "web.setup.connect.title": [
@@ -146342,7 +148683,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Khi sẵn sàng, thêm một thư viện từ khu vực quản trị và Silo sẽ bắt đầu quét."
+      "value": "Khi sẵn sàng, thêm một thư viện từ khu vực quản trị và CouchNight sẽ bắt đầu quét."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -146378,7 +148719,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Bắt đầu dùng Silo"
+      "value": "Bắt đầu dùng CouchNight"
     }
   ],
   "web.setup.done.starting": [
@@ -146390,7 +148731,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo đã sẵn sàng"
+      "value": "CouchNight đã sẵn sàng"
     }
   ],
   "web.setup.features.downloads": [
@@ -146558,7 +148899,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo lưu điểm đánh dấu từ các nhà cung cấp đã bật như TheIntroDB. Theo mặc định, tác vụ “Đồng bộ điểm đánh dấu trực tuyến” tải các điểm đánh dấu còn thiếu và làm mới các điểm đánh dấu đã lưu hằng ngày lúc 03:00 (giờ máy chủ)."
+      "value": "CouchNight lưu điểm đánh dấu từ các nhà cung cấp đã bật như TheIntroDB. Theo mặc định, tác vụ “Đồng bộ điểm đánh dấu trực tuyến” tải các điểm đánh dấu còn thiếu và làm mới các điểm đánh dấu đã lưu hằng ngày lúc 03:00 (giờ máy chủ)."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -146624,7 +148965,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Xóa thư viện và mọi thông tin Silo đã thu thập về thư viện đó. Các tệp trên ổ đĩa của bạn không bị ảnh hưởng."
+      "value": "Xóa thư viện và mọi thông tin CouchNight đã thu thập về thư viện đó. Các tệp trên ổ đĩa của bạn không bị ảnh hưởng."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -146688,7 +149029,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Chỉ cho Silo các thư mục chứa tệp của bạn. Mỗi thư viện chứa một loại nội dung và quét theo lịch riêng."
+      "value": "Chỉ cho CouchNight các thư mục chứa tệp của bạn. Mỗi thư viện chứa một loại nội dung và quét theo lịch riêng."
     }
   ],
   "web.setup.library.listTitle": [
@@ -146870,7 +149211,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Khi một thiết bị không thể phát tệp ở dạng gốc, Silo sẽ chuyển đổi tệp ngay khi phát. GPU giúp việc này tốn ít tài nguyên; nếu không có GPU, việc chuyển đổi chạy trên CPU."
+      "value": "Khi một thiết bị không thể phát tệp ở dạng gốc, CouchNight sẽ chuyển đổi tệp ngay khi phát. GPU giúp việc này tốn ít tài nguyên; nếu không có GPU, việc chuyển đổi chạy trên CPU."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -146906,7 +149247,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Chuyển video HDR sang SDR cho màn hình không hiển thị được HDR. Mỗi cách xử lý phải được cho phép thì Silo mới sử dụng."
+      "value": "Chuyển video HDR sang SDR cho màn hình không hiển thị được HDR. Mỗi cách xử lý phải được cho phép thì CouchNight mới sử dụng."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -146938,7 +149279,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Khi tắt, video không bao giờ được mã hóa lại. Silo vẫn đóng gói lại tệp và chuyển đổi âm thanh cho các thiết bị cần."
+      "value": "Khi tắt, video không bao giờ được mã hóa lại. CouchNight vẫn đóng gói lại tệp và chuyển đổi âm thanh cho các thiết bị cần."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -147064,7 +149405,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo đọc địa chỉ thật của máy khách từ các dải proxy này. Để trống để chỉ tin cậy mạng riêng."
+      "value": "CouchNight đọc địa chỉ thật của máy khách từ các dải proxy này. Để trống để chỉ tin cậy mạng riêng."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -147082,7 +149423,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo đang khởi động lại để dùng bộ nhớ lưu trữ mới. Quá trình thiết lập sẽ tiếp tục khi Silo hoạt động trở lại."
+      "value": "CouchNight đang khởi động lại để dùng bộ nhớ lưu trữ mới. Quá trình thiết lập sẽ tiếp tục khi CouchNight hoạt động trở lại."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -147118,7 +149459,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Nơi Silo lưu ảnh minh họa, phụ đề và các tài nguyên thư viện khác."
+      "value": "Nơi CouchNight lưu ảnh minh họa, phụ đề và các tài nguyên thư viện khác."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -147274,7 +149615,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Đã khóa: Silo ghi nhận bucket riêng tư đã cấu hình khi khởi động, kể cả khi bucket trống. Tài nguyên thư viện đã lưu cũng khóa vị trí này. Thay đổi trong Quản trị › Máy chủ › Lưu trữ."
+      "value": "Đã khóa: CouchNight ghi nhận bucket riêng tư đã cấu hình khi khởi động, kể cả khi bucket trống. Tài nguyên thư viện đã lưu cũng khóa vị trí này. Thay đổi trong Quản trị › Máy chủ › Lưu trữ."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -147370,13 +149711,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo chỉ tự hoạt động trở lại nếu Docker, Kubernetes hoặc systemd được thiết lập để khởi động lại Silo. Nếu không, bạn cần tự khởi động lại Silo. Quá trình thiết lập sẽ tiếp tục khi Silo hoạt động trở lại."
+      "value": "CouchNight chỉ tự hoạt động trở lại nếu Docker, Kubernetes hoặc systemd được thiết lập để khởi động lại CouchNight. Nếu không, bạn cần tự khởi động lại CouchNight. Quá trình thiết lập sẽ tiếp tục khi CouchNight hoạt động trở lại."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo chưa khởi động lại"
+      "value": "CouchNight chưa khởi động lại"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -147500,7 +149841,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Khi tệp không có phụ đề bằng ngôn ngữ người xem muốn, Silo có thể tải về. Mỗi nguồn cần tài khoản miễn phí hoặc khóa API riêng."
+      "value": "Khi tệp không có phụ đề bằng ngôn ngữ người xem muốn, CouchNight có thể tải về. Mỗi nguồn cần tài khoản miễn phí hoặc khóa API riêng."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -148440,7 +150781,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Video này không có âm thanh mà Silo có thể đọc."
+      "value": "Video này không có âm thanh mà CouchNight có thể đọc."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -150822,7 +153163,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Mở lời mời này trong ứng dụng Silo, hoặc tiếp tục trong trình duyệt."
+      "value": "Mở lời mời này trong ứng dụng CouchNight, hoặc tiếp tục trong trình duyệt."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -150846,7 +153187,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Mở trong ứng dụng Silo"
+      "value": "Mở trong ứng dụng CouchNight"
     }
   ],
   "web.watchTogether.invite.title": [

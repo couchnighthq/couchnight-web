@@ -215,6 +215,12 @@
       "value": "Tas jau ir saistīts ar šo kontu."
     }
   ],
+  "error.app_code_invalid": [
+    {
+      "type": 0,
+      "value": "Šis kods nav zināms, jau ir izmantots vai tā derīguma termiņš ir beidzies. Iegūstiet jaunu kodu servera lapā."
+    }
+  ],
   "error.authentication_required": [
     {
       "type": 0,
@@ -333,6 +339,12 @@
     {
       "type": 0,
       "value": "Šai vērtībai ir nepareizs tips."
+    }
+  ],
+  "error.field.key_enrolled": [
+    {
+      "type": 0,
+      "value": "Šī atslēga jau tiek izmantota šajā serverī."
     }
   ],
   "error.field.malformed_form": [
@@ -2570,6 +2582,30 @@
     {
       "type": 0,
       "value": "Automātiski"
+    }
+  ],
+  "settingsManifest.playback.connection_path.description": [
+    {
+      "type": 0,
+      "value": "Opcija „Tikai tiešais savienojums” joprojām izmanto lokālā tīkla savienojumu, ja tāds ir pieejams."
+    }
+  ],
+  "settingsManifest.playback.connection_path.label": [
+    {
+      "type": 0,
+      "value": "Savienojuma ceļš"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.automatic": [
+    {
+      "type": 0,
+      "value": "Automātiski"
+    }
+  ],
+  "settingsManifest.playback.connection_path.option.direct_only": [
+    {
+      "type": 0,
+      "value": "Tikai tiešais savienojums"
     }
   ],
   "settingsManifest.playback.intro_skip_mode.description": [
@@ -5465,7 +5501,7 @@
   "web.admin.access.policy.baseline.intro": [
     {
       "type": 0,
-      "value": "Šīs kārtulas tiek piegādātas ar katru Silo laidienu un vienmēr tiek piemērotas – Silo jaunināšana tās atjaunina, neietekmējot jūsu pielāgojumus. Zemāk ir kopsavilkumi; autoritatīvā versija ir Rego avots zem katras kartītes."
+      "value": "Šīs kārtulas tiek piegādātas ar katru CouchNight laidienu un vienmēr tiek piemērotas – CouchNight jaunināšana tās atjaunina, neietekmējot jūsu pielāgojumus. Zemāk ir kopsavilkumi; autoritatīvā versija ir Rego avots zem katras kartītes."
     }
   ],
   "web.admin.access.policy.baseline.loadFailed": [
@@ -6005,7 +6041,7 @@
   "web.admin.access.policy.editor.disabledNote": [
     {
       "type": 0,
-      "value": "Šis pārrakstījums ir atspējots: Silo bāzes politika tiek piemērota bez izmaiņām, līdz pārrakstījumu atkal iespējo pārrakstījumu sarakstā."
+      "value": "Šis pārrakstījums ir atspējots: CouchNight bāzes politika tiek piemērota bez izmaiņām, līdz pārrakstījumu atkal iespējo pārrakstījumu sarakstā."
     }
   ],
   "web.admin.access.policy.editor.editsNotSaved": [
@@ -6607,7 +6643,7 @@
   "web.admin.access.policy.pipeline.baseline.title": [
     {
       "type": 0,
-      "value": "Silo nosaka bāzes līmeni"
+      "value": "CouchNight nosaka bāzes līmeni"
     }
   ],
   "web.admin.access.policy.pipeline.log.detail": [
@@ -6883,7 +6919,7 @@
   "web.admin.access.policy.subtitle": [
     {
       "type": 0,
-      "value": "Mājsaimniecības piekļuves noteikumi: ko Silo atļauj pēc noklusējuma un kur jūs tos padarāt stingrākus."
+      "value": "Mājsaimniecības piekļuves noteikumi: ko CouchNight atļauj pēc noklusējuma un kur jūs tos padarāt stingrākus."
     }
   ],
   "web.admin.access.policy.tab.baseline": [
@@ -9927,7 +9963,7 @@
   "web.admin.autoscan.activity.reason.noLibraryMatch": [
     {
       "type": 0,
-      "value": "Neviena Silo bibliotēkas mape nesatur šo ceļu. Pievienojiet šim avotam ceļu kartējumu vai pārbaudiet bibliotēku mapes."
+      "value": "Neviena CouchNight bibliotēkas mape nesatur šo ceļu. Pievienojiet šim avotam ceļu kartējumu vai pārbaudiet bibliotēku mapes."
     }
   ],
   "web.admin.autoscan.activity.reason.pathAmbiguous": [
@@ -9951,7 +9987,7 @@
   "web.admin.autoscan.activity.reason.pathNotInspectable": [
     {
       "type": 0,
-      "value": "Silo neizdevās pārbaudīt šo ceļu."
+      "value": "CouchNight neizdevās pārbaudīt šo ceļu."
     }
   ],
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": [
@@ -9963,7 +9999,7 @@
   "web.admin.autoscan.activity.reason.pathPermissionDenied": [
     {
       "type": 0,
-      "value": "Silo nav atļaujas lasīt šo ceļu."
+      "value": "CouchNight nav atļaujas lasīt šo ceļu."
     }
   ],
   "web.admin.autoscan.activity.reason.pathRequired": [
@@ -10905,7 +10941,7 @@
   "web.admin.autoscan.connections.picker.reuseHelp": [
     {
       "type": 0,
-      "value": "Silo jau ir šie akreditācijas dati – tie nav jāievada vēlreiz."
+      "value": "CouchNight jau ir šie akreditācijas dati – tie nav jāievada vēlreiz."
     }
   ],
   "web.admin.autoscan.connections.picker.reuseOption": [
@@ -10957,7 +10993,7 @@
   "web.admin.autoscan.page.subtitle": [
     {
       "type": 0,
-      "value": "Silo atkārtoti skenē bibliotēku, tiklīdz kaut kas mainās, negaidot nākamo ieplānoto skenēšanu. Pievienojiet avotu katram objektam, ko vēlaties uzraudzīt."
+      "value": "CouchNight atkārtoti skenē bibliotēku, tiklīdz kaut kas mainās, negaidot nākamo ieplānoto skenēšanu. Pievienojiet avotu katram objektam, ko vēlaties uzraudzīt."
     }
   ],
   "web.admin.autoscan.page.switchLabel": [
@@ -10993,7 +11029,7 @@
   "web.admin.autoscan.pathMapping.poll.description": [
     {
       "type": 0,
-      "value": "Nepieciešams tikai tad, ja šis avots ziņo ceļus, kas atšķiras no tiem, ko redz Silo, piemēram, ja Sonarr darbojas citā konteinerā. Atstājiet tukšu, ja abas puses sakrīt."
+      "value": "Nepieciešams tikai tad, ja šis avots ziņo ceļus, kas atšķiras no tiem, ko redz CouchNight, piemēram, ja Sonarr darbojas citā konteinerā. Atstājiet tukšu, ja abas puses sakrīt."
     }
   ],
   "web.admin.autoscan.pathMapping.poll.empty": [
@@ -11082,7 +11118,7 @@
   "web.admin.autoscan.pathMapping.toLabel": [
     {
       "type": 0,
-      "value": "Ceļš, ko izmanto Silo"
+      "value": "Ceļš, ko izmanto CouchNight"
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.description": [
@@ -11102,7 +11138,7 @@
     },
     {
       "type": 0,
-      "value": " ceļu – savu saknes mapi, nevis lejupielādes klienta darba direktoriju. Ja šī saknes mape atšķiras no ceļa, ko redz Silo, kartējiet to šeit. Abās pusēs vienāds ceļš? Ievadiet to divreiz."
+      "value": " ceļu – savu saknes mapi, nevis lejupielādes klienta darba direktoriju. Ja šī saknes mape atšķiras no ceļa, ko redz CouchNight, kartējiet to šeit. Abās pusēs vienāds ceļš? Ievadiet to divreiz."
     }
   ],
   "web.admin.autoscan.pathMapping.webhook.empty": [
@@ -11251,7 +11287,7 @@
   "web.admin.autoscan.rewrites.unmatched": [
     {
       "type": 0,
-      "value": "Nav Silo atbilstības ("
+      "value": "Nav CouchNight atbilstības ("
     },
     {
       "type": 1,
@@ -11271,7 +11307,7 @@
   "web.admin.autoscan.sourceDialog.addDescription": [
     {
       "type": 0,
-      "value": "Atlasiet, ko Silo jāuzrauga. Katrs avots prasa tikai to, kas tam patiešām nepieciešams."
+      "value": "Atlasiet, ko CouchNight jāuzrauga. Katrs avots prasa tikai to, kas tam patiešām nepieciešams."
     }
   ],
   "web.admin.autoscan.sourceDialog.addSource": [
@@ -11319,13 +11355,13 @@
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": [
     {
       "type": 0,
-      "value": "Silo pārbauda pēc grafika. Darbojas bez izmaiņām pakalpojuma pusē."
+      "value": "CouchNight pārbauda pēc grafika. Darbojas bez izmaiņām pakalpojuma pusē."
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": [
     {
       "type": 0,
-      "value": "Silo pārbauda pakalpojumu"
+      "value": "CouchNight pārbauda pakalpojumu"
     }
   ],
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": [
@@ -11337,13 +11373,13 @@
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": [
     {
       "type": 0,
-      "value": "Pakalpojums paziņo Silo"
+      "value": "Pakalpojums paziņo CouchNight"
     }
   ],
   "web.admin.autoscan.sourceDialog.deliveryLabel": [
     {
       "type": 0,
-      "value": "Kā Silo jāuzzina par izmaiņām?"
+      "value": "Kā CouchNight jāuzzina par izmaiņām?"
     }
   ],
   "web.admin.autoscan.sourceDialog.editTitle": [
@@ -11515,7 +11551,7 @@
   "web.admin.autoscan.sourceDialog.pluginLabel": [
     {
       "type": 0,
-      "value": "Ko Silo jāuzrauga?"
+      "value": "Ko CouchNight jāuzrauga?"
     }
   ],
   "web.admin.autoscan.sourceDialog.problem.chooseServer": [
@@ -12345,7 +12381,7 @@
   "web.admin.autoscan.webhook.instructions.otherTriggers": [
     {
       "type": 0,
-      "value": "Visus pārējos aktivizētājus atstājiet neatzīmētus – Silo tos ignorē."
+      "value": "Visus pārējos aktivizētājus atstājiet neatzīmētus – CouchNight tos ignorē."
     }
   ],
   "web.admin.autoscan.webhook.instructions.pasteURL": [
@@ -12405,7 +12441,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo pieņem testa datus un parādīs piegādi šajā avotā."
+      "value": " – CouchNight pieņem testa datus un parādīs piegādi šajā avotā."
     }
   ],
   "web.admin.autoscan.webhook.instructions.triggersStep": [
@@ -12467,19 +12503,19 @@
   "web.admin.autoscan.webhook.trigger.anyFileDelete": [
     {
       "type": 0,
-      "value": "Jebkurš, ko piedāvā jūsu pakalpojums – ļauj Silo noņemt failus, kurus izņēmāt."
+      "value": "Jebkurš, ko piedāvā jūsu pakalpojums – ļauj CouchNight noņemt failus, kurus izņēmāt."
     }
   ],
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": [
     {
       "type": 0,
-      "value": "Jebkurš, ko piedāvā jūsu pakalpojums – ļauj Silo noņemt nosaukumus, kurus izdzēsāt kopā ar to failiem."
+      "value": "Jebkurš, ko piedāvā jūsu pakalpojums – ļauj CouchNight noņemt nosaukumus, kurus izdzēsāt kopā ar to failiem."
     }
   ],
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": [
     {
       "type": 0,
-      "value": "Ļauj Silo noņemt epizodes, kuras izņēmāt, nevis atstāt nederīgus ierakstus."
+      "value": "Ļauj CouchNight noņemt epizodes, kuras izņēmāt, nevis atstāt nederīgus ierakstus."
     }
   ],
   "web.admin.autoscan.webhook.trigger.fileImport": [
@@ -12497,25 +12533,25 @@
   "web.admin.autoscan.webhook.trigger.movieDelete": [
     {
       "type": 0,
-      "value": "Ļauj Silo noņemt filmu, kuru izdzēsāt kopā ar tās failiem."
+      "value": "Ļauj CouchNight noņemt filmu, kuru izdzēsāt kopā ar tās failiem."
     }
   ],
   "web.admin.autoscan.webhook.trigger.movieFileDelete": [
     {
       "type": 0,
-      "value": "Ļauj Silo noņemt filmas, kuras izņēmāt, nevis atstāt nederīgus ierakstus."
+      "value": "Ļauj CouchNight noņemt filmas, kuras izņēmāt, nevis atstāt nederīgus ierakstus."
     }
   ],
   "web.admin.autoscan.webhook.trigger.rename": [
     {
       "type": 0,
-      "value": "Aktivizējas, kad faili tiek pārdēvēti, lai Silo tos nepazaudētu."
+      "value": "Aktivizējas, kad faili tiek pārdēvēti, lai CouchNight tos nepazaudētu."
     }
   ],
   "web.admin.autoscan.webhook.trigger.seriesDelete": [
     {
       "type": 0,
-      "value": "Ļauj Silo noņemt seriālu, kuru izdzēsāt kopā ar tā failiem."
+      "value": "Ļauj CouchNight noņemt seriālu, kuru izdzēsāt kopā ar tā failiem."
     }
   ],
   "web.admin.autoscan.webhook.triggerHint.listAnd": [
@@ -12665,7 +12701,7 @@
   "web.admin.backups.command.groupDescription": [
     {
       "type": 0,
-      "value": "Tiek aizstāta visa datubāze, tāpēc pirms šīs komandas izpildes apturiet Silo."
+      "value": "Tiek aizstāta visa datubāze, tāpēc pirms šīs komandas izpildes apturiet CouchNight."
     }
   ],
   "web.admin.backups.command.hintBucket": [
@@ -12743,7 +12779,7 @@
   "web.admin.backups.content.introDescription": [
     {
       "type": 0,
-      "value": "Palielina katras kopijas izmēru. Bez tiem Silo analizē sezonu atkārtoti, kad pienāk tās nākamā epizode."
+      "value": "Palielina katras kopijas izmēru. Bez tiem CouchNight analizē sezonu atkārtoti, kad pienāk tās nākamā epizode."
     }
   ],
   "web.admin.backups.content.subtitles": [
@@ -13331,7 +13367,7 @@
   "web.admin.backups.error.noAnswer": [
     {
       "type": 0,
-      "value": "Serveris neatbildēja. Pārbaudiet, vai Silo darbojas, un mēģiniet vēlreiz."
+      "value": "Serveris neatbildēja. Pārbaudiet, vai CouchNight darbojas, un mēģiniet vēlreiz."
     }
   ],
   "web.admin.backups.error.notFound": [
@@ -13343,7 +13379,7 @@
   "web.admin.backups.header.subtitle": [
     {
       "type": 0,
-      "value": "Katru nakti Silo saglabā savu datubāzi un lietotāju augšupielādētos failus."
+      "value": "Katru nakti CouchNight saglabā savu datubāzi un lietotāju augšupielādētos failus."
     }
   ],
   "web.admin.backups.header.title": [
@@ -13423,7 +13459,7 @@
   "web.admin.backups.key.explanation": [
     {
       "type": 0,
-      "value": "Lai atjaunotu kādu no tiem, ir vajadzīga šī servera atslēga SECRET_KEY. Silo nekad nerāda atslēgu un neglabā tās kopiju nekur citur. Ja atslēga ir tikai šī servera .env failā un disks sabojājas, šos dublējumus nevar atjaunot un neviens tos nevarēs atgūt."
+      "value": "Lai atjaunotu kādu no tiem, ir vajadzīga šī servera atslēga SECRET_KEY. CouchNight nekad nerāda atslēgu un neglabā tās kopiju nekur citur. Ja atslēga ir tikai šī servera .env failā un disks sabojājas, šos dublējumus nevar atjaunot un neviens tos nevarēs atgūt."
     }
   ],
   "web.admin.backups.key.heading": [
@@ -13849,7 +13885,7 @@
   "web.admin.backups.location.bucketDescription": [
     {
       "type": 0,
-      "value": "Izmanto Silo privāto S3 segmentu (kopīgu ar avatāriem un diagnostikas pakotnēm), šifrējot ar jūsu atslēgu SECRET_KEY."
+      "value": "Izmanto CouchNight privāto S3 segmentu (kopīgu ar avatāriem un diagnostikas pakotnēm), šifrējot ar jūsu atslēgu SECRET_KEY."
     }
   ],
   "web.admin.backups.location.change": [
@@ -13867,7 +13903,7 @@
   "web.admin.backups.location.localDescription": [
     {
       "type": 0,
-      "value": "Silo datu mapē, tajā pašā diskā, kur datubāze. Pasargā no neveiksmīgas jaunināšanas un kļūdām, bet ne no diska bojājuma."
+      "value": "CouchNight datu mapē, tajā pašā diskā, kur datubāze. Pasargā no neveiksmīgas jaunināšanas un kļūdām, bet ne no diska bojājuma."
     }
   ],
   "web.admin.backups.location.noneDescription": [
@@ -16623,7 +16659,7 @@
   "web.admin.backups.restore.choose.recoveryPoint": [
     {
       "type": 0,
-      "value": "Pirms jebkādām izmaiņām Silo saglabā šī servera pašreizējā stāvokļa dublējumu. Šī kopija ir atkopšanas punkts pilnai atjaunošanai."
+      "value": "Pirms jebkādām izmaiņām CouchNight saglabā šī servera pašreizējā stāvokļa dublējumu. Šī kopija ir atkopšanas punkts pilnai atjaunošanai."
     }
   ],
   "web.admin.backups.restore.choose.review": [
@@ -16719,7 +16755,7 @@
   "web.admin.backups.restore.choose.summaryHeading": [
     {
       "type": 0,
-      "value": "Silo veiks šādas darbības"
+      "value": "CouchNight veiks šādas darbības"
     }
   ],
   "web.admin.backups.restore.counts.blockedLong": [
@@ -17253,7 +17289,7 @@
   "web.admin.backups.restore.heading.withVersion": [
     {
       "type": 0,
-      "value": "ar Silo "
+      "value": "ar CouchNight "
     },
     {
       "type": 1,
@@ -17581,7 +17617,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo izvēlējās arī: "
+              "value": "CouchNight izvēlējās arī: "
             },
             {
               "type": 1,
@@ -17597,7 +17633,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo izvēlējās arī: "
+              "value": "CouchNight izvēlējās arī: "
             },
             {
               "type": 1,
@@ -17613,7 +17649,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo izvēlējās arī: "
+              "value": "CouchNight izvēlējās arī: "
             },
             {
               "type": 1,
@@ -17637,7 +17673,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo noņēma atlasi arī: "
+              "value": "CouchNight noņēma atlasi arī: "
             },
             {
               "type": 1,
@@ -17653,7 +17689,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo noņēma atlasi arī: "
+              "value": "CouchNight noņēma atlasi arī: "
             },
             {
               "type": 1,
@@ -17669,7 +17705,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo noņēma atlasi arī: "
+              "value": "CouchNight noņēma atlasi arī: "
             },
             {
               "type": 1,
@@ -19369,19 +19405,19 @@
   "web.admin.backups.restore.reason.ambiguousAccount": [
     {
       "type": 0,
-      "value": "Šeit tā lietotājvārdam vai e-pasta adresei atbilst vairāki konti, tāpēc Silo nevar noteikt, kurš tas ir."
+      "value": "Šeit tā lietotājvārdam vai e-pasta adresei atbilst vairāki konti, tāpēc CouchNight nevar noteikt, kurš tas ir."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousName": [
     {
       "type": 0,
-      "value": "Šeit šāds nosaukums ir vairākām kolekcijām, tāpēc Silo nevar noteikt, kurai pievienot."
+      "value": "Šeit šāds nosaukums ir vairākām kolekcijām, tāpēc CouchNight nevar noteikt, kurai pievienot."
     }
   ],
   "web.admin.backups.restore.reason.ambiguousProfile": [
     {
       "type": 0,
-      "value": "Šeit šāds nosaukums ir vairākiem šī konta profiliem, tāpēc Silo nevar noteikt, kurš tas ir."
+      "value": "Šeit šāds nosaukums ir vairākiem šī konta profiliem, tāpēc CouchNight nevar noteikt, kurš tas ir."
     }
   ],
   "web.admin.backups.restore.reason.changedSincePreview": [
@@ -19767,7 +19803,7 @@
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": [
     {
       "type": 0,
-      "value": "Silo neizdevās vispirms saglabāt šī servera dublējumu, tāpēc nekas netika atjaunots."
+      "value": "CouchNight neizdevās vispirms saglabāt šī servera dublējumu, tāpēc nekas netika atjaunots."
     }
   ],
   "web.admin.backups.restore.reportError.busy": [
@@ -19827,7 +19863,7 @@
   "web.admin.backups.restore.review.duration": [
     {
       "type": 0,
-      "value": "Aizņem aptuveni minūti. Silo vispirms izveido šī servera dublējumu."
+      "value": "Aizņem aptuveni minūti. CouchNight vispirms izveido šī servera dublējumu."
     }
   ],
   "web.admin.backups.restore.review.leftOut": [
@@ -19851,7 +19887,7 @@
   "web.admin.backups.restore.review.refused": [
     {
       "type": 0,
-      "value": "Silo nesāka atjaunošanu. "
+      "value": "CouchNight nesāka atjaunošanu. "
     },
     {
       "type": 1,
@@ -19879,7 +19915,7 @@
   "web.admin.backups.restore.review.unauthenticated": [
     {
       "type": 0,
-      "value": "Silo nevar apstiprināt, ka šis dublējums nav mainīts: tas tika ierakstīts ar citu SECRET_KEY, tāpēc ikviens, kas varēja rakstīt tā krātuvē, varēja to mainīt."
+      "value": "CouchNight nevar apstiprināt, ka šis dublējums nav mainīts: tas tika ierakstīts ar citu SECRET_KEY, tāpēc ikviens, kas varēja rakstīt tā krātuvē, varēja to mainīt."
     }
   ],
   "web.admin.backups.restore.row.collectionAdds": [
@@ -20379,7 +20415,7 @@
   "web.admin.backups.restore.run.backsUpFirst": [
     {
       "type": 0,
-      "value": "Silo vispirms izveido šī servera dublējumu."
+      "value": "CouchNight vispirms izveido šī servera dublējumu."
     }
   ],
   "web.admin.backups.restore.run.canceled": [
@@ -20735,7 +20771,7 @@
   "web.admin.backups.restore.run.stopDescription": [
     {
       "type": 0,
-      "value": "Silo apstāsies pēc pašreizējā vienuma apstrādes. Jau atjaunotie vienumi paliks atjaunoti, un tie būs norādīti atskaitē. To pašu atjaunošanu vēlāk var droši palaist vēlreiz."
+      "value": "CouchNight apstāsies pēc pašreizējā vienuma apstrādes. Jau atjaunotie vienumi paliks atjaunoti, un tie būs norādīti atskaitē. To pašu atjaunošanu vēlāk var droši palaist vēlreiz."
     }
   ],
   "web.admin.backups.restore.run.stopTitle": [
@@ -21005,7 +21041,7 @@
   "web.admin.backups.restore.unverifiedBody": [
     {
       "type": 0,
-      "value": "Tas tika augšupielādēts, izveidots ar citu atslēgu SECRET_KEY vai ar Silo versiju, kas nesaglabāja to, kas vajadzīgs tā pārbaudei. Ikviens, kas varēja mainīt failu, varēja mainīt arī to, ko tas atjauno. Atveriet to tikai tad, ja uzticaties tā avotam. Iestatījumi, kas savieno ar ārējiem pakalpojumiem, un spraudņu iestatījumi no tā nekad netiek atjaunoti."
+      "value": "Tas tika augšupielādēts, izveidots ar citu atslēgu SECRET_KEY vai ar CouchNight versiju, kas nesaglabāja to, kas vajadzīgs tā pārbaudei. Ikviens, kas varēja mainīt failu, varēja mainīt arī to, ko tas atjauno. Atveriet to tikai tad, ja uzticaties tā avotam. Iestatījumi, kas savieno ar ārējiem pakalpojumiem, un spraudņu iestatījumi no tā nekad netiek atjaunoti."
     }
   ],
   "web.admin.backups.restore.unverifiedTitle": [
@@ -21333,7 +21369,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo glabā "
+              "value": "CouchNight glabā "
             },
             {
               "type": 1,
@@ -21349,7 +21385,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo glabā "
+              "value": "CouchNight glabā "
             },
             {
               "type": 1,
@@ -21365,7 +21401,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo glabā "
+              "value": "CouchNight glabā "
             },
             {
               "type": 1,
@@ -22123,7 +22159,7 @@
   "web.admin.backups.settings.loadFailed": [
     {
       "type": 0,
-      "value": "Neizdevās nolasīt dublēšanas iestatījumus. Pārbaudiet, vai Silo darbojas, un mēģiniet vēlreiz."
+      "value": "Neizdevās nolasīt dublēšanas iestatījumus. Pārbaudiet, vai CouchNight darbojas, un mēģiniet vēlreiz."
     }
   ],
   "web.admin.backups.settings.loading": [
@@ -22369,7 +22405,7 @@
   "web.admin.backups.table.siloVersion": [
     {
       "type": 0,
-      "value": "Silo versija"
+      "value": "CouchNight versija"
     }
   ],
   "web.admin.backups.table.size": [
@@ -22501,7 +22537,7 @@
   "web.admin.backups.upload.description": [
     {
       "type": 0,
-      "value": "Izmantojiet atjaunošanas kopas failu. To var iegūt ar pogu „Lejupielādēt” jebkura Silo servera lapā „Dublējumi”."
+      "value": "Izmantojiet atjaunošanas kopas failu. To var iegūt ar pogu „Lejupielādēt” jebkura CouchNight servera lapā „Dublējumi”."
     }
   ],
   "web.admin.backups.upload.drop": [
@@ -22703,7 +22739,7 @@
   "web.admin.backups.upload.noAnswer": [
     {
       "type": 0,
-      "value": "Serveris neatbildēja. Pārbaudiet, vai Silo darbojas."
+      "value": "Serveris neatbildēja. Pārbaudiet, vai CouchNight darbojas."
     }
   ],
   "web.admin.backups.upload.noAnswerShort": [
@@ -22759,7 +22795,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo "
+      "value": ", CouchNight "
     },
     {
       "type": 1,
@@ -22831,13 +22867,13 @@
   "web.admin.backups.upload.rejected.newerSiloTitle": [
     {
       "type": 0,
-      "value": "Šis dublējums ir no jaunākas Silo versijas"
+      "value": "Šis dublējums ir no jaunākas CouchNight versijas"
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetBody": [
     {
       "type": 0,
-      "value": "Izmantojiet failu restore-set.tar, kas iegūts ar pogu „Lejupielādēt” Silo servera lapā „Dublējumi”."
+      "value": "Izmantojiet failu restore-set.tar, kas iegūts ar pogu „Lejupielādēt” CouchNight servera lapā „Dublējumi”."
     }
   ],
   "web.admin.backups.upload.rejected.notRestoreSetTitle": [
@@ -23023,7 +23059,7 @@
   "web.admin.backups.uploads.siloVersion": [
     {
       "type": 0,
-      "value": "Silo "
+      "value": "CouchNight "
     },
     {
       "type": 1,
@@ -24727,7 +24763,7 @@
   "web.admin.catalogMaintenance.import.exportJobHelp": [
     {
       "type": 0,
-      "value": "Silo ielādēs atlasītos sākumdatus tieši no konfigurētās operatīvās S3 krātuves."
+      "value": "CouchNight ielādēs atlasītos sākumdatus tieši no konfigurētās operatīvās S3 krātuves."
     }
   ],
   "web.admin.catalogMaintenance.import.filePathHelp": [
@@ -24817,7 +24853,7 @@
     },
     {
       "type": 0,
-      "value": " kataloga sākumdatu URL. Silo to lejupielādēs serverī pirms importēšanas."
+      "value": " kataloga sākumdatu URL. CouchNight to lejupielādēs serverī pirms importēšanas."
     }
   ],
   "web.admin.catalogMaintenance.import.remoteUrlLabel": [
@@ -26257,7 +26293,7 @@
             },
             {
               "type": 0,
-              "value": " pierakstīsies ar šo nodrošinātāja kontu. Kā ārkārtas piekļuves konts tas saglabā savu Silo paroli."
+              "value": " pierakstīsies ar šo nodrošinātāja kontu. Kā ārkārtas piekļuves konts tas saglabā savu CouchNight paroli."
             }
           ]
         },
@@ -26273,7 +26309,7 @@
             },
             {
               "type": 0,
-              "value": " pierakstīsies ar šo nodrošinātāja kontu. Tas saglabā arī savu Silo paroli."
+              "value": " pierakstīsies ar šo nodrošinātāja kontu. Tas saglabā arī savu CouchNight paroli."
             }
           ]
         },
@@ -26387,7 +26423,7 @@
   "web.admin.common.adminUserSignIn.link.subjectHint": [
     {
       "type": 0,
-      "value": "Nodrošinātāja precīzais personas ID, kā to glabā Silo. OpenID Connect: izdevējs un subjekts, savienoti ar | (Entra ID: nomnieka ID un objekta ID). LDAP: direktorija unikālais ID, piemēram, entryUUID vai objectGUID. Silo nekad nesalīdzina pēc vārda vai e-pasta."
+      "value": "Nodrošinātāja precīzais personas ID, kā to glabā CouchNight. OpenID Connect: izdevējs un subjekts, savienoti ar | (Entra ID: nomnieka ID un objekta ID). LDAP: direktorija unikālais ID, piemēram, entryUUID vai objectGUID. CouchNight nekad nesalīdzina pēc vārda vai e-pasta."
     }
   ],
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": [
@@ -26425,7 +26461,7 @@
     },
     {
       "type": 0,
-      "value": " nevar pierakstīties ar Silo paroli."
+      "value": " nevar pierakstīties ar CouchNight paroli."
     }
   ],
   "web.admin.common.adminUserSignIn.password.on": [
@@ -26439,7 +26475,7 @@
     },
     {
       "type": 0,
-      "value": " var pierakstīties ar Silo paroli."
+      "value": " var pierakstīties ar CouchNight paroli."
     }
   ],
   "web.admin.common.adminUserSignIn.password.set": [
@@ -26491,7 +26527,7 @@
     },
     {
       "type": 0,
-      "value": " nevar pierakstīties ar Silo paroli, līdz tā atkal tiks ieslēgta."
+      "value": " nevar pierakstīties ar CouchNight paroli, līdz tā atkal tiks ieslēgta."
     }
   ],
   "web.admin.common.adminUserSignIn.provider.notEnabled": [
@@ -26550,6 +26586,95 @@
               "value": " vairs nevarēs pierakstīties ar šo nodrošinātāja kontu."
             }
           ]
+        }
+      }
+    }
+  ],
+  "web.admin.common.adminUserSignIn.unlinkConfirm.text": [
+    {
+      "type": 5,
+      "value": "last_way",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Lietotājs "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " vairs nevarēs pierakstīties ar šo nodrošinātāja kontu. Lietotājs "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " nevarēs pierakstīties, līdz jūs iestatīsiet paroli vai atkal savienosiet nodrošinātāju."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Lietotājs "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " vairs nevarēs pierakstīties ar šo nodrošinātāja kontu."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "keys",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Lietotāja "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " CouchNight lietotnes atslēgas, kas piesaistītas šim nodrošinātāja kontam, tiks noņemtas, un šīs ierīces tiks izrakstītas."
+            }
+          ]
+        },
+        "unknown": {
+          "value": [
+            {
+              "type": 0,
+              "value": " Visas lietotāja "
+            },
+            {
+              "type": 1,
+              "value": "username"
+            },
+            {
+              "type": 0,
+              "value": " CouchNight lietotnes atslēgas, kas piesaistītas šim nodrošinātāja kontam (ja tādas ir), tiks noņemtas, un šīs ierīces tiks izrakstītas."
+            }
+          ]
+        },
+        "other": {
+          "value": []
         }
       }
     }
@@ -26993,7 +27118,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo glabā no 1 līdz "
+      "value": "; CouchNight glabā no 1 līdz "
     },
     {
       "type": 1,
@@ -27079,7 +27204,7 @@
     },
     {
       "type": 0,
-      "value": "; Silo glabā ne vairāk kā "
+      "value": "; CouchNight glabā ne vairāk kā "
     },
     {
       "type": 1,
@@ -27147,7 +27272,7 @@
   "web.admin.common.connectionCheck.result.speechNoTimestamps": [
     {
       "type": 0,
-      "value": "Runas pārveides tekstā modelis neatgriež segmentus ar laikspiedoliem, kas Silo nepieciešami subtitru izveidei. Izvēlieties modeli, kas atbalsta segmentu laikspiedolus, piemēram, whisper-1 no OpenAI."
+      "value": "Runas pārveides tekstā modelis neatgriež segmentus ar laikspiedoliem, kas CouchNight nepieciešami subtitru izveidei. Izvēlieties modeli, kas atbalsta segmentu laikspiedolus, piemēram, whisper-1 no OpenAI."
     }
   ],
   "web.admin.common.connectionCheck.result.speechNotFound": [
@@ -27275,13 +27400,13 @@
   "web.admin.common.connectionCheck.result.textAIUnreachable": [
     {
       "type": 0,
-      "value": "Silo neizdevās sasniegt teksta AI nodrošinātāju. Pārbaudiet nodrošinātāja bāzes URL un to, vai šis serveris var ar to izveidot savienojumu."
+      "value": "CouchNight neizdevās sasniegt teksta AI nodrošinātāju. Pārbaudiet nodrošinātāja bāzes URL un to, vai šis serveris var ar to izveidot savienojumu."
     }
   ],
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": [
     {
       "type": 0,
-      "value": "Teksta modelis atgrieza atbildi, ko Silo nevar izmantot. Izvēlieties citu modeli."
+      "value": "Teksta modelis atgrieza atbildi, ko CouchNight nevar izmantot. Izvēlieties citu modeli."
     }
   ],
   "web.admin.common.deviceConnections.bufferingAction.accepted": [
@@ -29044,6 +29169,18 @@
       "value": "Izveido sīktēlus, ko atskaņotāji rāda pārtīšanas laikā, konfigurētajā publisko līdzekļu krātuvē. Faili tiek apstrādāti fonā ar zemu prioritāti. Izslēdzot šo opciju, bibliotēkas priekšskatījumi tiek dzēsti."
     }
   ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerate": [
+    {
+      "type": 0,
+      "value": "Ģenerēt trūkstošos priekšskatījumus ar FFmpeg"
+    }
+  ],
+  "web.admin.common.libraryEditor.advanced.trickplayGenerateDescription": [
+    {
+      "type": 0,
+      "value": "Vispirms tiek izmantoti esošie .trickplay un .bif blakusfaili, kas atrodas blakus multivides failiem. Izslēdziet šo opciju, lai importētu tikai blakusfailus un izlaistu ģenerēšanu ar FFmpeg."
+    }
+  ],
   "web.admin.common.libraryEditor.advanced.trickplayUnavailable": [
     {
       "type": 0,
@@ -29071,7 +29208,7 @@
   "web.admin.common.libraryEditor.boxSets.lookupNote": [
     {
       "type": 0,
-      "value": "Filmu sērijas parādās, kad Silo ir noskaidrojis jūsu filmu kolekcijas. Tas notiek fonā pēc saglabāšanas."
+      "value": "Filmu sērijas parādās, kad CouchNight ir noskaidrojis jūsu filmu kolekcijas. Tas notiek fonā pēc saglabāšanas."
     }
   ],
   "web.admin.common.libraryEditor.boxSets.minMovies": [
@@ -29949,7 +30086,7 @@
   "web.admin.common.libraryEditor.section.foldersDescription": [
     {
       "type": 0,
-      "value": "Silo skenē šīs mapes, meklējot multividi, un uzrauga, vai tajās nav izmaiņu."
+      "value": "CouchNight skenē šīs mapes, meklējot multividi, un uzrauga, vai tajās nav izmaiņu."
     }
   ],
   "web.admin.common.libraryEditor.section.general": [
@@ -31551,7 +31688,7 @@
   "web.admin.common.restartServer.confirmDescription": [
     {
       "type": 0,
-      "value": "Silo serveris tiks izslēgts. Tas atsāks darbu automātiski tikai tad, ja to restartē pakalpojumu pārvaldnieks, piemēram, Docker vai systemd; pretējā gadījumā startējiet to vēlreiz manuāli. Aktīvās straumes tiks pārtrauktas."
+      "value": "CouchNight serveris tiks izslēgts. Tas atsāks darbu automātiski tikai tad, ja to restartē pakalpojumu pārvaldnieks, piemēram, Docker vai systemd; pretējā gadījumā startējiet to vēlreiz manuāli. Aktīvās straumes tiks pārtrauktas."
     }
   ],
   "web.admin.common.restartServer.confirmTitle": [
@@ -31569,7 +31706,7 @@
   "web.admin.common.restartServer.shuttingDown": [
     {
       "type": 0,
-      "value": "Silo serveris tiek izslēgts, lai restartētos."
+      "value": "CouchNight serveris tiek izslēgts, lai restartētos."
     }
   ],
   "web.admin.common.scans.entireLibrary": [
@@ -33624,6 +33761,52 @@
       "value": "Administratora lietotāji"
     }
   ],
+  "web.admin.common.trickplay.badge.awaitingSidecarCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "zero": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " faili gaida blakusfailu"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " fails gaida blakusfailu"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " faili gaida blakusfailu"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.common.trickplay.badge.detail": [
     {
       "type": 0,
@@ -33790,6 +33973,12 @@
       },
       "offset": 0,
       "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.common.trickplay.badge.sidecarsOnly": [
+    {
+      "type": 0,
+      "value": "tikai blakusfaili"
     }
   ],
   "web.admin.common.trickplay.badge.srDetail": [
@@ -33978,6 +34167,42 @@
     {
       "type": 0,
       "value": "Atskaņotāji izmanto pašreizējos priekšskatījumus, līdz jaunie ir gatavi."
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.awaiting_sidecar": [
+    {
+      "type": 0,
+      "value": "Gaida blakusfailu"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_invalid": [
+    {
+      "type": 0,
+      "value": "Nederīgs blakusfails"
+    }
+  ],
+  "web.admin.common.trickplay.sidecarStatus.sidecar_stale": [
+    {
+      "type": 0,
+      "value": "Novecojis blakusfails"
+    }
+  ],
+  "web.admin.common.trickplay.source.generated": [
+    {
+      "type": 0,
+      "value": "Ģenerēti"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_bif": [
+    {
+      "type": 0,
+      "value": "Blakusfails (.bif)"
+    }
+  ],
+  "web.admin.common.trickplay.source.sidecar_trickplay": [
+    {
+      "type": 0,
+      "value": "Blakusfails (.trickplay)"
     }
   ],
   "web.admin.common.trickplay.state.off": [
@@ -36042,7 +36267,7 @@
     },
     {
       "type": 0,
-      "value": " pierakstīšanās sesija. Citās ierīcēs šis konts paliks pierakstīts. Klients var vēlreiz pierakstīties ar konta paroli."
+      "value": " pierakstīšanās sesija. Citās ierīcēs šis konts paliks pierakstīts. Klients var pierakstīties vēlreiz."
     }
   ],
   "web.admin.dashboard.widgets.apiClients.confirmLabel": [
@@ -38043,7 +38268,7 @@
   "web.admin.dashboard.widgets.serverResources.siloProcess": [
     {
       "type": 0,
-      "value": "Silo process"
+      "value": "CouchNight process"
     }
   ],
   "web.admin.dashboard.widgets.serverResources.title": [
@@ -41900,7 +42125,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne ierīcē "
+              "value": "CouchNight lietotne ierīcē "
             },
             {
               "type": 1,
@@ -41916,7 +42141,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne ierīcē "
+              "value": "CouchNight lietotne ierīcē "
             },
             {
               "type": 1,
@@ -41932,7 +42157,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne ierīcē "
+              "value": "CouchNight lietotne ierīcē "
             },
             {
               "type": 1,
@@ -41958,7 +42183,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne profila „"
+              "value": "CouchNight lietotne profila „"
             },
             {
               "type": 1,
@@ -41982,7 +42207,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne profila „"
+              "value": "CouchNight lietotne profila „"
             },
             {
               "type": 1,
@@ -42006,7 +42231,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo lietotne profila „"
+              "value": "CouchNight lietotne profila „"
             },
             {
               "type": 1,
@@ -43100,7 +43325,7 @@
     },
     {
       "type": 0,
-      "value": ". Ja budžets ir pārsniegts, Silo agrāk dzēš kešatmiņā esošos failus, sākot ar tiem, kas visilgāk nav izmantoti. Faili, kurus vēl gaida kāda ierīce, paliek."
+      "value": ". Ja budžets ir pārsniegts, CouchNight agrāk dzēš kešatmiņā esošos failus, sākot ar tiem, kas visilgāk nav izmantoti. Faili, kurus vēl gaida kāda ierīce, paliek."
     }
   ],
   "web.admin.downloads.location.budgetInput": [
@@ -46931,7 +47156,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ierīces joprojām tos gaida. Ja tos izdzēsīsiet, Silo tos atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
+              "value": "Ierīces joprojām tos gaida. Ja tos izdzēsīsiet, CouchNight tos atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
             }
           ]
         },
@@ -46939,7 +47164,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Kāda ierīce joprojām to gaida. Ja to izdzēsīsiet, Silo to atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
+              "value": "Kāda ierīce joprojām to gaida. Ja to izdzēsīsiet, CouchNight to atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
             }
           ]
         },
@@ -46947,7 +47172,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Ierīces joprojām tos gaida. Ja tos izdzēsīsiet, Silo tos atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
+              "value": "Ierīces joprojām tos gaida. Ja tos izdzēsīsiet, CouchNight tos atkal sagatavos šīm ierīcēm. Lai atbrīvotu vietu neatgriezeniski, tā vietā atsauciet lejupielādes cilnē „Ierīču kopijas”."
             }
           ]
         }
@@ -48439,7 +48664,7 @@
   "web.admin.downloads.presentation.warning.untracked.body": [
     {
       "type": 0,
-      "value": "Silo nav ierakstu par šiem failiem, tāpēc tīrīšana tos nekad nenoņem."
+      "value": "CouchNight nav ierakstu par šiem failiem, tāpēc tīrīšana tos nekad nenoņem."
     }
   ],
   "web.admin.downloads.presentation.warning.untracked.title": [
@@ -48683,7 +48908,7 @@
   "web.admin.downloads.storage.card.recordsDrift": [
     {
       "type": 0,
-      "value": "Silo ierakstos: "
+      "value": "CouchNight ierakstos: "
     },
     {
       "type": 1,
@@ -48705,13 +48930,13 @@
   "web.admin.downloads.storage.card.recordsMatch": [
     {
       "type": 0,
-      "value": "Diskā esošais atbilst Silo ierakstiem"
+      "value": "Diskā esošais atbilst CouchNight ierakstiem"
     }
   ],
   "web.admin.downloads.storage.card.recordsMatchMeasured": [
     {
       "type": 0,
-      "value": "Diskā esošais atbilst Silo ierakstiem · mērīts "
+      "value": "Diskā esošais atbilst CouchNight ierakstiem · mērīts "
     },
     {
       "type": 1,
@@ -48721,7 +48946,7 @@
   "web.admin.downloads.storage.card.recordsUntracked": [
     {
       "type": 0,
-      "value": "Silo ierakstos: "
+      "value": "CouchNight ierakstos: "
     },
     {
       "type": 1,
@@ -49191,7 +49416,7 @@
   "web.admin.downloads.storage.stats.untrackedDetail": [
     {
       "type": 0,
-      "value": "nav Silo ierakstos"
+      "value": "nav CouchNight ierakstos"
     }
   ],
   "web.admin.downloads.storage.status.disabled": [
@@ -49243,7 +49468,7 @@
             },
             {
               "type": 0,
-              "value": " failos. Silo vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
+              "value": " failos. CouchNight vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
             }
           ]
         },
@@ -49267,7 +49492,7 @@
             },
             {
               "type": 0,
-              "value": " failā. Silo vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
+              "value": " failā. CouchNight vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
             }
           ]
         },
@@ -49291,7 +49516,7 @@
             },
             {
               "type": 0,
-              "value": " failos. Silo vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
+              "value": " failos. CouchNight vispirms vēlreiz nolasa direktorija saturu un dzēš tikai tos failus, kuriem neatbilst neviens sagatavotā faila ieraksts un kuros stundas laikā nekas nav rakstīts."
             }
           ]
         }
@@ -49911,6 +50136,12 @@
       "value": "Profils"
     }
   ],
+  "web.admin.history.column.progress": [
+    {
+      "type": 0,
+      "value": "Progress"
+    }
+  ],
   "web.admin.history.column.status": [
     {
       "type": 0,
@@ -49945,6 +50176,12 @@
     {
       "type": 0,
       "value": "Sesijas žurnāli"
+    }
+  ],
+  "web.admin.history.detail.backToPlay": [
+    {
+      "type": 0,
+      "value": "Atpakaļ uz apvienoto atskaņojumu"
     }
   ],
   "web.admin.history.detail.column.delivered": [
@@ -50055,6 +50292,12 @@
       "value": "Skatīšanās laiks"
     }
   ],
+  "web.admin.history.detail.inspectSitting": [
+    {
+      "type": 0,
+      "value": "Apskatīt"
+    }
+  ],
   "web.admin.history.detail.keyboardHint": [
     {
       "type": 0,
@@ -50139,6 +50382,12 @@
       "value": "Kāpēc netika izmantota tiešā atskaņošana"
     }
   ],
+  "web.admin.history.detail.section.sessions": [
+    {
+      "type": 0,
+      "value": "Sesijas šajā atskaņojumā"
+    }
+  ],
   "web.admin.history.detail.section.streams": [
     {
       "type": 0,
@@ -50149,6 +50398,110 @@
     {
       "type": 0,
       "value": "Laiks un skatīšanās progress"
+    }
+  ],
+  "web.admin.history.detail.sessionsCapped": [
+    {
+      "type": 0,
+      "value": "Tiek rādītas šī atskaņojuma pirmās sesijas: "
+    },
+    {
+      "type": 1,
+      "value": "shown"
+    },
+    {
+      "type": 0,
+      "value": " no "
+    },
+    {
+      "type": 1,
+      "value": "total"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.history.detail.sessionsNotice": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "zero": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Šis atskaņojums aptver "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesijas. Tālāk norādītā straumes, ierīces un maršruta informācija attiecas uz tā primāro sesiju; atlasiet jebkuru sesiju tālāk, lai to apskatītu atsevišķi."
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Šim atskaņojumam ir "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesija. Tālāk norādītā straumes, ierīces un maršruta informācija attiecas uz to."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Šis atskaņojums aptver "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesijas. Tālāk norādītā straumes, ierīces un maršruta informācija attiecas uz tā primāro sesiju; atlasiet jebkuru sesiju tālāk, lai to apskatītu atsevišķi."
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.ended": [
+    {
+      "type": 0,
+      "value": "Beigas"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.method": [
+    {
+      "type": 0,
+      "value": "Metode"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.started": [
+    {
+      "type": 0,
+      "value": "Sākums"
+    }
+  ],
+  "web.admin.history.detail.sittingColumn.watched": [
+    {
+      "type": 0,
+      "value": "Skatīts"
     }
   ],
   "web.admin.history.detail.subtitlesBurnIn": [
@@ -50377,6 +50730,12 @@
       "value": "Visi tīkli"
     }
   ],
+  "web.admin.history.filter.allMediaTypes": [
+    {
+      "type": 0,
+      "value": "Visa multivide"
+    }
+  ],
   "web.admin.history.filter.allMethods": [
     {
       "type": 0,
@@ -50413,6 +50772,24 @@
       "value": "Pabeigti"
     }
   ],
+  "web.admin.history.filter.episodes": [
+    {
+      "type": 0,
+      "value": "Epizodes"
+    }
+  ],
+  "web.admin.history.filter.hideShort": [
+    {
+      "type": 0,
+      "value": "Slēpt <30 s"
+    }
+  ],
+  "web.admin.history.filter.hideShortTitle": [
+    {
+      "type": 0,
+      "value": "Slēpt nepabeigtas sesijas, kas īsākas par 30 sekundēm"
+    }
+  ],
   "web.admin.history.filter.locationLocal": [
     {
       "type": 0,
@@ -50423,6 +50800,12 @@
     {
       "type": 0,
       "value": "Attālais"
+    }
+  ],
+  "web.admin.history.filter.movies": [
+    {
+      "type": 0,
+      "value": "Filmas"
     }
   ],
   "web.admin.history.filter.partial": [
@@ -50646,6 +51029,12 @@
       "value": "Nesenā atskaņošana"
     }
   ],
+  "web.admin.history.row.burnInBadgeTitle": [
+    {
+      "type": 0,
+      "value": "Subtitri iededzināti video"
+    }
+  ],
   "web.admin.history.row.completed": [
     {
       "type": 0,
@@ -50666,6 +51055,64 @@
     {
       "type": 0,
       "value": "Aplēsts (ierakstīts, pirms tika reģistrēts precīzs skatīšanās laiks)"
+    }
+  ],
+  "web.admin.history.row.groupedSessionsTitle": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "zero": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Apvienots no "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesijām"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Apvienots no "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesijas"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Apvienots no "
+            },
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " sesijām"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
     }
   ],
   "web.admin.history.row.meta": [
@@ -50698,6 +51145,12 @@
       "value": "Daļējs"
     }
   ],
+  "web.admin.history.row.progressLabel": [
+    {
+      "type": 0,
+      "value": "Atskaņošanas progress"
+    }
+  ],
   "web.admin.history.row.started": [
     {
       "type": 0,
@@ -50708,16 +51161,104 @@
       "value": "time"
     }
   ],
+  "web.admin.history.stats.accountsCount": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "zero": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " konti"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " konts"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "count_text"
+            },
+            {
+              "type": 0,
+              "value": " konti"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
   "web.admin.history.stats.completed": [
     {
       "type": 0,
       "value": "Pabeigti"
     }
   ],
+  "web.admin.history.stats.completionBreakdown": [
+    {
+      "type": 0,
+      "value": "Pabeigti: "
+    },
+    {
+      "type": 1,
+      "value": "completed"
+    },
+    {
+      "type": 0,
+      "value": " · daļēji: "
+    },
+    {
+      "type": 1,
+      "value": "partial"
+    }
+  ],
   "web.admin.history.stats.partial": [
     {
       "type": 0,
       "value": "Daļēji"
+    }
+  ],
+  "web.admin.history.stats.totalPlays": [
+    {
+      "type": 0,
+      "value": "Atskaņojumi kopā"
+    }
+  ],
+  "web.admin.history.stats.totalSessions": [
+    {
+      "type": 0,
+      "value": "Sesijas kopā"
+    }
+  ],
+  "web.admin.history.stats.uniqueProfiles": [
+    {
+      "type": 0,
+      "value": "Unikālie profili"
+    }
+  ],
+  "web.admin.history.stats.uniqueTitles": [
+    {
+      "type": 0,
+      "value": "Unikālie vienumi"
     }
   ],
   "web.admin.history.stats.visibleRows": [
@@ -50736,6 +51277,24 @@
     {
       "type": 0,
       "value": "Atskaņošanas vēsture"
+    }
+  ],
+  "web.admin.history.view.label": [
+    {
+      "type": 0,
+      "value": "Vēstures skats"
+    }
+  ],
+  "web.admin.history.view.plays": [
+    {
+      "type": 0,
+      "value": "Atskaņojumi"
+    }
+  ],
+  "web.admin.history.view.sessions": [
+    {
+      "type": 0,
+      "value": "Visas sesijas"
     }
   ],
   "web.admin.historyImport.conflict.message": [
@@ -50821,7 +51380,7 @@
     },
     {
       "type": 0,
-      "value": " sasaiste ar Silo lietotāju un profilu:"
+      "value": " sasaiste ar CouchNight lietotāju un profilu:"
     }
   ],
   "web.admin.historyImport.discover.noMatches": [
@@ -50883,7 +51442,7 @@
   "web.admin.historyImport.discover.siloUser": [
     {
       "type": 0,
-      "value": "Silo lietotājs"
+      "value": "CouchNight lietotājs"
     }
   ],
   "web.admin.historyImport.discover.start": [
@@ -51083,7 +51642,7 @@
   "web.admin.historyImport.mappings.column.siloUser": [
     {
       "type": 0,
-      "value": "Silo lietotājs"
+      "value": "CouchNight lietotājs"
     }
   ],
   "web.admin.historyImport.mappings.column.sourceUser": [
@@ -51239,7 +51798,7 @@
   "web.admin.historyImport.page.subtitle": [
     {
       "type": 0,
-      "value": "Importējiet skatīšanās vēsturi no ārējiem serveriem Silo lietotāju profilos."
+      "value": "Importējiet skatīšanās vēsturi no ārējiem serveriem CouchNight lietotāju profilos."
     }
   ],
   "web.admin.historyImport.page.title": [
@@ -51257,7 +51816,7 @@
   "web.admin.historyImport.plexLimits.intro": [
     {
       "type": 0,
-      "value": "Silo nolasa šī servera atskaņošanas vēsturi, kurā reģistrēts katrs nosaukums, ko kāds atskaņoja līdz beigām, un laiks. Neko citu Silo neredz, tāpēc netiek importēts:"
+      "value": "CouchNight nolasa šī servera atskaņošanas vēsturi, kurā reģistrēts katrs nosaukums, ko kāds atskaņoja līdz beigām, un laiks. Neko citu CouchNight neredz, tāpēc netiek importēts:"
     }
   ],
   "web.admin.historyImport.plexLimits.markedWatched": [
@@ -52187,7 +52746,7 @@
   "web.admin.historyImport.tokenDialog.apiKeyIntro": [
     {
       "type": 0,
-      "value": "Šī atslēga tiek izmantota, lai atklātu servera lietotājus un importētu viņu skatīšanās vēsturi Silo."
+      "value": "Šī atslēga tiek izmantota, lai atklātu servera lietotājus un importētu viņu skatīšanās vēsturi CouchNight."
     }
   ],
   "web.admin.historyImport.tokenDialog.email": [
@@ -52429,7 +52988,7 @@
   "web.admin.homeRows.more.restoreHelp": [
     {
       "type": 0,
-      "value": "Atjaunot šajā lapā rindas, ar kurām Silo sāk darbu."
+      "value": "Atjaunot šajā lapā rindas, ar kurām CouchNight sāk darbu."
     }
   ],
   "web.admin.homeRows.more.select": [
@@ -52849,7 +53408,7 @@
     },
     {
       "type": 0,
-      "value": ": iespējams, lapa ir atjaunota, bet Silo to nevarēja apstiprināt. Ielādējiet to vēlreiz, lai pārbaudītu."
+      "value": ": iespējams, lapa ir atjaunota, bet CouchNight to nevarēja apstiprināt. Ielādējiet to vēlreiz, lai pārbaudītu."
     }
   ],
   "web.admin.homeRows.row.cantCopyToLibraries": [
@@ -54746,19 +55305,19 @@
   "web.admin.insights.devices.protocol.silo": [
     {
       "type": 0,
-      "value": "Silo lietotnes"
+      "value": "CouchNight lietotnes"
     }
   ],
   "web.admin.insights.devices.protocol.subtitle": [
     {
       "type": 0,
-      "value": "Sesijas no Silo pašu lietotnēm un no lietotnēm, kas savienojas, izmantojot Jellyfin saderību"
+      "value": "Sesijas no CouchNight pašu lietotnēm un no lietotnēm, kas savienojas, izmantojot Jellyfin saderību"
     }
   ],
   "web.admin.insights.devices.protocol.title": [
     {
       "type": 0,
-      "value": "Silo lietotnes pret Jellyfin lietotnēm"
+      "value": "CouchNight lietotnes pret Jellyfin lietotnēm"
     }
   ],
   "web.admin.insights.devices.protocol.total": [
@@ -58178,7 +58737,7 @@
   "web.admin.libraries.toast.ignoredDescription": [
     {
       "type": 0,
-      "value": "Silo vairs nemēģinās to saskaņot. To var atjaunot skatā „Ignorēti”."
+      "value": "CouchNight vairs nemēģinās to saskaņot. To var atjaunot skatā „Ignorēti”."
     }
   ],
   "web.admin.libraries.toast.importFailed": [
@@ -58422,7 +58981,7 @@
   "web.admin.libraries.toast.restoredDescription": [
     {
       "type": 0,
-      "value": "Tas atkal ir nesaskaņoto vienumu sarakstā, un Silo mēģinās to saskaņot vēlreiz."
+      "value": "Tas atkal ir nesaskaņoto vienumu sarakstā, un CouchNight mēģinās to saskaņot vēlreiz."
     }
   ],
   "web.admin.libraries.toast.rootOverrideRemoveFailed": [
@@ -58532,7 +59091,7 @@
   "web.admin.libraries.unmatched.ignoreTitle": [
     {
       "type": 0,
-      "value": "Atzīmēt šo vienumu kā apzināti nesaskaņotu: Silo pārtrauc mēģināt to saskaņot un pārvieto to uz skatu „Ignorēti”"
+      "value": "Atzīmēt šo vienumu kā apzināti nesaskaņotu: CouchNight pārtrauc mēģināt to saskaņot un pārvieto to uz skatu „Ignorēti”"
     }
   ],
   "web.admin.libraries.unmatched.restore": [
@@ -58558,7 +59117,7 @@
   "web.admin.libraries.unmatched.restoreTitle": [
     {
       "type": 0,
-      "value": "Atgriezt šo vienumu nesaskaņoto vienumu sarakstā, lai Silo mēģinātu to saskaņot vēlreiz"
+      "value": "Atgriezt šo vienumu nesaskaņoto vienumu sarakstā, lai CouchNight mēģinātu to saskaņot vēlreiz"
     }
   ],
   "web.admin.libraries.unmatched.searchAwaiting": [
@@ -61869,13 +62428,13 @@
   "web.admin.nodes.process.residentLabel": [
     {
       "type": 0,
-      "value": "Silo procesa RAM"
+      "value": "CouchNight procesa RAM"
     }
   ],
   "web.admin.nodes.process.residentTitle": [
     {
       "type": 0,
-      "value": "Šī Silo procesa rezidentā atmiņa, ieskaitot vietējos piešķīrumus un koplietotos kartējumus. Pakārtoto procesu atmiņa tiek uzskaitīta atsevišķi; atņemot Go kaudzi, precīzu vietējo atmiņu neiegūst."
+      "value": "Šī CouchNight procesa rezidentā atmiņa, ieskaitot vietējos piešķīrumus un koplietotos kartējumus. Pakārtoto procesu atmiņa tiek uzskaitīta atsevišķi; atņemot Go kaudzi, precīzu vietējo atmiņu neiegūst."
     }
   ],
   "web.admin.nodes.process.unmeasured": [
@@ -62921,7 +63480,7 @@
   "web.admin.plugins.detail.catalogErrorDescription": [
     {
       "type": 0,
-      "value": "Šis spraudnis nav instalēts, un Silo neizdevās nolasīt katalogu, lai to atrastu."
+      "value": "Šis spraudnis nav instalēts, un CouchNight neizdevās nolasīt katalogu, lai to atrastu."
     }
   ],
   "web.admin.plugins.detail.catalogErrorTitle": [
@@ -62945,7 +63504,7 @@
   "web.admin.plugins.detail.installationsErrorDescription": [
     {
       "type": 0,
-      "value": "Silo neizdevās nolasīt instalētos spraudņus. Pēc brīža mēģiniet vēlreiz."
+      "value": "CouchNight neizdevās nolasīt instalētos spraudņus. Pēc brīža mēģiniet vēlreiz."
     }
   ],
   "web.admin.plugins.detail.installationsErrorTitle": [
@@ -63035,7 +63594,7 @@
   "web.admin.plugins.detail.notFoundDescription": [
     {
       "type": 0,
-      "value": "Šis spraudnis nav instalēts un nav nevienā katalogā, ko Silo redz."
+      "value": "Šis spraudnis nav instalēts un nav nevienā katalogā, ko CouchNight redz."
     }
   ],
   "web.admin.plugins.detail.notFoundTitle": [
@@ -63075,7 +63634,7 @@
     },
     {
       "type": 0,
-      "value": " Apstiprinātie kopienas spraudņi ir izslēgti, tāpēc Silo nemeklē jaunas spraudņa „"
+      "value": " Apstiprinātie kopienas spraudņi ir izslēgti, tāpēc CouchNight nemeklē jaunas spraudņa „"
     },
     {
       "type": 1,
@@ -63155,7 +63714,7 @@
     },
     {
       "type": 0,
-      "value": "” ir atspējots, tāpēc Silo nemeklē jaunas spraudņa „"
+      "value": "” ir atspējots, tāpēc CouchNight nemeklē jaunas spraudņa „"
     },
     {
       "type": 1,
@@ -63227,7 +63786,7 @@
     },
     {
       "type": 0,
-      "value": " Tā repozitorijs ir atspējots, tāpēc Silo nemeklē jaunas spraudņa „"
+      "value": " Tā repozitorijs ir atspējots, tāpēc CouchNight nemeklē jaunas spraudņa „"
     },
     {
       "type": 1,
@@ -63349,7 +63908,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63383,7 +63942,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63417,7 +63976,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63461,7 +64020,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63503,7 +64062,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63545,7 +64104,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja jau "
+              "value": " CouchNight to restartēja jau "
             },
             {
               "type": 1,
@@ -63597,7 +64156,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja "
+              "value": " CouchNight to restartēja "
             },
             {
               "type": 1,
@@ -63631,7 +64190,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja "
+              "value": " CouchNight to restartēja "
             },
             {
               "type": 1,
@@ -63665,7 +64224,7 @@
             },
             {
               "type": 0,
-              "value": " Silo to restartēja "
+              "value": " CouchNight to restartēja "
             },
             {
               "type": 1,
@@ -63703,7 +64262,7 @@
     },
     {
       "type": 0,
-      "value": " Silo mēģinās vēlreiz, kad šis spraudnis nākamreiz būs vajadzīgs."
+      "value": " CouchNight mēģinās vēlreiz, kad šis spraudnis nākamreiz būs vajadzīgs."
     }
   ],
   "web.admin.plugins.detail.tierNotice": [
@@ -63739,7 +64298,7 @@
   "web.admin.plugins.detail.uninstallDescription": [
     {
       "type": 0,
-      "value": "Silo apturēs spraudni un pēc tam noņems tā instalāciju, konfigurāciju un instalētos failus. Šo darbību nevar atsaukt."
+      "value": "CouchNight apturēs spraudni un pēc tam noņems tā instalāciju, konfigurāciju un instalētos failus. Šo darbību nevar atsaukt."
     }
   ],
   "web.admin.plugins.detail.uninstallMenu": [
@@ -63775,7 +64334,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Silo neizdevās atjaunināt spraudni „"
+          "value": "CouchNight neizdevās atjaunināt spraudni „"
         },
         {
           "type": 1,
@@ -64343,7 +64902,7 @@
   "web.admin.plugins.page.subtitle": [
     {
       "type": 0,
-      "value": "Pievienojiet Silo serverim metadatu avotus, atskaņošanas marķierus, pieprasījumu maršrutēšanu un skatīšanās sinhronizāciju."
+      "value": "Pievienojiet CouchNight serverim metadatu avotus, atskaņošanas marķierus, pieprasījumu maršrutēšanu un skatīšanās sinhronizāciju."
     }
   ],
   "web.admin.plugins.page.title": [
@@ -64567,7 +65126,7 @@
   "web.admin.plugins.repositories.description": [
     {
       "type": 0,
-      "value": "Vietas, kur Silo meklē spraudņus."
+      "value": "Vietas, kur CouchNight meklē spraudņus."
     }
   ],
   "web.admin.plugins.repositories.disable": [
@@ -64871,7 +65430,7 @@
   "web.admin.plugins.source.unverifiedNotice": [
     {
       "type": 0,
-      "value": "Tas nav saistīts ne ar vienu no jūsu katalogiem, tāpēc Silo nevar to pārbaudīt vai meklēt tam atjauninājumus. Palaidiet to tikai tad, ja uzticaties tā avotam. Lai to atjauninātu, augšupielādējiet jauno versiju."
+      "value": "Tas nav saistīts ne ar vienu no jūsu katalogiem, tāpēc CouchNight nevar to pārbaudīt vai meklēt tam atjauninājumus. Palaidiet to tikai tad, ja uzticaties tā avotam. Lai to atjauninātu, augšupielādējiet jauno versiju."
     }
   ],
   "web.admin.plugins.status.missing": [
@@ -65373,7 +65932,7 @@
   "web.admin.recommendations.external.skipNoLock": [
     {
       "type": 0,
-      "value": "Vispirms palaidiet darbu „Iegulumi”, lai Silo būtu bibliotēkas vektori, ar kuriem salīdzināt."
+      "value": "Vispirms palaidiet darbu „Iegulumi”, lai CouchNight būtu bibliotēkas vektori, ar kuriem salīdzināt."
     }
   ],
   "web.admin.recommendations.external.skipNoProvider": [
@@ -65831,7 +66390,7 @@
   "web.admin.recommendations.lock.body": [
     {
       "type": 0,
-      "value": "Silo tiek piesaistīts pirmajam izmantotajam iegulumu modelim, lai visi saglabātie iegulumi paliktu saderīgi."
+      "value": "CouchNight tiek piesaistīts pirmajam izmantotajam iegulumu modelim, lai visi saglabātie iegulumi paliktu saderīgi."
     }
   ],
   "web.admin.recommendations.lock.model": [
@@ -67994,7 +68553,7 @@
   "web.admin.requests.discoverPage.notice.default": [
     {
       "type": 0,
-      "value": "Šis ir noklusējuma izkārtojums, kas atbilst Silo noklusējumiem, līdz jūs to maināt."
+      "value": "Šis ir noklusējuma izkārtojums, kas atbilst CouchNight noklusējumiem, līdz jūs to maināt."
     }
   ],
   "web.admin.requests.discoverPage.notice.full": [
@@ -68091,13 +68650,13 @@
   "web.admin.requests.discoverPage.restore.description": [
     {
       "type": 0,
-      "value": "Visiem lietotājiem lapā „Atklāt” tiek atjaunotas Silo sākotnējās rindas."
+      "value": "Visiem lietotājiem lapā „Atklāt” tiek atjaunotas CouchNight sākotnējās rindas."
     }
   ],
   "web.admin.requests.discoverPage.restore.followsDefaults": [
     {
       "type": 0,
-      "value": "Lapa atkal atbilst Silo noklusējumiem, līdz jūs to maināt."
+      "value": "Lapa atkal atbilst CouchNight noklusējumiem, līdz jūs to maināt."
     }
   ],
   "web.admin.requests.discoverPage.restore.title": [
@@ -69344,7 +69903,7 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": [
     {
       "type": 0,
-      "value": "Ielīmējiet publisku sarakstu no themoviedb.org. Silo to nolasa vēlreiz aptuveni ik pēc 12 stundām."
+      "value": "Ielīmējiet publisku sarakstu no themoviedb.org. CouchNight to nolasa vēlreiz aptuveni ik pēc 12 stundām."
     }
   ],
   "web.admin.requests.target.failed": [
@@ -70234,7 +70793,7 @@
   "web.admin.sessions.playback.toast.pauseFallback": [
     {
       "type": 0,
-      "value": "Pauzes komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā Silo drīz beigs sesiju."
+      "value": "Pauzes komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā CouchNight drīz beigs sesiju."
     }
   ],
   "web.admin.sessions.playback.toast.pauseSent": [
@@ -70284,7 +70843,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Jūsu iepriekšējais pauzes pieprasījums jau tika pieņemts. Silo nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Pauzēt”."
+              "value": "Jūsu iepriekšējais pauzes pieprasījums jau tika pieņemts. CouchNight nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Pauzēt”."
             }
           ]
         },
@@ -70292,7 +70851,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Jūsu iepriekšējais turpināšanas pieprasījums jau tika pieņemts. Silo nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Turpināt”."
+              "value": "Jūsu iepriekšējais turpināšanas pieprasījums jau tika pieņemts. CouchNight nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Turpināt”."
             }
           ]
         },
@@ -70300,7 +70859,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Jūsu iepriekšējais apturēšanas pieprasījums jau tika pieņemts. Silo nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Apturēt”."
+              "value": "Jūsu iepriekšējais apturēšanas pieprasījums jau tika pieņemts. CouchNight nevarēja sasniegt atskaņotāju un ieplānoja sesijas beigšanu. Lai nosūtītu jaunu komandu, vēlreiz izvēlieties „Apturēt”."
             }
           ]
         }
@@ -70310,7 +70869,7 @@
   "web.admin.sessions.playback.toast.resumeFallback": [
     {
       "type": 0,
-      "value": "Turpināšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā Silo drīz beigs sesiju."
+      "value": "Turpināšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā CouchNight drīz beigs sesiju."
     }
   ],
   "web.admin.sessions.playback.toast.resumeSent": [
@@ -70322,7 +70881,7 @@
   "web.admin.sessions.playback.toast.stopFallback": [
     {
       "type": 0,
-      "value": "Apturēšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā Silo drīz beigs sesiju."
+      "value": "Apturēšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā CouchNight drīz beigs sesiju."
     }
   ],
   "web.admin.sessions.playback.toast.stopSent": [
@@ -70334,7 +70893,7 @@
   "web.admin.sessions.playback.toast.terminateFallback": [
     {
       "type": 0,
-      "value": "Pārtraukšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā Silo drīz beigs sesiju."
+      "value": "Pārtraukšanas komandu neizdevās tieši nogādāt atskaņotājam. Tā vietā CouchNight drīz beigs sesiju."
     }
   ],
   "web.admin.sessions.playback.toast.terminateReceipt": [
@@ -70576,7 +71135,7 @@
   "web.admin.settings.ai.chatgptConnection.deadline": [
     {
       "type": 0,
-      "value": "Pabeidziet desmit minūšu laikā. Silo droši glabā savienotā konta akreditācijas datus jūsu serverī."
+      "value": "Pabeidziet desmit minūšu laikā. CouchNight droši glabā savienotā konta akreditācijas datus jūsu serverī."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.dialogDescription": [
@@ -70632,7 +71191,7 @@
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": [
     {
       "type": 0,
-      "value": "Konts ir noņemts no Silo, taču ChatGPT nevarēja apstiprināt atvienošanu. Pārbaudiet ChatGPT lietojuma iestatījumus, lai tur atsauktu piekļuvi."
+      "value": "Konts ir noņemts no CouchNight, taču ChatGPT nevarēja apstiprināt atvienošanu. Pārbaudiet ChatGPT lietojuma iestatījumus, lai tur atsauktu piekļuvi."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.gotIt": [
@@ -70724,7 +71283,7 @@
   "web.admin.settings.ai.chatgptConnection.step1": [
     {
       "type": 0,
-      "value": "Atveriet ChatGPT un atļaujiet Silo izmantot jūsu plānu."
+      "value": "Atveriet ChatGPT un atļaujiet CouchNight izmantot jūsu plānu."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.step2": [
@@ -70764,7 +71323,7 @@
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": [
     {
       "type": 0,
-      "value": "Atbilstošie Silo teksta AI pieprasījumi izmanto jūsu ChatGPT plānu. Silo piekļuvi un lietojuma limitus varat pārvaldīt ChatGPT iestatījumos."
+      "value": "Atbilstošie CouchNight teksta AI pieprasījumi izmanto jūsu ChatGPT plānu. CouchNight piekļuvi un lietojuma limitus varat pārvaldīt ChatGPT iestatījumos."
     }
   ],
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": [
@@ -71186,7 +71745,7 @@
   "web.admin.settings.ai.providers.baseUrlLocal": [
     {
       "type": 0,
-      "value": "Izmantojiet URL, ko Silo var sasniegt. Docker vidē localhost norāda uz pašu Silo konteineri."
+      "value": "Izmantojiet URL, ko CouchNight var sasniegt. Docker vidē localhost norāda uz pašu CouchNight konteineri."
     }
   ],
   "web.admin.settings.ai.providers.baseUrlProxy": [
@@ -72329,7 +72888,7 @@
   "web.admin.settings.appearance.restoreDialog.description": [
     {
       "type": 0,
-      "value": "Atiestata visa servera emblēmu noklusējumus uz Silo iebūvētajiem iestatījumiem. Jūsu galvenais emblēmu slēdzis paliek nemainīts, un nekas nestājas spēkā, kamēr nesaglabājat izmaiņas."
+      "value": "Atiestata visa servera emblēmu noklusējumus uz CouchNight iebūvētajiem iestatījumiem. Jūsu galvenais emblēmu slēdzis paliek nemainīts, un nekas nestājas spēkā, kamēr nesaglabājat izmaiņas."
     }
   ],
   "web.admin.settings.appearance.restoreDialog.title": [
@@ -72527,7 +73086,7 @@
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": [
     {
       "type": 0,
-      "value": "Pēc noklusējuma – Silo pārvaldītā mape."
+      "value": "Pēc noklusējuma – CouchNight pārvaldītā mape."
     }
   ],
   "web.admin.settings.compatibilityProxies.advanced.webVersion": [
@@ -73137,7 +73696,7 @@
   "web.admin.settings.email.mailServerDescription": [
     {
       "type": 0,
-      "value": "Caur to Silo sūta ielūgumus, paroles atiestatīšanas saites un paziņojumus e-pastā."
+      "value": "Caur to CouchNight sūta ielūgumus, paroles atiestatīšanas saites un paziņojumus e-pastā."
     }
   ],
   "web.admin.settings.email.password": [
@@ -73305,7 +73864,7 @@
   "web.admin.settings.general.network.lanDiscovery.description": [
     {
       "type": 0,
-      "value": "Ļauj Silo lietotnēm tajā pašā tīklā automātiski atrast šo serveri. Nepieciešams tīkls ar multiraides atbalstu (Docker vidē izmantojiet host režīmu, nevis noklusējuma bridge)."
+      "value": "Ļauj CouchNight lietotnēm tajā pašā tīklā automātiski atrast šo serveri. Nepieciešams tīkls ar multiraides atbalstu (Docker vidē izmantojiet host režīmu, nevis noklusējuma bridge)."
     }
   ],
   "web.admin.settings.general.network.lanDiscovery.label": [
@@ -73329,7 +73888,7 @@
   "web.admin.settings.general.network.publicUrl.description": [
     {
       "type": 0,
-      "value": "HTTPS adrese, ko izmanto piekļuvei Silo. Nepieciešama WebSocket savienojumiem, pierakstīšanās pāradresācijām un e-pasta saitēm."
+      "value": "HTTPS adrese, ko izmanto piekļuvei CouchNight. Nepieciešama WebSocket savienojumiem, pierakstīšanās pāradresācijām un e-pasta saitēm."
     }
   ],
   "web.admin.settings.general.network.publicUrl.label": [
@@ -73915,7 +74474,7 @@
   "web.admin.settings.invitations.create.emailOptionBody": [
     {
       "type": 0,
-      "value": "Silo nosūta saiti pa e-pastu. Varat to arī nokopēt."
+      "value": "CouchNight nosūta saiti pa e-pastu. Varat to arī nokopēt."
     }
   ],
   "web.admin.settings.invitations.create.emailOptionUnavailable": [
@@ -74883,7 +75442,7 @@
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": [
     {
       "type": 0,
-      "value": "Neizdevās sazināties ar nodrošinātāju; Silo mēģinās vēlreiz nākamajā atsvaidzināšanas reizē"
+      "value": "Neizdevās sazināties ar nodrošinātāju; CouchNight mēģinās vēlreiz nākamajā atsvaidzināšanas reizē"
     }
   ],
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": [
@@ -74931,7 +75490,7 @@
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": [
     {
       "type": 0,
-      "value": "Šis nodrošinātāja konts jau ir savienots ar citu Silo kontu. Vispirms atsaistiet to tur."
+      "value": "Šis nodrošinātāja konts jau ir savienots ar citu CouchNight kontu. Vispirms atsaistiet to tur."
     }
   ],
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": [
@@ -75073,7 +75632,7 @@
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": [
     {
       "type": 0,
-      "value": "Cik noformējuma attēlu Silo kodē vienlaikus. 0 izmanto vienu katram CPU kodolam."
+      "value": "Cik noformējuma attēlu CouchNight kodē vienlaikus. 0 izmanto vienu katram CPU kodolam."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": [
@@ -75097,7 +75656,7 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": [
     {
       "type": 0,
-      "value": "Cik vienumu Silo vienlaikus saskaņo ar metadatu nodrošinātājiem."
+      "value": "Cik vienumu CouchNight vienlaikus saskaņo ar metadatu nodrošinātājiem."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": [
@@ -75139,7 +75698,7 @@
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": [
     {
       "type": 0,
-      "value": "Cik failu Silo nolasa vienlaikus."
+      "value": "Cik failu CouchNight nolasa vienlaikus."
     }
   ],
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": [
@@ -75479,7 +76038,7 @@
   "web.admin.settings.markers.provider.priorityDescription": [
     {
       "type": 0,
-      "value": "Silo izmanto marķieri ar augstāko ticamību. Ja diviem nodrošinātājiem ticamība ir vienāda, priekšroka tiek dota mazākajam skaitlim."
+      "value": "CouchNight izmanto marķieri ar augstāko ticamību. Ja diviem nodrošinātājiem ticamība ir vienāda, priekšroka tiek dota mazākajam skaitlim."
     }
   ],
   "web.admin.settings.markers.provider.priorityInvalid": [
@@ -76639,7 +77198,7 @@
   "web.admin.settings.network.provider.description": [
     {
       "type": 0,
-      "value": "Piekļūstiet Silo, izmantojot savu "
+      "value": "Piekļūstiet CouchNight, izmantojot savu "
     },
     {
       "type": 1,
@@ -76863,7 +77422,7 @@
   "web.admin.settings.nodeRouting.presets.standard": [
     {
       "type": 0,
-      "value": "Silo noklusējumi"
+      "value": "CouchNight noklusējumi"
     }
   ],
   "web.admin.settings.nodeRouting.preview.apiOnly": [
@@ -76967,7 +77526,7 @@
   "web.admin.settings.notifications.deliveryDescription": [
     {
       "type": 0,
-      "value": "Izvēlieties, kur Silo sūta paziņojumus. Varat konfigurēt jebkuru kanālu, pirms to ieslēdzat."
+      "value": "Izvēlieties, kur CouchNight sūta paziņojumus. Varat konfigurēt jebkuru kanālu, pirms to ieslēdzat."
     }
   ],
   "web.admin.settings.notifications.digestHour": [
@@ -77173,7 +77732,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo nekad neveido savienojumu ar vārteju; tas tikai sūta tiešās ziņas."
+      "value": " – CouchNight nekad neveido savienojumu ar vārteju; tas tikai sūta tiešās ziņas."
     }
   ],
   "web.admin.settings.notifications.discord.guideCreate": [
@@ -77513,7 +78072,7 @@
   "web.admin.settings.notifications.email.mailMissingStatus": [
     {
       "type": 0,
-      "value": "Pasta serveris vēl nav konfigurēts. Silo nevar sūtīt e-pasta ziņojumus, kamēr to neiestatīsiet sadaļā "
+      "value": "Pasta serveris vēl nav konfigurēts. CouchNight nevar sūtīt e-pasta ziņojumus, kamēr to neiestatīsiet sadaļā "
     },
     {
       "type": 8,
@@ -77719,13 +78278,13 @@
   "web.admin.settings.notifications.relay.expirationUnknown": [
     {
       "type": 0,
-      "value": "Akreditācijas datu derīguma termiņš nav zināms. Silo tos atsvaidzina automātiski."
+      "value": "Akreditācijas datu derīguma termiņš nav zināms. CouchNight tos atsvaidzina automātiski."
     }
   ],
   "web.admin.settings.notifications.relay.expired": [
     {
       "type": 0,
-      "value": "Akreditācijas datu derīguma termiņš ir beidzies. Silo tos atjaunos pirms nākamā push paziņojuma."
+      "value": "Akreditācijas datu derīguma termiņš ir beidzies. CouchNight tos atjaunos pirms nākamā push paziņojuma."
     }
   ],
   "web.admin.settings.notifications.relay.expires": [
@@ -77739,7 +78298,7 @@
     },
     {
       "type": 0,
-      "value": ". Silo tos atjauno automātiski."
+      "value": ". CouchNight tos atjauno automātiski."
     }
   ],
   "web.admin.settings.notifications.relay.noCredential": [
@@ -77751,7 +78310,7 @@
   "web.admin.settings.notifications.relay.notRegistered": [
     {
       "type": 0,
-      "value": "Vēl nav reģistrēts. Silo reģistrējas automātiski, sūtot pirmo push paziņojumu."
+      "value": "Vēl nav reģistrēts. CouchNight reģistrējas automātiski, sūtot pirmo push paziņojumu."
     }
   ],
   "web.admin.settings.notifications.relay.ready": [
@@ -77959,7 +78518,7 @@
   "web.admin.settings.notifications.serverChannels.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo vairs nepublicēs servera notikumus šajā kanālā. Šo darbību nevar atsaukt."
+      "value": "CouchNight vairs nepublicēs servera notikumus šajā kanālā. Šo darbību nevar atsaukt."
     }
   ],
   "web.admin.settings.notifications.serverChannels.deleteTitle": [
@@ -78567,7 +79126,7 @@
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": [
     {
       "type": 0,
-      "value": "Nesaistītiem kontiem tā vietā tiek rādīts Silo lietotājvārds."
+      "value": "Nesaistītiem kontiem tā vietā tiek rādīts CouchNight lietotājvārds."
     }
   ],
   "web.admin.settings.notifications.serverChannelsCard.title": [
@@ -78785,7 +79344,7 @@
   "web.admin.settings.playback.hwAccel.description": [
     {
       "type": 0,
-      "value": "Opcija „Auto” izvēlas labāko ierīci. Ja GPU pārkodēšanu neizdodas sākt, Silo izmēģina CPU dekodēšanu ar GPU kodēšanu, pirms pāriet uz programmatūras pārkodēšanu."
+      "value": "Opcija „Auto” izvēlas labāko ierīci. Ja GPU pārkodēšanu neizdodas sākt, CouchNight izmēģina CPU dekodēšanu ar GPU kodēšanu, pirms pāriet uz programmatūras pārkodēšanu."
     }
   ],
   "web.admin.settings.playback.hwAccel.detected": [
@@ -78875,7 +79434,7 @@
     },
     {
       "type": 0,
-      "value": ", Silo jādarbojas tieši macOS sistēmā, nevis Docker konteinerā"
+      "value": ", CouchNight jādarbojas tieši macOS sistēmā, nevis Docker konteinerā"
     }
   ],
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": [
@@ -79055,7 +79614,7 @@
   "web.admin.settings.playback.markers.modeDescription": [
     {
       "type": 0,
-      "value": "Tiešsaistes atzīmēm ir prioritāte – Silo izlaiž lokālo noteikšanu, ja tiešsaistes ievada vai titru atzīme jau ir saglabāta. Lokālā noteikšana izmanto CPU."
+      "value": "Tiešsaistes atzīmēm ir prioritāte – CouchNight izlaiž lokālo noteikšanu, ja tiešsaistes ievada vai titru atzīme jau ir saglabāta. Lokālā noteikšana izmanto CPU."
     }
   ],
   "web.admin.settings.playback.markers.modeLocal": [
@@ -79091,7 +79650,7 @@
   "web.admin.settings.playback.markers.onlineStorageStored": [
     {
       "type": 0,
-      "value": "Silo saglabā atzīmes no iespējotajiem nodrošinātājiem, piemēram, TheIntroDB. Uzdevums „Sinhronizēt tiešsaistes atzīmes” pēc noklusējuma katru dienu plkst. 03:00 (servera laiks) ielādē trūkstošās atzīmes un atsvaidzina saglabātās."
+      "value": "CouchNight saglabā atzīmes no iespējotajiem nodrošinātājiem, piemēram, TheIntroDB. Uzdevums „Sinhronizēt tiešsaistes atzīmes” pēc noklusējuma katru dienu plkst. 03:00 (servera laiks) ielādē trūkstošās atzīmes un atsvaidzina saglabātās."
     }
   ],
   "web.admin.settings.playback.markers.providersLink": [
@@ -79127,7 +79686,7 @@
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": [
     {
       "type": 0,
-      "value": "Beidz pauzētās video sesijas Silo lietotnēs, lai atbrīvotu straumes un pārkodēšanas procesus; atskaņošana turpinās no tās pašas vietas. Neietekmē funkciju „Skatīties kopā”, apraidi un audiogrāmatas. 0–1440 (0 to izslēdz)."
+      "value": "Beidz pauzētās video sesijas CouchNight lietotnēs, lai atbrīvotu straumes un pārkodēšanas procesus; atskaņošana turpinās no tās pašas vietas. Neietekmē funkciju „Skatīties kopā”, apraidi un audiogrāmatas. 0–1440 (0 to izslēdz)."
     }
   ],
   "web.admin.settings.playback.previews.chapterExecution": [
@@ -79551,7 +80110,7 @@
   "web.admin.settings.playback.transcoding.enabledDescription": [
     {
       "type": 0,
-      "value": "Ja izslēgts, Silo nekad nepārkodē video. Tas joprojām pārpako failus un pārveido audio, ja ierīcei tas ir nepieciešams."
+      "value": "Ja izslēgts, CouchNight nekad nepārkodē video. Tas joprojām pārpako failus un pārveido audio, ja ierīcei tas ir nepieciešams."
     }
   ],
   "web.admin.settings.playback.transcoding.ffmpegPath": [
@@ -79905,7 +80464,7 @@
     },
     {
       "type": 0,
-      "value": " un noņem tā saglabātos akreditācijas datus. Pēc saglabāšanas Silo parāda, vai šis serveris piemēroja izmaiņas; citi serveri joprojām var izmantot vecākus iestatījumus."
+      "value": " un noņem tā saglabātos akreditācijas datus. Pēc saglabāšanas CouchNight parāda, vai šis serveris piemēroja izmaiņas; citi serveri joprojām var izmantot vecākus iestatījumus."
     }
   ],
   "web.admin.settings.providers.subtitles.clearTitle": [
@@ -80273,7 +80832,7 @@
   "web.admin.settings.redis.db.description": [
     {
       "type": 0,
-      "value": "Aizstāj URL norādīto datubāzes numuru. Katram Silo serverim, kas koplieto Redis, nepieciešams savs numurs."
+      "value": "Aizstāj URL norādīto datubāzes numuru. Katram CouchNight serverim, kas koplieto Redis, nepieciešams savs numurs."
     }
   ],
   "web.admin.settings.redis.db.label": [
@@ -83284,7 +83843,7 @@
   "web.admin.settings.requests.routing.standardDescription": [
     {
       "type": 0,
-      "value": "Izvēlieties, kā Silo izvēlas serveri katram pieprasījumam. Izmaiņas tiek saglabātas uzreiz."
+      "value": "Izvēlieties, kā CouchNight izvēlas serveri katram pieprasījumam. Izmaiņas tiek saglabātas uzreiz."
     }
   ],
   "web.admin.settings.requests.routingMode.advanced": [
@@ -83420,7 +83979,7 @@
     },
     {
       "type": 0,
-      "value": " Silo izmanto jūsu režīma „Papildu” kārtulas, līdz pārslēgsieties uz režīmu „Papildu” vai noņemsiet kādu serveri."
+      "value": " CouchNight izmanto jūsu režīma „Papildu” kārtulas, līdz pārslēgsieties uz režīmu „Papildu” vai noņemsiet kādu serveri."
     }
   ],
   "web.admin.settings.requests.routingMode.standardDescription": [
@@ -83596,7 +84155,7 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": [
     {
       "type": 0,
-      "value": "Silo pārtrauks sūtīt pieprasījumus uz šo serveri, un visi Autoscan savienojumi, kas to koplieto, zaudēs savienojuma informāciju."
+      "value": "CouchNight pārtrauks sūtīt pieprasījumus uz šo serveri, un visi Autoscan savienojumi, kas to koplieto, zaudēs savienojuma informāciju."
     }
   ],
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": [
@@ -83608,7 +84167,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo pārtrauks sūtīt pieprasījumus uz šo serveri, un koplietotie Autoscan savienojumi zaudēs savienojuma informāciju. Tādējādi tiks notīrīts arī maršruts „Viss pārējais” seriāliem, tāpēc pieprasījumi bez atbilstošas kārtulas netiks maršrutēti, līdz pievienosiet citu serveri."
+              "value": "CouchNight pārtrauks sūtīt pieprasījumus uz šo serveri, un koplietotie Autoscan savienojumi zaudēs savienojuma informāciju. Tādējādi tiks notīrīts arī maršruts „Viss pārējais” seriāliem, tāpēc pieprasījumi bez atbilstošas kārtulas netiks maršrutēti, līdz pievienosiet citu serveri."
             }
           ]
         },
@@ -83616,7 +84175,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Silo pārtrauks sūtīt pieprasījumus uz šo serveri, un koplietotie Autoscan savienojumi zaudēs savienojuma informāciju. Tādējādi tiks notīrīts arī maršruts „Viss pārējais” filmām, tāpēc pieprasījumi bez atbilstošas kārtulas netiks maršrutēti, līdz pievienosiet citu serveri."
+              "value": "CouchNight pārtrauks sūtīt pieprasījumus uz šo serveri, un koplietotie Autoscan savienojumi zaudēs savienojuma informāciju. Tādējādi tiks notīrīts arī maršruts „Viss pārējais” filmām, tāpēc pieprasījumi bez atbilstošas kārtulas netiks maršrutēti, līdz pievienosiet citu serveri."
             }
           ]
         }
@@ -83652,7 +84211,7 @@
   "web.admin.settings.requests.serverEditor.description": [
     {
       "type": 0,
-      "value": "Silo sūta apstiprinātos pieprasījumus uz šejieni atbilstoši jūsu maršrutēšanas iestatījumiem."
+      "value": "CouchNight sūta apstiprinātos pieprasījumus uz šejieni atbilstoši jūsu maršrutēšanas iestatījumiem."
     }
   ],
   "web.admin.settings.requests.serverEditor.detected": [
@@ -85066,7 +85625,7 @@
   "web.admin.settings.search.general.setting.siloPublicUrl": [
     {
       "type": 0,
-      "value": "Silo publiskais URL"
+      "value": "CouchNight publiskais URL"
     }
   ],
   "web.admin.settings.search.general.setting.trustedProxies": [
@@ -85288,7 +85847,7 @@
   "web.admin.settings.search.meili.index.description": [
     {
       "type": 0,
-      "value": "Nepieciešams tikai tad, ja Silo serveri koplieto vienu Meilisearch."
+      "value": "Nepieciešams tikai tad, ja CouchNight serveri koplieto vienu Meilisearch."
     }
   ],
   "web.admin.settings.search.meili.index.label": [
@@ -85336,7 +85895,7 @@
   "web.admin.settings.search.meili.semantic.enablingWarning": [
     {
       "type": 0,
-      "value": "Ieslēdzot šo opciju, mainās indeksa formāts. Pēc saglabāšanas un restartēšanas Silo automātiski pārveido indeksu. Kamēr indekss tiek pārveidots, meklēšana pēc atslēgvārdiem joprojām ir pieejama."
+      "value": "Ieslēdzot šo opciju, mainās indeksa formāts. Pēc saglabāšanas un restartēšanas CouchNight automātiski pārveido indeksu. Kamēr indekss tiek pārveidots, meklēšana pēc atslēgvārdiem joprojām ir pieejama."
     }
   ],
   "web.admin.settings.search.meili.semantic.label": [
@@ -86220,7 +86779,7 @@
   "web.admin.settings.search.signIn.description": [
     {
       "type": 0,
-      "value": "Silo paroles un reģistrēšanās, vienotā pierakstīšanās un tīkla pierakstīšanās."
+      "value": "CouchNight paroles un reģistrēšanās, vienotā pierakstīšanās un tīkla pierakstīšanās."
     }
   ],
   "web.admin.settings.search.signIn.label": [
@@ -86334,7 +86893,7 @@
   "web.admin.settings.search.signIn.setting.siloPasswords": [
     {
       "type": 0,
-      "value": "Silo paroles"
+      "value": "CouchNight paroles"
     }
   ],
   "web.admin.settings.search.signIn.setting.singleSignOn": [
@@ -87306,7 +87865,7 @@
     },
     {
       "type": 0,
-      "value": " lietotāji pirmajā pierakstīšanās reizē saņem Silo kontu."
+      "value": " lietotāji pirmajā pierakstīšanās reizē saņem CouchNight kontu."
     }
   ],
   "web.admin.settings.signIn.network.changeFailed": [
@@ -87390,7 +87949,7 @@
     },
     {
       "type": 0,
-      "value": " – Silo administratoram, "
+      "value": " – CouchNight administratoram, "
     },
     {
       "type": 8,
@@ -87404,7 +87963,7 @@
     },
     {
       "type": 0,
-      "value": " – parastam lietotājam. Ikviens, kas var rediģēt politiku, var padarīt sevi par Silo administratoru. Piešķīruma noņemšana lomas nemaina; lai pazeminātu administratoru, piešķiriet "
+      "value": " – parastam lietotājam. Ikviens, kas var rediģēt politiku, var padarīt sevi par CouchNight administratoru. Piešķīruma noņemšana lomas nemaina; lai pazeminātu administratoru, piešķiriet "
     },
     {
       "type": 8,
@@ -87602,7 +88161,7 @@
   "web.admin.settings.signIn.page.demoAccountDescription": [
     {
       "type": 0,
-      "value": "Konts, kurā pierakstās katrs publiskas demonstrācijas apmeklētājs. Kamēr demonstrācijas režīms ir ieslēgts, neizdevušies pierakstīšanās mēģinājumi ar šī konta pierakstīšanās vārdiem un tā Silo paroli netiek ieskaitīti katram vārdam noteiktajā limitā, kas citādi būtu kopīgs visiem apmeklētājiem. Pieprasījumu limiti katrai adresei nemainās. Atstājiet tukšu, lai nenorādītu nevienu kontu."
+      "value": "Konts, kurā pierakstās katrs publiskas demonstrācijas apmeklētājs. Kamēr demonstrācijas režīms ir ieslēgts, neizdevušies pierakstīšanās mēģinājumi ar šī konta pierakstīšanās vārdiem un tā CouchNight paroli netiek ieskaitīti katram vārdam noteiktajā limitā, kas citādi būtu kopīgs visiem apmeklētājiem. Pieprasījumu limiti katrai adresei nemainās. Atstājiet tukšu, lai nenorādītu nevienu kontu."
     }
   ],
   "web.admin.settings.signIn.page.demoAccountLabel": [
@@ -87634,7 +88193,7 @@
   "web.admin.settings.signIn.page.emailMatchDescription": [
     {
       "type": 0,
-      "value": "Pirmajā pierakstīšanās reizē savieno ar esošu Silo kontu, kuram ir tāda pati e-pasta adrese, ja nodrošinātājs to atzīmē kā verificētu. Administratoru, īpašnieka un ārkārtas piekļuves konti nekad netiek saskaņoti."
+      "value": "Pirmajā pierakstīšanās reizē savieno ar esošu CouchNight kontu, kuram ir tāda pati e-pasta adrese, ja nodrošinātājs to atzīmē kā verificētu. Administratoru, īpašnieka un ārkārtas piekļuves konti nekad netiek saskaņoti."
     }
   ],
   "web.admin.settings.signIn.page.emailMatchLabel": [
@@ -87646,13 +88205,13 @@
   "web.admin.settings.signIn.page.emailMatchWarning": [
     {
       "type": 0,
-      "value": "Ikviens, kas pie jūsu nodrošinātāja pārvalda kādu e-pasta adresi, var pārņemt Silo kontu, kurš pirmais to reģistrēja vai iestatīja (Silo neverificē e-pasta adreses). Saskaņošana izraksta šo kontu visur un dzēš tā API atslēgas. Ieslēdziet to tikai tad, ja nodrošinātājs verificē katru e-pasta adresi un lietotāji paši nevar to mainīt."
+      "value": "Ikviens, kas pie jūsu nodrošinātāja pārvalda kādu e-pasta adresi, var pārņemt CouchNight kontu, kurš pirmais to reģistrēja vai iestatīja (CouchNight neverificē e-pasta adreses). Saskaņošana izraksta šo kontu visur un dzēš tā API atslēgas. Ieslēdziet to tikai tad, ja nodrošinātājs verificē katru e-pasta adresi un lietotāji paši nevar to mainīt."
     }
   ],
   "web.admin.settings.signIn.page.externalUnavailable": [
     {
       "type": 0,
-      "value": "Ārējā pierakstīšanās šajā serverī nav pieejama. Lietotāji var pierakstīties tikai ar Silo parolēm."
+      "value": "Ārējā pierakstīšanās šajā serverī nav pieejama. Lietotāji var pierakstīties tikai ar CouchNight parolēm."
     }
   ],
   "web.admin.settings.signIn.page.loading": [
@@ -87798,7 +88357,7 @@
   "web.admin.settings.signIn.page.passwordsGroup": [
     {
       "type": 0,
-      "value": "Silo paroles"
+      "value": "CouchNight paroles"
     }
   ],
   "web.admin.settings.signIn.page.publicSignupsDescription": [
@@ -87957,7 +88516,7 @@
     },
     {
       "type": 0,
-      "value": " pierakstīšanās laikā apstiprina kādu no šīm e-pasta adresēm, Silo savieno šo lietotāju ar viņa kontu."
+      "value": " pierakstīšanās laikā apstiprina kādu no šīm e-pasta adresēm, CouchNight savieno šo lietotāju ar viņa kontu."
     }
   ],
   "web.admin.settings.signIn.passwordsOff.matchHeading": [
@@ -88129,7 +88688,7 @@
   "web.admin.settings.signIn.provider.autoProvision.description": [
     {
       "type": 0,
-      "value": "Automātiski izveido Silo kontu, kad kāds pirmo reizi pierakstās, izmantojot jūsu nodrošinātāju. Kad izslēgts, pierakstīties var tikai jau savienoti Silo konti."
+      "value": "Automātiski izveido CouchNight kontu, kad kāds pirmo reizi pierakstās, izmantojot jūsu nodrošinātāju. Kad izslēgts, pierakstīties var tikai jau savienoti CouchNight konti."
     }
   ],
   "web.admin.settings.signIn.provider.autoProvision.label": [
@@ -88191,7 +88750,7 @@
     },
     {
       "type": 0,
-      "value": "”, nevarēs pierakstīties, kamēr to atkal neieslēgsiet. Viņu Silo konti un savienojumi ar "
+      "value": "”, nevarēs pierakstīties, kamēr to atkal neieslēgsiet. Viņu CouchNight konti un savienojumi ar "
     },
     {
       "type": 1,
@@ -88213,7 +88772,7 @@
     },
     {
       "type": 0,
-      "value": "” netiks atkal ieslēgts, pierakstīties var tikai ārkārtas piekļuves administratori. Silo konti un to savienojumi ar "
+      "value": "” netiks atkal ieslēgts, pierakstīties var tikai ārkārtas piekļuves administratori. CouchNight konti un to savienojumi ar "
     },
     {
       "type": 1,
@@ -88249,7 +88808,7 @@
     },
     {
       "type": 0,
-      "value": "” ir izslēgts. Lietotāji var pierakstīties tikai ar Silo parolēm."
+      "value": "” ir izslēgts. Lietotāji var pierakstīties tikai ar CouchNight parolēm."
     }
   ],
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": [
@@ -88487,13 +89046,13 @@
     },
     {
       "type": 0,
-      "value": "” ir ieslēgts. Izslēdziet to, lai pierakstītos tikai ar Silo parolēm."
+      "value": "” ir ieslēgts. Izslēdziet to, lai pierakstītos tikai ar CouchNight parolēm."
     }
   ],
   "web.admin.settings.signIn.provider.none.description": [
     {
       "type": 0,
-      "value": "Neviens pierakstīšanās nodrošinātājs nav ieslēgts, tāpēc lietotāji pierakstās ar Silo parolēm. Lai iestatītu nodrošinātāju, izvēlieties to iepriekš."
+      "value": "Neviens pierakstīšanās nodrošinātājs nav ieslēgts, tāpēc lietotāji pierakstās ar CouchNight parolēm. Lai iestatītu nodrošinātāju, izvēlieties to iepriekš."
     }
   ],
   "web.admin.settings.signIn.provider.none.turnOffActive": [
@@ -88513,7 +89072,7 @@
   "web.admin.settings.signIn.provider.register.description": [
     {
       "type": 0,
-      "value": "Izveidojiet Silo konfidenciālu klientu un pievienojiet tam šo novirzīšanas URI."
+      "value": "Izveidojiet CouchNight konfidenciālu klientu un pievienojiet tam šo novirzīšanas URI."
     }
   ],
   "web.admin.settings.signIn.provider.register.postLogoutUri": [
@@ -88575,7 +89134,7 @@
   "web.admin.settings.signIn.provider.register.title": [
     {
       "type": 0,
-      "value": "Reģistrējiet Silo pie sava nodrošinātāja"
+      "value": "Reģistrējiet CouchNight pie sava nodrošinātāja"
     }
   ],
   "web.admin.settings.signIn.provider.slot.groupLabel": [
@@ -88635,7 +89194,7 @@
   "web.admin.settings.signIn.provider.slot.noneDetail": [
     {
       "type": 0,
-      "value": "Tikai Silo paroles."
+      "value": "Tikai CouchNight paroles."
     }
   ],
   "web.admin.settings.signIn.provider.slot.noneTitle": [
@@ -88757,7 +89316,7 @@
   "web.admin.settings.signIn.provider.test.lookUpNote": [
     {
       "type": 0,
-      "value": "Ievadiet lietotājvārdu, lai priekšskatītu šī lietotāja grupas un Silo lomu. Parole nav nepieciešama."
+      "value": "Ievadiet lietotājvārdu, lai priekšskatītu šī lietotāja grupas un CouchNight lomu. Parole nav nepieciešama."
     }
   ],
   "web.admin.settings.signIn.provider.test.run": [
@@ -88984,7 +89543,7 @@
   "web.admin.settings.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Kur Silo glabā noformējuma attēlus, subtitrus un citus bibliotēkas failus."
+      "value": "Kur CouchNight glabā noformējuma attēlus, subtitrus un citus bibliotēkas failus."
     }
   ],
   "web.admin.settings.storage.backendLocal": [
@@ -89044,7 +89603,7 @@
   "web.admin.settings.storage.dialog.description": [
     {
       "type": 0,
-      "value": "Pirms pārslēgšanas Silo pārbauda un kopē atlasītos failus. Ja mainās publiskā krātuve, bibliotēkas noformējuma attēlu saites pēc restartēšanas tiek atjauninātas fonā. Vecā krātuve nekad netiek dzēsta automātiski."
+      "value": "Pirms pārslēgšanas CouchNight pārbauda un kopē atlasītos failus. Ja mainās publiskā krātuve, bibliotēkas noformējuma attēlu saites pēc restartēšanas tiek atjauninātas fonā. Vecā krātuve nekad netiek dzēsta automātiski."
     }
   ],
   "web.admin.settings.storage.dialog.localPath": [
@@ -89276,7 +89835,7 @@
   "web.admin.settings.storage.manualRestart.body": [
     {
       "type": 0,
-      "value": "Jaunie krātuves iestatījumi ir saglabāti, taču Silo nevarēja automātiski restartēties. Restartējiet serveri, lai izmantotu jauno krātuvi."
+      "value": "Jaunie krātuves iestatījumi ir saglabāti, taču CouchNight nevarēja automātiski restartēties. Restartējiet serveri, lai izmantotu jauno krātuvi."
     }
   ],
   "web.admin.settings.storage.manualRestart.title": [
@@ -89654,25 +90213,25 @@
   "web.admin.settings.storage.s3.locationChangePrivate": [
     {
       "type": 0,
-      "value": "Saglabājot tiks atvērta krātuves migrācija. Varat sākt no jauna vai kopēt profilu avatārus, diagnostikas pakotnes un kataloga darbu failus; pirms pārslēgšanas Silo pārbauda abas atrašanās vietas."
+      "value": "Saglabājot tiks atvērta krātuves migrācija. Varat sākt no jauna vai kopēt profilu avatārus, diagnostikas pakotnes un kataloga darbu failus; pirms pārslēgšanas CouchNight pārbauda abas atrašanās vietas."
     }
   ],
   "web.admin.settings.storage.s3.locationChangeS3": [
     {
       "type": 0,
-      "value": "Saglabājot tiks atvērta krātuves migrācija. Varat sākt no jauna vai kopēt failus no pašreizējās S3 atrašanās vietas; pirms pārslēgšanas Silo pārbauda abas atrašanās vietas."
+      "value": "Saglabājot tiks atvērta krātuves migrācija. Varat sākt no jauna vai kopēt failus no pašreizējās S3 atrašanās vietas; pirms pārslēgšanas CouchNight pārbauda abas atrašanās vietas."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPrivate": [
     {
       "type": 0,
-      "value": "Silo bloķē konfigurēto privāto spaini startēšanas laikā. Izvēlieties to, pirms saglabājat profilu avatārus, diagnostikas pakotnes vai kataloga darbu failus; lai to vēlāk mainītu, nepieciešama krātuves migrācija."
+      "value": "CouchNight bloķē konfigurēto privāto spaini startēšanas laikā. Izvēlieties to, pirms saglabājat profilu avatārus, diagnostikas pakotnes vai kataloga darbu failus; lai to vēlāk mainītu, nepieciešama krātuves migrācija."
     }
   ],
   "web.admin.settings.storage.s3.locationUnlockedPublic": [
     {
       "type": 0,
-      "value": "Šī atrašanās vieta tiek bloķēta, tiklīdz Silo saglabā pirmo noformējuma attēlu. Augšupielādētos plakātus, kolekciju noformējuma attēlus un zīmola attēlus nevar lejupielādēt vēlreiz, tāpēc izvēlieties spaini pirms skenēšanas."
+      "value": "Šī atrašanās vieta tiek bloķēta, tiklīdz CouchNight saglabā pirmo noformējuma attēlu. Augšupielādētos plakātus, kolekciju noformējuma attēlus un zīmola attēlus nevar lejupielādēt vēlreiz, tāpēc izvēlieties spaini pirms skenēšanas."
     }
   ],
   "web.admin.settings.storage.s3.pathStyle": [
@@ -91980,7 +92539,7 @@
   "web.admin.tasks.task.backfill_attachment_bitrate.description": [
     {
       "type": 0,
-      "value": "Atkārtoti nolasa galveni MKV failiem ar ASS subtitriem, kas skenēti, pirms Silo sāka neieskaitīt iegultos fontus bitu pārraides ātrumā, lai šie faili netiktu pārkodēti bitu pārraides ātruma dēļ, ko tie nemaz nestraumē."
+      "value": "Atkārtoti nolasa galveni MKV failiem ar ASS subtitriem, kas skenēti, pirms CouchNight sāka neieskaitīt iegultos fontus bitu pārraides ātrumā, lai šie faili netiktu pārkodēti bitu pārraides ātruma dēļ, ko tie nemaz nestraumē."
     }
   ],
   "web.admin.tasks.task.backfill_attachment_bitrate.name": [
@@ -92004,7 +92563,7 @@
   "web.admin.tasks.task.backfill_hdr10_plus.description": [
     {
       "type": 0,
-      "value": "Nolasa pirmo kadru HDR video, kas skenēts, pirms Silo atpazina HDR10+, vienreiz katram failam, lai HDR10+ faili tiktu apzīmēti kā HDR10+, nevis HDR10."
+      "value": "Nolasa pirmo kadru HDR video, kas skenēts, pirms CouchNight atpazina HDR10+, vienreiz katram failam, lai HDR10+ faili tiktu apzīmēti kā HDR10+, nevis HDR10."
     }
   ],
   "web.admin.tasks.task.backfill_hdr10_plus.name": [
@@ -92016,7 +92575,7 @@
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": [
     {
       "type": 0,
-      "value": "Nolasa celiņu sarakstu MKV failiem ar teksta subtitriem, kas skenēti, pirms Silo saglabāja subtitru celiņu numurus, vienreiz katram failam, lai lietotnes varētu rādīt iegultos subtitrus bez izvilkšanas serverī."
+      "value": "Nolasa celiņu sarakstu MKV failiem ar teksta subtitriem, kas skenēti, pirms CouchNight saglabāja subtitru celiņu numurus, vienreiz katram failam, lai lietotnes varētu rādīt iegultos subtitrus bez izvilkšanas serverī."
     }
   ],
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": [
@@ -92424,7 +92983,7 @@
   "web.admin.tasks.task.reconcile_requests.description": [
     {
       "type": 0,
-      "value": "Pārbauda apstiprinātos un aktīvos multivides pieprasījumus, salīdzinot ar Radarr, Sonarr un Silo katalogu"
+      "value": "Pārbauda apstiprinātos un aktīvos multivides pieprasījumus, salīdzinot ar Radarr, Sonarr un CouchNight katalogu"
     }
   ],
   "web.admin.tasks.task.reconcile_requests.name": [
@@ -95498,6 +96057,234 @@
     {
       "type": 0,
       "value": ")"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” nevarēs pierakstīties lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontā. Ja tā ir šī lietotāja ierīce, lietotājs to var vēlreiz pievienot CouchNight lietotnē."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKey": [
+    {
+      "type": 0,
+      "value": "Noņemt atslēgu"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyDescription": [
+    {
+      "type": 0,
+      "value": "Jau pierakstītās ierīces turpinās darboties, līdz jūs tās noņemsiet. Ar šo atslēgu vairs nevarēs pievienot jaunas ierīces, un tās pievienotās ierīces, kas vēl gaida, tiks noraidītas. Lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight lietotne iestatīs jaunu atslēgu, kad lietotājs pierakstīšanās sesijas laikā nākamreiz pievienos ierīci."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.personKeyTitle": [
+    {
+      "type": 0,
+      "value": "Vai noņemt lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " konta atslēgu?"
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Noņemot ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”, tā tūlīt tiks izrakstīta no lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " konta un tās atslēga tiks apturēta: ar to vairs nevarēs pierakstīties. Lai ierīci izmantotu atkal, lietotājam "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " tā vēlreiz jāpievieno CouchNight lietotnē."
+    }
+  ],
+  "web.admin.users.detail.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” nevarēs izmantot šo apstiprinājumu, lai pierakstītos lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontā."
+    }
+  ],
+  "web.admin.users.detail.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Ierīces un lietotnes, kas pierakstās lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " kontā ar CouchNight lietotni bez paroles."
+    }
+  ],
+  "web.admin.users.detail.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Šajā kontā CouchNight lietotne netiek izmantota nevienā ierīcē."
+    }
+  ],
+  "web.admin.users.detail.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās ielādēt ierīces."
+    }
+  ],
+  "web.admin.users.detail.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Pierakstīšanās ar CouchNight lietotni šajā serverī ir izslēgta, tāpēc šīs ierīces nevar pierakstīties. Jūs joprojām varat tās noņemt."
+    }
+  ],
+  "web.admin.users.detail.appKeys.ownerOnly": [
+    {
+      "type": 0,
+      "value": "Tikai servera īpašnieks var mainīt cita administratora vai īpašnieka ierīces."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotne izmanto šo atslēgu, lai pievienotu lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " jaunās ierīces. Iestatīta: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Nav konta atslēgas. Lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " CouchNight lietotne to iestatīs, kad lietotājs pierakstīšanās sesijas laikā nākamreiz pievienos ierīci."
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKey.remove": [
+    {
+      "type": 0,
+      "value": "Noņemt konta atslēgu"
+    }
+  ],
+  "web.admin.users.detail.appKeys.personKeyRemoved": [
+    {
+      "type": 0,
+      "value": "Konta atslēga noņemta"
+    }
+  ],
+  "web.admin.users.detail.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Pierakstīšanās, ko lietotājs "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " apstiprināja ierīcei, kas vēl nav izveidojusi savienojumu."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Jauna ierīce administratora kontā gaida, līdz lietotājs "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " to apstiprinās no ierīces, kurā šis konts ir pierakstīts. Šeit varat to noraidīt."
+    }
+  ],
+  "web.admin.users.detail.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Gaida apstiprinājumu"
     }
   ],
   "web.admin.users.detail.common.allProfiles": [
@@ -99376,6 +100163,12 @@
       "value": "Kontā ir sasniegts profilu skaita ierobežojums"
     }
   ],
+  "web.admin.users.detail.profiles.badge.changedHere": [
+    {
+      "type": 0,
+      "value": "Mainīts šeit"
+    }
+  ],
   "web.admin.users.detail.profiles.badge.kids": [
     {
       "type": 0,
@@ -99577,6 +100370,668 @@
     {
       "type": 0,
       "value": "Saglabāt PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgain": [
+    {
+      "type": 0,
+      "value": "Atļaut vēlreiz"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowAgainAria": [
+    {
+      "type": 0,
+      "value": "Ļaut profilam „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” atkal parādīties šajā serverī"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowDescription": [
+    {
+      "type": 0,
+      "value": "Lietotāja lietotne nākamajā sinhronizācijā var atkal pievienot profilu „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” kā jaunu profilu bez tā vēstures šajā serverī, ja lietotnes profilos joprojām ir profils „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” un šajā kontā ir vieta vēl vienam profilam."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.allowTitle": [
+    {
+      "type": 0,
+      "value": "Vai atkal atļaut profilu „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.alreadyCleared": [
+    {
+      "type": 0,
+      "value": "Šīs izmaiņas jau ir notīrītas vai "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tās mainīja vēlreiz. Saraksts ir atjaunināts."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedBy": [
+    {
+      "type": 0,
+      "value": "Mainīja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedSinceOpened": [
+    {
+      "type": 0,
+      "value": "Šīs izmaiņas tika atjauninātas pēc tam, kad tās atvērāt, tāpēc nekas netika notīrīts. Vēlreiz izlasiet tās sarakstā un pēc tam notīriet, ja joprojām to vēlaties."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.changedWhileRunning": [
+    {
+      "type": 0,
+      "value": "Darbības laikā profili tika mainīti, tāpēc nekas netika mainīts. Saraksts ir atjaunināts; mēģiniet vēlreiz, ja joprojām to vēlaties."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clear": [
+    {
+      "type": 0,
+      "value": "Notīrīt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAndRemovePin": [
+    {
+      "type": 0,
+      "value": "Notīrīt un noņemt PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearAria": [
+    {
+      "type": 0,
+      "value": "Notīrīt lauka „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” izmaiņas profilā „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās notīrīt izmaiņas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearInherit": [
+    {
+      "type": 0,
+      "value": "Lauks „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” profilā „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” atgriezīsies pie vērtības, ko profils „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” pašlaik manto, kā to pieprasa lietotāja lietotne. Izmaiņas no lietotāja lietotnes uz to atkal tiks attiecinātas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearLater": [
+    {
+      "type": 0,
+      "value": "Lauks „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” paliks nemainīts, līdz lietotāja lietotne to nākamreiz nosūtīs. Pēc tam izmaiņas no lietotāja lietotnes uz to atkal tiks attiecinātas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNow": [
+    {
+      "type": 0,
+      "value": "Profils „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” tūlīt atgriezīsies pie vērtības no lietotāja lietotnes, un izmaiņas no lietotāja lietotnes uz to atkal tiks attiecinātas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearNowValue": [
+    {
+      "type": 0,
+      "value": "Lauks „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” profilā „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” tūlīt atgriezīsies pie vērtības "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " no lietotāja lietotnes. Izmaiņas no lietotāja lietotnes uz to atkal tiks attiecinātas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPin": [
+    {
+      "type": 0,
+      "value": "Profilam „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” saglabāsies jūsu iestatītais PIN, līdz lietotāja lietotne nākamreiz nosūtīs PIN. Pēc tam izmaiņas no lietotāja lietotnes uz to atkal tiks attiecinātas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearPinRemoves": [
+    {
+      "type": 0,
+      "value": "Lietotāja lietotne nosūta profilu „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” bez PIN, tāpēc notīrīšana tūlīt noņems jūsu iestatīto PIN. Pēc tam ikviens, kas izmanto šo kontu, varēs atvērt profilu „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” bez PIN."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.clearTitle": [
+    {
+      "type": 0,
+      "value": "Vai notīrīt lauka „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” izmaiņas profilā „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.deletedAccount": [
+    {
+      "type": 0,
+      "value": "dzēsts konts"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.description": [
+    {
+      "type": 0,
+      "value": "Šie profili nāk no lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " lietotnes. Šeit veiktās izmaiņas paliek šajā serverī, līdz jūs tās notīrāt. Tā nav bloķēšana: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " arī var šeit mainīt to pašu."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismiss": [
+    {
+      "type": 0,
+      "value": "Paslēpt"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissAria": [
+    {
+      "type": 0,
+      "value": "Paslēpt piezīmi par lauku „"
+    },
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": "” profilā „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.dismissFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās paslēpt piezīmi."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.isChild": [
+    {
+      "type": 0,
+      "value": "Bērnu profils"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Vecuma ierobežojums"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.maxContentRating": [
+    {
+      "type": 0,
+      "value": "Satura vērtējuma ierobežojums"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.name": [
+    {
+      "type": 0,
+      "value": "Vārds"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.picture": [
+    {
+      "type": 0,
+      "value": "Attēls"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.pin": [
+    {
+      "type": 0,
+      "value": "PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requests": [
+    {
+      "type": 0,
+      "value": "Pieprasījumi"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.field.requireAdvisoryAge": [
+    {
+      "type": 0,
+      "value": "Obligāts vecuma ierobežojums"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.fieldValue": [
+    {
+      "type": 1,
+      "value": "field"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.hidden": [
+    {
+      "type": 0,
+      "value": "Šajā serverī noņēma: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ". Lietotāja lietotne to atkal nepievienos, līdz jūs to atļausiet."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.loadFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās ielādēt šajā serverī veiktās izmaiņas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.nameTaken": [
+    {
+      "type": 0,
+      "value": "Profilam „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” nevar atjaunot vārdu „"
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "” no lietotāja lietotnes, jo citam profilam šeit ir šāds vārds. Vispirms pārdēvējiet šo profilu, pēc tam vēlreiz notīriet šīs izmaiņas."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenNextSync": [
+    {
+      "type": 0,
+      "value": "Profils „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” var atgriezties nākamajā lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " lietotnes sinhronizācijā, ja lietotnes profilos tas joprojām ir."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": [
+    {
+      "type": 0,
+      "value": "Profils „"
+    },
+    {
+      "type": 1,
+      "value": "profile"
+    },
+    {
+      "type": 0,
+      "value": "” var atgriezties nākamajā lietotnes sinhronizācijā, ja lietotnes profilos tas joprojām ir. Lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tālrunim ir nosūtīts sinhronizācijas pieprasījums."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeNextSync": [
+    {
+      "type": 0,
+      "value": "Notīrīts. Izmaiņas nonāks lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " lietotnē nākamajā sinhronizācijā."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": [
+    {
+      "type": 0,
+      "value": "Notīrīts. Lietotāja "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " tālrunim ir nosūtīts sinhronizācijas pieprasījums."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.removedBy": [
+    {
+      "type": 0,
+      "value": "Noņēma: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.replacedOwner": [
+    {
+      "type": 0,
+      "value": "Tas aizstāja jūsu iestatīto vērtību."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.setBy": [
+    {
+      "type": 0,
+      "value": "Iestatīja: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.settled": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " to mainīja "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "; jūsu iestatītā vērtība vairs nav spēkā."
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.title": [
+    {
+      "type": 0,
+      "value": "Mainīts šajā serverī"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.inherited": [
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (mantots)"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.noPicture": [
+    {
+      "type": 0,
+      "value": "Nav attēla"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.none": [
+    {
+      "type": 0,
+      "value": "Nav"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.off": [
+    {
+      "type": 0,
+      "value": "Izslēgts"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.on": [
+    {
+      "type": 0,
+      "value": "Ieslēgts"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.picture": [
+    {
+      "type": 0,
+      "value": "Pielāgots attēls"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinNone": [
+    {
+      "type": 0,
+      "value": "Nav PIN"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.pinSet": [
+    {
+      "type": 0,
+      "value": "PIN iestatīts"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsAllowed": [
+    {
+      "type": 0,
+      "value": "Atļauti"
+    }
+  ],
+  "web.admin.users.detail.profiles.setEdits.value.requestsBlocked": [
+    {
+      "type": 0,
+      "value": "Bloķēti"
     }
   ],
   "web.admin.users.detail.profiles.setPin": [
@@ -100209,7 +101664,7 @@
   "web.admin.users.list.subtitle": [
     {
       "type": 0,
-      "value": "Pārvaldiet piekļuvi, noklusējumus un ielūgumu plūsmu cilvēkiem, kas izmanto Silo."
+      "value": "Pārvaldiet piekļuvi, noklusējumus un ielūgumu plūsmu cilvēkiem, kas izmanto CouchNight."
     }
   ],
   "web.admin.users.list.tab.invitations": [
@@ -100581,7 +102036,7 @@
   "web.admin.users.passwordResetDialog.linkHintNoUrl": [
     {
       "type": 0,
-      "value": "Lai izveidotu atiestatīšanas saites, iestatiet Silo publisko URL. "
+      "value": "Lai izveidotu atiestatīšanas saites, iestatiet CouchNight publisko URL. "
     },
     {
       "type": 8,
@@ -100739,7 +102194,7 @@
     },
     {
       "type": 0,
-      "value": " pašlaik nevar pierakstīties ar Silo paroli. Iestatot paroli, šim kontam atkal tiks ieslēgta pierakstīšanās ar paroli. Pievienotais pierakstīšanās nodrošinātājs turpinās darboties."
+      "value": " pašlaik nevar pierakstīties ar CouchNight paroli. Iestatot paroli, šim kontam atkal tiks ieslēgta pierakstīšanās ar paroli. Pievienotais pierakstīšanās nodrošinātājs turpinās darboties."
     }
   ],
   "web.admin.users.setPasswordDialog.descriptionServerOff": [
@@ -100753,7 +102208,7 @@
     },
     {
       "type": 0,
-      "value": " pašlaik nevar pierakstīties ar Silo paroli. Iestatot paroli, šim kontam atkal tiks ieslēgta pierakstīšanās ar paroli. Pievienotais pierakstīšanās nodrošinātājs turpinās darboties. Pierakstīšanās ar paroli serverim ir izslēgta, tāpēc parole darbosies tikai pēc tam, kad tā atkal tiks ieslēgta sadaļā „Iestatījumi → Pierakstīšanās”."
+      "value": " pašlaik nevar pierakstīties ar CouchNight paroli. Iestatot paroli, šim kontam atkal tiks ieslēgta pierakstīšanās ar paroli. Pievienotais pierakstīšanās nodrošinātājs turpinās darboties. Pierakstīšanās ar paroli serverim ir izslēgta, tāpēc parole darbosies tikai pēc tam, kad tā atkal tiks ieslēgta sadaļā „Iestatījumi → Pierakstīšanās”."
     }
   ],
   "web.admin.users.setPasswordDialog.done": [
@@ -100874,6 +102329,144 @@
     {
       "type": 0,
       "value": "Iestatīt paroli"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.action": [
+    {
+      "type": 0,
+      "value": "Izveidot pierakstīšanās saiti"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.actionHint": [
+    {
+      "type": 0,
+      "value": "Pazaudētas visas ierīces"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.description": [
+    {
+      "type": 0,
+      "value": "Vienreizējas lietošanas saite lietotājam "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ", ja ir pazaudētas visas ierīces. Tā atver lapu, kurā var iegūt kodu CouchNight lietotnei vai izvēlēties paroli. Saite darbojas 24 stundas, un jauna saite aizstāj iepriekšējo."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailAction": [
+    {
+      "type": 0,
+      "value": "Nosūtīt pa e-pastu"
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHint": [
+    {
+      "type": 0,
+      "value": "Izveidojiet saiti, lai to nokopētu un nosūtītu paši, vai nosūtiet to pa e-pastu uz adresi "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoAddress": [
+    {
+      "type": 0,
+      "value": "Izveidojiet saiti, pēc tam nokopējiet to un nosūtiet paši. Šim kontam nav e-pasta adreses, uz kuru to nosūtīt."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailHintNoMail": [
+    {
+      "type": 0,
+      "value": "Izveidojiet saiti, pēc tam nokopējiet to un nosūtiet paši. Lai to nosūtītu no šejienes, iestatiet e-pastu sadaļā „Iestatījumi”."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailSent": [
+    {
+      "type": 0,
+      "value": "Saite nosūtīta uz adresi "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Tās derīguma termiņš beidzas "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": [
+    {
+      "type": 0,
+      "value": "Pasta serveris neapstiprināja piegādi. Tālāk redzamā saite joprojām darbojas: nokopējiet to un nosūtiet citā veidā."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.failed": [
+    {
+      "type": 0,
+      "value": "Neizdevās izveidot pierakstīšanās saiti."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.linkShare": [
+    {
+      "type": 0,
+      "value": "Nosūtiet šo saiti tikai lietotājam "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": ". Ikviens, kam tā ir, var pierakstīties šajā kontā, līdz saite tiek izmantota vai tās derīguma termiņš beidzas "
+    },
+    {
+      "type": 1,
+      "value": "expires"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.providerRequired": [
+    {
+      "type": 0,
+      "value": "Lokālā pierakstīšanās ar paroli šajā serverī ir izslēgta, tāpēc pierakstīšanās saite apietu servera pierakstīšanās nodrošinātāju. Palūdziet lietotājam "
+    },
+    {
+      "type": 1,
+      "value": "username"
+    },
+    {
+      "type": 0,
+      "value": " pierakstīties ar nodrošinātāju šī servera vietnē un pēc tam konta iestatījumos izmantot opciju „Atvērt CouchNight”."
+    }
+  ],
+  "web.admin.users.signInLinkDialog.title": [
+    {
+      "type": 0,
+      "value": "Pierakstīšanās saite lietotājam "
+    },
+    {
+      "type": 1,
+      "value": "username"
     }
   ],
   "web.audiobooks.chapter.fallbackTitle": [
@@ -102036,7 +103629,7 @@
   "web.audiobooks.player.intervalsShared": [
     {
       "type": 0,
-      "value": "Saglabāts jūsu profilā visām Silo lietotnēm"
+      "value": "Saglabāts jūsu profilā visām CouchNight lietotnēm"
     }
   ],
   "web.audiobooks.player.narratedBy": [
@@ -102658,7 +104251,7 @@
   "web.auth.activate.remotePlaybackApproveInApp": [
     {
       "type": 0,
-      "value": "Šis pieprasījums nāk no Silo lietotnes, kas nosūtīja atskaņošanu uz šo televizoru. Apstipriniet to šajā lietotnē."
+      "value": "Šis pieprasījums nāk no CouchNight lietotnes, kas nosūtīja atskaņošanu uz šo televizoru. Apstipriniet to šajā lietotnē."
     }
   ],
   "web.auth.activate.remotePlaybackCantApprove": [
@@ -102800,13 +104393,13 @@
   "web.auth.activate.result.remoteApproved": [
     {
       "type": 0,
-      "value": "Šis pieprasījums tika apstiprināts Silo lietotnē."
+      "value": "Šis pieprasījums tika apstiprināts CouchNight lietotnē."
     }
   ],
   "web.auth.activate.result.remoteCanceled": [
     {
       "type": 0,
-      "value": "Televizors pārstāja gaidīt. Vēlreiz nosūtiet atskaņošanu no Silo lietotnes."
+      "value": "Televizors pārstāja gaidīt. Vēlreiz nosūtiet atskaņošanu no CouchNight lietotnes."
     }
   ],
   "web.auth.activate.result.remoteDeclined": [
@@ -102818,7 +104411,7 @@
   "web.auth.activate.result.remoteExpired": [
     {
       "type": 0,
-      "value": "Šim pieprasījumam beidzās derīguma termiņš. Vēlreiz nosūtiet atskaņošanu no Silo lietotnes."
+      "value": "Šim pieprasījumam beidzās derīguma termiņš. Vēlreiz nosūtiet atskaņošanu no CouchNight lietotnes."
     }
   ],
   "web.auth.activate.result.tvAlreadySignedIn": [
@@ -102927,6 +104520,120 @@
     {
       "type": 0,
       "value": "Apstiprināt pierakstīšanos"
+    }
+  ],
+  "web.auth.appCode.code": [
+    {
+      "type": 0,
+      "value": "Kods"
+    }
+  ],
+  "web.auth.appCode.codeCopied": [
+    {
+      "type": 0,
+      "value": "Kods nokopēts"
+    }
+  ],
+  "web.auth.appCode.copyCode": [
+    {
+      "type": 0,
+      "value": "Kopēt kodu"
+    }
+  ],
+  "web.auth.appCode.copyFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās nokopēt kodu. Atlasiet to un nokopējiet manuāli."
+    }
+  ],
+  "web.auth.appCode.expired": [
+    {
+      "type": 0,
+      "value": "Šī koda derīguma termiņš ir beidzies."
+    }
+  ],
+  "web.auth.appCode.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight serverim neizdevās izveidot kodu. Mēģiniet vēlreiz."
+    }
+  ],
+  "web.auth.appCode.instructions": [
+    {
+      "type": 0,
+      "value": "Nospiediet pogu „Atvērt CouchNight”, lai turpinātu CouchNight lietotnē šajā ierīcē. Ja lietotne nav instalēta, instalējiet to, atgriezieties šajā cilnē un vēlreiz nospiediet pogu „Atvērt CouchNight”."
+    }
+  ],
+  "web.auth.appCode.noScanCode": [
+    {
+      "type": 0,
+      "value": "Šī servera adrese ir pārāk gara skenēšanas kodam. Ievadiet servera adresi un kodu CouchNight lietotnē vai nokopējiet kodu un ielīmējiet to tur."
+    }
+  ],
+  "web.auth.appCode.open": [
+    {
+      "type": 0,
+      "value": "Atvērt CouchNight"
+    }
+  ],
+  "web.auth.appCode.renew": [
+    {
+      "type": 0,
+      "value": "Iegūt jaunu kodu"
+    }
+  ],
+  "web.auth.appCode.scanCodeLabel": [
+    {
+      "type": 0,
+      "value": "Skenēšanas kods CouchNight lietotnei"
+    }
+  ],
+  "web.auth.appCode.scanCodeUnavailable": [
+    {
+      "type": 0,
+      "value": "Šim serverim nevar parādīt skenēšanas kodu. Ievadiet servera adresi un kodu CouchNight lietotnē vai nokopējiet kodu un ielīmējiet to tur."
+    }
+  ],
+  "web.auth.appCode.scanHint": [
+    {
+      "type": 0,
+      "value": "Noskenējiet šo ar CouchNight lietotnes skeneri vai tālāk ievadiet vai nokopējiet servera adresi un kodu."
+    }
+  ],
+  "web.auth.appCode.serverAddress": [
+    {
+      "type": 0,
+      "value": "Servera adrese"
+    }
+  ],
+  "web.auth.appCode.singleUse": [
+    {
+      "type": 0,
+      "value": "Šis kods darbojas vienu reizi, un tā derīguma termiņš beidzas pēc dažām minūtēm."
+    }
+  ],
+  "web.auth.appCode.title": [
+    {
+      "type": 0,
+      "value": "Atvērt CouchNight"
+    }
+  ],
+  "web.auth.appCode.typeInstructions": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotnē savā tālrunī vai planšetdatorā pievienojiet šo serveri pēc tā adreses un ievadiet šo kodu, lai izveidotu kontu. Ikviens, kam ir šis kods, var pievienoties jūsu vietā, tāpēc nekopīgojiet to."
+    }
+  ],
+  "web.auth.appCode.typeTitle": [
+    {
+      "type": 0,
+      "value": "Pievienoties ar šo kodu"
+    }
+  ],
+  "web.auth.appCode.webLink": [
+    {
+      "type": 0,
+      "value": "Tā vietā atvērt ar siloserver.org saiti"
     }
   ],
   "web.auth.card.rememberedIt": [
@@ -103131,10 +104838,50 @@
       ]
     }
   ],
+  "web.auth.invite.appAccountEmail": [
+    {
+      "type": 0,
+      "value": "Jūsu konts izmantos adresi "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.auth.invite.appContinue": [
+    {
+      "type": 0,
+      "value": "Turpināt"
+    }
+  ],
+  "web.auth.invite.appEmailHint": [
+    {
+      "type": 0,
+      "value": "Ja norādīsiet e-pasta adresi, šis serveris varēs jums nosūtīt pierakstīšanās saiti, ja pazaudēsiet savas ierīces."
+    }
+  ],
   "web.auth.invite.appMissing": [
     {
       "type": 0,
       "value": "Nekas nenotiek? Lietotne nav instalēta – vienkārši turpiniet tālāk."
+    }
+  ],
+  "web.auth.invite.appProviderOnly": [
+    {
+      "type": 0,
+      "value": "Serveris "
+    },
+    {
+      "type": 1,
+      "value": "server"
+    },
+    {
+      "type": 0,
+      "value": " pievieno lietotājus, izmantojot savu pierakstīšanās nodrošinātāju. Pierakstieties ar to šajā vietnē un pēc tam atveriet CouchNight lietotni no sava konta iestatījumiem."
     }
   ],
   "web.auth.invite.created": [
@@ -103163,6 +104910,18 @@
       "value": "Ievadiet savu e-pasta adresi un izvēlieties paroli. Jūs pierakstīsieties ar savu e-pasta adresi."
     }
   ],
+  "web.auth.invite.descriptionWithApp": [
+    {
+      "type": 0,
+      "value": "Pievienojieties ar CouchNight lietotni savā tālrunī vai planšetdatorā vai izvēlieties paroli, lai pierakstītos."
+    }
+  ],
+  "web.auth.invite.emailOptional": [
+    {
+      "type": 0,
+      "value": "E-pasts (neobligāti)"
+    }
+  ],
   "web.auth.invite.emailPlaceholder": [
     {
       "type": 0,
@@ -103183,6 +104942,18 @@
     {
       "type": 1,
       "value": "inviter"
+    }
+  ],
+  "web.auth.invite.joinWithApp": [
+    {
+      "type": 0,
+      "value": "Pievienoties ar CouchNight lietotni"
+    }
+  ],
+  "web.auth.invite.joinWithAppInstead": [
+    {
+      "type": 0,
+      "value": "Tā vietā pievienoties ar CouchNight lietotni"
     }
   ],
   "web.auth.invite.loadFailed": [
@@ -103287,6 +105058,30 @@
     {
       "type": 0,
       "value": "Uzaicinājums nav pieejams"
+    }
+  ],
+  "web.auth.invite.usePassword": [
+    {
+      "type": 0,
+      "value": "Tā vietā izmantot paroli"
+    }
+  ],
+  "web.auth.invite.usernameIsAddress": [
+    {
+      "type": 0,
+      "value": "Lietotājvārdam ar @ ir jābūt e-pasta adresei, ko ievadāt tālāk."
+    }
+  ],
+  "web.auth.invite.usernameRequired": [
+    {
+      "type": 0,
+      "value": "Izvēlieties lietotājvārdu."
+    }
+  ],
+  "web.auth.invite.usernameTaken": [
+    {
+      "type": 0,
+      "value": "Šis lietotājvārds jau tiek izmantots. Izvēlieties citu."
     }
   ],
   "web.auth.languagePicker.label": [
@@ -103534,7 +105329,7 @@
   "web.auth.login.providerAutomaticHint": [
     {
       "type": 0,
-      "value": "Automātiski: konti ar Silo paroli pierakstās ar to, visi pārējie – ar direktoriju."
+      "value": "Automātiski: konti ar CouchNight paroli pierakstās ar to, visi pārējie – ar direktoriju."
     }
   ],
   "web.auth.login.providerLabel": [
@@ -103904,7 +105699,7 @@
   "web.auth.openInApp": [
     {
       "type": 0,
-      "value": "Atvērt Silo lietotnē"
+      "value": "Atvērt CouchNight lietotnē"
     }
   ],
   "web.auth.password": [
@@ -104301,6 +106096,126 @@
     {
       "type": 0,
       "value": "Pierakstīties"
+    }
+  ],
+  "web.auth.signInLink.backToCode": [
+    {
+      "type": 0,
+      "value": "Atpakaļ pie koda"
+    }
+  ],
+  "web.auth.signInLink.codeExpired": [
+    {
+      "type": 0,
+      "value": "Lai iegūtu citu kodu, lūdziet šī servera administratoram jaunu saiti."
+    }
+  ],
+  "web.auth.signInLink.documentTitle": [
+    {
+      "type": 0,
+      "value": "Pierakstīšanās saite"
+    }
+  ],
+  "web.auth.signInLink.failed": [
+    {
+      "type": 0,
+      "value": "CouchNight neizdevās atvērt šo saiti. Mēģiniet vēlreiz."
+    }
+  ],
+  "web.auth.signInLink.installFirst": [
+    {
+      "type": 0,
+      "value": "Saite darbojas vienu reizi, un kods ir derīgs dažas minūtes. Vispirms instalējiet CouchNight lietotni savā tālrunī vai planšetdatorā un pēc tam nospiediet pogu „Turpināt”."
+    }
+  ],
+  "web.auth.signInLink.intro": [
+    {
+      "type": 0,
+      "value": "Administrators jums nosūtīja šo saiti, lai jūs varētu atkal pierakstīties. Turpiniet, lai iegūtu kodu CouchNight lietotnei vai izvēlētos paroli."
+    }
+  ],
+  "web.auth.signInLink.keepOpen": [
+    {
+      "type": 0,
+      "value": "Turiet šo lapu atvērtu, līdz viss ir paveikts. Saite ir izmantota, tāpēc, ielādējot lapu vēlreiz vai aizejot no tās, zaudēsiet to, ko saite jums deva."
+    }
+  ],
+  "web.auth.signInLink.leaveAction": [
+    {
+      "type": 0,
+      "value": "Aiziet"
+    }
+  ],
+  "web.auth.signInLink.leaveDescription": [
+    {
+      "type": 0,
+      "value": "Saite ir izmantota. Ja aiziesiet, kods CouchNight lietotnei un iespēja iestatīt paroli zudīs, un jums būs vajadzīga jauna saite."
+    }
+  ],
+  "web.auth.signInLink.leaveTitle": [
+    {
+      "type": 0,
+      "value": "Vai aiziet no šīs lapas?"
+    }
+  ],
+  "web.auth.signInLink.noCodeAdministrator": [
+    {
+      "type": 0,
+      "value": "Šis ir administratora konts, tāpēc ar šo saiti var tikai iestatīt paroli. Iestatiet to, pierakstieties šī servera vietnē un pēc tam atveriet CouchNight lietotni no sava konta iestatījumiem tajā vietnē."
+    }
+  ],
+  "web.auth.signInLink.noCodeAppKeysOff": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotne pašlaik nevar pierakstīties šajā serverī, tāpēc ar šo saiti var tikai iestatīt paroli."
+    }
+  ],
+  "web.auth.signInLink.passwordDescription": [
+    {
+      "type": 0,
+      "value": "Pēc saglabāšanas šis konts tiks izrakstīts visās ierīcēs. Ierīces, kurās pierakstījāties ar CouchNight lietotni, atkal pierakstīsies automātiski."
+    }
+  ],
+  "web.auth.signInLink.passwordSet": [
+    {
+      "type": 0,
+      "value": "Jūsu parole ir saglabāta. Pierakstieties ar to."
+    }
+  ],
+  "web.auth.signInLink.passwordSetLostDevices": [
+    {
+      "type": 0,
+      "value": "Pazaudētās ierīces, kurās tika izmantota CouchNight lietotne, joprojām var pierakstīties, līdz tās noņemsiet. Pēc pierakstīšanās noņemiet tās no ierīču saraksta sava konta iestatījumos."
+    }
+  ],
+  "web.auth.signInLink.passwordTitle": [
+    {
+      "type": 0,
+      "value": "Izvēlieties paroli"
+    }
+  ],
+  "web.auth.signInLink.providerRequired": [
+    {
+      "type": 0,
+      "value": "Šajā serverī pierakstās, izmantojot tā pierakstīšanās nodrošinātāju, tāpēc šī saite nedarbojas. Tā vietā pierakstieties ar nodrošinātāju."
+    }
+  ],
+  "web.auth.signInLink.setPasswordInstead": [
+    {
+      "type": 0,
+      "value": "Tā vietā iestatīt paroli"
+    }
+  ],
+  "web.auth.signInLink.title": [
+    {
+      "type": 0,
+      "value": "Atgūt piekļuvi kontam"
+    }
+  ],
+  "web.auth.signInLink.unavailable": [
+    {
+      "type": 0,
+      "value": "Šī saite jau ir izmantota, aizstāta ar jaunāku vai tai beidzies derīguma termiņš. Lūdziet šī servera administratoram jaunu saiti."
     }
   ],
   "web.auth.signup.closed": [
@@ -120063,7 +121978,7 @@
   "web.common.signingSecret.description": [
     {
       "type": 0,
-      "value": "Silo paraksta webhook pieprasījumus ar šo noslēpumu, lai jūsu pakalpojums varētu tos pārbaudīt. Saglabājiet to tūlīt – tas tiek parādīts tikai vienreiz, taču, ja to pazaudēsiet, varat to nomainīt."
+      "value": "CouchNight paraksta webhook pieprasījumus ar šo noslēpumu, lai jūsu pakalpojums varētu tos pārbaudīt. Saglabājiet to tūlīt – tas tiek parādīts tikai vienreiz, taču, ja to pazaudēsiet, varat to nomainīt."
     }
   ],
   "web.common.signingSecret.saved": [
@@ -127751,7 +129666,7 @@
   "web.home.addRow.seasonal.sourceRecommendations": [
     {
       "type": 0,
-      "value": "Silo ieteikumi"
+      "value": "CouchNight ieteikumi"
     }
   ],
   "web.home.addRow.seasonal.sourceRecommendationsHint": [
@@ -128217,7 +130132,7 @@
   "web.home.layout.description": [
     {
       "type": 0,
-      "value": "Ielādējiet izkārtojumu, kas eksportēts no cita profila vai cita Silo servera. Pirms saglabāšanas redzēsiet, kas mainīsies."
+      "value": "Ielādējiet izkārtojumu, kas eksportēts no cita profila vai cita CouchNight servera. Pirms saglabāšanas redzēsiet, kas mainīsies."
     }
   ],
   "web.home.layout.fileLabel": [
@@ -128530,7 +130445,7 @@
   "web.home.layout.transfer.newerVersion": [
     {
       "type": 0,
-      "value": "Šis eksports ir no jaunākas Silo versijas."
+      "value": "Šis eksports ir no jaunākas CouchNight versijas."
     }
   ],
   "web.home.layout.transfer.noProfile": [
@@ -128542,7 +130457,7 @@
   "web.home.layout.transfer.notExport": [
     {
       "type": 0,
-      "value": "Šis nav Silo sākuma ekrāna izkārtojuma eksports."
+      "value": "Šis nav CouchNight sākuma ekrāna izkārtojuma eksports."
     }
   ],
   "web.home.layout.transfer.pageTooLarge": [
@@ -128909,7 +130824,7 @@
     },
     {
       "type": 0,
-      "value": "” visiem. Ja Silo izveidoja kolekciju tikai šai rindai, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
+      "value": "” visiem. Ja CouchNight izveidoja kolekciju tikai šai rindai, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
     }
   ],
   "web.home.rows.delete.reloadRow": [
@@ -128993,7 +130908,7 @@
             },
             {
               "type": 0,
-              "value": "” visiem. Ja Silo izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
+              "value": "” visiem. Ja CouchNight izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
             }
           ]
         },
@@ -129012,7 +130927,7 @@
             },
             {
               "type": 0,
-              "value": "” visiem. Ja Silo izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
+              "value": "” visiem. Ja CouchNight izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
             }
           ]
         },
@@ -129031,7 +130946,7 @@
             },
             {
               "type": 0,
-              "value": "” visiem. Ja Silo izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
+              "value": "” visiem. Ja CouchNight izveidoja kolekciju tikai kādai no tām, tiks noņemta arī šī kolekcija, ja to neizmanto nekas cits."
             }
           ]
         }
@@ -132519,7 +134434,7 @@
     },
     {
       "type": 0,
-      "value": ") tiek atjaunotas Silo noklusējuma rindas, un to kolekciju rindas tiek noņemtas."
+      "value": ") tiek atjaunotas CouchNight noklusējuma rindas, un to kolekciju rindas tiek noņemtas."
     }
   ],
   "web.home.rows.restore.allFromLibrary": [
@@ -132533,7 +134448,7 @@
     },
     {
       "type": 0,
-      "value": ") tiek atjaunotas Silo noklusējuma rindas, un to kolekciju rindas tiek noņemtas. Lapa „Sākums” netiek mainīta."
+      "value": ") tiek atjaunotas CouchNight noklusējuma rindas, un to kolekciju rindas tiek noņemtas. Lapa „Sākums” netiek mainīta."
     }
   ],
   "web.home.rows.restore.alsoEveryLibrary": [
@@ -132545,7 +134460,7 @@
   "web.home.rows.restore.alsoHelp": [
     {
       "type": 0,
-      "value": "Silo noklusējuma rindas tiek atjaunotas arī šajās bibliotēkās: "
+      "value": "CouchNight noklusējuma rindas tiek atjaunotas arī šajās bibliotēkās: "
     },
     {
       "type": 1,
@@ -132611,7 +134526,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Lapā „Sākums” atkal būs rindas, ar kurām Silo sāk darbu."
+              "value": "Lapā „Sākums” atkal būs rindas, ar kurām CouchNight sāk darbu."
             }
           ]
         },
@@ -132627,7 +134542,7 @@
             },
             {
               "type": 0,
-              "value": "” atkal būs rindas, ar kurām Silo sāk darbu."
+              "value": "” atkal būs rindas, ar kurām CouchNight sāk darbu."
             }
           ]
         },
@@ -132635,7 +134550,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Lapā „Sākums” un visās bibliotēku lapās atkal būs rindas, ar kurām Silo sāk darbu."
+              "value": "Lapā „Sākums” un visās bibliotēku lapās atkal būs rindas, ar kurām CouchNight sāk darbu."
             }
           ]
         },
@@ -132643,7 +134558,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Visās bibliotēku lapās atkal būs rindas, ar kurām Silo sāk darbu."
+              "value": "Visās bibliotēku lapās atkal būs rindas, ar kurām CouchNight sāk darbu."
             }
           ]
         }
@@ -132905,7 +134820,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rindas tiek aizstātas ar Silo noklusējuma rindām."
+                      "value": " rindas tiek aizstātas ar CouchNight noklusējuma rindām."
                     }
                   ]
                 },
@@ -132920,7 +134835,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rinda tiek aizstāta ar Silo noklusējuma rindām."
+                      "value": " rinda tiek aizstāta ar CouchNight noklusējuma rindām."
                     }
                   ]
                 },
@@ -132935,7 +134850,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rindas tiek aizstātas ar Silo noklusējuma rindām."
+                      "value": " rindas tiek aizstātas ar CouchNight noklusējuma rindām."
                     }
                   ]
                 }
@@ -132970,7 +134885,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rindas tiek aizstātas ar Silo noklusējuma rindām."
+                      "value": " rindas tiek aizstātas ar CouchNight noklusējuma rindām."
                     }
                   ]
                 },
@@ -132993,7 +134908,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rinda tiek aizstāta ar Silo noklusējuma rindām."
+                      "value": " rinda tiek aizstāta ar CouchNight noklusējuma rindām."
                     }
                   ]
                 },
@@ -133016,7 +134931,7 @@
                     },
                     {
                       "type": 0,
-                      "value": " rindas tiek aizstātas ar Silo noklusējuma rindām."
+                      "value": " rindas tiek aizstātas ar CouchNight noklusējuma rindām."
                     }
                   ]
                 }
@@ -133038,7 +134953,7 @@
           "value": [
             {
               "type": 0,
-              "value": "Lapa „Sākums” saņem Silo noklusējuma rindas."
+              "value": "Lapa „Sākums” saņem CouchNight noklusējuma rindas."
             }
           ]
         },
@@ -133054,7 +134969,7 @@
             },
             {
               "type": 0,
-              "value": "” saņem Silo noklusējuma rindas."
+              "value": "” saņem CouchNight noklusējuma rindas."
             }
           ]
         }
@@ -139927,7 +141842,7 @@
   "web.player.connection.lostDetail": [
     {
       "type": 0,
-      "value": "Silo neizdevās atkārtoti izveidot savienojumu ar serveri."
+      "value": "CouchNight neizdevās atkārtoti izveidot savienojumu ar serveri."
     }
   ],
   "web.player.connection.lostTitle": [
@@ -140287,7 +142202,7 @@
   "web.player.error.connectionLost.message": [
     {
       "type": 0,
-      "value": "Silo zaudēja savienojumu ar serveri un nevarēja to atjaunot. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz, lai turpinātu no vietas, kur pārtraucāt."
+      "value": "CouchNight zaudēja savienojumu ar serveri un nevarēja to atjaunot. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz, lai turpinātu no vietas, kur pārtraucāt."
     }
   ],
   "web.player.error.conversionUnavailable.message": [
@@ -140299,7 +142214,7 @@
   "web.player.error.conversionUnsupported.message": [
     {
       "type": 0,
-      "value": "Silo nevar konvertēt šo failu formātā, ko šī ierīce var atskaņot."
+      "value": "CouchNight nevar konvertēt šo failu formātā, ko šī ierīce var atskaņot."
     }
   ],
   "web.player.error.conversionUnsupported.title": [
@@ -140395,7 +142310,7 @@
   "web.player.error.noPlayableVersion.message": [
     {
       "type": 0,
-      "value": "Silo neizdevās atrast veidu, kā atskaņot šo failu šajā ierīcē. Izmēģiniet citu versiju, ja tāda ir pieejama."
+      "value": "CouchNight neizdevās atrast veidu, kā atskaņot šo failu šajā ierīcē. Izmēģiniet citu versiju, ja tāda ir pieejama."
     }
   ],
   "web.player.error.noPlayableVersion.title": [
@@ -140483,19 +142398,19 @@
   "web.player.error.serverError.start": [
     {
       "type": 0,
-      "value": "Silo pašlaik nevarēja sākt atskaņošanu. Lūdzu, mēģiniet vēlreiz."
+      "value": "CouchNight pašlaik nevarēja sākt atskaņošanu. Lūdzu, mēģiniet vēlreiz."
     }
   ],
   "web.player.error.serverError.update": [
     {
       "type": 0,
-      "value": "Silo pašlaik nevarēja atjaunināt atskaņošanu. Lūdzu, mēģiniet vēlreiz."
+      "value": "CouchNight pašlaik nevarēja atjaunināt atskaņošanu. Lūdzu, mēģiniet vēlreiz."
     }
   ],
   "web.player.error.serverUnreachable": [
     {
       "type": 0,
-      "value": "Silo nevarēja sasniegt serveri. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz."
+      "value": "CouchNight nevarēja sasniegt serveri. Pārbaudiet savienojumu un pēc tam mēģiniet vēlreiz."
     }
   ],
   "web.player.error.sessionExpired.message": [
@@ -140513,7 +142428,7 @@
   "web.player.error.sourceMetadataIncomplete.message": [
     {
       "type": 0,
-      "value": "Silo vēl nav pietiekami daudz informācijas par šo failu, lai plānotu atskaņošanu. Mēģiniet vēlreiz, kad skenēšana būs pabeigta."
+      "value": "CouchNight vēl nav pietiekami daudz informācijas par šo failu, lai plānotu atskaņošanu. Mēģiniet vēlreiz, kad skenēšana būs pabeigta."
     }
   ],
   "web.player.error.sourceMetadataIncomplete.title": [
@@ -140537,7 +142452,7 @@
   "web.player.error.sourceUnreadable.message": [
     {
       "type": 0,
-      "value": "Silo neizdevās nolasīt šo failu. Šķiet, ka tas ir tukšs vai bojāts. Aizstājiet failu un pēc tam atkārtoti skenējiet bibliotēku."
+      "value": "CouchNight neizdevās nolasīt šo failu. Šķiet, ka tas ir tukšs vai bojāts. Aizstājiet failu un pēc tam atkārtoti skenējiet bibliotēku."
     }
   ],
   "web.player.error.sourceUnreadable.title": [
@@ -140561,7 +142476,7 @@
   "web.player.error.subtitleUnusable.message": [
     {
       "type": 0,
-      "value": "Silo neizdevās sagatavot atlasītos subtitrus šai ierīcei. Izmēģiniet citu celiņu."
+      "value": "CouchNight neizdevās sagatavot atlasītos subtitrus šai ierīcei. Izmēģiniet citu celiņu."
     }
   ],
   "web.player.error.transcodeLimitReached.title": [
@@ -142066,7 +143981,7 @@
   "web.player.unreadableFile.title": [
     {
       "type": 0,
-      "value": "Silo neizdevās nolasīt šo failu. Šķiet, ka tas ir tukšs vai bojāts."
+      "value": "CouchNight neizdevās nolasīt šo failu. Šķiet, ka tas ir tukšs vai bojāts."
     }
   ],
   "web.player.upNext.autoplay": [
@@ -142400,7 +144315,7 @@
   "web.player.watch.startFailed": [
     {
       "type": 0,
-      "value": "Silo neizdevās sākt atskaņošanu."
+      "value": "CouchNight neizdevās sākt atskaņošanu."
     }
   ],
   "web.player.watch.subtitleTrackUnusable": [
@@ -145942,7 +147857,7 @@
   "web.requests.hub.statusFailed": [
     {
       "type": 0,
-      "value": "Silo vai lejupielādes automatizācijā radās kļūda. Ja nekas netika piegādāts, varat to noņemt."
+      "value": "CouchNight vai lejupielādes automatizācijā radās kļūda. Ja nekas netika piegādāts, varat to noņemt."
     }
   ],
   "web.requests.hub.statusHelp": [
@@ -147601,7 +149516,7 @@
   "web.settings.account.password.signOutOthersDescription": [
     {
       "type": 0,
-      "value": "Citos pārlūkos un lietotnēs būs atkārtoti jāpierakstās ar jauno paroli. Šajā pārlūkā jūs paliksiet pierakstīts, un API atslēgas turpinās darboties."
+      "value": "Citos pārlūkos un lietotnēs tiks veikta izrakstīšanās. Šajā pārlūkā pierakstīšanās saglabāsies, un API atslēgas turpinās darboties."
     }
   ],
   "web.settings.account.password.title": [
@@ -147711,7 +149626,7 @@
     },
     {
       "type": 0,
-      "value": ". Pēc tam pierakstieties ar savu Silo paroli. Serveris to atļauj tikai tad, ja jūsu kontā joprojām var pierakstīties citā veidā."
+      "value": ". Pēc tam pierakstieties ar savu CouchNight paroli. Serveris to atļauj tikai tad, ja jūsu kontā joprojām var pierakstīties citā veidā."
     }
   ],
   "web.settings.accountSignIn.disconnectTitle": [
@@ -147793,7 +149708,7 @@
     },
     {
       "type": 0,
-      "value": " ir vienīgais veids, kā pierakstīties jūsu kontā, tāpēc to nevar atvienot. Vispirms lūdziet administratoram iestatīt jums Silo paroli."
+      "value": " ir vienīgais veids, kā pierakstīties jūsu kontā, tāpēc to nevar atvienot. Vispirms lūdziet administratoram iestatīt jums CouchNight paroli."
     }
   ],
   "web.settings.accountSignIn.error.networkIdentityRequired": [
@@ -147821,7 +149736,7 @@
   "web.settings.accountSignIn.error.noLocalPassword": [
     {
       "type": 0,
-      "value": "Jūsu kontam nav Silo paroles, ar ko to apstiprināt. Lūdziet administratoram savienot nodrošinātāju jūsu vietā."
+      "value": "Jūsu kontam nav CouchNight paroles, ar ko to apstiprināt. Lūdziet administratoram savienot nodrošinātāju jūsu vietā."
     }
   ],
   "web.settings.accountSignIn.error.passwordExpired": [
@@ -147885,7 +149800,7 @@
   "web.settings.accountSignIn.error.wrongPassword": [
     {
       "type": 0,
-      "value": "Tā nav jūsu pašreizējā Silo parole."
+      "value": "Tā nav jūsu pašreizējā CouchNight parole."
     }
   ],
   "web.settings.accountSignIn.history.connected": [
@@ -147933,7 +149848,7 @@
   "web.settings.accountSignIn.intro.credentials": [
     {
       "type": 0,
-      "value": "Apstipriniet savu Silo paroli un pēc tam ievadiet savu "
+      "value": "Apstipriniet savu CouchNight paroli un pēc tam ievadiet savu "
     },
     {
       "type": 1,
@@ -147949,13 +149864,13 @@
     },
     {
       "type": 0,
-      "value": ", nevis Silo paroli."
+      "value": ", nevis CouchNight paroli."
     }
   ],
   "web.settings.accountSignIn.intro.network": [
     {
       "type": 0,
-      "value": "Apstipriniet savu Silo paroli, lai šajā ierīcē savienotu "
+      "value": "Apstipriniet savu CouchNight paroli, lai šajā ierīcē savienotu "
     },
     {
       "type": 1,
@@ -147971,13 +149886,13 @@
     },
     {
       "type": 0,
-      "value": ", nevis Silo paroli."
+      "value": ", nevis CouchNight paroli."
     }
   ],
   "web.settings.accountSignIn.intro.networkOwner": [
     {
       "type": 0,
-      "value": "Apstipriniet savu Silo paroli, lai šajā ierīcē savienotu lietotāja "
+      "value": "Apstipriniet savu CouchNight paroli, lai šajā ierīcē savienotu lietotāja "
     },
     {
       "type": 1,
@@ -148001,13 +149916,13 @@
     },
     {
       "type": 0,
-      "value": ", nevis Silo paroli."
+      "value": ", nevis CouchNight paroli."
     }
   ],
   "web.settings.accountSignIn.intro.oauth": [
     {
       "type": 0,
-      "value": "Apstipriniet savu Silo paroli un pēc tam pierakstieties pakalpojumā "
+      "value": "Apstipriniet savu CouchNight paroli un pēc tam pierakstieties pakalpojumā "
     },
     {
       "type": 1,
@@ -148023,7 +149938,7 @@
     },
     {
       "type": 0,
-      "value": ", nevis Silo paroli."
+      "value": ", nevis CouchNight paroli."
     }
   ],
   "web.settings.accountSignIn.linked": [
@@ -148079,7 +149994,7 @@
   "web.settings.accountSignIn.siloPassword": [
     {
       "type": 0,
-      "value": "Silo parole"
+      "value": "CouchNight parole"
     }
   ],
   "web.settings.accountSignIn.title": [
@@ -148433,7 +150348,7 @@
   "web.settings.apiKeys.subtitle": [
     {
       "type": 0,
-      "value": "Atslēgas ļauj skriptiem un lietotnēm lasīt un atjaunināt jūsu Silo datus bez jūsu paroles."
+      "value": "Atslēgas ļauj skriptiem un lietotnēm lasīt un atjaunināt jūsu CouchNight datus bez jūsu paroles."
     }
   ],
   "web.settings.apiKeys.title": [
@@ -148494,6 +150409,528 @@
     {
       "type": 0,
       "value": "Kā lietot šo atslēgu"
+    }
+  ],
+  "web.settings.appKeys.actionFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās veikt šīs izmaiņas. Mēģiniet vēlreiz."
+    }
+  ],
+  "web.settings.appKeys.approveMainOnly": [
+    {
+      "type": 0,
+      "value": "Ierīci var apstiprināt tikai mājsaimniecības galvenais profils. Lai apstiprinātu, pārslēdzieties uz to."
+    }
+  ],
+  "web.settings.appKeys.approved": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” ir apstiprināta"
+    }
+  ],
+  "web.settings.appKeys.confirm.approve": [
+    {
+      "type": 0,
+      "value": "Apstiprināt ierīci"
+    }
+  ],
+  "web.settings.appKeys.confirm.approveDescription": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” varēs pierakstīties jūsu kontā ar CouchNight lietotni, līdz to noņemsiet. Apstipriniet to tikai tad, ja tikko to iestatījāt."
+    }
+  ],
+  "web.settings.appKeys.confirm.approveTitle": [
+    {
+      "type": 0,
+      "value": "Vai apstiprināt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.settings.appKeys.confirm.deny": [
+    {
+      "type": 0,
+      "value": "Noraidīt ierīci"
+    }
+  ],
+  "web.settings.appKeys.confirm.denyDescription": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” nevarēs pierakstīties jūsu kontā. Ja tā bija jūsu ierīce, pievienojiet to vēlreiz CouchNight lietotnē."
+    }
+  ],
+  "web.settings.appKeys.confirm.denyTitle": [
+    {
+      "type": 0,
+      "value": "Vai noraidīt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.settings.appKeys.confirm.remove": [
+    {
+      "type": 0,
+      "value": "Noņemt ierīci"
+    }
+  ],
+  "web.settings.appKeys.confirm.removeDescription": [
+    {
+      "type": 0,
+      "value": "Noņemot ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”, tā tiek nekavējoties izrakstīta un tās atslēga pārstāj darboties: ierīce ar to vairs nevarēs pierakstīties. Lai to atkal izmantotu, pievienojiet to vēlreiz CouchNight lietotnē."
+    }
+  ],
+  "web.settings.appKeys.confirm.removeTitle": [
+    {
+      "type": 0,
+      "value": "Vai noņemt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdraw": [
+    {
+      "type": 0,
+      "value": "Atsaukt apstiprinājumu"
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawDescription": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” nevarēs izmantot šo apstiprinājumu, lai pierakstītos jūsu kontā."
+    }
+  ],
+  "web.settings.appKeys.confirm.withdrawTitle": [
+    {
+      "type": 0,
+      "value": "Vai atsaukt apstiprinājumu ierīcei „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”?"
+    }
+  ],
+  "web.settings.appKeys.confirm.working": [
+    {
+      "type": 0,
+      "value": "Notiek saglabāšana…"
+    }
+  ],
+  "web.settings.appKeys.denied": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” ir noraidīta"
+    }
+  ],
+  "web.settings.appKeys.description": [
+    {
+      "type": 0,
+      "value": "Ierīces un lietotnes, kas pierakstās jūsu kontā ar CouchNight lietotni bez paroles."
+    }
+  ],
+  "web.settings.appKeys.devices.title": [
+    {
+      "type": 0,
+      "value": "Ierīces"
+    }
+  ],
+  "web.settings.appKeys.empty": [
+    {
+      "type": 0,
+      "value": "Jūsu kontā neviena ierīce neizmanto CouchNight lietotni."
+    }
+  ],
+  "web.settings.appKeys.footnote": [
+    {
+      "type": 0,
+      "value": "Noņemot ierīci, tā tiek izrakstīta un tās atslēga pārstāj darboties. Izrakstot sesiju, ierīce netiek noņemta: tā atkal pierakstās ar savu atslēgu."
+    }
+  ],
+  "web.settings.appKeys.loadFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās ielādēt jūsu ierīces."
+    }
+  ],
+  "web.settings.appKeys.loading": [
+    {
+      "type": 0,
+      "value": "Notiek ierīču ielāde…"
+    }
+  ],
+  "web.settings.appKeys.off": [
+    {
+      "type": 0,
+      "value": "Šajā serverī pierakstīšanās ar CouchNight lietotni ir izslēgta, tāpēc šīs ierīces nevar pierakstīties un gaidošās ierīces nevar apstiprināt. Jūs joprojām varat tās noņemt."
+    }
+  ],
+  "web.settings.appKeys.personKey.description": [
+    {
+      "type": 0,
+      "value": "Jūsu CouchNight lietotne izmanto šo atslēgu, lai pievienotu jūsu jaunās ierīces. Iestatīta: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "web.settings.appKeys.personKey.none": [
+    {
+      "type": 0,
+      "value": "Nav konta atslēgas. Jūsu CouchNight lietotne to iestatīs nākamreiz, kad pievienosiet ierīci pierakstītā sesijā."
+    }
+  ],
+  "web.settings.appKeys.personKey.title": [
+    {
+      "type": 0,
+      "value": "Konta atslēga"
+    }
+  ],
+  "web.settings.appKeys.pinDescription": [
+    {
+      "type": 0,
+      "value": "Ievadiet galvenā profila PIN, lai apstiprinātu šo ierīci."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.description": [
+    {
+      "type": 0,
+      "value": "Pierakstīšanās, kuras apstiprinājāt ierīcei, kas vēl nav izveidojusi savienojumu."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.loadFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās ielādēt iepriekš apstiprinātās pierakstīšanās."
+    }
+  ],
+  "web.settings.appKeys.preapprovals.title": [
+    {
+      "type": 0,
+      "value": "Iepriekš apstiprinātās"
+    }
+  ],
+  "web.settings.appKeys.refreshLabel": [
+    {
+      "type": 0,
+      "value": "Atsvaidzināt CouchNight lietotnes ierīces"
+    }
+  ],
+  "web.settings.appKeys.removed": [
+    {
+      "type": 0,
+      "value": "Ierīce „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "” ir noņemta"
+    }
+  ],
+  "web.settings.appKeys.row.allowedBy": [
+    {
+      "type": 0,
+      "value": "Atļāva lietotājs "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "web.settings.appKeys.row.approve": [
+    {
+      "type": 0,
+      "value": "Apstiprināt"
+    }
+  ],
+  "web.settings.appKeys.row.approveLabel": [
+    {
+      "type": 0,
+      "value": "Apstiprināt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.settings.appKeys.row.deny": [
+    {
+      "type": 0,
+      "value": "Noraidīt"
+    }
+  ],
+  "web.settings.appKeys.row.denyLabel": [
+    {
+      "type": 0,
+      "value": "Noraidīt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.settings.appKeys.row.enrolledFrom": [
+    {
+      "type": 0,
+      "value": "No adreses "
+    },
+    {
+      "type": 1,
+      "value": "address"
+    }
+  ],
+  "web.settings.appKeys.row.identityGone": [
+    {
+      "type": 0,
+      "value": "Nevar pierakstīties: tās pierakstīšanās nodrošinātāja konts vairs nav saistīts"
+    }
+  ],
+  "web.settings.appKeys.row.kindApp": [
+    {
+      "type": 0,
+      "value": "Cita lietotne"
+    }
+  ],
+  "web.settings.appKeys.row.kindDevice": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotne"
+    }
+  ],
+  "web.settings.appKeys.row.lastUsed": [
+    {
+      "type": 0,
+      "value": "Pēdējā pierakstīšanās: "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.notUsed": [
+    {
+      "type": 0,
+      "value": "Ar savu atslēgu vēl nav pierakstījusies"
+    }
+  ],
+  "web.settings.appKeys.row.preapproval": [
+    {
+      "type": 0,
+      "value": "Iepriekš apstiprināta · derīguma termiņš: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    }
+  ],
+  "web.settings.appKeys.row.provider": [
+    {
+      "type": 0,
+      "value": "Pārbauda pierakstīšanās nodrošinātājs"
+    }
+  ],
+  "web.settings.appKeys.row.remove": [
+    {
+      "type": 0,
+      "value": "Noņemt"
+    }
+  ],
+  "web.settings.appKeys.row.removeLabel": [
+    {
+      "type": 0,
+      "value": "Noņemt ierīci „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.settings.appKeys.row.viaAppCode": [
+    {
+      "type": 0,
+      "value": "Pievienota ar vienreizēju kodu no servera tīmekļa lapas"
+    }
+  ],
+  "web.settings.appKeys.row.viaPersonKey": [
+    {
+      "type": 0,
+      "value": "Pievienota ar CouchNight lietotni citā ierīcē"
+    }
+  ],
+  "web.settings.appKeys.row.viaSession": [
+    {
+      "type": 0,
+      "value": "Pievienota pierakstītā sesijā"
+    }
+  ],
+  "web.settings.appKeys.row.waitingUntil": [
+    {
+      "type": 0,
+      "value": "Gaida apstiprinājumu līdz "
+    },
+    {
+      "type": 1,
+      "value": "time"
+    }
+  ],
+  "web.settings.appKeys.row.withdraw": [
+    {
+      "type": 0,
+      "value": "Atsaukt"
+    }
+  ],
+  "web.settings.appKeys.row.withdrawLabel": [
+    {
+      "type": 0,
+      "value": "Atsaukt apstiprinājumu ierīcei „"
+    },
+    {
+      "type": 1,
+      "value": "device"
+    },
+    {
+      "type": 0,
+      "value": "”"
+    }
+  ],
+  "web.settings.appKeys.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Ierīces, kas pierakstītas ar CouchNight lietotni, atkal pierakstās pašas. "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "Noņemiet ierīci"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": ", lai to apturētu."
+    }
+  ],
+  "web.settings.appKeys.title": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotnes ierīces"
+    }
+  ],
+  "web.settings.appKeys.unavailable": [
+    {
+      "type": 0,
+      "value": "Šajā serverī pierakstīšanās ar CouchNight lietotni nav pieejama, tāpēc šīs ierīces nevar pierakstīties. Jūs joprojām varat tās noņemt."
+    }
+  ],
+  "web.settings.appKeys.waiting.description": [
+    {
+      "type": 0,
+      "value": "Jauna ierīce lūdza atļauju pierakstīties jūsu kontā ar CouchNight lietotni. Apstipriniet to tikai tad, ja tikko to iestatījāt."
+    }
+  ],
+  "web.settings.appKeys.waiting.title": [
+    {
+      "type": 0,
+      "value": "Gaida jūsu apstiprinājumu"
+    }
+  ],
+  "web.settings.appKeys.withdrawn": [
+    {
+      "type": 0,
+      "value": "Apstiprinājums ir atsaukts"
     }
   ],
   "web.settings.cardOverlay.adjust": [
@@ -148701,7 +151138,7 @@
   "web.settings.connectApps.appType.silo": [
     {
       "type": 0,
-      "value": "Silo lietotne vai vietne"
+      "value": "CouchNight lietotne vai vietne"
     }
   ],
   "web.settings.connectApps.appTypeLabel": [
@@ -148799,7 +151236,7 @@
   "web.settings.connectApps.jellyfinFormatNote": [
     {
       "type": 0,
-      "value": "Jellyfin lietotnes piedāvā tikai divus laukus un nekad neprasa profilu, tāpēc profila nosaukums un PIN šeit ir pievienoti beigās. Silo pierakstīšanās ekrānā šis formāts tiek noraidīts."
+      "value": "Jellyfin lietotnes piedāvā tikai divus laukus un nekad neprasa profilu, tāpēc profila nosaukums un PIN šeit ir pievienoti beigās. CouchNight pierakstīšanās ekrānā šis formāts tiek noraidīts."
     }
   ],
   "web.settings.connectApps.loadFailed.body": [
@@ -148833,19 +151270,19 @@
     },
     {
       "type": 0,
-      "value": ", un pierakstīšanās ekrānā izvēlieties „Turpināt kā”. Silo parole nav jāievada."
+      "value": ", un pierakstīšanās ekrānā izvēlieties „Turpināt kā”. CouchNight parole nav jāievada."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": [
     {
       "type": 0,
-      "value": "Šis konts pierakstās, izmantojot ārēju nodrošinātāju, nevis Silo paroli, bet saderības API pieņem tikai Silo paroles. Izmantojiet Silo lietotni vai jautājiet administratoram par kontu ar pierakstīšanos ar paroli."
+      "value": "Šis konts pierakstās, izmantojot ārēju nodrošinātāju, nevis CouchNight paroli, bet saderības API pieņem tikai CouchNight paroles. Izmantojiet CouchNight lietotni vai jautājiet administratoram par kontu ar pierakstīšanos ar paroli."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": [
     {
       "type": 0,
-      "value": "Administrators šajā serverī izslēdza pierakstīšanos ar paroli, bet saderības API pieņem tikai Silo paroles. Tā vietā izmantojiet Silo lietotni."
+      "value": "Administrators šajā serverī izslēdza pierakstīšanos ar paroli, bet saderības API pieņem tikai CouchNight paroles. Tā vietā izmantojiet CouchNight lietotni."
     }
   ],
   "web.settings.connectApps.noJellyfinSignIn.title": [
@@ -148857,13 +151294,13 @@
   "web.settings.connectApps.noSiloSignIn.body": [
     {
       "type": 0,
-      "value": "Silo pierakstīšanās ekrānos nav pieejama pierakstīšanās ar paroli, ko šis konts var izmantot, un tas nav savienots ar pierakstīšanās nodrošinātāju. Savienojiet to sadaļā „Iestatījumi → Konts” vai jautājiet administratoram."
+      "value": "CouchNight pierakstīšanās ekrānos nav pieejama pierakstīšanās ar paroli, ko šis konts var izmantot, un tas nav savienots ar pierakstīšanās nodrošinātāju. Savienojiet to sadaļā „Iestatījumi → Konts” vai jautājiet administratoram."
     }
   ],
   "web.settings.connectApps.noSiloSignIn.recoveryBody": [
     {
       "type": 0,
-      "value": "Šajā serverī pierakstīšanās ar paroli ir izslēgta, tāpēc Silo lietotnēs un televizoros paroles veidlapa ir paslēpta. Tā kā šis ir atkopšanas konts, tas joprojām var izmantot savu paroli šajā vietnē: "
+      "value": "Šajā serverī pierakstīšanās ar paroli ir izslēgta, tāpēc CouchNight lietotnēs un televizoros paroles veidlapa ir paslēpta. Tā kā šis ir atkopšanas konts, tas joprojām var izmantot savu paroli šajā vietnē: "
     },
     {
       "type": 8,
@@ -148897,7 +151334,7 @@
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": [
     {
       "type": 0,
-      "value": "Silo tālruņa lietotnes nepiedāvā šim kontam iespēju pierakstīties"
+      "value": "CouchNight tālruņa lietotnes nepiedāvā šim kontam iespēju pierakstīties"
     }
   ],
   "web.settings.connectApps.noSiloSignIn.title": [
@@ -148917,7 +151354,7 @@
     },
     {
       "type": 0,
-      "value": ", nevis Silo parole. Profila PIN tiek prasīts atsevišķi, lietotnē."
+      "value": ", nevis CouchNight parole. Profila PIN tiek prasīts atsevišķi, lietotnē."
     }
   ],
   "web.settings.connectApps.password.pin": [
@@ -148995,7 +151432,7 @@
     },
     {
       "type": 0,
-      "value": " un pierakstieties tur. Silo parole nav jāievada."
+      "value": " un pierakstieties tur. CouchNight parole nav jāievada."
     }
   ],
   "web.settings.connectApps.provider.noPublicAddress": [
@@ -149035,7 +151472,7 @@
   "web.settings.connectApps.scope.jellyfinBody": [
     {
       "type": 0,
-      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Šie pierakstīšanās dati Silo pierakstīšanās ekrānā nedarbosies."
+      "value": "Infuse, Swiftfin, JellyCon, Findroid, Jellyfin Media Player. Šie pierakstīšanās dati CouchNight pierakstīšanās ekrānā nedarbosies."
     }
   ],
   "web.settings.connectApps.scope.jellyfinTitle": [
@@ -149047,19 +151484,19 @@
   "web.settings.connectApps.scope.siloBody": [
     {
       "type": 0,
-      "value": "Silo iPhone, Apple TV, Android un Android TV ierīcēm, kā arī šī vietne."
+      "value": "CouchNight iPhone, Apple TV, Android un Android TV ierīcēm, kā arī šī vietne."
     }
   ],
   "web.settings.connectApps.scope.siloBodyTyped": [
     {
       "type": 0,
-      "value": "Silo iPhone, Apple TV, Android un Android TV ierīcēm, kā arī šī vietne. Nevienā no šiem laukiem nepievienojiet #."
+      "value": "CouchNight iPhone, Apple TV, Android un Android TV ierīcēm, kā arī šī vietne. Nevienā no šiem laukiem nepievienojiet #."
     }
   ],
   "web.settings.connectApps.scope.siloTitle": [
     {
       "type": 0,
-      "value": "Silo lietotnēm"
+      "value": "CouchNight lietotnēm"
     }
   ],
   "web.settings.connectApps.server.compatHint": [
@@ -149107,7 +151544,7 @@
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": [
     {
       "type": 0,
-      "value": "Ievadiet to pilnībā un tomēr pievienojiet #PIN. Silo sadala tikai pie pēdējās zīmes #."
+      "value": "Ievadiet to pilnībā un tomēr pievienojiet #PIN. CouchNight sadala tikai pie pēdējās zīmes #."
     }
   ],
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": [
@@ -149169,7 +151606,7 @@
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": [
     {
       "type": 0,
-      "value": "Tika izmantota Silo lietotnes adrese"
+      "value": "Tika izmantota CouchNight lietotnes adrese"
     }
   ],
   "web.settings.connectApps.troubleshooting.title": [
@@ -149281,7 +151718,7 @@
   "web.settings.device.capabilitiesFailed.body": [
     {
       "type": 0,
-      "value": "Ierīces vadīklas nebūs pieejamas, līdz Silo apstiprinās, kurus iestatījumus šis serveris atbalsta."
+      "value": "Ierīces vadīklas nebūs pieejamas, līdz CouchNight apstiprinās, kurus iestatījumus šis serveris atbalsta."
     }
   ],
   "web.settings.device.capabilitiesFailed.checking": [
@@ -149481,7 +151918,7 @@
     },
     {
       "type": 0,
-      "value": " Šajā lapā redzams, kā Silo ir iestatīts katrā ierīcē – nevis tas, ko kāds skatījās. Skatīšanās vēsture paliek privāta katram profilam."
+      "value": " Šajā lapā redzams, kā CouchNight ir iestatīts katrā ierīcē – nevis tas, ko kāds skatījās. Skatīšanās vēsture paliek privāta katram profilam."
     }
   ],
   "web.settings.device.rename": [
@@ -151199,7 +153636,7 @@
   "web.settings.historyImport.subtitle": [
     {
       "type": 0,
-      "value": "Importējiet skatīšanās vēsturi no ārēja multivides servera Silo profilā."
+      "value": "Importējiet skatīšanās vēsturi no ārēja multivides servera CouchNight profilā."
     }
   ],
   "web.settings.historyImport.summary.empty": [
@@ -151529,7 +153966,7 @@
   "web.settings.interface.menuDescription": [
     {
       "type": 0,
-      "value": "Saites Silo augšdaļā jūsu tīmekļa pārlūkprogrammās. Meklēšana un jūsu profils tur ir vienmēr."
+      "value": "Saites CouchNight augšdaļā jūsu tīmekļa pārlūkprogrammās. Meklēšana un jūsu profils tur ir vienmēr."
     }
   ],
   "web.settings.interface.menuDeviceOverride": [
@@ -151759,7 +154196,7 @@
   "web.settings.interface.unsupportedDescription": [
     {
       "type": 0,
-      "value": "Plakātu izmēru un izvēlni varēs mainīt, kad jūsu serverī darbosies jaunāka Silo versija."
+      "value": "Plakātu izmēru un izvēlni varēs mainīt, kad jūsu serverī darbosies jaunāka CouchNight versija."
     }
   ],
   "web.settings.interface.unsupportedTitle": [
@@ -151813,7 +154250,7 @@
   "web.settings.layout.subtitle": [
     {
       "type": 0,
-      "value": "Pielāgojiet Silo savām vajadzībām."
+      "value": "Pielāgojiet CouchNight savām vajadzībām."
     }
   ],
   "web.settings.layout.title": [
@@ -152241,7 +154678,7 @@
   "web.settings.nav.connectApps.description": [
     {
       "type": 0,
-      "value": "Pierakstīšanās dati Silo un ar Jellyfin saderīgām lietotnēm."
+      "value": "Pierakstīšanās dati CouchNight un ar Jellyfin saderīgām lietotnēm."
     }
   ],
   "web.settings.nav.devices.description": [
@@ -152885,7 +155322,7 @@
   "web.settings.notifications.discord.description": [
     {
       "type": 0,
-      "value": "Visam kontam: Silo robots sūta tiešās ziņas par visiem šī konta profiliem. Jums ar robotu jābūt kopīgam Discord serverim."
+      "value": "Visam kontam: CouchNight robots sūta tiešās ziņas par visiem šī konta profiliem. Jums ar robotu jābūt kopīgam Discord serverim."
     }
   ],
   "web.settings.notifications.discord.enableHint": [
@@ -153229,7 +155666,7 @@
   "web.settings.notifications.push.description": [
     {
       "type": 0,
-      "value": "Saņemiet paziņojumus arī tad, kad Silo lietotne ir aizvērta. Paziņojumi ir pilnībā šifrēti – pārlūkprogrammas izstrādātāja push pakalpojums nekad neredz to saturu."
+      "value": "Saņemiet paziņojumus arī tad, kad CouchNight lietotne ir aizvērta. Paziņojumi ir pilnībā šifrēti – pārlūkprogrammas izstrādātāja push pakalpojums nekad neredz to saturu."
     }
   ],
   "web.settings.notifications.push.disable": [
@@ -153840,6 +156277,54 @@
     {
       "type": 0,
       "value": "Esat bezsaistē, tāpēc šīs izmaiņas netika saglabātas"
+    }
+  ],
+  "web.settings.openInSilo.action": [
+    {
+      "type": 0,
+      "value": "Saņemt kodu CouchNight lietotnei"
+    }
+  ],
+  "web.settings.openInSilo.codeInstructions": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotnē savā tālrunī vai planšetdatorā pievienojiet šo serveri pēc tā adreses un ievadiet šo kodu. Ikviens, kam ir šis kods, var pierakstīties šajā kontā, tāpēc nekopīgojiet to."
+    }
+  ],
+  "web.settings.openInSilo.codeTitle": [
+    {
+      "type": 0,
+      "value": "Kods CouchNight lietotnei"
+    }
+  ],
+  "web.settings.openInSilo.description": [
+    {
+      "type": 0,
+      "value": "Pierakstieties šajā kontā CouchNight lietotnē savā tālrunī vai planšetdatorā bez paroles."
+    }
+  ],
+  "web.settings.openInSilo.loadFailed": [
+    {
+      "type": 0,
+      "value": "Neizdevās pārbaudīt, vai šī pārlūkprogramma var saņemt kodu CouchNight lietotnei."
+    }
+  ],
+  "web.settings.openInSilo.mainProfileOnly": [
+    {
+      "type": 0,
+      "value": "Kodu CouchNight lietotnei var saņemt tikai mājsaimniecības galvenais profils. Pārslēdzieties uz to un mēģiniet vēlreiz."
+    }
+  ],
+  "web.settings.openInSilo.pinDescription": [
+    {
+      "type": 0,
+      "value": "Ievadiet galvenā profila PIN, lai saņemtu kodu CouchNight lietotnei."
+    }
+  ],
+  "web.settings.openInSilo.title": [
+    {
+      "type": 0,
+      "value": "CouchNight lietotne"
     }
   ],
   "web.settings.overlays.accent.amber": [
@@ -155251,7 +157736,7 @@
   "web.settings.playback.maxBitrate.description": [
     {
       "type": 0,
-      "value": "Ierobežo, cik daudz joslas platuma drīkst izmantot atskaņošana. Ja izvēlēts „Bez ierobežojuma”, Silo izvēlas atbilstoši atlasītajai izšķirtspējai."
+      "value": "Ierobežo, cik daudz joslas platuma drīkst izmantot atskaņošana. Ja izvēlēts „Bez ierobežojuma”, CouchNight izvēlas atbilstoši atlasītajai izšķirtspējai."
     }
   ],
   "web.settings.playback.maxBitrate.saveFailed": [
@@ -155365,7 +157850,7 @@
   "web.settings.playback.seek.description": [
     {
       "type": 0,
-      "value": "Cik tālu pārlec attīšana un pārtīšana uz priekšu. Šie iestatījumi pieder aktīvajam profilam un seko tam atbalstītajās Silo lietotnēs."
+      "value": "Cik tālu pārlec attīšana un pārtīšana uz priekšu. Šie iestatījumi pieder aktīvajam profilam un seko tam atbalstītajās CouchNight lietotnēs."
     }
   ],
   "web.settings.playback.seek.discoveryFailed": [
@@ -155507,13 +157992,13 @@
   "web.settings.playback.skipping.introModeUnknown": [
     {
       "type": 0,
-      "value": "Būs pieejams pēc tam, kad Silo pārbaudīs, ko atbalsta šis serveris."
+      "value": "Būs pieejams pēc tam, kad CouchNight pārbaudīs, ko atbalsta šis serveris."
     }
   ],
   "web.settings.playback.skipping.recapDescription": [
     {
       "type": 0,
-      "value": "Automātiski izlaist kopsavilkumus „iepriekšējās epizodēs…”, ja Silo tos spēj noteikt."
+      "value": "Automātiski izlaist kopsavilkumus „iepriekšējās epizodēs…”, ja CouchNight tos spēj noteikt."
     }
   ],
   "web.settings.playback.skipping.title": [
@@ -156997,6 +159482,12 @@
       "value": "Pierakstīšanās"
     }
   ],
+  "web.settings.sessions.row.signsBackIn": [
+    {
+      "type": 0,
+      "value": "Šī ierīce atkal pierakstās pati"
+    }
+  ],
   "web.settings.sessions.row.summary": [
     {
       "type": 8,
@@ -157083,6 +159574,24 @@
     {
       "type": 0,
       "value": "Iestatījumi"
+    }
+  ],
+  "web.settings.signInAgain.action": [
+    {
+      "type": 0,
+      "value": "Pierakstīties vēlreiz"
+    }
+  ],
+  "web.settings.signInAgain.manageDevices": [
+    {
+      "type": 0,
+      "value": "Pierakstieties vēlreiz, lai pārvaldītu savas ierīces"
+    }
+  ],
+  "web.settings.signInAgain.useApp": [
+    {
+      "type": 0,
+      "value": "Pārvaldiet savas ierīces CouchNight lietotnē."
     }
   ],
   "web.settings.signedInSessions.loadFailed": [
@@ -157274,7 +159783,7 @@
   "web.settings.subtitleAppearance.subtitles.description": [
     {
       "type": 0,
-      "value": "Kurus subtitrus Silo izvēlas šim profilam."
+      "value": "Kurus subtitrus CouchNight izvēlas šim profilam."
     }
   ],
   "web.settings.subtitleAppearance.subtitles.forcedDescription": [
@@ -158824,7 +161333,7 @@
   "web.settings.watchProviders.toggle.watchlistOrder.description": [
     {
       "type": 0,
-      "value": "Sakārto jūsu Silo skatīšanās sarakstu atbilstoši "
+      "value": "Sakārto jūsu CouchNight skatīšanās sarakstu atbilstoši "
     },
     {
       "type": 1,
@@ -158886,7 +161395,7 @@
   "web.settings.webhooks.add.description": [
     {
       "type": 0,
-      "value": "Izveidojiet nodrošinātājam specifisku webhook galapunktu un atlasiet noklusējuma Silo profilu."
+      "value": "Izveidojiet nodrošinātājam specifisku webhook galapunktu un atlasiet noklusējuma CouchNight profilu."
     }
   ],
   "web.settings.webhooks.add.embyNamePlaceholder": [
@@ -159386,7 +161895,7 @@
   "web.settings.webhooks.mapping.description": [
     {
       "type": 0,
-      "value": "Piesaistiet katru ārējo lietotāju Silo profilam. Nepiesaistītie lietotāji tiek ignorēti."
+      "value": "Piesaistiet katru ārējo lietotāju CouchNight profilam. Nepiesaistītie lietotāji tiek ignorēti."
     }
   ],
   "web.settings.webhooks.mapping.empty": [
@@ -159666,7 +162175,7 @@
   "web.settings.webhooks.setup.emby.noteFavorites": [
     {
       "type": 0,
-      "value": "Sinhronizē izlasi ar piesaistīto Silo profilu."
+      "value": "Sinhronizē izlasi ar piesaistīto CouchNight profilu."
     }
   ],
   "web.settings.webhooks.setup.emby.noteMarkPlayed": [
@@ -159678,7 +162187,7 @@
   "web.settings.webhooks.setup.emby.notePlaybackOther": [
     {
       "type": 0,
-      "value": "Silo reģistrē tikai pabeigšanu, nevis norises stāvokli."
+      "value": "CouchNight reģistrē tikai pabeigšanu, nevis norises stāvokli."
     }
   ],
   "web.settings.webhooks.setup.emby.notePlaybackStop": [
@@ -159952,7 +162461,7 @@
     },
     {
       "type": 0,
-      "value": " vienumiem, kas atzīmēti kā atskaņoti vai neatskaņoti. User Data Saved tiek aktivizēts arī atskaņošanas laikā; Silo šīs piegādes ignorē. Atstājiet "
+      "value": " vienumiem, kas atzīmēti kā atskaņoti vai neatskaņoti. User Data Saved tiek aktivizēts arī atskaņošanas laikā; CouchNight šīs piegādes ignorē. Atstājiet "
     },
     {
       "type": 8,
@@ -159966,7 +162475,7 @@
     },
     {
       "type": 0,
-      "value": " izslēgtu – Silo to ignorē, un tas rada lielu datplūsmu."
+      "value": " izslēgtu – CouchNight to ignorē, un tas rada lielu datplūsmu."
     }
   ],
   "web.settings.webhooks.setup.jellyfin.step5": [
@@ -160044,7 +162553,7 @@
   "web.settings.webhooks.setup.plex.step4": [
     {
       "type": 0,
-      "value": "Plex nesūta webhook pieprasījumu, kad kāds manuāli atzīmē vienumu kā noskatītu vai nenoskatītu, tāpēc Silo sasniedz tikai atskaņošanas notikumi."
+      "value": "Plex nesūta webhook pieprasījumu, kad kāds manuāli atzīmē vienumu kā noskatītu vai nenoskatītu, tāpēc CouchNight sasniedz tikai atskaņošanas notikumi."
     }
   ],
   "web.settings.webhooks.setup.title": [
@@ -160140,7 +162649,7 @@
   "web.settings.yourData.import.notAnExport": [
     {
       "type": 0,
-      "value": "Šis fails nav Silo profila eksports, vai arī tas ir no jaunākas Silo versijas."
+      "value": "Šis fails nav CouchNight profila eksports, vai arī tas ir no jaunākas CouchNight versijas."
     }
   ],
   "web.settings.yourData.import.title": [
@@ -160360,13 +162869,13 @@
   "web.setup.connect.lede": [
     {
       "type": 0,
-      "value": "Silo lietotnes iOS, Android un TV ierīcēm darbojas uzreiz. Silo var atbildēt arī lietotnēm, kas veidotas Jellyfin."
+      "value": "CouchNight lietotnes iOS, Android un TV ierīcēm darbojas uzreiz. CouchNight var atbildēt arī lietotnēm, kas veidotas Jellyfin."
     }
   ],
   "web.setup.connect.sectionCaption": [
     {
       "type": 0,
-      "value": "Infuse, Findroid, VidHub, Swiftfin un citas lietotnes pierakstās un atskaņo saturu, izmantojot Silo saderības API."
+      "value": "Infuse, Findroid, VidHub, Swiftfin un citas lietotnes pierakstās un atskaņo saturu, izmantojot CouchNight saderības API."
     }
   ],
   "web.setup.connect.sectionTitle": [
@@ -160384,7 +162893,7 @@
   "web.setup.connect.summarySiloOnly": [
     {
       "type": 0,
-      "value": "Tikai Silo lietotnes"
+      "value": "Tikai CouchNight lietotnes"
     }
   ],
   "web.setup.connect.title": [
@@ -160402,7 +162911,7 @@
   "web.setup.done.ledeEmpty": [
     {
       "type": 0,
-      "value": "Kad vēlaties, pievienojiet bibliotēku administrēšanas sadaļā, un Silo sāks skenēšanu."
+      "value": "Kad vēlaties, pievienojiet bibliotēku administrēšanas sadaļā, un CouchNight sāks skenēšanu."
     }
   ],
   "web.setup.done.ledeLibraries": [
@@ -160438,7 +162947,7 @@
   "web.setup.done.start": [
     {
       "type": 0,
-      "value": "Sākt lietot Silo"
+      "value": "Sākt lietot CouchNight"
     }
   ],
   "web.setup.done.starting": [
@@ -160450,7 +162959,7 @@
   "web.setup.done.title": [
     {
       "type": 0,
-      "value": "Silo ir gatavs"
+      "value": "CouchNight ir gatavs"
     }
   ],
   "web.setup.features.downloads": [
@@ -160618,7 +163127,7 @@
   "web.setup.features.storageStoredDescription": [
     {
       "type": 0,
-      "value": "Silo saglabā atzīmes no ieslēgtajiem nodrošinātājiem, piemēram, TheIntroDB. Uzdevums „Sinhronizēt tiešsaistes atzīmes” pēc noklusējuma katru dienu plkst. 03:00 (servera laiks) iegūst trūkstošās atzīmes un atsvaidzina saglabātās."
+      "value": "CouchNight saglabā atzīmes no ieslēgtajiem nodrošinātājiem, piemēram, TheIntroDB. Uzdevums „Sinhronizēt tiešsaistes atzīmes” pēc noklusējuma katru dienu plkst. 03:00 (servera laiks) iegūst trūkstošās atzīmes un atsvaidzina saglabātās."
     }
   ],
   "web.setup.features.summaryNone": [
@@ -160684,7 +163193,7 @@
   "web.setup.library.deleteDescription": [
     {
       "type": 0,
-      "value": "Tiek noņemta bibliotēka un viss, ko Silo par to uzzināja. Jūsu faili diskā netiek skarti."
+      "value": "Tiek noņemta bibliotēka un viss, ko CouchNight par to uzzināja. Jūsu faili diskā netiek skarti."
     }
   ],
   "web.setup.library.deleteLabel": [
@@ -160756,7 +163265,7 @@
   "web.setup.library.lede": [
     {
       "type": 0,
-      "value": "Norādiet Silo mapes, kurās atrodas jūsu faili. Katrā bibliotēkā ir viena veida multivide, un tā tiek skenēta pēc sava grafika."
+      "value": "Norādiet CouchNight mapes, kurās atrodas jūsu faili. Katrā bibliotēkā ir viena veida multivide, un tā tiek skenēta pēc sava grafika."
     }
   ],
   "web.setup.library.listTitle": [
@@ -160950,7 +163459,7 @@
   "web.setup.playback.lede": [
     {
       "type": 0,
-      "value": "Ja ierīce nevar atskaņot failu tādu, kāds tas ir, Silo to pārveido reāllaikā. Ar GPU tas prasa maz resursu; bez tā pārveide notiek centrālajā procesorā (CPU)."
+      "value": "Ja ierīce nevar atskaņot failu tādu, kāds tas ir, CouchNight to pārveido reāllaikā. Ar GPU tas prasa maz resursu; bez tā pārveide notiek centrālajā procesorā (CPU)."
     }
   ],
   "web.setup.playback.pathsTitle": [
@@ -160986,7 +163495,7 @@
   "web.setup.playback.toneMapCaption": [
     {
       "type": 0,
-      "value": "Pārveido HDR video par SDR ekrāniem, kas nevar rādīt HDR. Katrs veids ir jāatļauj, pirms Silo to izmantos."
+      "value": "Pārveido HDR video par SDR ekrāniem, kas nevar rādīt HDR. Katrs veids ir jāatļauj, pirms CouchNight to izmantos."
     }
   ],
   "web.setup.playback.toneMapTitle": [
@@ -161018,7 +163527,7 @@
   "web.setup.playback.transcodingDescription": [
     {
       "type": 0,
-      "value": "Ja izslēgts, video nekad netiek pārkodēts. Silo joprojām pārpako failus un pārveido audio ierīcēm, kurām tas nepieciešams."
+      "value": "Ja izslēgts, video nekad netiek pārkodēts. CouchNight joprojām pārpako failus un pārveido audio ierīcēm, kurām tas nepieciešams."
     }
   ],
   "web.setup.playback.transcodingLabel": [
@@ -161144,7 +163653,7 @@
   "web.setup.server.trustedProxiesDescription": [
     {
       "type": 0,
-      "value": "Silo nolasa klienta īsto adresi no šiem starpniekserveru diapazoniem. Atstājiet tukšu, lai uzticētos tikai privātajiem tīkliem."
+      "value": "CouchNight nolasa klienta īsto adresi no šiem starpniekserveru diapazoniem. Atstājiet tukšu, lai uzticētos tikai privātajiem tīkliem."
     }
   ],
   "web.setup.server.trustedProxiesLabel": [
@@ -161162,7 +163671,7 @@
   "web.setup.storage.applyingBody": [
     {
       "type": 0,
-      "value": "Silo serveris tiek restartēts, lai izmantotu jauno krātuvi. Iestatīšana turpināsies, kad serveris atkal darbosies."
+      "value": "CouchNight serveris tiek restartēts, lai izmantotu jauno krātuvi. Iestatīšana turpināsies, kad serveris atkal darbosies."
     }
   ],
   "web.setup.storage.applyingTitle": [
@@ -161198,7 +163707,7 @@
   "web.setup.storage.backendDescription": [
     {
       "type": 0,
-      "value": "Vieta, kur Silo glabā noformējumu, subtitrus un citus bibliotēkas resursus."
+      "value": "Vieta, kur CouchNight glabā noformējumu, subtitrus un citus bibliotēkas resursus."
     }
   ],
   "web.setup.storage.backendLabel": [
@@ -161354,7 +163863,7 @@
   "web.setup.storage.privateLocked": [
     {
       "type": 0,
-      "value": "Bloķēts: Silo startēšanas laikā reģistrē konfigurētu privāto grozu, pat ja tas ir tukšs. Šo atrašanās vietu bloķē arī saglabātie bibliotēkas resursi. Mainiet to sadaļā „Administrēšana › Serveris › Krātuve”."
+      "value": "Bloķēts: CouchNight startēšanas laikā reģistrē konfigurētu privāto grozu, pat ja tas ir tukšs. Šo atrašanās vietu bloķē arī saglabātie bibliotēkas resursi. Mainiet to sadaļā „Administrēšana › Serveris › Krātuve”."
     }
   ],
   "web.setup.storage.privateTitle": [
@@ -161450,13 +163959,13 @@
   "web.setup.storage.restartSlowBody": [
     {
       "type": 0,
-      "value": "Silo serveris pats atsāk darbu tikai tad, ja tā restartēšana ir iestatīta pakalpojumā Docker, Kubernetes vai systemd. Pretējā gadījumā palaidiet Silo serveri vēlreiz manuāli. Iestatīšana turpināsies, kad serveris atkal darbosies."
+      "value": "CouchNight serveris pats atsāk darbu tikai tad, ja tā restartēšana ir iestatīta pakalpojumā Docker, Kubernetes vai systemd. Pretējā gadījumā palaidiet CouchNight serveri vēlreiz manuāli. Iestatīšana turpināsies, kad serveris atkal darbosies."
     }
   ],
   "web.setup.storage.restartSlowTitle": [
     {
       "type": 0,
-      "value": "Silo serveris vēl nav restartējies"
+      "value": "CouchNight serveris vēl nav restartējies"
     }
   ],
   "web.setup.storage.saveFailed": [
@@ -161580,7 +164089,7 @@
   "web.setup.subtitles.lede": [
     {
       "type": 0,
-      "value": "Ja failam nav subtitru valodā, ko kāds vēlas, Silo var tos ielādēt. Katram avotam nepieciešams savs bezmaksas konts vai API atslēga."
+      "value": "Ja failam nav subtitru valodā, ko kāds vēlas, CouchNight var tos ielādēt. Katram avotam nepieciešams savs bezmaksas konts vai API atslēga."
     }
   ],
   "web.setup.subtitles.listLoadFailed": [
@@ -162577,7 +165086,7 @@
   "web.subtitles.sync.failure.noAudio": [
     {
       "type": 0,
-      "value": "Šim video nav audio, ko Silo varētu nolasīt."
+      "value": "Šim video nav audio, ko CouchNight varētu nolasīt."
     }
   ],
   "web.subtitles.sync.failure.subtitleChanged": [
@@ -165105,7 +167614,7 @@
   "web.watchTogether.invite.body": [
     {
       "type": 0,
-      "value": "Atveriet šo uzaicinājumu Silo lietotnē vai turpiniet pārlūkprogrammā."
+      "value": "Atveriet šo uzaicinājumu CouchNight lietotnē vai turpiniet pārlūkprogrammā."
     }
   ],
   "web.watchTogether.invite.continueBrowser": [
@@ -165129,7 +167638,7 @@
   "web.watchTogether.invite.openApp": [
     {
       "type": 0,
-      "value": "Atvērt Silo lietotnē"
+      "value": "Atvērt CouchNight lietotnē"
     }
   ],
   "web.watchTogether.invite.title": [

@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Silo",
-  "short_name": "Silo",
+  "name": "CouchNight",
+  "short_name": "CouchNight",
   "icons": [
     {
       "src": "/web-app-icon-192.png",
@@ -20,8 +20,8 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#1718c9",
-  "background_color": "#1718c9",
+  "theme_color": "#1D1238",
+  "background_color": "#1D1238",
   "display": "standalone",
   "start_url": "/",
   "scope": "/"

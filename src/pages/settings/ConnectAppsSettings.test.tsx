@@ -396,7 +396,7 @@ describe("ConnectAppsSettings", () => {
     render("silo");
 
     expect(container.textContent).toContain(
-      "Silo's phone apps don't offer this account a way to sign in",
+      "CouchNight's phone apps don't offer this account a way to sign in",
     );
     expect(container.textContent).toContain(`${window.location.origin}/login?local=1`);
     expect(container.textContent).not.toContain("Your account password");

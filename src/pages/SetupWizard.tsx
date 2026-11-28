@@ -69,7 +69,7 @@ function WizardContent() {
             <SiloBrand variant="mark" className="size-9" />
             <span>
               {/* eslint-disable-next-line formatjs/no-literal-string-in-jsx -- brand wordmark */}
-              <span className="setup-brand-name">Silo</span>
+              <span className="setup-brand-name">CouchNight</span>
               <span className="setup-brand-sub">{t("web.setup.wizard.brandSubtitle")}</span>
             </span>
           </div>
