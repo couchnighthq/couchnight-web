@@ -8,7 +8,7 @@ import type { ProfileRequestContextSnapshot } from "@/api/client";
 import type { AdminUser } from "@/api/types";
 import { V2ProblemError } from "@/api/v2/request";
 import { AdminUserPasswordResetDialog } from "./AdminUserPasswordResetDialog";
-import emailFixture from "../../../contracts/api/v2/fixtures/admin_password_reset_email.json";
+import emailFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_password_reset_email.json";
 
 const issue = vi.hoisted(() => vi.fn());
 const copy = vi.hoisted(() => vi.fn());

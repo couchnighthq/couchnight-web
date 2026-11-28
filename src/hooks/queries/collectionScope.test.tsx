@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import type { QueryDefinition } from "@/api/types";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import getCollectionOk from "../../../../contracts/api/v2/fixtures/get_collection_ok.json";
+import getCollectionOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
 import {
   PERSONAL_SCOPE,
   SERVER_SCOPE,

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { MemoryRouter, Route, Routes } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import authenticationRequired from "../../../contracts/api/v2/fixtures/authentication_required.json";
+import authenticationRequired from "../../vendor/silo-contracts/contracts/api/v2/fixtures/authentication_required.json";
 
 import { getAccessToken, setAccessToken } from "@/api/client";
 import {

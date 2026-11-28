@@ -3,12 +3,12 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { renderHook, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import getOverlayConfigOk from "../../../../contracts/api/v2/fixtures/get_overlay_config_ok.json";
-import getSettingsContractCapabilitiesOk from "../../../../contracts/api/v2/fixtures/get_settings_contract_capabilities_ok.json";
-import listEffectiveSettingsOk from "../../../../contracts/api/v2/fixtures/list_effective_settings_ok.json";
-import listPluginSettingsOk from "../../../../contracts/api/v2/fixtures/list_plugin_settings_ok.json";
-import updateNavigationShortcutOk from "../../../../contracts/api/v2/fixtures/update_navigation_shortcut_ok.json";
-import updateSettingValueOk from "../../../../contracts/api/v2/fixtures/update_setting_value_ok.json";
+import getOverlayConfigOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_overlay_config_ok.json";
+import getSettingsContractCapabilitiesOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_settings_contract_capabilities_ok.json";
+import listEffectiveSettingsOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/list_effective_settings_ok.json";
+import listPluginSettingsOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/list_plugin_settings_ok.json";
+import updateNavigationShortcutOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/update_navigation_shortcut_ok.json";
+import updateSettingValueOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/update_setting_value_ok.json";
 
 import {
   captureProfileRequestContext,

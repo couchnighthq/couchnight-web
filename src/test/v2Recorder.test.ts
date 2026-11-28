@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import getCollectionOk from "../../../contracts/api/v2/fixtures/get_collection_ok.json";
+import getCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
 import { v2, V2ProblemError } from "@/api/v2/request";
 import { v2Recorder } from "./v2Recorder";
 

@@ -26,21 +26,21 @@ import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, expect, vi } from "vitest";
 
 import type { V2ProblemError as V2ProblemErrorClass } from "@/api/v2/request";
-import adminCollectionStale from "../../../contracts/api/v2/fixtures/admin_collection_stale.json";
-import adminTemplateJobAccepted from "../../../contracts/api/v2/fixtures/admin_collection_template_job_accepted.json";
-import createCollectionOk from "../../../contracts/api/v2/fixtures/create_collection_ok.json";
-import getAdminCollectionOk from "../../../contracts/api/v2/fixtures/get_admin_collection_ok.json";
-import getAdminTemplateJobCompleted from "../../../contracts/api/v2/fixtures/get_admin_collection_template_job_completed.json";
-import getCatalogFiltersOk from "../../../contracts/api/v2/fixtures/get_catalog_filters_ok.json";
-import getCatalogSearchCapabilitiesOk from "../../../contracts/api/v2/fixtures/get_catalog_search_capabilities_ok.json";
-import getCollectionItemsOk from "../../../contracts/api/v2/fixtures/get_collection_items_ok.json";
-import getCollectionOk from "../../../contracts/api/v2/fixtures/get_collection_ok.json";
-import getLibraryCollectionsOk from "../../../contracts/api/v2/fixtures/get_library_collections_ok.json";
-import getOverlayConfigOk from "../../../contracts/api/v2/fixtures/get_overlay_config_ok.json";
-import getRatingsCapabilityOk from "../../../contracts/api/v2/fixtures/get_ratings_capability_ok.json";
-import getSettingsContractCapabilitiesOk from "../../../contracts/api/v2/fixtures/get_settings_contract_capabilities_ok.json";
-import listCollectionsOk from "../../../contracts/api/v2/fixtures/list_collections_ok.json";
-import queryCatalogItemsOk from "../../../contracts/api/v2/fixtures/query_catalog_items_ok.json";
+import adminCollectionStale from "../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_collection_stale.json";
+import adminTemplateJobAccepted from "../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_collection_template_job_accepted.json";
+import createCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/create_collection_ok.json";
+import getAdminCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_admin_collection_ok.json";
+import getAdminTemplateJobCompleted from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_admin_collection_template_job_completed.json";
+import getCatalogFiltersOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_catalog_filters_ok.json";
+import getCatalogSearchCapabilitiesOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_catalog_search_capabilities_ok.json";
+import getCollectionItemsOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_items_ok.json";
+import getCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
+import getLibraryCollectionsOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_library_collections_ok.json";
+import getOverlayConfigOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_overlay_config_ok.json";
+import getRatingsCapabilityOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_ratings_capability_ok.json";
+import getSettingsContractCapabilitiesOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_settings_contract_capabilities_ok.json";
+import listCollectionsOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/list_collections_ok.json";
+import queryCatalogItemsOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/query_catalog_items_ok.json";
 
 export interface RecordedCall {
   /** The `METHOD /api/v2/...` operation key, with its path template. */

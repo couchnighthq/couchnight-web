@@ -16,7 +16,7 @@ import openapiTS, { astToString } from "openapi-typescript";
 import prettier from "prettier";
 
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const specPath = path.resolve(webRoot, "../contracts/api/v2/openapi.json");
+const specPath = path.resolve(webRoot, "vendor/silo-contracts/contracts/api/v2/openapi.json");
 const defaultOutDir = path.join(webRoot, "src/api/v2");
 
 function parseArgs(argv) {

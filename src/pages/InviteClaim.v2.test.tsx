@@ -11,8 +11,8 @@ import {
   renderRoutes,
 } from "./authPage.test-support";
 import InviteClaim from "./InviteClaim";
-import accepted from "../../../contracts/api/v2/fixtures/invitation_accepted.json";
-import policyFixture from "../../../contracts/api/v2/fixtures/get_password_policy_ok.json";
+import accepted from "../../vendor/silo-contracts/contracts/api/v2/fixtures/invitation_accepted.json";
+import policyFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_password_policy_ok.json";
 const auth = vi.hoisted(() => ({ completeLogin: vi.fn() }));
 vi.mock("@/hooks/useAuth", () => ({
   useAuth: () => ({ user: null, loading: false, completeLogin: auth.completeLogin }),

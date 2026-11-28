@@ -7,9 +7,9 @@
 // contexts, so it runs on the threads pool (THREADS_TESTS in vite.config.ts).
 // Make it VM-safe and drop it from that list.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import loginOk from "../../../../contracts/api/v2/fixtures/login_ok.json";
-import refreshSessionOk from "../../../../contracts/api/v2/fixtures/refresh_session_ok.json";
-import refreshSessionRevoked from "../../../../contracts/api/v2/fixtures/refresh_session_revoked.json";
+import loginOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/login_ok.json";
+import refreshSessionOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/refresh_session_ok.json";
+import refreshSessionRevoked from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/refresh_session_revoked.json";
 
 import {
   refreshAccessToken,

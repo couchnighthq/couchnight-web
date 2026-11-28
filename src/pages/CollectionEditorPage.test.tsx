@@ -17,7 +17,7 @@ import {
 import { uploadArtwork } from "@/test/collectionArtwork";
 import { adminCollection, adminCollectionList } from "@/test/fixtures/collectionAnswers";
 import { installV2Recorder, v2Recorder, type RecordedCall } from "@/test/v2Recorder";
-import getCollectionOk from "../../../contracts/api/v2/fixtures/get_collection_ok.json";
+import getCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
 import {
   nameField,
   prepareEditorPage,

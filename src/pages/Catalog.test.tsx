@@ -183,9 +183,9 @@ import App from "../App";
 import { PERSONAL_SCOPE, SERVER_SCOPE } from "@/lib/collections/scope";
 import { queryClient as appQueryClient } from "@/lib/query-client";
 import { v2Recorder } from "@/test/v2Recorder";
-import getAdminCollectionOk from "../../../contracts/api/v2/fixtures/get_admin_collection_ok.json";
-import getCollectionOk from "../../../contracts/api/v2/fixtures/get_collection_ok.json";
-import listProfilesOk from "../../../contracts/api/v2/fixtures/list_profiles_ok.json";
+import getAdminCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_admin_collection_ok.json";
+import getCollectionOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
+import listProfilesOk from "../../vendor/silo-contracts/contracts/api/v2/fixtures/list_profiles_ok.json";
 import {
   buildLibraryCollectionCatalogHref,
   buildUserCollectionCatalogHref,

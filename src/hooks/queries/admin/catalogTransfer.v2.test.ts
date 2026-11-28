@@ -5,9 +5,9 @@ import { act, renderHook, waitFor } from "@testing-library/react";
 import { createElement, type ReactNode } from "react";
 import { beforeEach, afterEach, expect, it, vi } from "vitest";
 import { installPolicyStorageMocks, jsonResponse } from "@/pages/admin-policy/policyTestUtils";
-import imported from "../../../../../contracts/api/v2/fixtures/admin_catalog_import_committed.json";
-import queued from "../../../../../contracts/api/v2/fixtures/admin_catalog_import_queued.json";
-import status from "../../../../../contracts/api/v2/fixtures/admin_catalog_search_status.json";
+import imported from "../../../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_catalog_import_committed.json";
+import queued from "../../../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_catalog_import_queued.json";
+import status from "../../../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_catalog_search_status.json";
 import {
   useCreateCatalogExportJob,
   useImportCatalogSeed,

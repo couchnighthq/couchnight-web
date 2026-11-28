@@ -1,13 +1,13 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import getCurrentUserOk from "../../../../contracts/api/v2/fixtures/get_current_user_ok.json";
-import getSetupStatusOk from "../../../../contracts/api/v2/fixtures/get_setup_status_ok.json";
-import listAdminUsersOk from "../../../../contracts/api/v2/fixtures/list_admin_users_ok.json";
-import listProgressOk from "../../../../contracts/api/v2/fixtures/list_progress_ok.json";
-import updateProfileOk from "../../../../contracts/api/v2/fixtures/update_profile_ok.json";
-import authenticationRequired from "../../../../contracts/api/v2/fixtures/authentication_required.json";
-import validationFailedBody from "../../../../contracts/api/v2/fixtures/validation_failed_body.json";
-import profileVerificationRequired from "../../../../contracts/api/v2/fixtures/profile_verification_required.json";
+import getCurrentUserOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_current_user_ok.json";
+import getSetupStatusOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_setup_status_ok.json";
+import listAdminUsersOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/list_admin_users_ok.json";
+import listProgressOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/list_progress_ok.json";
+import updateProfileOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/update_profile_ok.json";
+import authenticationRequired from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/authentication_required.json";
+import validationFailedBody from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/validation_failed_body.json";
+import profileVerificationRequired from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/profile_verification_required.json";
 
 import {
   onProfileUnverified,

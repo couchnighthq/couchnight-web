@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import vectors from "../../../docs/design/schemas/buffering-quality/v1/vectors.json";
+import vectors from "../../vendor/silo-contracts/docs/design/schemas/buffering-quality/v1/vectors.json";
 import {
   MAX_PROBE_KBPS,
   MIN_PROBE_KBPS,

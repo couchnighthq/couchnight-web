@@ -3,7 +3,7 @@ import { act, cleanup, renderHook, waitFor } from "@testing-library/react";
 import type { ReactNode } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import getCatalogFiltersOk from "../../../../contracts/api/v2/fixtures/get_catalog_filters_ok.json";
+import getCatalogFiltersOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_catalog_filters_ok.json";
 import { setProfileId } from "@/api/client";
 import { createEmptyQueryDefinition } from "@/api/types";
 import type { V2Body } from "@/api/v2/request";

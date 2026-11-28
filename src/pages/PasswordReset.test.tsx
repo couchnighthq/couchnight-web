@@ -10,10 +10,10 @@ import {
   renderRoutes,
 } from "./authPage.test-support";
 import PasswordReset from "./PasswordReset";
-import completed from "../../../contracts/api/v2/fixtures/password_reset_completed.json";
-import lookupFixture from "../../../contracts/api/v2/fixtures/password_reset_lookup.json";
-import capabilityFixture from "../../../contracts/api/v2/fixtures/password_reset_capability.json";
-import policyFixture from "../../../contracts/api/v2/fixtures/get_password_policy_ok.json";
+import completed from "../../vendor/silo-contracts/contracts/api/v2/fixtures/password_reset_completed.json";
+import lookupFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/password_reset_lookup.json";
+import capabilityFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/password_reset_capability.json";
+import policyFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/get_password_policy_ok.json";
 
 const auth = vi.hoisted(() => ({
   user: null as null | { username: string },

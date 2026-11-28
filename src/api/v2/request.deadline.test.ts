@@ -4,7 +4,7 @@
 
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import authenticationRequired from "../../../../contracts/api/v2/fixtures/authentication_required.json";
+import authenticationRequired from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/authentication_required.json";
 
 import { getOrCreateDeviceId, setAccessToken, setProfileId, setRefreshToken } from "../client";
 import { API_READ_TIMEOUT_MS } from "../requestDeadline";

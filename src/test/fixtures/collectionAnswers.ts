@@ -2,8 +2,8 @@
  * Server answers the collection goldens need that `contracts/api/v2/fixtures`
  * does not record. Each follows its operation's response schema.
  */
-import getAdminCollectionOk from "../../../../contracts/api/v2/fixtures/get_admin_collection_ok.json";
-import getCollectionOk from "../../../../contracts/api/v2/fixtures/get_collection_ok.json";
+import getAdminCollectionOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_admin_collection_ok.json";
+import getCollectionOk from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_collection_ok.json";
 
 /** `GET /api/v2/admin/collections/capabilities` with every feature on. */
 export const adminCapabilities = {

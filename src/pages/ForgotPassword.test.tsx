@@ -3,7 +3,7 @@ import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { json, problemResponse, renderRoutes } from "./authPage.test-support";
 import ForgotPassword from "./ForgotPassword";
-import capabilityFixture from "../../../contracts/api/v2/fixtures/password_reset_capability.json";
+import capabilityFixture from "../../vendor/silo-contracts/contracts/api/v2/fixtures/password_reset_capability.json";
 
 const auth = vi.hoisted(() => ({ user: null as null | { username: string } }));
 vi.mock("@/hooks/useAuth", () => ({

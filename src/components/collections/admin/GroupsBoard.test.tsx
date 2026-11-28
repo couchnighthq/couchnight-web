@@ -10,7 +10,7 @@ import userEvent from "@testing-library/user-event";
 import { toast } from "sonner";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import getAdminCollectionOk from "../../../../../contracts/api/v2/fixtures/get_admin_collection_ok.json";
+import getAdminCollectionOk from "../../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_admin_collection_ok.json";
 import { adminCollectionFromV2 } from "@/api/adminCollections";
 import type { LibraryCollection, LibraryCollectionGroup } from "@/api/types";
 import { moveFailedMessage, orderChanged, pinLabel } from "@/lib/collections/copy";

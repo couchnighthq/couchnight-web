@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
-import fixture from "../../../../contracts/api/v2/fixtures/admin_marker_history_all.json";
+import fixture from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/admin_marker_history_all.json";
 import { setProfileId } from "@/api/client";
 import { installPolicyStorageMocks, jsonResponse } from "@/pages/admin-policy/policyTestUtils";
 import { getAllMarkerHistory } from "./markers";

@@ -3,7 +3,7 @@ import { act, cleanup, renderHook, waitFor } from "@testing-library/react";
 import type { ReactNode } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import itemFixture from "../../../../contracts/api/v2/fixtures/get_catalog_item_ok.json";
+import itemFixture from "../../../vendor/silo-contracts/contracts/api/v2/fixtures/get_catalog_item_ok.json";
 import { catalogItemDetailFromV2 } from "@/api/v2/catalog";
 import { installPolicyStorageMocks, jsonResponse } from "@/pages/admin-policy/policyTestUtils";
 import { useCatalogItemDetail } from "./catalogRead";

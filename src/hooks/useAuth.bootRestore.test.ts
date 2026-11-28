@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import authenticationRequired from "../../../contracts/api/v2/fixtures/authentication_required.json";
+import authenticationRequired from "../../vendor/silo-contracts/contracts/api/v2/fixtures/authentication_required.json";
 import {
   bootstrapAccessToken,
   getAccessToken,
