@@ -56095,6 +56095,18 @@
       "value": "Keep saved secret"
     }
   ],
+  "web.admin.plugins.configForm.optionsFailed": [
+    {
+      "type": 0,
+      "value": "Couldn't load the choices. Type a value instead."
+    }
+  ],
+  "web.admin.plugins.configForm.optionsLoading": [
+    {
+      "type": 0,
+      "value": "Loading choices…"
+    }
+  ],
   "web.admin.plugins.configForm.save": [
     {
       "type": 0,
@@ -111993,6 +112005,96 @@
     {
       "type": 0,
       "value": "Try again"
+    }
+  ],
+  "web.cue.settings.back": [
+    {
+      "type": 0,
+      "value": "Back to chat"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.brief": [
+    {
+      "type": 0,
+      "value": "One short line per title"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.chatty": [
+    {
+      "type": 0,
+      "value": "More on why each title suits you"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.normal": [
+    {
+      "type": 0,
+      "value": "A few sentences per title"
+    }
+  ],
+  "web.cue.settings.chattiness.label": [
+    {
+      "type": 0,
+      "value": "Chattiness"
+    }
+  ],
+  "web.cue.settings.chattiness.option.brief": [
+    {
+      "type": 0,
+      "value": "Brief"
+    }
+  ],
+  "web.cue.settings.chattiness.option.chatty": [
+    {
+      "type": 0,
+      "value": "Chatty"
+    }
+  ],
+  "web.cue.settings.chattiness.option.normal": [
+    {
+      "type": 0,
+      "value": "Normal"
+    }
+  ],
+  "web.cue.settings.entry.ariaLabel": [
+    {
+      "type": 0,
+      "value": "Open Cue settings"
+    }
+  ],
+  "web.cue.settings.loadFailed": [
+    {
+      "type": 0,
+      "value": "Couldn't load your Cue settings."
+    }
+  ],
+  "web.cue.settings.retry": [
+    {
+      "type": 0,
+      "value": "Try again"
+    }
+  ],
+  "web.cue.settings.saveFailed": [
+    {
+      "type": 0,
+      "value": "Couldn't save. Your previous choice is kept."
+    }
+  ],
+  "web.cue.settings.saved": [
+    {
+      "type": 0,
+      "value": "Saved"
+    }
+  ],
+  "web.cue.settings.subtitle": [
+    {
+      "type": 0,
+      "value": "These settings apply to this profile only."
+    }
+  ],
+  "web.cue.settings.title": [
+    {
+      "type": 0,
+      "value": "Cue settings"
     }
   ],
   "web.cue.thinking": [

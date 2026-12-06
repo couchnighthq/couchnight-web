@@ -61351,6 +61351,18 @@
       "value": "⟦Ķééþ šåṽéđ šéçŕéţ~~~~~~~⟧"
     }
   ],
+  "web.admin.plugins.configForm.optionsFailed": [
+    {
+      "type": 0,
+      "value": "⟦Çöûļđñ'ţ ļöåđ ţĥé çĥöîçéš. Ţýþé å ṽåļûé îñšţéåđ.~~~~~~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.admin.plugins.configForm.optionsLoading": [
+    {
+      "type": 0,
+      "value": "⟦Ļöåđîñĝ çĥöîçéš…~~~~~~~⟧"
+    }
+  ],
   "web.admin.plugins.configForm.save": [
     {
       "type": 0,
@@ -121613,6 +121625,96 @@
     {
       "type": 0,
       "value": "⟦Ţŕý åĝåîñ~~~~⟧"
+    }
+  ],
+  "web.cue.settings.back": [
+    {
+      "type": 0,
+      "value": "⟦Ɓåçķ ţö çĥåţ~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.brief": [
+    {
+      "type": 0,
+      "value": "⟦Öñé šĥöŕţ ļîñé þéŕ ţîţļé~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.chatty": [
+    {
+      "type": 0,
+      "value": "⟦Ṁöŕé öñ ŵĥý éåçĥ ţîţļé šûîţš ýöû~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.hint.normal": [
+    {
+      "type": 0,
+      "value": "⟦Å ƒéŵ šéñţéñçéš þéŕ ţîţļé~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.label": [
+    {
+      "type": 0,
+      "value": "⟦Çĥåţţîñéšš~~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.option.brief": [
+    {
+      "type": 0,
+      "value": "⟦Ɓŕîéƒ~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.option.chatty": [
+    {
+      "type": 0,
+      "value": "⟦Çĥåţţý~~~⟧"
+    }
+  ],
+  "web.cue.settings.chattiness.option.normal": [
+    {
+      "type": 0,
+      "value": "⟦Ñöŕɱåļ~~~⟧"
+    }
+  ],
+  "web.cue.settings.entry.ariaLabel": [
+    {
+      "type": 0,
+      "value": "⟦Öþéñ Çûé šéţţîñĝš~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.loadFailed": [
+    {
+      "type": 0,
+      "value": "⟦Çöûļđñ'ţ ļöåđ ýöûŕ Çûé šéţţîñĝš.~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.retry": [
+    {
+      "type": 0,
+      "value": "⟦Ţŕý åĝåîñ~~~~⟧"
+    }
+  ],
+  "web.cue.settings.saveFailed": [
+    {
+      "type": 0,
+      "value": "⟦Çöûļđñ'ţ šåṽé. Ýöûŕ þŕéṽîöûš çĥöîçé îš ķéþţ.~~~~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.saved": [
+    {
+      "type": 0,
+      "value": "⟦Šåṽéđ~~⟧"
+    }
+  ],
+  "web.cue.settings.subtitle": [
+    {
+      "type": 0,
+      "value": "⟦Ţĥéšé šéţţîñĝš åþþļý ţö ţĥîš þŕöƒîļé öñļý.~~~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.settings.title": [
+    {
+      "type": 0,
+      "value": "⟦Çûé šéţţîñĝš~~~~~⟧"
     }
   ],
   "web.cue.thinking": [

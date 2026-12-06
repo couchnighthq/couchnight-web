@@ -118,3 +118,9 @@ Modified:
 
 - `src/locales/*.json`, `src/locales/keys.ts`, `.silo-translations` — regenerated from couchnight-translations `feat/cue-web-strings` (8a6944e) to add the `web.cue.*` strings for the Cue chat panel. Re-run the sync from `couchnight` once that branch merges.
 - `src/components/Layout.tsx` — renders the Cue chat bubble (`src/components/cue/CueBubble.tsx`) on every page that uses `Layout`, raised above the background playback bar.
+
+## Cue settings (couchnight-web#11)
+
+Modified:
+
+- `src/locales/*.json`, `src/locales/keys.ts`, `.silo-translations` — regenerated from couchnight-translations `feat/cue-settings-strings` (6e12a8a) to add the `web.cue.settings.*` strings for the Cue settings view. The same branch also adds `web.admin.plugins.configForm.optionsLoading` and `optionsFailed` for couchnight-web#10; this web does not use them yet. Re-run the sync from `couchnight` once that branch merges.
