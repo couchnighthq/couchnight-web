@@ -1,3 +1,4 @@
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -16,6 +17,9 @@ const playback = vi.hoisted(() => ({ startPlayback: vi.fn() }));
 vi.mock("@/playback/watchPlaybackContext", () => ({
   useWatchPlaybackController: () => ({ startPlayback: playback.startPlayback }),
 }));
+vi.mock("@/hooks/useCurrentProfile", () => ({
+  useCurrentProfile: () => ({ profile: { id: "adult-1" }, hasSelectedProfile: true }),
+}));
 
 // The English strings the panel shows (couchnight-translations web.cue.*).
 const EN = {
@@ -31,6 +35,10 @@ const EN = {
     wrong_round: "Cue lost track of this answer. Ask again.",
   },
   playTitle: (title: string) => `Play ${title}`,
+  openSettings: "Open Cue settings",
+  settingsTitle: "Cue settings",
+  back: "Back",
+  chattiness: "Chattiness",
 };
 
 const INSTALLATION = 4;
@@ -123,20 +131,23 @@ function LocationProbe() {
 }
 
 function renderPanel(onClose = vi.fn(), raised = false) {
+  const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   render(
-    <MemoryRouter initialEntries={["/"]}>
-      <Routes>
-        <Route
-          path="*"
-          element={
-            <>
-              <CuePanel installationId={INSTALLATION} onClose={onClose} raised={raised} />
-              <LocationProbe />
-            </>
-          }
-        />
-      </Routes>
-    </MemoryRouter>,
+    <QueryClientProvider client={client}>
+      <MemoryRouter initialEntries={["/"]}>
+        <Routes>
+          <Route
+            path="*"
+            element={
+              <>
+                <CuePanel installationId={INSTALLATION} onClose={onClose} raised={raised} />
+                <LocationProbe />
+              </>
+            }
+          />
+        </Routes>
+      </MemoryRouter>
+    </QueryClientProvider>,
   );
   return onClose;
 }
@@ -437,6 +448,54 @@ describe("CuePanel", () => {
 
     renderPanel();
     expect(screen.getByRole("dialog").className).toContain("max-h-[min(36rem,calc(100dvh-8rem))]");
+  });
+
+  it("gear opens settings and back returns to the chat", async () => {
+    // jsdom lays nothing out; give the conversation list a height to scroll to.
+    const scrollHeight = vi
+      .spyOn(HTMLElement.prototype, "scrollHeight", "get")
+      .mockReturnValue(900);
+    try {
+      answerTitle("a1", heatCard);
+      cue.on("GET /v1/profile/settings", () => json(200, { chattiness: "normal" }));
+      renderPanel();
+      await typeAndSend("Heat");
+      await flush(1000 * 3);
+      const list = screen.getByText("Heat", { selector: "p" }).parentElement!;
+      expect(list.scrollTop).toBe(900);
+
+      const gear = screen.getByRole("button", { name: EN.openSettings });
+      expect(gear).toHaveAttribute("title", EN.openSettings);
+      fireEvent.click(gear);
+      await flush();
+
+      // The settings take the place of the conversation and the input.
+      const dialog = screen.getByRole("dialog", { name: EN.settingsTitle });
+      expect(dialog).toBeInTheDocument();
+      expect(screen.getByRole("radiogroup", { name: EN.chattiness })).toBeInTheDocument();
+      expect(screen.queryByRole("textbox", { name: EN.inputLabel })).not.toBeInTheDocument();
+      expect(screen.queryByRole("article", { name: "Heat" })).not.toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: EN.openSettings })).not.toBeInTheDocument();
+      const back = screen.getByRole("button", { name: EN.back });
+      expect(back).toHaveAttribute("title", EN.back);
+      expect(back).toHaveFocus();
+      expect(cue.routes()).toContain("GET /v1/profile/settings");
+
+      fireEvent.click(back);
+      await flush();
+
+      // The chat comes back as it was, scrolled to the newest message.
+      expect(screen.getByRole("dialog", { name: "Cue" })).toBeInTheDocument();
+      expect(screen.getByText("Heat", { selector: "p" })).toBeInTheDocument();
+      expect(screen.getByRole("article", { name: "Heat" })).toBeInTheDocument();
+      expect(input()).toBeInTheDocument();
+      const newList = screen.getByText("Heat", { selector: "p" }).parentElement!;
+      expect(newList).not.toBe(list);
+      expect(newList.scrollTop).toBe(900);
+      expect(screen.getByRole("button", { name: EN.openSettings })).toHaveFocus();
+    } finally {
+      scrollHeight.mockRestore();
+    }
   });
 
   it("input blocks blank and long asks", async () => {
