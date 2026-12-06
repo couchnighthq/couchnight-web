@@ -40,7 +40,9 @@ export default function CueBubble({ raised = false }: CueBubbleProps) {
         raised ? "bottom-32 sm:bottom-36" : "bottom-4 sm:bottom-6",
       )}
     >
-      {open ? <CuePanel installationId={installationId} onClose={() => setOpen(false)} /> : null}
+      {open ? (
+        <CuePanel installationId={installationId} raised={raised} onClose={() => setOpen(false)} />
+      ) : null}
       <button
         type="button"
         aria-label={t("web.cue.bubble.label")}

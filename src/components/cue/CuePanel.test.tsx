@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -121,7 +121,7 @@ function LocationProbe() {
   return <output data-testid="location">{location.pathname}</output>;
 }
 
-function renderPanel(onClose = vi.fn()) {
+function renderPanel(onClose = vi.fn(), raised = false) {
   render(
     <MemoryRouter initialEntries={["/"]}>
       <Routes>
@@ -129,7 +129,7 @@ function renderPanel(onClose = vi.fn()) {
           path="*"
           element={
             <>
-              <CuePanel installationId={INSTALLATION} onClose={onClose} />
+              <CuePanel installationId={INSTALLATION} onClose={onClose} raised={raised} />
               <LocationProbe />
             </>
           }
@@ -399,6 +399,21 @@ describe("CuePanel", () => {
       expect(screen.getByText(EN.errorFallback)).toBeInTheDocument();
       expect(screen.getByRole("button", { name: EN.retry })).toBeInTheDocument();
     }
+  });
+
+  it("leaves room for the raised bubble on a short window", () => {
+    // With the playback bar showing, the bubble sits 8rem (9rem at sm) up.
+    // The panel's height then leaves that room plus the bubble and a top
+    // margin, so its header and close button stay on screen at 667px.
+    renderPanel(vi.fn(), true);
+    const raised = screen.getByRole("dialog").className;
+    expect(raised).toContain("max-h-[min(36rem,calc(100dvh-14rem))]");
+    expect(raised).toContain("sm:max-h-[min(36rem,calc(100dvh-15rem))]");
+    expect(raised).not.toContain("calc(100dvh-8rem)");
+    cleanup();
+
+    renderPanel();
+    expect(screen.getByRole("dialog").className).toContain("max-h-[min(36rem,calc(100dvh-8rem))]");
   });
 
   it("input blocks blank and long asks", async () => {

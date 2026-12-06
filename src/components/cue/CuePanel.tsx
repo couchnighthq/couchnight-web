@@ -12,6 +12,7 @@ import {
   useCueConversation,
   type CueConversationError,
 } from "@/lib/cue/askStore";
+import { cn } from "@/lib/utils";
 import CueCard from "./CueCard";
 
 const ERROR_KEYS: Record<CueErrorCode, MessageKey> = {
@@ -24,14 +25,27 @@ const ERROR_KEYS: Record<CueErrorCode, MessageKey> = {
 interface CuePanelProps {
   installationId: number;
   onClose: () => void;
+  /**
+   * True while the bubble sits raised above the background playback bar.
+   * The panel then leaves that much more room below it, so its header and
+   * close button stay on screen on a short window.
+   */
+  raised?: boolean;
 }
+
+// Room the panel leaves for the bubble below it and a margin above: the
+// bubble's bottom offset (1rem, or 8rem / 9rem raised at sm), its 3rem
+// height, the 0.75rem gap, and at least 2rem at the top.
+const PANEL_MAX_HEIGHT = "max-h-[min(36rem,calc(100dvh-8rem))]";
+const RAISED_PANEL_MAX_HEIGHT =
+  "max-h-[min(36rem,calc(100dvh-14rem))] sm:max-h-[min(36rem,calc(100dvh-15rem))]";
 
 /**
  * The Cue chat panel: the conversation, "Thinking…" while an ask runs, an
  * error with Try again, and the input. The conversation itself lives in
  * askStore, so closing the panel keeps it.
  */
-export default function CuePanel({ installationId, onClose }: CuePanelProps) {
+export default function CuePanel({ installationId, onClose, raised = false }: CuePanelProps) {
   const t = useT();
   const titleId = useId();
   const conversation = useCueConversation();
@@ -65,7 +79,10 @@ export default function CuePanel({ installationId, onClose }: CuePanelProps) {
     <section
       role="dialog"
       aria-labelledby={titleId}
-      className="bg-popover text-popover-foreground border-border flex max-h-[min(36rem,calc(100dvh-8rem))] w-[min(24rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border shadow-2xl"
+      className={cn(
+        "bg-popover text-popover-foreground border-border flex w-[min(24rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border shadow-2xl",
+        raised ? RAISED_PANEL_MAX_HEIGHT : PANEL_MAX_HEIGHT,
+      )}
     >
       <header className="border-border/70 flex items-start justify-between gap-3 border-b px-4 py-3">
         <div className="min-w-0">
