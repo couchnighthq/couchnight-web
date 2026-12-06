@@ -75,7 +75,7 @@ Added:
 
 Modified:
 
-- `src/locales/*.json` (41 catalogs), `src/locales/keys.ts` — regenerated from couchnight-translations `feat/cue-settings-strings` (e1af402), which adds the `web.cue.*` strings of couchnight-translations#3 and the `web.admin.plugins.configForm.options*` strings of couchnight-translations#4 to `rename/pass1` (260a5d0); replaces the pass-1 hand edits. Never edit by hand; change couchnight-translations and re-run the sync. Re-run the sync from couchnight-translations `couchnight` once #3 and #4 merge.
+- `src/locales/*.json` (41 catalogs), `src/locales/keys.ts` — regenerated from couchnight-translations `feat/cue-settings-strings` (6e12a8a), which adds the `web.cue.*` strings of couchnight-translations#3 and the `web.admin.plugins.configForm.options*` strings of couchnight-translations#4 to `rename/pass1` (260a5d0); replaces the pass-1 hand edits. Never edit by hand; change couchnight-translations and re-run the sync. Re-run the sync from couchnight-translations `couchnight` once #3 and #4 merge.
 - `src/contexts/BrandingProvider.tsx` — `DEFAULT_SERVER_NAME` (server name shown when the server sets none) Silo → CouchNight.
 - `src/pages/admin-settings/GeneralSettings.tsx` — `DEFAULT_SERVER_NAME` (server-name placeholder) Silo → CouchNight.
 - `src/pages/SetupWizard.tsx` — setup wizard wordmark text Silo → CouchNight (logo component unchanged).
