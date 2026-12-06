@@ -1,7 +1,6 @@
 # Frontend (from the web/ entries of the server repo's root .gitignore,
 # which the subtree split does not carry)
 node_modules/
-.pnpm-store/
 dist/
 .bundle-manifest.json
 *.tsbuildinfo

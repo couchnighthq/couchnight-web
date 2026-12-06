@@ -108,3 +108,6 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 - `public/notification-badge-96.png` — new file: white play silhouette for the notification badge.
 - `public/sw.js` — notification `badge` → `/notification-badge-96.png` (was the full-colour app icon).
 - `public/site.webmanifest` — `theme_color` / `background_color` Silo blue `#1718c9` → CouchNight Indigo `#1D1238`.
+- `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
+- `pnpm-lock.yaml` — deleted; `package-lock.json` replaces it. On upstream sync, keep it deleted and run `npm install` to pick up upstream's package changes.
+- `README.md`, `.prettierignore`, `.gitignore`, `scripts/check-bundle-budget.mjs`, `src/app.css`, `wasm/audio-decoders/README.md` — pnpm commands in docs and comments → npm.
