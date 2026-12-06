@@ -101,3 +101,28 @@ export interface CueAsk {
   cards: CueCard[];
   suggestions: string[];
 }
+
+/**
+ * How much Cue says per answer, from least to most. Cue stores one of these
+ * per profile (couchnight-cue's docs/routes.md, `/v1/profile/settings`).
+ */
+export const CUE_CHATTINESS = ["brief", "normal", "chatty"] as const;
+export type CueChattiness = (typeof CUE_CHATTINESS)[number];
+
+/**
+ * `GET` and `PUT /v1/profile/settings`: the active profile's Cue settings.
+ * `chattiness` is a plain string, not CueChattiness, because a newer Cue may
+ * send a value this web does not list. Later settings (personality, look)
+ * arrive as more fields; the web ignores the ones it does not know.
+ */
+export interface CueProfileSettings {
+  chattiness: string;
+}
+
+/**
+ * The `PUT /v1/profile/settings` body. It carries only the fields the person
+ * changed, so Cue keeps every other stored setting as it is.
+ */
+export interface CueProfileSettingsPatch {
+  chattiness?: CueChattiness;
+}

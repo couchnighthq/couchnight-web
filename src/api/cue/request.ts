@@ -72,7 +72,7 @@ function isAbort(error: unknown): boolean {
  */
 export async function cueRequest<T>(
   installationId: number,
-  method: "GET" | "POST",
+  method: "GET" | "POST" | "PUT",
   path: string,
   options: { body?: unknown; profile: ProfileRequestContextSnapshot; signal?: AbortSignal },
 ): Promise<T> {
@@ -104,7 +104,7 @@ export async function cueRequest<T>(
 
 async function send<T>(
   installationId: number,
-  method: "GET" | "POST",
+  method: "GET" | "POST" | "PUT",
   path: string,
   options: { body?: unknown; profile: ProfileRequestContextSnapshot },
   signal: AbortSignal,
