@@ -8,6 +8,7 @@ import { useT } from "@/i18n";
 import { syncCueOwner } from "@/lib/cue/askStore";
 import { cn } from "@/lib/utils";
 import CuePanel from "./CuePanel";
+import { CueRequestOutcomesProvider } from "./CueRequestOutcomes";
 
 interface CueBubbleProps {
   /** True while the background playback bar shows; the bubble sits above it. */
@@ -40,7 +41,10 @@ export default function CueBubble({ raised = false }: CueBubbleProps) {
         raised ? "bottom-32 sm:bottom-36" : "bottom-4 sm:bottom-6",
       )}
     >
-      {open ? <CuePanel installationId={installationId} onClose={() => setOpen(false)} /> : null}
+      {/* The outcomes stay here while the panel closes, so reopening it keeps them. */}
+      <CueRequestOutcomesProvider>
+        {open ? <CuePanel installationId={installationId} onClose={() => setOpen(false)} /> : null}
+      </CueRequestOutcomesProvider>
       <button
         type="button"
         aria-label={t("web.cue.bubble.label")}
