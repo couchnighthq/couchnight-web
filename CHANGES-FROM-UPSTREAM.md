@@ -123,4 +123,4 @@ Modified:
 
 Modified:
 
-- `src/locales/*.json`, `src/locales/keys.ts`, `.silo-translations` — regenerated from couchnight-translations `feat/cue-settings-strings` (e1af402) to add the `web.cue.settings.*` strings for the Cue settings view. The same branch also adds `web.admin.plugins.configForm.optionsLoading` and `optionsFailed` for couchnight-web#10; this web does not use them yet. Re-run the sync from `couchnight` once that branch merges.
+- `src/locales/*.json`, `src/locales/keys.ts`, `.silo-translations` — regenerated from couchnight-translations `feat/cue-settings-strings` (6e12a8a) to add the `web.cue.settings.*` strings for the Cue settings view. The same branch also adds `web.admin.plugins.configForm.optionsLoading` and `optionsFailed` for couchnight-web#10; this web does not use them yet. Re-run the sync from `couchnight` once that branch merges.

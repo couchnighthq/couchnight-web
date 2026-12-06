@@ -37,7 +37,7 @@ const EN = {
   playTitle: (title: string) => `Play ${title}`,
   openSettings: "Open Cue settings",
   settingsTitle: "Cue settings",
-  back: "Back",
+  back: "Back to chat",
   chattiness: "Chattiness",
 };
 
