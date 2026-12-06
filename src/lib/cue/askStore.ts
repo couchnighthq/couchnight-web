@@ -81,7 +81,9 @@ function setState(next: CueConversationState) {
 }
 
 function ownerOf(profile: ProfileRequestContextSnapshot | null): string | null {
-  return profile ? `${profile.authContextVersion}|${profile.serverOrigin}|${profile.profileId}` : null;
+  return profile
+    ? `${profile.authContextVersion}|${profile.serverOrigin}|${profile.profileId}`
+    : null;
 }
 
 function clear(nextOwner: string | null, profileId: string | null) {
