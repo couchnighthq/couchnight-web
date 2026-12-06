@@ -116,4 +116,5 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 
 Modified:
 
+- `src/components/admin/plugins/PluginConfigForm.tsx` — fetches live options for fields with `x-couchnight-options-route` and refreshes them after a save.
 - `src/components/admin/plugins/schemaFormUtils.ts` — reads `x-couchnight-options-route` from `json_schema`.
