@@ -267,6 +267,8 @@ describe("CueCard Request button", () => {
   it.each([
     ["requested", EN.requested],
     ["waiting_for_approval", EN.waiting],
+    // Silo's own state for a request that waits for approval.
+    ["pending", EN.waiting],
   ])("shows the active request state with no button (%s)", (requestState, text) => {
     renderCards({ ...elfCard, request_state: requestState });
 
