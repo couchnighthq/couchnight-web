@@ -111,3 +111,9 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
 - `pnpm-lock.yaml` — deleted; `package-lock.json` replaces it. On upstream sync, keep it deleted and run `npm install` to pick up upstream's package changes.
 - `README.md`, `.prettierignore`, `.gitignore`, `scripts/check-bundle-budget.mjs`, `src/app.css`, `wasm/audio-decoders/README.md` — pnpm commands in docs and comments → npm.
+
+## Live choices for plugin settings (couchnight-web#10)
+
+Modified:
+
+- `src/components/admin/plugins/schemaFormUtils.ts` — reads `x-couchnight-options-route` from `json_schema`.
