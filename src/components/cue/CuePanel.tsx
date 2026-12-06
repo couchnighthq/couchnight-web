@@ -24,7 +24,10 @@ const ERROR_KEYS: Record<CueErrorCode, MessageKey> = {
 
 interface CuePanelProps {
   installationId: number;
+  /** Closes the panel; Play calls it before playback starts. */
   onClose: () => void;
+  /** Closes the panel from its close button or Escape; defaults to onClose. */
+  onDismiss?: () => void;
   /**
    * True while the bubble sits raised above the background playback bar.
    * The panel then leaves that much more room below it, so its header and
@@ -45,15 +48,26 @@ const RAISED_PANEL_MAX_HEIGHT =
  * error with Try again, and the input. The conversation itself lives in
  * askStore, so closing the panel keeps it.
  */
-export default function CuePanel({ installationId, onClose, raised = false }: CuePanelProps) {
+export default function CuePanel({
+  installationId,
+  onClose,
+  onDismiss = onClose,
+  raised = false,
+}: CuePanelProps) {
   const t = useT();
   const titleId = useId();
   const conversation = useCueConversation();
   const [text, setText] = useState("");
   const listRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
   const { turns, pending, error } = conversation;
   const blank = !text.trim();
   const lastCueTurn = turns.reduce((last, turn, index) => (turn.role === "cue" ? index : last), -1);
+
+  // Opening the panel puts the keyboard in the input.
+  useEffect(() => {
+    inputRef.current?.focus();
+  }, []);
 
   // Keep the newest message in view.
   useEffect(() => {
@@ -79,6 +93,11 @@ export default function CuePanel({ installationId, onClose, raised = false }: Cu
     <section
       role="dialog"
       aria-labelledby={titleId}
+      onKeyDown={(event) => {
+        if (event.key !== "Escape") return;
+        event.stopPropagation();
+        onDismiss();
+      }}
       className={cn(
         "bg-popover text-popover-foreground border-border flex w-[min(24rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border shadow-2xl",
         raised ? RAISED_PANEL_MAX_HEIGHT : PANEL_MAX_HEIGHT,
@@ -96,7 +115,7 @@ export default function CuePanel({ installationId, onClose, raised = false }: Cu
           variant="ghost"
           size="icon-sm"
           aria-label={t("web.cue.panel.close")}
-          onClick={onClose}
+          onClick={onDismiss}
         >
           <X aria-hidden="true" />
         </Button>
@@ -163,6 +182,7 @@ export default function CuePanel({ installationId, onClose, raised = false }: Cu
 
       <form onSubmit={submit} className="border-border/70 flex items-center gap-2 border-t p-3">
         <Input
+          ref={inputRef}
           value={text}
           onChange={(event) => setText(event.target.value.slice(0, CUE_MAX_ASK_CHARS))}
           maxLength={CUE_MAX_ASK_CHARS}

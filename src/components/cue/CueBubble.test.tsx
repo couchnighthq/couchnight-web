@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -111,5 +111,32 @@ describe("CueBubble", () => {
     renderBubble();
     expect(await screen.findByRole("button", { name: "Ask Cue" })).toBeVisible();
     expect(statusCalls).toEqual(["/api/v2/plugin-content/plugins/9/v1/status"]);
+  });
+
+  it("moves focus into the panel and closes it on Escape", async () => {
+    listPlugins(installation("9", CUE_PLUGIN_ID));
+    answerStatus(
+      () =>
+        new Response(JSON.stringify({ provider_ready: true }), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        }),
+    );
+    renderBubble();
+    const button = await screen.findByRole("button", { name: "Ask Cue" });
+
+    fireEvent.click(button);
+    const input = screen.getByRole("textbox", { name: "Your question for Cue" });
+    expect(input).toHaveFocus();
+
+    fireEvent.keyDown(input, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(button).toHaveFocus();
+
+    // The close button also hands focus back to the bubble.
+    fireEvent.click(button);
+    fireEvent.click(screen.getByRole("button", { name: "Close Cue" }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(button).toHaveFocus();
   });
 });
