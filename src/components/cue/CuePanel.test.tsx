@@ -3,6 +3,7 @@ import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { setAccessToken, setProfileId, setProfileToken } from "@/api/client";
+import { CUE_REQUEST_TIMEOUT_MS } from "@/api/cue/request";
 import { CUE_ERROR_CODES, type CueAsk, type CueCard } from "@/api/cue/types";
 import { CUE_MAX_ASK_CHARS, resetCueStore, syncCueOwner } from "@/lib/cue/askStore";
 import { installV2Recorder, v2Recorder } from "@/test/v2Recorder";
@@ -399,6 +400,28 @@ describe("CuePanel", () => {
       expect(screen.getByText(EN.errorFallback)).toBeInTheDocument();
       expect(screen.getByRole("button", { name: EN.retry })).toBeInTheDocument();
     }
+  });
+
+  it("a stalled request ends with the fallback and Try again", async () => {
+    // Cue's create call never answers; only the panel's deadline ends it.
+    vi.stubGlobal(
+      "fetch",
+      (_input: RequestInfo | URL, init?: RequestInit) =>
+        new Promise<Response>((_resolve, reject) => {
+          init?.signal?.addEventListener("abort", () =>
+            reject(new DOMException("The operation was aborted.", "AbortError")),
+          );
+        }),
+    );
+    renderPanel();
+
+    await typeAndSend("Heat");
+    expect(screen.getByText(EN.thinking)).toBeInTheDocument();
+    await flush(CUE_REQUEST_TIMEOUT_MS);
+
+    expect(screen.queryByText(EN.thinking)).not.toBeInTheDocument();
+    expect(screen.getByText(EN.errorFallback)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: EN.retry })).toBeInTheDocument();
   });
 
   it("leaves room for the raised bubble on a short window", () => {

@@ -6,7 +6,7 @@ import {
   setProfileId,
   setProfileToken,
 } from "@/api/client";
-import { CueError, cueRequest } from "./request";
+import { CUE_REQUEST_TIMEOUT_MS, CueError, cueRequest } from "./request";
 
 function jsonResponse(status: number, body: unknown): Response {
   return new Response(JSON.stringify(body), {
@@ -63,6 +63,47 @@ describe("cueRequest", () => {
     expect(names).not.toContain("x-silo-user-id");
     expect(names).not.toContain("x-silo-profile-id");
     expect(names).not.toContain("x-silo-user-role");
+  });
+
+  it("ends a stalled request after its deadline", async () => {
+    vi.useFakeTimers();
+    try {
+      // The network never answers; only an abort ends the fetch.
+      fetchMock.mockImplementation(
+        (_url, init) =>
+          new Promise<Response>((_resolve, reject) => {
+            init?.signal?.addEventListener("abort", () =>
+              reject(new DOMException("The operation was aborted.", "AbortError")),
+            );
+          }),
+      );
+      const profile = captureProfileRequestContext()!;
+      const outcome = cueRequest(12, "GET", "/v1/asks/a1", { profile }).catch(
+        (error: unknown) => error,
+      );
+
+      await vi.advanceTimersByTimeAsync(CUE_REQUEST_TIMEOUT_MS - 1);
+      let settled = false;
+      void outcome.then(() => (settled = true));
+      await Promise.resolve();
+      expect(settled).toBe(false);
+
+      await vi.advanceTimersByTimeAsync(1);
+      const error = await outcome;
+      expect(error).toBeInstanceOf(CueError);
+      expect((error as CueError).code).toBeNull();
+
+      // A caller's own abort is not turned into a CueError.
+      const caller = new AbortController();
+      const aborted = cueRequest(12, "GET", "/v1/status", {
+        profile,
+        signal: caller.signal,
+      }).catch((reason: unknown) => reason);
+      caller.abort();
+      expect(await aborted).not.toBeInstanceOf(CueError);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it("reads the error code from the body", async () => {
