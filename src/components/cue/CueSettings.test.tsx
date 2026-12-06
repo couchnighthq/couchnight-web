@@ -224,7 +224,12 @@ describe("CueSettings", () => {
       expect(cue.count("GET"), failure.name).toBe(1);
       expect(checkedValues(), failure.name).toEqual([]);
 
+      // Coming back online loads nothing by itself; only Try again does.
       onlineManager.setOnline(true);
+      await settle();
+      expect(cue.count("GET"), failure.name).toBe(1);
+      expect(screen.getByText(EN.loadFailed), failure.name).toBeInTheDocument();
+
       fireEvent.click(screen.getByRole("button", { name: EN.retry }));
       await waitFor(() => expect(checkedValues(), failure.name).toEqual(["chatty"]));
       expect(screen.queryByText(EN.loadFailed), failure.name).not.toBeInTheDocument();

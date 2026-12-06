@@ -56,7 +56,8 @@ export function useCueInstallation(): number | null {
  *
  * A failed load is not retried by itself (`retry: false`): the settings view
  * shows its failure line with Try again at once, within Cue's 15-second
- * limit. `networkMode: "always"` lets the request run, and fail, while the
+ * limit. It is not reloaded by itself when the browser comes back online
+ * either (`refetchOnReconnect: false`); the person decides when to try again. `networkMode: "always"` lets the request run, and fail, while the
  * browser is offline; TanStack Query's default would hold it paused on the
  * loading state until the connection returns.
  */
@@ -75,6 +76,7 @@ export function useCueSettings(installationId: number) {
     },
     enabled: profileId !== null,
     retry: false,
+    refetchOnReconnect: false,
     networkMode: "always",
   });
 }
