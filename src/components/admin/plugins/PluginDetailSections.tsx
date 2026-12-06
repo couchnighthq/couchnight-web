@@ -130,6 +130,7 @@ export function PluginSettingsPanels({
               value={saved?.value}
               configuredSecrets={saved?.configured_secrets}
               managedFields={ownValue(installation.env_managed?.config_fields, schema.key)}
+              installationId={installation.id}
               isSaving={saveConfig.isPending}
               isTesting={testConfig.isPending}
               onTest={
