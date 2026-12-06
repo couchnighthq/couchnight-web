@@ -1280,7 +1280,7 @@ html[data-navigation-direction]::view-transition-new(main-content) {
      Put -webkit-backdrop-filter before backdrop-filter. `vite build` runs
      this file through Lightning CSS, which drops a backdrop-filter that is
      followed by its -webkit- form, leaving Chrome and Firefox with no blur.
-     In this order it ships both. `pnpm run budget:check` fails on a built
+     In this order it ships both. `npm run budget:check` fails on a built
      rule with only the -webkit- form. */
   .glass {
     background: color-mix(in srgb, var(--surface) 70%, transparent);

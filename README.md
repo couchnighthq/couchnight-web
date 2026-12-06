@@ -34,8 +34,8 @@ scripts/sync-upstream-contracts.sh ~/couchnight/couchnight-server [<tag-or-commi
 ## Build
 
 ```sh
-pnpm install --frozen-lockfile   # pnpm 10.32.1 (see packageManager); `npx pnpm@10.32.1` works
-pnpm run build                   # typecheck, then vite build into dist/
+npm ci          # install the exact versions in package-lock.json
+npm run build   # typecheck, then vite build into dist/
 ```
 
 ## Serving

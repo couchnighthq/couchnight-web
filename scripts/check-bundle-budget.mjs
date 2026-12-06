@@ -1,5 +1,5 @@
 // Reports the launch cost of a production build and checks the parts of it
-// that a config change can break. Run it after `pnpm run build`.
+// that a config change can break. Run it after `npm run build`.
 //
 // It prints the brotli-11 size of everything the browser must download before
 // the app runs: the index.html entry chunk, its static-import closure, and
@@ -147,7 +147,7 @@ function brotliSize(bytes) {
 function measure() {
   if (!existsSync(manifestPath)) {
     throw new Error(
-      `${path.relative(webRoot, manifestPath)} is missing. Run \`pnpm run build\` first.`,
+      `${path.relative(webRoot, manifestPath)} is missing. Run \`npm run build\` first.`,
     );
   }
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
