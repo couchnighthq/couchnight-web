@@ -250,6 +250,18 @@ describe("CuePanel", () => {
     expect(card).toHaveTextContent("Found in your library.");
   });
 
+  it("hides the reason line when Cue sends none", async () => {
+    answerTitle("a1", { ...heatCard, reason: "" });
+    renderPanel();
+    await typeAndSend("Heat");
+    await flush(1000 * 3);
+
+    const card = screen.getByRole("article", { name: "Heat" });
+    // Title, facts and the Play button; no empty reason paragraph.
+    expect(card.querySelectorAll("p")).toHaveLength(1);
+    expect(card).toHaveTextContent("1995");
+  });
+
   it("play starts the player", async () => {
     answerTitle("a1", heatCard);
     const onClose = renderPanel();
