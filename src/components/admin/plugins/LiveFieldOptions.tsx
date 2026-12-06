@@ -67,6 +67,9 @@ export function applyLiveOptions(
       ...field,
       control: "SELECT" as const,
       dynamic_options: false,
+      // A text box's placeholder is an example value. In a dropdown it would
+      // read as the chosen value, so the dropdown shows "Select…" instead.
+      placeholder: undefined,
       options: listed ? live.options : [...live.options, { value: current, label: current }],
     };
   });

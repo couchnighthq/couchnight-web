@@ -151,10 +151,20 @@ describe("PluginConfigForm live options", () => {
 
   it("shows the placeholder for an empty saved value", async () => {
     fetchMock.mockResolvedValue(modelsAnswer([{ value: "mistral", label: "Mistral" }]));
-    const { onSave } = renderForm({ value: { ...savedCue, model: "" } });
+    // Cue gives its model text box an example value as a placeholder.
+    const { onSave } = renderForm({
+      schema: {
+        ...cueSchema,
+        admin_form: {
+          fields: [field("model", "Model", "TEXT", { placeholder: "gemma4:26b" })],
+        },
+      },
+      value: { ...savedCue, model: "" },
+    });
 
     const select = await screen.findByRole("combobox", { name: "Model" });
     expect(select).toHaveTextContent("Select");
+    expect(select).not.toHaveTextContent("gemma4:26b");
     await openModelSelect();
     expect(screen.getAllByRole("option").map((option) => option.textContent)).toEqual(["Mistral"]);
     await userEvent.keyboard("{Escape}");
