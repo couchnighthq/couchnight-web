@@ -75,7 +75,7 @@ Added:
 
 Modified:
 
-- `src/locales/*.json` (41 catalogs), `src/locales/keys.ts` — regenerated from couchnight-translations `rename/pass1` (260a5d0); replaces the pass-1 hand edits. Never edit by hand; change couchnight-translations and re-run the sync.
+- `src/locales/*.json` (41 catalogs), `src/locales/keys.ts` — regenerated from couchnight-translations `feat/cue-settings-strings` (6e12a8a), which adds the `web.cue.*` strings of couchnight-translations#3 and the `web.admin.plugins.configForm.options*` strings of couchnight-translations#4 to `rename/pass1` (260a5d0); replaces the pass-1 hand edits. Never edit by hand; change couchnight-translations and re-run the sync. Re-run the sync from couchnight-translations `couchnight` once #3 and #4 merge.
 - `src/contexts/BrandingProvider.tsx` — `DEFAULT_SERVER_NAME` (server name shown when the server sets none) Silo → CouchNight.
 - `src/pages/admin-settings/GeneralSettings.tsx` — `DEFAULT_SERVER_NAME` (server-name placeholder) Silo → CouchNight.
 - `src/pages/SetupWizard.tsx` — setup wizard wordmark text Silo → CouchNight (logo component unchanged).
@@ -111,3 +111,28 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
 - `pnpm-lock.yaml` — deleted; `package-lock.json` replaces it. On upstream sync, keep it deleted and run `npm install` to pick up upstream's package changes.
 - `README.md`, `.prettierignore`, `.gitignore`, `scripts/check-bundle-budget.mjs`, `src/app.css`, `wasm/audio-decoders/README.md` — pnpm commands in docs and comments → npm.
+
+## Live choices for plugin settings (couchnight-web#10)
+
+Modified:
+
+- `src/components/admin/plugins/PluginConfigForm.tsx` — fetches live options for fields with `x-couchnight-options-route` and refreshes them after a save.
+- `src/components/admin/plugins/schemaFormUtils.ts` — reads `x-couchnight-options-route` from `json_schema`.
+- `src/components/admin/plugins/PluginDetailSections.tsx` — passes the installation id the live options call needs.
+
+Added (CouchNight-only, no upstream counterpart): `src/api/adminPluginFieldOptions.ts`, `src/hooks/queries/admin/pluginFieldOptions.ts`, `src/components/admin/plugins/LiveFieldOptions.tsx` and their tests.
+
+### For plugin authors: `x-couchnight-options-route`
+
+A plugin can give a text setting a dropdown of live choices in CouchNight web. In the settings entry's `json_schema`, add the keyword to a `string` property:
+
+```json
+"model": { "type": "string", "title": "Model", "x-couchnight-options-route": "/v1/admin/models" }
+```
+
+- The value is a route of the same plugin. It must start with `/` and hold only letters, digits and `-._~/`, with no `..` or `//`. CouchNight web ignores any other value.
+- CouchNight web calls `GET /api/v2/plugin-content/plugins/{installation_id}<route>` as the signed-in admin and does not follow a redirect. Declare the route for admins only.
+- The route answers JSON: `{"success": true, "message": "", "options": [{"value": "llama3", "label": "Llama 3"}]}`. An empty `label` shows the value; a repeated `value` keeps its first option.
+- `"success": false`, or `"success": true` with no options, makes the field a text box. The form shows the plugin's `message` under it, or a general reason when `message` is empty. Any other answer, an error status, or no answer within 15 seconds gives the general reason.
+- The form asks again after any plugin admin change, such as a settings save. Silo restarts the plugin before the save answers, so the route sees the saved settings.
+- The keyword works on a plain text field only. A secret, multi-line or select field, or a field the environment manages, ignores it. Silo's own web app ignores it and keeps a text box.

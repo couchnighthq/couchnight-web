@@ -16,13 +16,17 @@ import {
   formValuesFromConfig,
   humanizeConfigKey,
 } from "./configSchemaAdminForm";
+import { applyLiveOptions, LiveFieldOptions } from "./LiveFieldOptions";
 import { SchemaForm } from "./SchemaForm";
 import {
   buildSchemaValues,
   isSecretField,
   parseFieldTypes,
+  parseOptionsRoutes,
+  rendersMultiline,
   type BuildSchemaValuesOptions,
 } from "./schemaFormUtils";
+import type { LiveFieldState } from "@/hooks/queries/admin/pluginFieldOptions";
 
 type PluginConfigValue = Record<string, unknown>;
 
@@ -61,6 +65,13 @@ type Props = {
    * or the labels of one form point at another's inputs.
    */
   idPrefix?: string;
+  /**
+   * CouchNight: the plugin installation the schema belongs to. With it, a
+   * plain text field whose json_schema property names an options route
+   * (`x-couchnight-options-route`) becomes a dropdown of the choices that
+   * route lists. Without it every field renders as before.
+   */
+  installationId?: number;
 };
 
 export function PluginConfigForm({
@@ -75,6 +86,7 @@ export function PluginConfigForm({
   onDraftChange,
   bare = false,
   idPrefix,
+  installationId,
 }: Props) {
   const t = useT();
   const inferredDescriptor = useMemo(() => adminFormForConfigSchema(schema), [schema]);
@@ -99,6 +111,24 @@ export function PluginConfigForm({
     };
   }, [configuredSecrets, fields, inferredDescriptor, t]);
   const fieldTypes = useMemo(() => parseFieldTypes(schema.json_schema), [schema.json_schema]);
+  // CouchNight: only an editable plain text field takes live choices. A
+  // secret, multi-line or select field, or a field the environment manages,
+  // keeps its control and makes no call.
+  const liveRoutes = useMemo(() => {
+    const routes = parseOptionsRoutes(schema.json_schema);
+    return Object.fromEntries(
+      Object.entries(routes).filter(([key]) => {
+        const field = fields.find((candidate) => candidate.key === key);
+        return (
+          field !== undefined &&
+          field.control === "TEXT" &&
+          !isSecretField(field) &&
+          !rendersMultiline(field) &&
+          !managedFields.includes(key)
+        );
+      }),
+    );
+  }, [fields, managedFields, schema.json_schema]);
   function stagedValue(draft: PluginConfigValue) {
     const result = buildSchemaValues(descriptor, draft, fieldTypes, SAVE_OPTIONS);
     for (const key of managedFields) delete result[key];
@@ -166,6 +196,23 @@ export function PluginConfigForm({
     }
   }
 
+  // CouchNight: `live` is the state of the fields with live choices, when the
+  // form has any. Their dropdowns, loading notes and reasons go to SchemaForm;
+  // Save still builds its value from the plain descriptor.
+  function renderSchemaForm(live?: Record<string, LiveFieldState>) {
+    const applied = live ? applyLiveOptions(descriptor, live, values, t) : undefined;
+    return (
+      <SchemaForm
+        descriptor={applied?.descriptor ?? descriptor}
+        values={values}
+        onChange={handleChange}
+        idPrefix={idPrefix ?? schema.key}
+        lockedKeys={applied ? { ...lockedKeys, ...applied.lockedKeys } : lockedKeys}
+        errors={applied?.errors}
+      />
+    );
+  }
+
   if (!supported) {
     return (
       <div className="space-y-2 rounded-md border border-amber-500/30 bg-amber-500/5 p-3">
@@ -191,13 +238,13 @@ export function PluginConfigForm({
         </div>
       )}
 
-      <SchemaForm
-        descriptor={descriptor}
-        values={values}
-        onChange={handleChange}
-        idPrefix={idPrefix ?? schema.key}
-        lockedKeys={lockedKeys}
-      />
+      {installationId !== undefined && Object.keys(liveRoutes).length > 0 ? (
+        <LiveFieldOptions installationId={installationId} routes={liveRoutes}>
+          {renderSchemaForm}
+        </LiveFieldOptions>
+      ) : (
+        renderSchemaForm()
+      )}
 
       {configuredSecrets.length > 0 ? (
         <div className="space-y-2 rounded-md border border-dashed p-2.5">

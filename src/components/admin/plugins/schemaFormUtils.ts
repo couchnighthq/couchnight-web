@@ -223,6 +223,56 @@ export function parseFieldTypes(jsonSchema: string | undefined | null): Record<s
 }
 
 /**
+ * CouchNight: a json_schema keyword that names a route of the same plugin
+ * listing the choices for a text field, for example
+ * `"model": {"type": "string", "x-couchnight-options-route": "/v1/admin/models"}`.
+ * CHANGES-FROM-UPSTREAM.md documents the route's answer for plugin authors.
+ */
+export const OPTIONS_ROUTE_KEYWORD = "x-couchnight-options-route";
+
+// A route is a plain path inside the plugin's own address: a leading "/" and
+// only letters, digits and -._~/ after it. A "..", "//", "?", "#", "\" or "%"
+// could move the call to another Silo address, so such a route is ignored.
+const PLAIN_ROUTE = /^\/[A-Za-z0-9._~/-]*$/;
+
+function isPlainRoute(route: unknown): route is string {
+  return (
+    typeof route === "string" &&
+    PLAIN_ROUTE.test(route) &&
+    !route.includes("//") &&
+    !route.split("/").includes("..")
+  );
+}
+
+/**
+ * CouchNight: each string property's options route (see OPTIONS_ROUTE_KEYWORD)
+ * by field key. A property without the keyword, with an unsafe route, or of
+ * another type gets no entry, and a schema that is not valid JSON gives `{}`.
+ */
+export function parseOptionsRoutes(jsonSchema: string | undefined | null): Record<string, string> {
+  if (!jsonSchema) return {};
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(jsonSchema);
+  } catch {
+    return {};
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+  const props = (parsed as { properties?: unknown }).properties;
+  if (!props || typeof props !== "object" || Array.isArray(props)) return {};
+
+  const out: Record<string, string> = {};
+  for (const [key, value] of Object.entries(props as Record<string, unknown>)) {
+    if (!value || typeof value !== "object") continue;
+    const property = value as Record<string, unknown>;
+    if (property.type !== "string") continue;
+    const route = property[OPTIONS_ROUTE_KEYWORD];
+    if (isPlainRoute(route)) out[key] = route;
+  }
+  return out;
+}
+
+/**
  * Coerce a single field's raw form value into the value persisted/sent to the
  * plugin. When `fieldType` (the declared json_schema type) is supplied,
  * coercion is type-driven; otherwise it falls back to the legacy control-based
