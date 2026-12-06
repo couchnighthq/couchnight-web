@@ -37,6 +37,10 @@ describe("cueRequest", () => {
     fetchMock.mockResolvedValue(jsonResponse(202, { ask_id: "a1" }));
     const profile = captureProfileRequestContext();
     expect(profile).not.toBeNull();
+    // The person switches to another profile of the same account before the
+    // request goes out; it still carries the profile captured at Send.
+    setProfileId("adult-1");
+    setProfileToken(null);
 
     const answer = await cueRequest<{ ask_id: string }>(12, "POST", "/v1/asks", {
       body: { text: "Heat" },
@@ -54,6 +58,11 @@ describe("cueRequest", () => {
     expect(headers["X-Profile-Id"]).toBe("kid-7");
     expect(headers["X-Profile-Token"]).toBe("pin-proof-7");
     expect(headers["Content-Type"]).toBe("application/json");
+    // Only Silo sets the identity headers Cue trusts; the web never sends them.
+    const names = Object.keys(headers).map((name) => name.toLowerCase());
+    expect(names).not.toContain("x-silo-user-id");
+    expect(names).not.toContain("x-silo-profile-id");
+    expect(names).not.toContain("x-silo-user-role");
   });
 
   it("reads the error code from the body", async () => {
