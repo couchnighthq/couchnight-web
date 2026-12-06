@@ -12,6 +12,7 @@ import {
   useCueConversation,
   type CueConversationError,
 } from "@/lib/cue/askStore";
+import { cn } from "@/lib/utils";
 import CueCard from "./CueCard";
 
 const ERROR_KEYS: Record<CueErrorCode, MessageKey> = {
@@ -23,23 +24,50 @@ const ERROR_KEYS: Record<CueErrorCode, MessageKey> = {
 
 interface CuePanelProps {
   installationId: number;
+  /** Closes the panel; Play calls it before playback starts. */
   onClose: () => void;
+  /** Closes the panel from its close button or Escape; defaults to onClose. */
+  onDismiss?: () => void;
+  /**
+   * True while the bubble sits raised above the background playback bar.
+   * The panel then leaves that much more room below it, so its header and
+   * close button stay on screen on a short window.
+   */
+  raised?: boolean;
 }
+
+// Room the panel leaves for the bubble below it and a margin above: the
+// bubble's bottom offset (1rem, or 8rem / 9rem raised at sm), its 3rem
+// height, the 0.75rem gap, and at least 2rem at the top.
+const PANEL_MAX_HEIGHT = "max-h-[min(36rem,calc(100dvh-8rem))]";
+const RAISED_PANEL_MAX_HEIGHT =
+  "max-h-[min(36rem,calc(100dvh-14rem))] sm:max-h-[min(36rem,calc(100dvh-15rem))]";
 
 /**
  * The Cue chat panel: the conversation, "Thinking…" while an ask runs, an
  * error with Try again, and the input. The conversation itself lives in
  * askStore, so closing the panel keeps it.
  */
-export default function CuePanel({ installationId, onClose }: CuePanelProps) {
+export default function CuePanel({
+  installationId,
+  onClose,
+  onDismiss = onClose,
+  raised = false,
+}: CuePanelProps) {
   const t = useT();
   const titleId = useId();
   const conversation = useCueConversation();
   const [text, setText] = useState("");
   const listRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
   const { turns, pending, error } = conversation;
   const blank = !text.trim();
   const lastCueTurn = turns.reduce((last, turn, index) => (turn.role === "cue" ? index : last), -1);
+
+  // Opening the panel puts the keyboard in the input.
+  useEffect(() => {
+    inputRef.current?.focus();
+  }, []);
 
   // Keep the newest message in view.
   useEffect(() => {
@@ -65,7 +93,15 @@ export default function CuePanel({ installationId, onClose }: CuePanelProps) {
     <section
       role="dialog"
       aria-labelledby={titleId}
-      className="bg-popover text-popover-foreground border-border flex max-h-[min(36rem,calc(100dvh-8rem))] w-[min(24rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border shadow-2xl"
+      onKeyDown={(event) => {
+        if (event.key !== "Escape") return;
+        event.stopPropagation();
+        onDismiss();
+      }}
+      className={cn(
+        "bg-popover text-popover-foreground border-border flex w-[min(24rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border shadow-2xl",
+        raised ? RAISED_PANEL_MAX_HEIGHT : PANEL_MAX_HEIGHT,
+      )}
     >
       <header className="border-border/70 flex items-start justify-between gap-3 border-b px-4 py-3">
         <div className="min-w-0">
@@ -79,7 +115,7 @@ export default function CuePanel({ installationId, onClose }: CuePanelProps) {
           variant="ghost"
           size="icon-sm"
           aria-label={t("web.cue.panel.close")}
-          onClick={onClose}
+          onClick={onDismiss}
         >
           <X aria-hidden="true" />
         </Button>
@@ -148,6 +184,7 @@ export default function CuePanel({ installationId, onClose }: CuePanelProps) {
 
       <form onSubmit={submit} className="border-border/70 flex items-center gap-2 border-t p-3">
         <Input
+          ref={inputRef}
           value={text}
           onChange={(event) => setText(event.target.value.slice(0, CUE_MAX_ASK_CHARS))}
           maxLength={CUE_MAX_ASK_CHARS}

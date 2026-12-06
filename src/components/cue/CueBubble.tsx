@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MessageCircle } from "lucide-react";
 
 import { useCueInstallation } from "@/hooks/queries/cue";
@@ -26,6 +26,13 @@ export default function CueBubble({ raised = false }: CueBubbleProps) {
   const profileId = useCurrentProfile().profile?.id ?? null;
   const installationId = useCueInstallation();
   const [open, setOpen] = useState(false);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  // Close and Escape hand the keyboard back to the bubble. Play also closes
+  // the panel but leaves focus to the player or the page it opens.
+  const closeToBubble = () => {
+    setOpen(false);
+    buttonRef.current?.focus();
+  };
 
   // A conversation belongs to one account and profile; drop it on a switch.
   useEffect(() => {
@@ -43,9 +50,17 @@ export default function CueBubble({ raised = false }: CueBubbleProps) {
     >
       {/* The outcomes stay here while the panel closes, so reopening it keeps them. */}
       <CueRequestOutcomesProvider>
-        {open ? <CuePanel installationId={installationId} onClose={() => setOpen(false)} /> : null}
+        {open ? (
+          <CuePanel
+            installationId={installationId}
+            raised={raised}
+            onClose={() => setOpen(false)}
+            onDismiss={closeToBubble}
+          />
+        ) : null}
       </CueRequestOutcomesProvider>
       <button
+        ref={buttonRef}
         type="button"
         aria-label={t("web.cue.bubble.label")}
         title={t("web.cue.bubble.label")}

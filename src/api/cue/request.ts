@@ -44,6 +44,12 @@ async function errorCodeOf(res: Response): Promise<CueErrorCode | null> {
   return null;
 }
 
+/**
+ * How long one call to Cue may take, answer body included, before it ends
+ * as a failure with no code (shown as the general message with Try again).
+ */
+export const CUE_REQUEST_TIMEOUT_MS = 15_000;
+
 function isAbort(error: unknown): boolean {
   return error instanceof DOMException && error.name === "AbortError";
 }
@@ -59,7 +65,8 @@ function isAbort(error: unknown): boolean {
  * Plugin routes are not part of Silo's OpenAPI contract, so this sits beside
  * `v2()` rather than going through it.
  *
- * Throws `CueError` for any failed answer or network failure. An abort and a
+ * Throws `CueError` for any failed answer, network failure, or a call that
+ * takes longer than `CUE_REQUEST_TIMEOUT_MS`. An abort by the caller and a
  * session that changed underneath the request (sign-out, another account)
  * are rethrown as they are, so the caller can drop the ask quietly.
  */
@@ -69,6 +76,39 @@ export async function cueRequest<T>(
   path: string,
   options: { body?: unknown; profile: ProfileRequestContextSnapshot; signal?: AbortSignal },
 ): Promise<T> {
+  // Silo gives each plugin route 10 seconds, so an answer that takes longer
+  // than this deadline is stuck on the network. Ending it with a CueError
+  // lets the panel offer Try again instead of showing "Thinking…" forever.
+  const deadline = new AbortController();
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    deadline.abort();
+  }, CUE_REQUEST_TIMEOUT_MS);
+  const callerSignal = options.signal;
+  const abortWithCaller = () => deadline.abort(callerSignal?.reason);
+  if (callerSignal?.aborted) abortWithCaller();
+  else callerSignal?.addEventListener("abort", abortWithCaller, { once: true });
+  try {
+    return await send<T>(installationId, method, path, options, deadline.signal);
+  } catch (error) {
+    if (timedOut && !callerSignal?.aborted) {
+      throw new CueError(null, null, `Cue did not answer within ${CUE_REQUEST_TIMEOUT_MS} ms`);
+    }
+    throw error;
+  } finally {
+    clearTimeout(timer);
+    callerSignal?.removeEventListener("abort", abortWithCaller);
+  }
+}
+
+async function send<T>(
+  installationId: number,
+  method: "GET" | "POST",
+  path: string,
+  options: { body?: unknown; profile: ProfileRequestContextSnapshot },
+  signal: AbortSignal,
+): Promise<T> {
   const { profile } = options;
   let res: Response;
   try {
@@ -76,7 +116,7 @@ export async function cueRequest<T>(
       pluginRouteHref(installationId, path),
       {
         method,
-        signal: options.signal,
+        signal,
         headers: {
           ...V2_CLIENT_HEADERS,
           Accept: "application/json",
@@ -90,7 +130,9 @@ export async function cueRequest<T>(
       profile,
     ));
   } catch (error) {
-    if (isAbort(error) || error instanceof StaleApiRequestContextError) throw error;
+    if (signal.aborted || isAbort(error) || error instanceof StaleApiRequestContextError) {
+      throw error;
+    }
     throw new CueError(null, null, error instanceof Error ? error.message : undefined);
   }
   if (!res.ok) {
@@ -98,7 +140,8 @@ export async function cueRequest<T>(
   }
   try {
     return (await res.json()) as T;
-  } catch {
+  } catch (error) {
+    if (signal.aborted) throw error;
     // A 2xx that is not JSON did not come from Cue.
     throw new CueError(null, res.status);
   }
