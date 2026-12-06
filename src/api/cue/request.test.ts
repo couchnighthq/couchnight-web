@@ -1,0 +1,95 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+import {
+  captureProfileRequestContext,
+  setAccessToken,
+  setProfileId,
+  setProfileToken,
+} from "@/api/client";
+import { CueError, cueRequest } from "./request";
+
+function jsonResponse(status: number, body: unknown): Response {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json" },
+  });
+}
+
+describe("cueRequest", () => {
+  const fetchMock = vi.fn<typeof fetch>();
+
+  beforeEach(() => {
+    vi.stubGlobal("fetch", fetchMock);
+    setAccessToken("access-1");
+    setProfileId("kid-7");
+    setProfileToken("pin-proof-7");
+  });
+
+  afterEach(() => {
+    fetchMock.mockReset();
+    vi.unstubAllGlobals();
+    setAccessToken(null);
+    setProfileId(null);
+    setProfileToken(null);
+  });
+
+  it("sends the captured profile headers", async () => {
+    fetchMock.mockResolvedValue(jsonResponse(202, { ask_id: "a1" }));
+    const profile = captureProfileRequestContext();
+    expect(profile).not.toBeNull();
+
+    const answer = await cueRequest<{ ask_id: string }>(12, "POST", "/v1/asks", {
+      body: { text: "Heat" },
+      profile: profile!,
+    });
+
+    expect(answer).toEqual({ ask_id: "a1" });
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const [url, init] = fetchMock.mock.calls[0]!;
+    expect(url).toBe("/api/v2/plugin-content/plugins/12/v1/asks");
+    expect(init?.method).toBe("POST");
+    expect(init?.body).toBe(JSON.stringify({ text: "Heat" }));
+    const headers = init?.headers as Record<string, string>;
+    expect(headers.Authorization).toBe("Bearer access-1");
+    expect(headers["X-Profile-Id"]).toBe("kid-7");
+    expect(headers["X-Profile-Token"]).toBe("pin-proof-7");
+    expect(headers["Content-Type"]).toBe("application/json");
+  });
+
+  it("reads the error code from the body", async () => {
+    const profile = captureProfileRequestContext()!;
+    const failure = async (response: Response) => {
+      fetchMock.mockResolvedValueOnce(response);
+      return cueRequest(12, "GET", "/v1/asks/a1", { profile }).then(
+        () => {
+          throw new Error("expected a CueError");
+        },
+        (error: unknown) => error,
+      );
+    };
+
+    const expired = await failure(jsonResponse(404, { error: "ask_expired" }));
+    expect(expired).toBeInstanceOf(CueError);
+    expect((expired as CueError).code).toBe("ask_expired");
+    expect((expired as CueError).status).toBe(404);
+
+    const busy = await failure(jsonResponse(409, { error: "wrong_round" }));
+    expect((busy as CueError).code).toBe("wrong_round");
+
+    // Silo's own proxy errors are plain text, and Cue's 400 carries no code.
+    const proxy = await failure(new Response("plugin routes unavailable", { status: 502 }));
+    expect(proxy).toBeInstanceOf(CueError);
+    expect((proxy as CueError).code).toBeNull();
+    const invalid = await failure(jsonResponse(400, { message: "text is empty" }));
+    expect((invalid as CueError).code).toBeNull();
+    const unknown = await failure(jsonResponse(404, { error: "not_found" }));
+    expect((unknown as CueError).code).toBeNull();
+
+    fetchMock.mockRejectedValueOnce(new TypeError("Failed to fetch"));
+    const network = await cueRequest(12, "GET", "/v1/status", { profile }).catch(
+      (error: unknown) => error,
+    );
+    expect(network).toBeInstanceOf(CueError);
+    expect((network as CueError).code).toBeNull();
+  });
+});
