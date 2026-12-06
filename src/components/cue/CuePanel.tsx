@@ -137,6 +137,8 @@ export default function CuePanel({
                 <CueCard
                   key={`${card.item_id ?? card.tmdb_id}-${cardIndex}`}
                   card={card}
+                  installationId={installationId}
+                  conversationId={conversation.conversationId ?? ""}
                   onPlay={onClose}
                 />
               ))}
