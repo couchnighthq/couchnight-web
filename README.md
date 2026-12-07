@@ -45,5 +45,100 @@ Upstream, the Silo server embeds `dist/` and templates `index.html` at runtime
 CouchNight) has to provide the page title, `site.webmanifest`, the CSP, and
 proxy `/api` to the Silo server.
 
+## Deploying to media.couchnight.net
+
+CouchNight serves this app from Caddy at `https://media.couchnight.net`, with
+`/api` proxied to Silo. On the server, from a checkout of this repo:
+
+```sh
+npm ci
+npm run deploy
+```
+
+`scripts/deploy.sh` builds the app, stops if `dist/index.html` is missing,
+then syncs `dist/` into `DEPLOY_DIR` (default
+`/opt/mediastack/www/couchnight-web`; override with
+`DEPLOY_DIR=/some/dir npm run deploy`). The directory must already exist; the
+script does not create it. The sync runs in three steps: everything except
+`index.html`, then `index.html`, then `rsync --delete` to remove files left
+from the previous build. Files are updated in place (never a folder swap, which
+a bind mount would not see), so no Silo restart or Caddy reload is needed.
+
+### Dev server against the deployed API
+
+`npm run dev` proxies `/api` to `VITE_API_PROXY_TARGET`:
+
+- On the server itself: `VITE_API_PROXY_TARGET=http://127.0.0.1:8090 npm run dev`
+  (use `127.0.0.1`, not `localhost`, which resolves to `::1` first, while
+  Silo listens on IPv4).
+- Anywhere else: `VITE_API_PROXY_TARGET=https://media.couchnight.net npm run dev`.
+
+### Caddy site block (reference)
+
+The live Caddyfile is part of the server configuration, not this repo. The
+Caddy container mounts the deploy directory read-only at `/srv/couchnight-web`
+and shares a Docker network with Silo (`silo:8080`). The
+`Content-Security-Policy` value is `frontendContentSecurityPolicy` from the
+Silo server's `internal/server/frontend.go`; keep them in step.
+
+```caddyfile
+media.couchnight.net {
+    encode zstd gzip
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options "nosniff"
+        -Server
+    }
+    @silo path /api /api/*
+    handle @silo {
+        reverse_proxy silo:8080 {
+            flush_interval -1
+        }
+    }
+    handle {
+        root * /srv/couchnight-web
+        @assets path /assets/*
+        handle @assets {
+            @sidecar path *.br *.gz
+            respond @sidecar 404
+            @hit {
+                file
+                not path *.br *.gz
+            }
+            header @hit Cache-Control "public, max-age=31536000, immutable"
+            file_server {
+                precompressed br gzip
+            }
+        }
+        handle {
+            header {
+                Cache-Control "no-cache"
+                Referrer-Policy "strict-origin"
+                Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' blob:; img-src 'self' blob: data: http: https:; font-src 'self' blob: data:; media-src 'self' blob: http: https:; connect-src 'self' ws: wss: http: https:; worker-src 'self' blob:; frame-src 'self' blob: https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'"
+            }
+            try_files {path} /index.html
+            file_server {
+                precompressed br gzip
+            }
+        }
+    }
+}
+```
+
+- Missing files under `/assets/` return 404 rather than the app shell, so a
+  stale tab that asks for an old chunk fails and reloads onto the new build.
+  Direct `.br`/`.gz` requests also return 404, as with Silo.
+- Every non-asset response gets the CSP and `no-cache`: Caddy's header
+  matchers run before the `try_files` rewrite, so they cannot single out the
+  app shell.
+- Only `/api` is proxied, so Silo's built-in web UI is not reachable here.
+
+### Silo public URL
+
+Set `SILO_PUBLIC_URL=https://media.couchnight.net` in Silo's environment. Silo
+builds invite and password-reset links, the TV sign-in address, OAuth
+callbacks and the base URL it gives plugins from this value; setting it by
+environment also locks it in the admin settings.
+
 See LICENSE (AGPL-3.0-or-later), PLATFORM-EXCEPTION.md, TRADEMARK.md and
 THIRD_PARTY_NOTICES.md.

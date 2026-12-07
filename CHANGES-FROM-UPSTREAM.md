@@ -111,3 +111,14 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
 - `pnpm-lock.yaml` — deleted; `package-lock.json` replaces it. On upstream sync, keep it deleted and run `npm install` to pick up upstream's package changes.
 - `README.md`, `.prettierignore`, `.gitignore`, `scripts/check-bundle-budget.mjs`, `src/app.css`, `wasm/audio-decoders/README.md` — pnpm commands in docs and comments → npm.
+
+## Deploy to media.couchnight.net (#9)
+
+Added:
+
+- `scripts/deploy.sh` — builds, checks `dist/index.html`, then syncs `dist/` into `DEPLOY_DIR` (default `/opt/mediastack/www/couchnight-web`, must exist) in three rsync steps: all but `index.html`, then `index.html`, then `--delete`.
+
+Modified:
+
+- `package.json` — new `deploy` script (`sh scripts/deploy.sh`).
+- `README.md` — "Deploying to media.couchnight.net" section: deploy command, dev proxy target, reference Caddy site block (CSP copied from the server's `frontendContentSecurityPolicy`), `SILO_PUBLIC_URL`.

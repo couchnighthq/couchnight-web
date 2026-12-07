@@ -9,6 +9,7 @@
     "test": "vitest run",
     "build": "node scripts/typecheck.mjs && vite build",
     "budget:check": "node scripts/check-bundle-budget.mjs",
+    "deploy": "sh scripts/deploy.sh",
     "preview": "vite preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
