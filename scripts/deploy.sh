@@ -21,9 +21,29 @@ if [ ! -d "$DEPLOY_DIR" ]; then
   exit 1
 fi
 # Resolve before leaving the caller's directory, so a relative path works.
-DEPLOY_DIR="$(cd "$DEPLOY_DIR" && pwd)"
+DEPLOY_DIR="$(CDPATH= cd -P -- "$DEPLOY_DIR" && pwd -P)"
 
-cd "$(dirname "$0")/.."
+CDPATH= cd -P -- "$(dirname -- "$0")/.."
+
+# rsync --delete empties whatever DEPLOY_DIR points at, so refuse anything
+# that is not plausibly a deploy target, before building or syncing.
+REPO="$(pwd -P)"
+case "$DEPLOY_DIR" in
+  /|"$REPO"|"$REPO"/*)
+    echo "deploy: refusing DEPLOY_DIR '$DEPLOY_DIR'" >&2
+    exit 1
+    ;;
+esac
+case "$REPO/" in
+  "$DEPLOY_DIR"/*)
+    echo "deploy: DEPLOY_DIR '$DEPLOY_DIR' contains the repo" >&2
+    exit 1
+    ;;
+esac
+if [ -n "$(ls -A "$DEPLOY_DIR")" ] && [ ! -f "$DEPLOY_DIR/index.html" ]; then
+  echo "deploy: '$DEPLOY_DIR' is not empty and has no index.html; refusing" >&2
+  exit 1
+fi
 
 npm run build
 
