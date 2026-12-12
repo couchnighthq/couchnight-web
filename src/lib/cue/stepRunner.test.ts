@@ -1,9 +1,13 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
 import { describe, expect, it, vi } from "vitest";
 
 import type { ProfileRequestContextSnapshot } from "@/api/client";
 import type { CueStep } from "@/api/cue/types";
 import { installV2Recorder, v2Recorder } from "@/test/v2Recorder";
-import { CUE_STEP_ITEM_LIMIT, runSteps } from "./stepRunner";
+import { CUE_STEP_ITEM_LIMITS, runSteps } from "./stepRunner";
 
 // The recorder answers the Silo calls; the wrapper also records the profile
 // snapshot each call was sent under, which the recorder itself does not keep.
@@ -89,6 +93,50 @@ function answerAllLists() {
   });
 }
 
+interface OpenAPISchema {
+  $ref?: string;
+  maximum?: number;
+  properties?: Record<string, OpenAPISchema>;
+}
+interface OpenAPIParameter {
+  $ref?: string;
+  name?: string;
+  schema?: OpenAPISchema;
+}
+interface OpenAPIOperation {
+  parameters?: OpenAPIParameter[];
+  requestBody?: { $ref?: string; content?: Record<string, { schema?: OpenAPISchema }> };
+}
+interface OpenAPIDocument {
+  paths: Record<string, Record<string, OpenAPIOperation>>;
+}
+
+/** Follows a local `#/...` reference in the spec. */
+function deref<T extends { $ref?: string }>(
+  spec: OpenAPIDocument,
+  node: T | undefined,
+): T | undefined {
+  if (!node?.$ref) return node;
+  const target = node.$ref
+    .slice(2)
+    .split("/")
+    .reduce<unknown>((at, key) => (at as Record<string, unknown>)[key], spec) as T;
+  return deref(spec, target);
+}
+
+/** The `limit` maximum (query parameter or JSON body field) Silo's spec gives an operation. */
+function limitMaximum(spec: OpenAPIDocument, operation: string): number | undefined {
+  const [method = "", path = ""] = operation.split(" ");
+  const op = spec.paths[path]?.[method.toLowerCase()];
+  const param = (op?.parameters ?? [])
+    .map((parameter) => deref(spec, parameter))
+    .find((parameter) => parameter?.name === "limit");
+  if (param) return deref(spec, param.schema)?.maximum;
+  const body = deref(spec, op?.requestBody);
+  const schema = deref(spec, body?.content?.["application/json"]?.schema);
+  return deref(spec, schema?.properties?.limit)?.maximum;
+}
+
 describe("runSteps", () => {
   it("each kind calls its Silo operation", async () => {
     answerAllLists();
@@ -106,7 +154,6 @@ describe("runSteps", () => {
       new AbortController().signal,
     );
 
-    expect(CUE_STEP_ITEM_LIMIT).toBe(50);
     expect(v2Recorder.operations().sort()).toEqual(
       [
         "POST /api/v2/catalog/query",
@@ -119,13 +166,14 @@ describe("runSteps", () => {
     );
     expect(v2Recorder.callsOf("POST /api/v2/catalog/query")[0]?.body).toEqual({
       q: "Heat",
-      limit: 50,
+      limit: 100,
     });
     expect(v2Recorder.callsOf("GET /api/v2/recommendations/for-you/main")[0]?.query).toEqual({
       limit: 50,
     });
+    // Silo rejects a watch-tonight limit above 20 with 422.
     expect(v2Recorder.callsOf("GET /api/v2/recommendations/watch-tonight")[0]?.query).toEqual({
-      limit: 50,
+      limit: 20,
     });
     const similar = v2Recorder.callsOf("GET /api/v2/recommendations/similar/{item_id}")[0];
     expect(similar?.path).toBe("/api/v2/recommendations/similar/movie:heat-1995");
@@ -142,6 +190,62 @@ describe("runSteps", () => {
       ["s5", true],
       ["s6", true],
     ]);
+  });
+
+  it("no step asks for more items than its Silo operation accepts", async () => {
+    answerAllLists();
+    await runSteps(
+      [
+        step("s1", "search_catalog", { query: "Heat" }),
+        step("s2", "for_you"),
+        step("s3", "watch_tonight"),
+        step("s4", "similar", { item_id: "movie:heat-1995" }),
+        step("s6", "search_request_media", { query: "Heat" }),
+      ],
+      profile,
+      new AbortController().signal,
+    );
+
+    // Each operation's limit maximum, read from the vendored Silo contract.
+    const spec = JSON.parse(
+      readFileSync(
+        path.resolve(
+          path.dirname(fileURLToPath(import.meta.url)),
+          "../../../vendor/silo-contracts/contracts/api/v2/openapi.json",
+        ),
+        "utf8",
+      ),
+    ) as OpenAPIDocument;
+    const sentLimits = v2Recorder.operations().map((operation) => {
+      const call = v2Recorder.callsOf(operation)[0];
+      const limit =
+        (call?.query as { limit?: number } | undefined)?.limit ??
+        (call?.body as { limit?: number } | undefined)?.limit;
+      return { operation, limit, maximum: limitMaximum(spec, operation) };
+    });
+
+    expect(sentLimits).toHaveLength(5);
+    for (const { operation, limit, maximum } of sentLimits) {
+      if (limit === undefined) {
+        // Request search takes no limit; the step only keeps a page's worth.
+        expect(operation).toBe("GET /api/v2/requests/search");
+        expect(maximum).toBeUndefined();
+        continue;
+      }
+      expect(maximum, operation).toBeTypeOf("number");
+      expect(limit, operation).toBeLessThanOrEqual(maximum as number);
+    }
+    // The steps use each operation's own maximum, not one shared number.
+    expect(sentLimits.map(({ operation, limit }) => [operation, limit]).sort()).toEqual(
+      [
+        ["POST /api/v2/catalog/query", 100],
+        ["GET /api/v2/recommendations/for-you/main", 50],
+        ["GET /api/v2/recommendations/watch-tonight", 20],
+        ["GET /api/v2/recommendations/similar/{item_id}", 50],
+        ["GET /api/v2/requests/search", undefined],
+      ].sort(),
+    );
+    expect(CUE_STEP_ITEM_LIMITS.search_request_media).toBeLessThanOrEqual(20);
   });
 
   it("items carry only contract fields", async () => {

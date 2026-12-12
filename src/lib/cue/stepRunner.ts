@@ -12,8 +12,19 @@ import type { CueItem, CueStep, CueStepResult } from "@/api/cue/types";
 import { v2, type V2Result } from "@/api/v2/request";
 import { tmdbImageURL } from "@/lib/mediaRequests";
 
-/** The most items one list step asks Silo for. Keeps each posted result small. */
-export const CUE_STEP_ITEM_LIMIT = 50;
+/**
+ * The most items each list step asks Silo for: the largest `limit` its Silo
+ * call accepts (the `maximum` in Silo's operation definition). Silo answers a
+ * larger limit with 422, so the step would get nothing. Request search takes
+ * no limit; Silo answers one TMDB page, and the step keeps at most this many.
+ */
+export const CUE_STEP_ITEM_LIMITS = {
+  search_catalog: 100, // POST /api/v2/catalog/query, body.limit
+  for_you: 50, // GET /api/v2/recommendations/for-you/main
+  watch_tonight: 20, // GET /api/v2/recommendations/watch-tonight
+  similar: 50, // GET /api/v2/recommendations/similar/{item_id}
+  search_request_media: 20, // GET /api/v2/requests/search (no limit parameter)
+} as const satisfies Record<string, number>;
 
 type CatalogItemV2 = V2Result<"POST /api/v2/catalog/query">["items"][number];
 type WatchTonightItemV2 = V2Result<"GET /api/v2/recommendations/watch-tonight">["items"][number];
@@ -68,45 +79,51 @@ async function runStep(
   profileContext: ProfileRequestContextSnapshot,
   signal: AbortSignal,
 ): Promise<CueStepResult | null> {
-  const limit = CUE_STEP_ITEM_LIMIT;
-  const items = (list: Array<CatalogItemV2 | WatchTonightItemV2>): CueStepResult => ({
+  const items = (
+    list: Array<CatalogItemV2 | WatchTonightItemV2>,
+    limit: number,
+  ): CueStepResult => ({
     step_id: step.step_id,
     ok: true,
     items: list.slice(0, limit).map(toCueItem),
   });
   switch (step.kind) {
     case "search_catalog": {
+      const limit = CUE_STEP_ITEM_LIMITS.search_catalog;
       const page = await v2("POST /api/v2/catalog/query", {
         body: { q: stringParam(step, "query"), limit },
         profileContext,
         signal,
       });
-      return items(page.items);
+      return items(page.items, limit);
     }
     case "for_you": {
+      const limit = CUE_STEP_ITEM_LIMITS.for_you;
       const row = await v2("GET /api/v2/recommendations/for-you/main", {
         query: { limit },
         profileContext,
         signal,
       });
-      return items(row.items);
+      return items(row.items, limit);
     }
     case "watch_tonight": {
+      const limit = CUE_STEP_ITEM_LIMITS.watch_tonight;
       const answer = await v2("GET /api/v2/recommendations/watch-tonight", {
         query: { limit },
         profileContext,
         signal,
       });
-      return items(answer.items);
+      return items(answer.items, limit);
     }
     case "similar": {
+      const limit = CUE_STEP_ITEM_LIMITS.similar;
       const answer = await v2("GET /api/v2/recommendations/similar/{item_id}", {
         path: { item_id: stringParam(step, "item_id") },
         query: { limit },
         profileContext,
         signal,
       });
-      return items(answer.items);
+      return items(answer.items, limit);
     }
     case "request_status": {
       const status = await v2("GET /api/v2/requests/status", { profileContext, signal });
@@ -125,7 +142,9 @@ async function runStep(
       return {
         step_id: step.step_id,
         ok: true,
-        items: page.results.slice(0, limit).map(toCueRequestItem),
+        items: page.results
+          .slice(0, CUE_STEP_ITEM_LIMITS.search_request_media)
+          .map(toCueRequestItem),
       };
     }
     default:
