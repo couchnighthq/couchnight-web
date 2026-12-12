@@ -166,7 +166,7 @@ describe("runSteps", () => {
     );
     expect(v2Recorder.callsOf("POST /api/v2/catalog/query")[0]?.body).toEqual({
       q: "Heat",
-      limit: 100,
+      limit: 50,
     });
     expect(v2Recorder.callsOf("GET /api/v2/recommendations/for-you/main")[0]?.query).toEqual({
       limit: 50,
@@ -235,17 +235,17 @@ describe("runSteps", () => {
       expect(maximum, operation).toBeTypeOf("number");
       expect(limit, operation).toBeLessThanOrEqual(maximum as number);
     }
-    // The steps use each operation's own maximum, not one shared number.
+    // Each step asks for the smaller of 50 and its operation's maximum.
     expect(sentLimits.map(({ operation, limit }) => [operation, limit]).sort()).toEqual(
       [
-        ["POST /api/v2/catalog/query", 100],
+        ["POST /api/v2/catalog/query", 50],
         ["GET /api/v2/recommendations/for-you/main", 50],
         ["GET /api/v2/recommendations/watch-tonight", 20],
         ["GET /api/v2/recommendations/similar/{item_id}", 50],
         ["GET /api/v2/requests/search", undefined],
       ].sort(),
     );
-    expect(CUE_STEP_ITEM_LIMITS.search_request_media).toBeLessThanOrEqual(20);
+    expect(CUE_STEP_ITEM_LIMITS.search_request_media).toBe(50);
   });
 
   it("items carry only contract fields", async () => {

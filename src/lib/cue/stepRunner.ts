@@ -13,17 +13,18 @@ import { v2, type V2Result } from "@/api/v2/request";
 import { tmdbImageURL } from "@/lib/mediaRequests";
 
 /**
- * The most items each list step asks Silo for: the largest `limit` its Silo
- * call accepts (the `maximum` in Silo's operation definition). Silo answers a
- * larger limit with 422, so the step would get nothing. Request search takes
- * no limit; Silo answers one TMDB page, and the step keeps at most this many.
+ * The most items each list step asks Silo for: the smaller of 50 and the
+ * largest `limit` its Silo call accepts (the `maximum` in Silo's operation
+ * definition). Silo answers a larger limit with 422, so the step would get
+ * nothing; 50 keeps the lists that go into Cue's prompt small. Request search
+ * takes no limit, and the step keeps at most 50 of its results.
  */
 export const CUE_STEP_ITEM_LIMITS = {
-  search_catalog: 100, // POST /api/v2/catalog/query, body.limit
-  for_you: 50, // GET /api/v2/recommendations/for-you/main
-  watch_tonight: 20, // GET /api/v2/recommendations/watch-tonight
-  similar: 50, // GET /api/v2/recommendations/similar/{item_id}
-  search_request_media: 20, // GET /api/v2/requests/search (no limit parameter)
+  search_catalog: 50, // POST /api/v2/catalog/query, body.limit (Silo maximum 100)
+  for_you: 50, // GET /api/v2/recommendations/for-you/main (Silo maximum 50)
+  watch_tonight: 20, // GET /api/v2/recommendations/watch-tonight (Silo maximum 20)
+  similar: 50, // GET /api/v2/recommendations/similar/{item_id} (Silo maximum 50)
+  search_request_media: 50, // GET /api/v2/requests/search (no limit parameter)
 } as const satisfies Record<string, number>;
 
 type CatalogItemV2 = V2Result<"POST /api/v2/catalog/query">["items"][number];
