@@ -121467,6 +121467,160 @@
       "value": "⟦Åđđ...~~~⟧"
     }
   ],
+  "web.cue.bubble.label": [
+    {
+      "type": 0,
+      "value": "⟦Åšķ Çûé~~~⟧"
+    }
+  ],
+  "web.cue.card.play": [
+    {
+      "type": 0,
+      "value": "⟦Þļåý~~⟧"
+    }
+  ],
+  "web.cue.card.playTitle": [
+    {
+      "type": 0,
+      "value": "⟦Þļåý "
+    },
+    {
+      "type": 1,
+      "value": "title"
+    },
+    {
+      "type": 0,
+      "value": "~~⟧"
+    }
+  ],
+  "web.cue.card.request": [
+    {
+      "type": 0,
+      "value": "⟦Ŕéǫûéšţ~~~⟧"
+    }
+  ],
+  "web.cue.card.requestTitle": [
+    {
+      "type": 0,
+      "value": "⟦Ŕéǫûéšţ "
+    },
+    {
+      "type": 1,
+      "value": "title"
+    },
+    {
+      "type": 0,
+      "value": "~~~~⟧"
+    }
+  ],
+  "web.cue.error.ask_expired": [
+    {
+      "type": 0,
+      "value": "⟦Ţĥîš åñšŵéŕ ţööķ ţöö ļöñĝ. Åšķ åĝåîñ.~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.error.no_profile": [
+    {
+      "type": 0,
+      "value": "⟦Çĥööšé å þŕöƒîļé, ţĥéñ åšķ Çûé åĝåîñ.~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.error.provider_unavailable": [
+    {
+      "type": 0,
+      "value": "⟦Çûé çåñ’ţ ŕéåçĥ îţš ɱöđéļ ŕîĝĥţ ñöŵ. Ţŕý åĝåîñ îñ å ɱöɱéñţ.~~~~~~~~~~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.error.wrong_round": [
+    {
+      "type": 0,
+      "value": "⟦Çûé ļöšţ ţŕåçķ öƒ ţĥîš åñšŵéŕ. Åšķ åĝåîñ.~~~~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.errorFallback": [
+    {
+      "type": 0,
+      "value": "⟦Çûé çöûļđñ’ţ åñšŵéŕ. Ţŕý åĝåîñ.~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.input.label": [
+    {
+      "type": 0,
+      "value": "⟦Ýöûŕ ǫûéšţîöñ ƒöŕ Çûé~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.input.placeholder": [
+    {
+      "type": 0,
+      "value": "⟦Åšķ ƒöŕ šöɱéţĥîñĝ ţö ŵåţçĥ…~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.input.send": [
+    {
+      "type": 0,
+      "value": "⟦Šéñđ~~⟧"
+    }
+  ],
+  "web.cue.outcome.not_allowed": [
+    {
+      "type": 0,
+      "value": "⟦Ŕéǫûéšţš åŕé öƒƒ ƒöŕ ţĥîš þŕöƒîļé~~~~~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.outcome.requested": [
+    {
+      "type": 0,
+      "value": "⟦Ŕéǫûéšţéđ~~~~⟧"
+    }
+  ],
+  "web.cue.outcome.waiting_for_approval": [
+    {
+      "type": 0,
+      "value": "⟦Ŵåîţîñĝ ƒöŕ åþþŕöṽåļ~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.panel.close": [
+    {
+      "type": 0,
+      "value": "⟦Çļöšé Çûé~~~~⟧"
+    }
+  ],
+  "web.cue.panel.subtitle": [
+    {
+      "type": 0,
+      "value": "⟦Åñšŵéŕš ƒöŕ ýöûŕ þŕöƒîļé~~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.panel.title": [
+    {
+      "type": 0,
+      "value": "⟦Çûé~~⟧"
+    }
+  ],
+  "web.cue.refusal.already_requested": [
+    {
+      "type": 0,
+      "value": "⟦Åļŕéåđý ŕéǫûéšţéđ~~~~~~~⟧"
+    }
+  ],
+  "web.cue.refusal.quota_exceeded": [
+    {
+      "type": 0,
+      "value": "⟦Ŕéǫûéšţ ļîɱîţ ŕéåçĥéđ~~~~~~~~~⟧"
+    }
+  ],
+  "web.cue.retry": [
+    {
+      "type": 0,
+      "value": "⟦Ţŕý åĝåîñ~~~~⟧"
+    }
+  ],
+  "web.cue.thinking": [
+    {
+      "type": 0,
+      "value": "⟦Ţĥîñķîñĝ…~~~~⟧"
+    }
+  ],
   "web.detail.actions.addToCollection": [
     {
       "type": 0,

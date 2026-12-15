@@ -111855,6 +111855,152 @@
       "value": "Add..."
     }
   ],
+  "web.cue.bubble.label": [
+    {
+      "type": 0,
+      "value": "Ask Cue"
+    }
+  ],
+  "web.cue.card.play": [
+    {
+      "type": 0,
+      "value": "Play"
+    }
+  ],
+  "web.cue.card.playTitle": [
+    {
+      "type": 0,
+      "value": "Play "
+    },
+    {
+      "type": 1,
+      "value": "title"
+    }
+  ],
+  "web.cue.card.request": [
+    {
+      "type": 0,
+      "value": "Request"
+    }
+  ],
+  "web.cue.card.requestTitle": [
+    {
+      "type": 0,
+      "value": "Request "
+    },
+    {
+      "type": 1,
+      "value": "title"
+    }
+  ],
+  "web.cue.error.ask_expired": [
+    {
+      "type": 0,
+      "value": "This answer took too long. Ask again."
+    }
+  ],
+  "web.cue.error.no_profile": [
+    {
+      "type": 0,
+      "value": "Choose a profile, then ask Cue again."
+    }
+  ],
+  "web.cue.error.provider_unavailable": [
+    {
+      "type": 0,
+      "value": "Cue can’t reach its model right now. Try again in a moment."
+    }
+  ],
+  "web.cue.error.wrong_round": [
+    {
+      "type": 0,
+      "value": "Cue lost track of this answer. Ask again."
+    }
+  ],
+  "web.cue.errorFallback": [
+    {
+      "type": 0,
+      "value": "Cue couldn’t answer. Try again."
+    }
+  ],
+  "web.cue.input.label": [
+    {
+      "type": 0,
+      "value": "Your question for Cue"
+    }
+  ],
+  "web.cue.input.placeholder": [
+    {
+      "type": 0,
+      "value": "Ask for something to watch…"
+    }
+  ],
+  "web.cue.input.send": [
+    {
+      "type": 0,
+      "value": "Send"
+    }
+  ],
+  "web.cue.outcome.not_allowed": [
+    {
+      "type": 0,
+      "value": "Requests are off for this profile"
+    }
+  ],
+  "web.cue.outcome.requested": [
+    {
+      "type": 0,
+      "value": "Requested"
+    }
+  ],
+  "web.cue.outcome.waiting_for_approval": [
+    {
+      "type": 0,
+      "value": "Waiting for approval"
+    }
+  ],
+  "web.cue.panel.close": [
+    {
+      "type": 0,
+      "value": "Close Cue"
+    }
+  ],
+  "web.cue.panel.subtitle": [
+    {
+      "type": 0,
+      "value": "Answers for your profile"
+    }
+  ],
+  "web.cue.panel.title": [
+    {
+      "type": 0,
+      "value": "Cue"
+    }
+  ],
+  "web.cue.refusal.already_requested": [
+    {
+      "type": 0,
+      "value": "Already requested"
+    }
+  ],
+  "web.cue.refusal.quota_exceeded": [
+    {
+      "type": 0,
+      "value": "Request limit reached"
+    }
+  ],
+  "web.cue.retry": [
+    {
+      "type": 0,
+      "value": "Try again"
+    }
+  ],
+  "web.cue.thinking": [
+    {
+      "type": 0,
+      "value": "Thinking…"
+    }
+  ],
   "web.detail.actions.addToCollection": [
     {
       "type": 0,

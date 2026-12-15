@@ -111,3 +111,10 @@ Contents replaced at the same paths (same size and colour mode); sources in `~/c
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
 - `pnpm-lock.yaml` — deleted; `package-lock.json` replaces it. On upstream sync, keep it deleted and run `npm install` to pick up upstream's package changes.
 - `README.md`, `.prettierignore`, `.gitignore`, `scripts/check-bundle-budget.mjs`, `src/app.css`, `wasm/audio-decoders/README.md` — pnpm commands in docs and comments → npm.
+
+## Cue chat bubble (couchnight-web#5)
+
+Modified:
+
+- `src/locales/*.json`, `src/locales/keys.ts`, `.silo-translations` — regenerated from couchnight-translations `feat/cue-web-strings` (8a6944e) to add the `web.cue.*` strings for the Cue chat panel. Re-run the sync from `couchnight` once that branch merges.
+- `src/components/Layout.tsx` — renders the Cue chat bubble (`src/components/cue/CueBubble.tsx`) on every page that uses `Layout`, raised above the background playback bar.

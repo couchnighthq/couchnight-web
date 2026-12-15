@@ -51,6 +51,7 @@ import { markCriticalContentLoaded, useCriticalContentLoaded } from "@/lib/start
 import { useSettingsReturnPath } from "@/hooks/useSettingsReturnPath";
 import { useT } from "@/i18n";
 import { useSidebarSwap } from "@/hooks/useSidebarSwap";
+import CueBubble from "@/components/cue/CueBubble";
 import { getInitial } from "@/lib/text";
 
 // Only admins see the activity indicator, so everyone else skips downloading it.
@@ -554,6 +555,9 @@ export default function Layout({ children }: LayoutProps) {
             <AdminActivityIndicator />
           </div>
         )}
+
+        {/* CouchNight: the Cue chat bubble, above the background playback bar. */}
+        <CueBubble raised={Boolean(hasBackgroundBar)} />
 
         {/* Main content — offset by sidebar width on desktop. `scroll-mt-24`
           keeps Skip to content's jump clear of the pinned phone header. */}
