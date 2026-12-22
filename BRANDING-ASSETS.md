@@ -10,8 +10,9 @@ deployed publicly.
 ## Icons and logos (`public/`)
 
 Branding pass (2026-11-27): every Silo icon/logo slot now carries CouchNight
-artwork from `~/couchnight/brand/generated/`, same path, file name, pixel size
-and colour mode as before.
+artwork, same path, file name, pixel size and colour mode as before. Refreshed
+2026-12-21 with the "Projectionist head" mark from couchnight-brand
+`dist/assets` (the source names in the table are paths there).
 
 | Path | What it is | Used by | Status |
 | --- | --- | --- | --- |
@@ -20,9 +21,9 @@ and colour mode as before.
 | `public/web-app-icon-192.png` | PWA icon, 192×192 RGB | `public/site.webmanifest`; `public/sw.js` default notification icon | **Done** (full-bleed `icon-master-1024` resized) |
 | `public/web-app-icon-512.png` | PWA icon, 512×512 RGB | `public/site.webmanifest` | **Done** (full-bleed `icon-master-1024` resized) |
 | `public/maskable-icon-512.png` | Maskable PWA icon, 512×512 RGB | `public/site.webmanifest` (`purpose: maskable`) | **Done** (`web/icon-maskable-512.png`) |
-| `public/notification-badge-96.png` | NEW: notification badge, white play silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`common/mark-silhouette-white.png`) |
+| `public/notification-badge-96.png` | NEW: notification badge, white mark silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`common/mark-silhouette-white.png`, 82% of 96 px) |
 | `public/silo-icon-1024.png` | Default mark, 1024×1024 RGB | `src/components/SiloBrand.tsx`, `brandingAssetSpecs.ts` | **Done** (`common/icon-master-1024.png`; file name kept) |
-| `public/silo-wordmark-sidebar.png` | Default wordmark, 191×100 RGBA (for dark surfaces) | `SiloBrand.tsx` (sidebar, admin sidebar, setup wizard, layout), `brandingAssetSpecs.ts` | **Done** (two-tone cream/amber wordmark, 175 px wide, centred; file name kept) |
+| `public/silo-wordmark-sidebar.png` | Default wordmark, 532×144 RGBA (for dark surfaces) | `SiloBrand.tsx` (sidebar, admin sidebar, setup wizard, layout), `brandingAssetSpecs.ts` | **Done** (`web/nav-lockup-400h.png`: mark + one-colour cream wordmark, fitted to 532×144; file name kept) |
 | `public/NOTICE` | Silo brand-asset notice | — | **Pending owner decision**: no Silo artwork remains in `public/`; kept unchanged (notice files are not removed by agents). |
 | Social / OG image | — | not shipped: `index.html` has no `og:`/`twitter:` tags | **N/A** (`web/og-image-1200x630.png` is available if tags are added) |
 
