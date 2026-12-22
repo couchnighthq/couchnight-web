@@ -22,7 +22,7 @@ change; nothing is rebuilt or recomposited.
 | `public/web-app-icon-192.png` | PWA icon, 192×192 RGB | `public/site.webmanifest`; `public/sw.js` default notification icon | **Done** (`app-icon-1024` slot, downscaled) |
 | `public/web-app-icon-512.png` | PWA icon, 512×512 RGB | `public/site.webmanifest` | **Done** (`app-icon-1024` slot, downscaled) |
 | `public/maskable-icon-512.png` | Maskable PWA icon, 512×512 RGB | `public/site.webmanifest` (`purpose: maskable`) | **Done** (`app-icon-1024` slot, downscaled; no separate maskable export, safe zone for the owner to confirm) |
-| `public/notification-badge-96.png` | NEW: notification badge, white mark silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`flat-mark-1024` slot as a white alpha mask, downscaled) |
+| `public/notification-badge-96.png` | NEW: notification badge, white mark silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`notification-icon-96` slot, Figma 43:7, byte for byte) |
 | `public/silo-icon-1024.png` | Default mark, 1024×1024 RGB | `src/components/SiloBrand.tsx`, `brandingAssetSpecs.ts` | **Done** (`app-icon-1024` slot; file name kept) |
 | `public/silo-wordmark-sidebar.png` | Default wordmark, 532×144 RGBA (for dark surfaces) | `SiloBrand.tsx` (sidebar, admin sidebar, setup wizard, layout), `brandingAssetSpecs.ts` | **Done** (`web-sidebar-logo-532x144` slot, byte for byte; file name kept) |
 | `public/NOTICE` | Silo brand-asset notice | — | **Pending owner decision**: no Silo artwork remains in `public/`; kept unchanged (notice files are not removed by agents). |

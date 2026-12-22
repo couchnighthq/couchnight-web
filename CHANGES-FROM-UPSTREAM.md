@@ -105,7 +105,7 @@ Contents replaced at the same paths (same size and colour mode). Since 2026-12-2
 - `public/maskable-icon-512.png` — the owner's App icon export downscaled (there is no separate maskable export).
 - `public/silo-icon-1024.png` — default mark → the owner's App icon export (file name kept).
 - `public/silo-wordmark-sidebar.png` — default wordmark → the owner's 532×144 web sidebar logo export, byte for byte (file name kept).
-- `public/notification-badge-96.png` — new file: the owner's one-colour flat mark as a white alpha mask, downscaled to 96 px, for the notification badge.
+- `public/notification-badge-96.png` — new file: the owner's 96×96 notification icon export (white line art), byte for byte, for the notification badge.
 - `public/sw.js` — notification `badge` → `/notification-badge-96.png` (was the full-colour app icon).
 - `public/site.webmanifest` — `theme_color` / `background_color` Silo blue `#1718c9` → CouchNight Indigo `#1D1238`.
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
