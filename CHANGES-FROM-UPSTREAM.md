@@ -97,15 +97,15 @@ Unchanged on purpose:
 
 ## Branding pass (Silo artwork → CouchNight artwork)
 
-Contents replaced at the same paths (same size and colour mode). Since 2026-12-21 the images come from couchnight-brand `dist/assets` ("Projectionist head" mark, one-colour wordmark), copied by hand; the brand pin (`scripts/sync-brand`) is not adopted yet.
+Contents replaced at the same paths (same size and colour mode). Since 2026-12-21 the images are the owner's Figma slot exports (couchnight-brand `art/figma/slots/`), used as-is or uniformly downscaled, copied by hand; the brand pin (`scripts/sync-brand`) is not adopted yet.
 
-- `public/favicon.ico` — CouchNight favicon (16/32/48).
-- `public/apple-touch-icon.png` — CouchNight icon 180×180.
-- `public/web-app-icon-192.png`, `public/web-app-icon-512.png` — CouchNight full-bleed icon.
-- `public/maskable-icon-512.png` — CouchNight maskable icon (mark inside the safe zone).
-- `public/silo-icon-1024.png` — default mark → CouchNight icon master (file name kept).
-- `public/silo-wordmark-sidebar.png` — default wordmark → CouchNight mark + one-colour cream wordmark lockup, 532×144 (file name kept).
-- `public/notification-badge-96.png` — new file: white mark silhouette (camera outline, lens as a ring) for the notification badge.
+- `public/favicon.ico` — CouchNight favicon: the owner's 32 and 48 small-icon exports, 16 = the 32 downscaled.
+- `public/apple-touch-icon.png` — the owner's App icon export downscaled to 180×180.
+- `public/web-app-icon-192.png`, `public/web-app-icon-512.png` — the owner's App icon export downscaled.
+- `public/maskable-icon-512.png` — the owner's App icon export downscaled (there is no separate maskable export).
+- `public/silo-icon-1024.png` — default mark → the owner's App icon export (file name kept).
+- `public/silo-wordmark-sidebar.png` — default wordmark → the owner's 532×144 web sidebar logo export, byte for byte (file name kept).
+- `public/notification-badge-96.png` — new file: the owner's 96×96 notification icon export (white line art), byte for byte, for the notification badge.
 - `public/sw.js` — notification `badge` → `/notification-badge-96.png` (was the full-colour app icon).
 - `public/site.webmanifest` — `theme_color` / `background_color` Silo blue `#1718c9` → CouchNight Indigo `#1D1238`.
 - `package.json` — package manager pnpm → npm: dropped `packageManager` and the `pnpm` block; its security `overrides` moved to npm's top-level `overrides`.
