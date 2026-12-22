@@ -10,22 +10,23 @@ deployed publicly.
 ## Icons and logos (`public/`)
 
 Branding pass (2026-11-27): every Silo icon/logo slot now carries CouchNight
-artwork, same path, file name, pixel size and colour mode as before. Refreshed
-2026-12-21 with the "Projectionist head" mark from couchnight-brand
-`dist/assets` (the source names in the table are paths there).
+artwork, same path, file name, pixel size and colour mode as before. Since
+2026-12-21 every file is the owner's Figma slot export (couchnight-brand
+`art/figma/slots/`), used as-is, uniformly downscaled, or converted without a visual
+change; nothing is rebuilt or recomposited.
 
 | Path | What it is | Used by | Status |
 | --- | --- | --- | --- |
-| `public/favicon.ico` | Favicon, 16/32/48 ICO | `index.html` `<link rel="icon">`; `src/contexts/BrandingProvider.tsx` fallback | **Done** (`web/favicon.ico`) |
-| `public/apple-touch-icon.png` | App icon, 180×180 RGB | `index.html` `<link rel="apple-touch-icon">` | **Done** (`web/apple-touch-icon.png`) |
-| `public/web-app-icon-192.png` | PWA icon, 192×192 RGB | `public/site.webmanifest`; `public/sw.js` default notification icon | **Done** (full-bleed `icon-master-1024` resized) |
-| `public/web-app-icon-512.png` | PWA icon, 512×512 RGB | `public/site.webmanifest` | **Done** (full-bleed `icon-master-1024` resized) |
-| `public/maskable-icon-512.png` | Maskable PWA icon, 512×512 RGB | `public/site.webmanifest` (`purpose: maskable`) | **Done** (`web/icon-maskable-512.png`) |
-| `public/notification-badge-96.png` | NEW: notification badge, white mark silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`common/mark-silhouette-white.png`, 82% of 96 px) |
-| `public/silo-icon-1024.png` | Default mark, 1024×1024 RGB | `src/components/SiloBrand.tsx`, `brandingAssetSpecs.ts` | **Done** (`common/icon-master-1024.png`; file name kept) |
-| `public/silo-wordmark-sidebar.png` | Default wordmark, 532×144 RGBA (for dark surfaces) | `SiloBrand.tsx` (sidebar, admin sidebar, setup wizard, layout), `brandingAssetSpecs.ts` | **Done** (`web/nav-lockup-400h.png`: mark + one-colour cream wordmark, fitted to 532×144; file name kept) |
+| `public/favicon.ico` | Favicon, 16/32/48 ICO | `index.html` `<link rel="icon">`; `src/contexts/BrandingProvider.tsx` fallback | **Done** (`small-icon-32` + `small-icon-48` slots; 16 = the 32 downscaled) |
+| `public/apple-touch-icon.png` | App icon, 180×180 RGB | `index.html` `<link rel="apple-touch-icon">` | **Done** (`app-icon-1024` slot, downscaled) |
+| `public/web-app-icon-192.png` | PWA icon, 192×192 RGB | `public/site.webmanifest`; `public/sw.js` default notification icon | **Done** (`app-icon-1024` slot, downscaled) |
+| `public/web-app-icon-512.png` | PWA icon, 512×512 RGB | `public/site.webmanifest` | **Done** (`app-icon-1024` slot, downscaled) |
+| `public/maskable-icon-512.png` | Maskable PWA icon, 512×512 RGB | `public/site.webmanifest` (`purpose: maskable`) | **Done** (`app-icon-1024` slot, downscaled; no separate maskable export, safe zone for the owner to confirm) |
+| `public/notification-badge-96.png` | NEW: notification badge, white mark silhouette on transparent, 96×96 | `public/sw.js` `badge` (was the full-colour 192 icon) | **Done** (`flat-mark-1024` slot as a white alpha mask, downscaled) |
+| `public/silo-icon-1024.png` | Default mark, 1024×1024 RGB | `src/components/SiloBrand.tsx`, `brandingAssetSpecs.ts` | **Done** (`app-icon-1024` slot; file name kept) |
+| `public/silo-wordmark-sidebar.png` | Default wordmark, 532×144 RGBA (for dark surfaces) | `SiloBrand.tsx` (sidebar, admin sidebar, setup wizard, layout), `brandingAssetSpecs.ts` | **Done** (`web-sidebar-logo-532x144` slot, byte for byte; file name kept) |
 | `public/NOTICE` | Silo brand-asset notice | — | **Pending owner decision**: no Silo artwork remains in `public/`; kept unchanged (notice files are not removed by agents). |
-| Social / OG image | — | not shipped: `index.html` has no `og:`/`twitter:` tags | **N/A** (`web/og-image-1200x630.png` is available if tags are added) |
+| Social / OG image | — | not shipped: `index.html` has no `og:`/`twitter:` tags | **N/A** (no OG export exists; ask the owner for a Figma frame if tags are added) |
 
 The server can override the wordmark, mark, favicon and login background at
 runtime (Admin › Appearance, served from `/theme/branding`); the files above
