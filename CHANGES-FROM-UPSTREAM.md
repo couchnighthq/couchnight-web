@@ -116,7 +116,7 @@ Contents replaced at the same paths (same size and colour mode). Since 2026-12-2
 
 Added:
 
-- `scripts/deploy.sh` — publishes merged code only: builds `origin/couchnight` (or an ancestor sha via `--ref`) in its own clean clone (`BUILD_DIR`), never the caller's checkout, and hands over to the merged copy of itself; builds with a clean environment; stores each build as `RELEASES_DIR/<sha>/` with a `version.json`; syncs it into `DEPLOY_DIR` in place in three rsync steps (all but `index.html`, then `index.html`, then `--delete`) without changing the folder's own owner or mode; keeps the newest 3 releases, plus live and previous if older; `--rollback`, `--list`, and a one-time `--init` for a folder it didn't publish; locks for the releases and the build clone. Both folders must exist.
+- `scripts/deploy.sh` — publishes merged code only: builds `origin/couchnight` (or an ancestor sha via `--ref`) in its own clean clone (`BUILD_DIR`), never the caller's checkout, and runs the rest with `origin/couchnight`'s own copy of itself as a child; builds with a clean environment; stores each build as `RELEASES_DIR/<sha>/` with a `version.json`; syncs it into `DEPLOY_DIR` in place in three checksum-compared rsync steps (all but `index.html`, then `index.html`, then `--delete`) without changing the folder's own owner or mode; keeps the newest 3 releases, plus live and previous if older; `--rollback`, `--list`, and a one-time `--init` for a folder it didn't publish; locks for the releases and the build clone. Both folders must exist.
 
 Modified:
 

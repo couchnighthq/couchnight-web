@@ -20,9 +20,10 @@
 #
 # What gets built never comes from the caller's checkout: BUILD_DIR is a
 # clone of this repo's `origin`, reset to origin/couchnight (or an ancestor
-# given with --ref) and cleaned with `git clean -fdx`. Once the merged code is
-# checked out, the clone's own copy of this script takes over (when it is
-# recent enough to support that), so the checks that run are the merged ones.
+# given with --ref) and cleaned with `git clean -fdx`. The rest of the deploy
+# is then run by origin/couchnight's own copy of this script (the tip's, even
+# with --ref, when it supports this hand-off), as a child process, so the
+# checks that run are the merged ones.
 # `npm ci` and `npm run build` run with a clean environment (env -i, minimal
 # PATH), so variables exported in the caller's shell cannot change the bundle.
 #
@@ -46,9 +47,13 @@
 #   3. --delete, to drop files left from the previous build.
 # No Silo restart or Caddy reload is needed: file_server reads from disk.
 #
+# Files are compared by checksum, so a file whose size and time match the
+# live copy is still replaced when its content differs.
+#
 # Locks: RELEASES_DIR/.lock for the release set and live folder, and
 # .<name>.lock next to BUILD_DIR for the build clone, held from checkout until
-# the build is stored. A second deploy refuses rather than waits.
+# at least the build is stored. A second deploy refuses rather than waits.
+# The process that takes a lock always removes it, however the deploy ends.
 #
 # couchnight-deploy-protocol: 1
 set -eu
@@ -61,7 +66,7 @@ KEEP=3
 BRANCH=couchnight
 MARKER=couchnight-deploy
 PROTOCOL=1
-RSYNC_PUBLISH='-rlt --omit-dir-times --chmod=D755,F644'
+RSYNC_PUBLISH='-rlt --checksum --omit-dir-times --chmod=D755,F644'
 
 die() {
   echo "deploy: $*" >&2
@@ -155,13 +160,11 @@ if [ "$MODE" = deploy ]; then
 fi
 
 # REPO is the checkout the deploy was started from. In stage 2 this script
-# runs from BUILD_DIR, so stage 1 passes the caller's repo along.
+# runs from a copy taken from git, so stage 1 passes the caller's repo along.
 if [ "$STAGE" = 2 ]; then
   [ -n "${CN_DEPLOY_CALLER_REPO:-}" ] && [ -d "$CN_DEPLOY_CALLER_REPO" ] ||
     die "stage 2 needs CN_DEPLOY_CALLER_REPO"
   REPO="$(resolve "$CN_DEPLOY_CALLER_REPO")"
-  [ "$(resolve "$(dirname -- "$0")/..")" = "$BUILD_DIR" ] ||
-    die "stage 2 must run from the build clone's own scripts/deploy.sh"
 else
   REPO="$(resolve "$(dirname -- "$0")/..")"
 fi
@@ -281,18 +284,22 @@ HELD_RELEASES_LOCK=
 HELD_BUILD_LOCK=
 INCOMING=
 
-take_lock() { # dir what
+take_lock() { # dir what held-flag-variable
   if mkdir -- "$1" 2>/dev/null; then
-    printf 'pid=%s\nstarted=%s\n' "$$" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$1/info"
+    # Held from here on, so cleanup removes it even if writing info fails.
+    eval "$3=1"
+    now="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+    printf 'pid=%s\nstarted=%s\n' "$$" "$now" > "$1/info"
     return 0
   fi
   info="$(tr '\n' ' ' < "$1/info" 2>/dev/null || true)"
   die "another deploy is using $2 (lock '$1': ${info:-no info}). If no deploy is running (check the pid with 'ps -p <pid>'), clear it with: rm -r -- '$1'"
 }
-# Stage 2 inherits stage 1's locks across exec (same pid).
+# Stage 2 works under its parent's (stage 1's) locks; stage 1 removes them.
 adopt_lock() { # dir
-  [ "$(sed -n 's/^pid=//p' "$1/info" 2>/dev/null)" = "$$" ] ||
-    die "stage 2 does not hold lock '$1'"
+  [ -n "${CN_DEPLOY_PARENT_PID:-}" ] && [ "$CN_DEPLOY_PARENT_PID" = "$PPID" ] &&
+    [ "$(sed -n 's/^pid=//p' "$1/info" 2>/dev/null)" = "$PPID" ] ||
+    die "stage 2's parent does not hold lock '$1'"
 }
 release_build_lock() {
   if [ -n "$HELD_BUILD_LOCK" ]; then
@@ -306,18 +313,20 @@ cleanup() {
   [ -z "$HELD_RELEASES_LOCK" ] || rm -rf -- "$RELEASES_LOCK"
 }
 
+trap cleanup EXIT
+trap 'exit 1' HUP INT TERM
 if [ "$STAGE" = 2 ]; then
   adopt_lock "$RELEASES_LOCK"
   adopt_lock "$BUILD_LOCK"
-  HELD_RELEASES_LOCK=1
-  HELD_BUILD_LOCK=1
-  trap cleanup EXIT
+  # Only the copy stage 1 took from origin/couchnight may run as stage 2.
+  [ "$(resolve "$(dirname -- "$0")")/$(basename -- "$0")" = "$BUILD_LOCK/deploy.sh" ] ||
+    die "stage 2 must run from the copy stage 1 made ('$BUILD_LOCK/deploy.sh')"
+  TIP="$(git -C "$BUILD_DIR" rev-parse --verify "refs/remotes/origin/$BRANCH^{commit}")"
+  git -C "$BUILD_DIR" show "$TIP:scripts/deploy.sh" | cmp -s - "$0" ||
+    die "stage 2 script is not origin/$BRANCH's scripts/deploy.sh"
 else
-  trap cleanup EXIT
-  take_lock "$RELEASES_LOCK" "RELEASES_DIR '$RELEASES_DIR'"
-  HELD_RELEASES_LOCK=1
+  take_lock "$RELEASES_LOCK" "RELEASES_DIR '$RELEASES_DIR'" HELD_RELEASES_LOCK
 fi
-trap 'exit 1' HUP INT TERM
 
 # Leftovers from an interrupted deploy (we hold the lock, so none is in use).
 for d in "$RELEASES_DIR"/.incoming-*; do
@@ -359,8 +368,7 @@ check_deploy_dir
 
 # --- stage 1: check out merged code in the dedicated clone --------------------
 if [ "$STAGE" = 1 ]; then
-  take_lock "$BUILD_LOCK" "BUILD_DIR '$BUILD_DIR'"
-  HELD_BUILD_LOCK=1
+  take_lock "$BUILD_LOCK" "BUILD_DIR '$BUILD_DIR'" HELD_BUILD_LOCK
 
   REMOTE="$(git -C "$REPO" remote get-url origin)" ||
     die "the repo at '$REPO' has no 'origin' remote"
@@ -393,25 +401,33 @@ if [ "$STAGE" = 1 ]; then
   git -C "$BUILD_DIR" reset --quiet --hard "$SHA"
   git -C "$BUILD_DIR" clean -fdxq
 
-  # Hand over to the merged copy of this script, if it speaks this protocol.
-  # Stage 2 never re-execs, so this happens at most once.
-  merged="$BUILD_DIR/scripts/deploy.sh"
-  if [ -f "$merged" ] && grep -qx "# couchnight-deploy-protocol: $PROTOCOL" "$merged"; then
-    echo "deploy: continuing with the merged scripts/deploy.sh from ${SHA%"${SHA#????????????}"}"
-    trap - EXIT HUP INT TERM
+  # Hand the rest over to origin/couchnight's own copy of this script (the
+  # tip's, whichever commit is being built), if it speaks this protocol. It
+  # runs as a child, so this process keeps its traps and removes the locks
+  # however the child ends. Stage 2 never hands over again.
+  handoff="$BUILD_LOCK/deploy.sh"
+  if git -C "$BUILD_DIR" show "$TIP:scripts/deploy.sh" > "$handoff" 2>/dev/null &&
+    grep -qx "# couchnight-deploy-protocol: $PROTOCOL" "$handoff"; then
+    echo "deploy: continuing with origin/$BRANCH's scripts/deploy.sh (${TIP%"${TIP#????????????}"})"
     set --
     [ -z "$INIT" ] || set -- --init
-    exec env CN_DEPLOY_STAGE=2 CN_DEPLOY_SHA="$SHA" CN_DEPLOY_REF_LABEL="$REF_LABEL" \
-      CN_DEPLOY_CALLER_REPO="$REPO" DEPLOY_DIR="$DEPLOY_DIR" \
-      RELEASES_DIR="$RELEASES_DIR" BUILD_DIR="$BUILD_DIR" sh "$merged" "$@"
+    rc=0
+    env CN_DEPLOY_STAGE=2 CN_DEPLOY_PARENT_PID="$$" CN_DEPLOY_SHA="$SHA" \
+      CN_DEPLOY_REF_LABEL="$REF_LABEL" CN_DEPLOY_CALLER_REPO="$REPO" \
+      DEPLOY_DIR="$DEPLOY_DIR" RELEASES_DIR="$RELEASES_DIR" BUILD_DIR="$BUILD_DIR" \
+      sh "$handoff" "$@" || rc=$?
+    exit "$rc"
   fi
-  echo "deploy: the merged code has no compatible scripts/deploy.sh; using this one"
+  rm -f -- "$handoff"
+  echo "deploy: origin/$BRANCH has no compatible scripts/deploy.sh; using this one"
 else
   SHA="${CN_DEPLOY_SHA:-}"
   REF_LABEL="${CN_DEPLOY_REF_LABEL:-}"
   [ -n "$SHA" ] && [ -n "$REF_LABEL" ] || die "stage 2 needs CN_DEPLOY_SHA and CN_DEPLOY_REF_LABEL"
   [ "$(git -C "$BUILD_DIR" rev-parse HEAD)" = "$SHA" ] ||
     die "build clone is not at $SHA"
+  git -C "$BUILD_DIR" merge-base --is-ancestor "$SHA" "$TIP" ||
+    die "$SHA is not on origin/$BRANCH (not an ancestor of $TIP); refusing"
   [ -z "$(git -C "$BUILD_DIR" status --porcelain --ignored)" ] ||
     die "build clone is not clean"
 fi

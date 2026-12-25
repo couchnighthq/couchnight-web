@@ -66,9 +66,12 @@ and only reuses a clone it created itself. For each deploy it:
 
 1. fetches `couchnight` and checks out `origin/couchnight` detached;
 2. resets the clone and runs `git clean -fdx`;
-3. hands over to the clone's own `scripts/deploy.sh`, so the checks that run
-   are the merged ones (it falls back to the running copy when the merged
-   commit has no compatible script);
+3. hands the rest of the deploy to `origin/couchnight`'s own
+   `scripts/deploy.sh` (always the tip's, even with `--ref`), run as a child
+   process, so the checks that run are the merged ones. The running copy
+   keeps the locks and removes them however the child ends, and passes on
+   its exit code. If the tip has no compatible script, the running copy
+   carries on itself;
 4. runs `npm ci` and `npm run build` with a clean environment (`env -i`, a
    minimal `PATH`, `HOME`, and proxy settings only), so `VITE_*` or other
    variables exported in your shell cannot change the bundle.
@@ -93,6 +96,10 @@ release was built and first published), `ref`, and
 records the `live` and `previous` release ids; `--list` shows both and warns
 if the served `version.json` disagrees.
 
+**First deploy on the server.** Create the two folders empty, owned by the
+user who deploys (`/opt/mediastack/www` doesn't exist yet), then run
+`npm run deploy`. An empty `DEPLOY_DIR` needs no `--init`.
+
 **Which folders it will touch.** Publishing deletes everything in `DEPLOY_DIR`
 that isn't in the release, so `DEPLOY_DIR` must be empty or hold a
 `version.json` with `"deployedBy": "couchnight-deploy"`. A folder that holds
@@ -104,8 +111,9 @@ containing the repo, and overlapping `DEPLOY_DIR`, `RELEASES_DIR` and
 
 **One at a time.** `RELEASES_DIR/.lock` covers the releases and the live
 folder. `.<name>.lock` next to `BUILD_DIR` covers the build clone from
-checkout until the build is stored, so deploys with different
-`RELEASES_DIR`s still can't share the clone. A second deploy refuses rather
+checkout until at least the build is stored, so deploys with different
+`RELEASES_DIR`s still can't share the clone. The process that takes a lock
+removes it on exit, including when the deploy fails or is interrupted. A second deploy refuses rather
 than waits. If a deploy was killed, the message names the pid and the
 `rm -r` command that clears the stale lock.
 
@@ -114,8 +122,10 @@ everything except `index.html`, then `index.html`, then `rsync --delete` to
 remove files left from the previous build. Files are updated in place (never
 a folder swap, which Caddy's read-only bind mount would not see), so no Silo
 restart or Caddy reload is needed. The sync uses
-`rsync -rlt --omit-dir-times --chmod=D755,F644` (not `-a`), so files come out
-world-readable, and `DEPLOY_DIR`'s own owner, group and mode are left alone.
+`rsync -rlt --checksum --omit-dir-times --chmod=D755,F644` (not `-a`):
+`--checksum` replaces a file whose content changed even when its size and
+time match the live copy; files come out world-readable; and `DEPLOY_DIR`'s
+own owner, group and mode are left alone.
 Override the folders with `DEPLOY_DIR`, `RELEASES_DIR` and `BUILD_DIR`, for
 example to try the script in scratch folders.
 
