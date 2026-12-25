@@ -116,9 +116,9 @@ Contents replaced at the same paths (same size and colour mode). Since 2026-12-2
 
 Added:
 
-- `scripts/deploy.sh` — builds, checks `dist/index.html`, then syncs `dist/` into `DEPLOY_DIR` (default `/opt/mediastack/www/couchnight-web`, must exist) in three rsync steps: all but `index.html`, then `index.html`, then `--delete`.
+- `scripts/deploy.sh` — publishes merged code only: builds `origin/couchnight` (or an ancestor sha via `--ref`) in its own clean clone (`BUILD_DIR`), never the caller's checkout; stores each build as `RELEASES_DIR/<sha>/` with a `version.json`; syncs it into `DEPLOY_DIR` in place in three rsync steps (all but `index.html`, then `index.html`, then `--delete`); keeps 3 releases plus the live and previous ones; `--rollback` and `--list`. Both folders must exist.
 
 Modified:
 
 - `package.json` — new `deploy` script (`sh scripts/deploy.sh`).
-- `README.md` — "Deploying to media.couchnight.net" section: deploy command, dev proxy target, reference Caddy site block (CSP copied from the server's `frontendContentSecurityPolicy`), `SILO_PUBLIC_URL`.
+- `README.md` — "Deploying to media.couchnight.net" section: deploy, list, rollback and `--ref` commands, how builds/releases/`version.json` work, dev proxy target, reference Caddy site block (CSP copied from the server's `frontendContentSecurityPolicy`), `SILO_PUBLIC_URL`.

@@ -48,21 +48,48 @@ proxy `/api` to the Silo server.
 ## Deploying to media.couchnight.net
 
 CouchNight serves this app from Caddy at `https://media.couchnight.net`, with
-`/api` proxied to Silo. On the server, from a checkout of this repo:
+`/api` proxied to Silo. On the server, from any checkout of this repo:
 
 ```sh
-npm ci
-npm run deploy
+npm run deploy                  # publish the tip of origin/couchnight
+npm run deploy -- --list        # show kept releases and which one is live
+npm run deploy -- --rollback    # put the previous release back (no build)
+npm run deploy -- --ref <sha>   # publish an older commit of origin/couchnight
 ```
 
-`scripts/deploy.sh` builds the app, stops if `dist/index.html` is missing,
-then syncs `dist/` into `DEPLOY_DIR` (default
-`/opt/mediastack/www/couchnight-web`; override with
-`DEPLOY_DIR=/some/dir npm run deploy`). The directory must already exist; the
-script does not create it. The sync runs in three steps: everything except
-`index.html`, then `index.html`, then `rsync --delete` to remove files left
-from the previous build. Files are updated in place (never a folder swap, which
-a bind mount would not see), so no Silo restart or Caddy reload is needed.
+**Only merged code is published.** `scripts/deploy.sh` never builds the
+checkout you run it from (its branch, uncommitted changes and untracked files
+make no difference). It keeps its own clone of this repo's `origin` in
+`BUILD_DIR` (default `${XDG_CACHE_HOME:-$HOME/.cache}/couchnight-deploy/src`),
+fetches `couchnight`, checks out `origin/couchnight` detached, resets it and
+runs `git clean -fdx`, then `npm ci` and `npm run build`. `--ref` accepts only
+a commit sha that is an ancestor of `origin/couchnight`; anything else is
+refused. The script only reuses a `BUILD_DIR` it created itself.
+
+**Releases and undo.** Each build is stored as `RELEASES_DIR/<12-char sha>/`
+(default `/opt/mediastack/www/couchnight-web-releases`, next to the live
+folder) and then published to `DEPLOY_DIR` (default
+`/opt/mediastack/www/couchnight-web`). Both folders must already exist; the
+script does not create them, and refuses `/`, the repo, a folder containing
+the repo, overlapping folders, and a non-empty `DEPLOY_DIR` with no
+`index.html`. The newest 3 releases are kept; the live and the previous
+release are never pruned. `--rollback` re-publishes the previous release and
+swaps the two, so running it again undoes the rollback.
+
+**What is live.** Each release contains `version.json` (`commit`,
+`shortCommit`, `commitDate`, `deployedAt` = when that release was built and
+first published, and `ref`), so `https://media.couchnight.net/version.json`
+shows the deployed commit. `RELEASES_DIR/state` (not served) records the
+`live` and `previous` release ids; `--list` shows both and warns if the
+served `version.json` disagrees with it. One deploy or rollback runs at a
+time (`RELEASES_DIR/.lock`).
+
+**Publishing.** A release is synced into `DEPLOY_DIR` in three steps:
+everything except `index.html`, then `index.html`, then `rsync --delete` to
+remove files left from the previous build. Files are updated in place (never
+a folder swap, which Caddy's read-only bind mount would not see), so no Silo
+restart or Caddy reload is needed. Override the folders with `DEPLOY_DIR`,
+`RELEASES_DIR` and `BUILD_DIR`, e.g. to try the script in scratch folders.
 
 ### Dev server against the deployed API
 
