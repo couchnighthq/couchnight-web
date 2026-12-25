@@ -6,6 +6,8 @@
 #   npm run deploy -- --ref <sha>       # build an older commit of origin/couchnight
 #   npm run deploy -- --rollback        # re-publish the previous release (no build)
 #   npm run deploy -- --list            # show releases and which one is live
+#   npm run deploy -- --init            # first deploy into a folder this script
+#                                       # did not publish (e.g. an older build)
 #
 # Environment (all optional):
 #   DEPLOY_DIR    live folder Caddy serves; must exist
@@ -18,26 +20,48 @@
 #
 # What gets built never comes from the caller's checkout: BUILD_DIR is a
 # clone of this repo's `origin`, reset to origin/couchnight (or an ancestor
-# given with --ref) and cleaned with `git clean -fdx` before `npm ci` and
-# `npm run build`. Each build is stored as RELEASES_DIR/<12-char sha>/ with a
-# version.json (served at /version.json). The newest 3 releases are kept, and
-# the live and previous releases are never pruned.
+# given with --ref) and cleaned with `git clean -fdx`. Once the merged code is
+# checked out, the clone's own copy of this script takes over (when it is
+# recent enough to support that), so the checks that run are the merged ones.
+# `npm ci` and `npm run build` run with a clean environment (env -i, minimal
+# PATH), so variables exported in the caller's shell cannot change the bundle.
 #
-# RELEASES_DIR/state (not served) records the live and previous release ids.
-# --rollback publishes the previous one and swaps the two, so a second
-# --rollback undoes the first.
+# Each build is stored as RELEASES_DIR/<12-char sha>/ with a version.json
+# (served at /version.json; "deployedBy": "couchnight-deploy" marks folders
+# this script publishes). The newest 3 releases are kept, plus the live and
+# previous ones if they are older. RELEASES_DIR/state (not served) records the
+# live and previous release ids; --rollback publishes the previous one and
+# swaps the two, so a second --rollback undoes the first.
+#
+# DEPLOY_DIR must be empty or hold a version.json this script wrote, because
+# publishing deletes everything else in it. To take over a folder that holds
+# an older build once, pass --init (it must contain an index.html).
 #
 # Publishing updates files inside DEPLOY_DIR; the folder itself is never
-# replaced, because a bind mount keeps serving the old folder if a new one is
-# moved into place. Order matters:
+# replaced (a bind mount keeps serving the old folder if a new one is moved
+# into place), and its own owner, group, mode and times are left alone.
+# Order matters:
 #   1. new hashed assets (and everything else) except index.html,
 #   2. index.html, so the shell only points at assets that already exist,
 #   3. --delete, to drop files left from the previous build.
 # No Silo restart or Caddy reload is needed: file_server reads from disk.
+#
+# Locks: RELEASES_DIR/.lock for the release set and live folder, and
+# .<name>.lock next to BUILD_DIR for the build clone, held from checkout until
+# the build is stored. A second deploy refuses rather than waits.
+#
+# couchnight-deploy-protocol: 1
 set -eu
+umask 022
+# A caller's git environment (e.g. from a hook) must not redirect git -C.
+unset GIT_DIR GIT_WORK_TREE GIT_INDEX_FILE GIT_OBJECT_DIRECTORY \
+  GIT_ALTERNATE_OBJECT_DIRECTORIES GIT_COMMON_DIR GIT_NAMESPACE
 
 KEEP=3
 BRANCH=couchnight
+MARKER=couchnight-deploy
+PROTOCOL=1
+RSYNC_PUBLISH='-rlt --omit-dir-times --chmod=D755,F644'
 
 die() {
   echo "deploy: $*" >&2
@@ -45,11 +69,16 @@ die() {
 }
 
 usage() {
-  sed -n '2,18p' "$0" | sed 's/^# \{0,1\}//'
+  sed -n '2,19p' "$0" | sed 's/^# \{0,1\}//'
 }
 
-MODE=deploy
+MODE=
 REF=
+INIT=
+set_mode() {
+  [ -z "$MODE" ] || [ "$MODE" = "$1" ] || die "--$MODE and --$1 cannot be combined"
+  MODE="$1"
+}
 while [ $# -gt 0 ]; do
   case "$1" in
     --ref)
@@ -61,14 +90,17 @@ while [ $# -gt 0 ]; do
       REF="${1#--ref=}"
       shift
       ;;
-    --rollback) MODE=rollback; shift ;;
-    --list) MODE=list; shift ;;
+    --rollback) set_mode rollback; shift ;;
+    --list) set_mode list; shift ;;
+    --init) INIT=1; shift ;;
     -h|--help) usage; exit 0 ;;
     *) die "unknown option '$1' (try --help)" ;;
   esac
 done
+MODE="${MODE:-deploy}"
+[ -z "$REF" ] || [ "$MODE" = deploy ] || die "--ref cannot be combined with --$MODE"
+[ -z "$INIT" ] || [ "$MODE" = deploy ] || die "--init cannot be combined with --$MODE"
 if [ -n "$REF" ]; then
-  [ "$MODE" = deploy ] || die "--ref cannot be combined with --$MODE"
   case "$REF" in
     *[!0-9a-fA-F]*) die "--ref must be a commit sha, got '$REF'" ;;
   esac
@@ -76,10 +108,27 @@ if [ -n "$REF" ]; then
     die "--ref must be a 7-40 character commit sha, got '$REF'"
 fi
 
+# Stage 2 = this script re-run from the build clone by stage 1 (see below).
+STAGE="${CN_DEPLOY_STAGE:-1}"
+case "$STAGE" in
+  1|2) ;;
+  *) die "bad CN_DEPLOY_STAGE '$STAGE'" ;;
+esac
+[ "$STAGE" = 1 ] || [ "$MODE" = deploy ] || die "stage 2 is only for a deploy"
+
 DEPLOY_DIR="${DEPLOY_DIR:-/opt/mediastack/www/couchnight-web}"
 RELEASES_DIR="${RELEASES_DIR:-$(dirname -- "$DEPLOY_DIR")/couchnight-web-releases}"
-DEFAULT_BUILD_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/couchnight-deploy/src"
-BUILD_DIR="${BUILD_DIR:-$DEFAULT_BUILD_DIR}"
+DEFAULT_BUILD=
+if [ "$MODE" = deploy ] && [ -z "${BUILD_DIR:-}" ]; then
+  cache="${XDG_CACHE_HOME:-}"
+  if [ -z "$cache" ]; then
+    [ -n "${HOME:-}" ] || die "HOME and XDG_CACHE_HOME are not set; set BUILD_DIR"
+    cache="$HOME/.cache"
+  fi
+  BUILD_DIR="$cache/couchnight-deploy/src"
+  DEFAULT_BUILD=1
+fi
+BUILD_DIR="${BUILD_DIR:-}"
 
 # Resolve an existing directory to an absolute physical path, relative to the
 # caller's directory, without CDPATH redirecting it.
@@ -94,18 +143,28 @@ RELEASES_DIR="$(resolve "$RELEASES_DIR")"
 # BUILD_DIR may not exist yet: resolve its parent instead. Only the default
 # parent (in the user's cache) is created; a custom BUILD_DIR's parent must
 # already exist.
-if [ -d "$BUILD_DIR" ]; then
-  BUILD_DIR="$(resolve "$BUILD_DIR")"
-elif [ "$MODE" = deploy ]; then
-  if [ "$BUILD_DIR" = "$DEFAULT_BUILD_DIR" ]; then
-    mkdir -p -- "$(dirname -- "$BUILD_DIR")"
+if [ "$MODE" = deploy ]; then
+  if [ -d "$BUILD_DIR" ]; then
+    BUILD_DIR="$(resolve "$BUILD_DIR")"
+  else
+    [ -z "$DEFAULT_BUILD" ] || mkdir -p -- "$(dirname -- "$BUILD_DIR")"
+    [ -d "$(dirname -- "$BUILD_DIR")" ] ||
+      die "BUILD_DIR's parent '$(dirname -- "$BUILD_DIR")' does not exist; create it first"
+    BUILD_DIR="$(resolve "$(dirname -- "$BUILD_DIR")")/$(basename -- "$BUILD_DIR")"
   fi
-  [ -d "$(dirname -- "$BUILD_DIR")" ] ||
-    die "BUILD_DIR's parent '$(dirname -- "$BUILD_DIR")' does not exist; create it first"
-  BUILD_DIR="$(resolve "$(dirname -- "$BUILD_DIR")")/$(basename -- "$BUILD_DIR")"
 fi
 
-REPO="$(resolve "$(dirname -- "$0")/..")"
+# REPO is the checkout the deploy was started from. In stage 2 this script
+# runs from BUILD_DIR, so stage 1 passes the caller's repo along.
+if [ "$STAGE" = 2 ]; then
+  [ -n "${CN_DEPLOY_CALLER_REPO:-}" ] && [ -d "$CN_DEPLOY_CALLER_REPO" ] ||
+    die "stage 2 needs CN_DEPLOY_CALLER_REPO"
+  REPO="$(resolve "$CN_DEPLOY_CALLER_REPO")"
+  [ "$(resolve "$(dirname -- "$0")/..")" = "$BUILD_DIR" ] ||
+    die "stage 2 must run from the build clone's own scripts/deploy.sh"
+else
+  REPO="$(resolve "$(dirname -- "$0")/..")"
+fi
 
 # rsync --delete empties DEPLOY_DIR and pruning/cleaning removes files in
 # RELEASES_DIR and BUILD_DIR, so refuse anything that is not plausibly one of
@@ -134,17 +193,29 @@ if [ "$MODE" = deploy ]; then
   refuse_overlap BUILD_DIR "$BUILD_DIR" DEPLOY_DIR "$DEPLOY_DIR"
   refuse_overlap BUILD_DIR "$BUILD_DIR" RELEASES_DIR "$RELEASES_DIR"
 fi
-if [ -n "$(ls -A "$DEPLOY_DIR")" ] && [ ! -f "$DEPLOY_DIR/index.html" ]; then
-  die "'$DEPLOY_DIR' is not empty and has no index.html; refusing"
-fi
 
-STATE="$RELEASES_DIR/state"
-LIVE=
-PREVIOUS=
-if [ -f "$STATE" ]; then
-  LIVE="$(sed -n 's/^live=//p' "$STATE")"
-  PREVIOUS="$(sed -n 's/^previous=//p' "$STATE")"
-fi
+json_field() { # file key
+  sed -n "s/^  \"$2\": \"\\(.*\\)\",\{0,1\}\$/\\1/p" "$1" 2>/dev/null
+}
+
+# A folder is ours if its version.json says this script wrote it.
+is_ours() { # dir
+  [ -f "$1/version.json" ] && [ "$(json_field "$1/version.json" deployedBy)" = "$MARKER" ]
+}
+
+# Publishing deletes everything in DEPLOY_DIR that is not in the release.
+check_deploy_dir() {
+  [ -n "$(ls -A "$DEPLOY_DIR")" ] || return 0
+  is_ours "$DEPLOY_DIR" && return 0
+  if [ -n "$INIT" ]; then
+    [ -f "$DEPLOY_DIR/index.html" ] ||
+      die "--init: '$DEPLOY_DIR' has no index.html, so it is not a web app folder; refusing"
+    [ "$STAGE" = 2 ] ||
+      echo "deploy: --init: taking over '$DEPLOY_DIR'; files not in the new build will be deleted"
+    return 0
+  fi
+  die "'$DEPLOY_DIR' is not empty and was not published by this script (no version.json with \"deployedBy\": \"$MARKER\"); publishing would delete its files. If it is the CouchNight web folder, run once with --init"
+}
 
 is_release_id() {
   case "$1" in
@@ -164,13 +235,25 @@ list_releases() {
   set +f
 }
 
-json_field() { # file key
-  sed -n "s/^  \"$2\": \"\\(.*\\)\",\{0,1\}\$/\\1/p" "$1" 2>/dev/null
+STATE="$RELEASES_DIR/state"
+LIVE=
+PREVIOUS=
+read_state() {
+  LIVE=
+  PREVIOUS=
+  if [ -f "$STATE" ]; then
+    LIVE="$(sed -n 's/^live=//p' "$STATE")"
+    PREVIOUS="$(sed -n 's/^previous=//p' "$STATE")"
+  fi
 }
 
 if [ "$MODE" = list ]; then
-  served=
-  [ -f "$DEPLOY_DIR/version.json" ] && served="$(json_field "$DEPLOY_DIR/version.json" shortCommit)"
+  read_state
+  if is_ours "$DEPLOY_DIR"; then
+    served="$(json_field "$DEPLOY_DIR/version.json" shortCommit)"
+  else
+    served=
+  fi
   echo "releases in $RELEASES_DIR (newest first):"
   found=
   for id in $(list_releases); do
@@ -179,35 +262,81 @@ if [ "$MODE" = list ]; then
     [ "$id" = "$PREVIOUS" ] && mark="previous"
     [ "$id" = "$LIVE" ] && mark="live    "
     v="$RELEASES_DIR/$id/version.json"
-    printf '  %s %s  commit %s  deployed %s  ref %s\n' "$mark" "$id" \
+    printf '  %s %s  committed %s  built %s  ref %s\n' "$mark" "$id" \
       "$(json_field "$v" commitDate)" "$(json_field "$v" deployedAt)" "$(json_field "$v" ref)"
   done
   [ -n "$found" ] || echo "  (none)"
-  echo "served from $DEPLOY_DIR: ${served:-unknown (no version.json)}"
+  echo "served from $DEPLOY_DIR: ${served:-unknown (no version.json from this script)}"
   if [ -n "$LIVE" ] && [ "$served" != "$LIVE" ]; then
     echo "deploy: warning: state says '$LIVE' is live but $DEPLOY_DIR/version.json says '${served:-nothing}'" >&2
   fi
   exit 0
 fi
 
-# One deploy or rollback at a time.
-LOCK="$RELEASES_DIR/.lock"
-mkdir -- "$LOCK" 2>/dev/null ||
-  die "another deploy is running (remove '$LOCK' if it is stale)"
+# --- locks ----------------------------------------------------------------------
+RELEASES_LOCK="$RELEASES_DIR/.lock"
+BUILD_LOCK=
+[ "$MODE" != deploy ] || BUILD_LOCK="$(dirname -- "$BUILD_DIR")/.$(basename -- "$BUILD_DIR").lock"
+HELD_RELEASES_LOCK=
+HELD_BUILD_LOCK=
 INCOMING=
+
+take_lock() { # dir what
+  if mkdir -- "$1" 2>/dev/null; then
+    printf 'pid=%s\nstarted=%s\n' "$$" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$1/info"
+    return 0
+  fi
+  info="$(tr '\n' ' ' < "$1/info" 2>/dev/null || true)"
+  die "another deploy is using $2 (lock '$1': ${info:-no info}). If no deploy is running (check the pid with 'ps -p <pid>'), clear it with: rm -r -- '$1'"
+}
+# Stage 2 inherits stage 1's locks across exec (same pid).
+adopt_lock() { # dir
+  [ "$(sed -n 's/^pid=//p' "$1/info" 2>/dev/null)" = "$$" ] ||
+    die "stage 2 does not hold lock '$1'"
+}
+release_build_lock() {
+  if [ -n "$HELD_BUILD_LOCK" ]; then
+    rm -rf -- "$BUILD_LOCK"
+    HELD_BUILD_LOCK=
+  fi
+}
 cleanup() {
   [ -z "$INCOMING" ] || rm -rf -- "$INCOMING"
-  rmdir -- "$LOCK" 2>/dev/null || true
+  release_build_lock
+  [ -z "$HELD_RELEASES_LOCK" ] || rm -rf -- "$RELEASES_LOCK"
 }
-trap cleanup EXIT
+
+if [ "$STAGE" = 2 ]; then
+  adopt_lock "$RELEASES_LOCK"
+  adopt_lock "$BUILD_LOCK"
+  HELD_RELEASES_LOCK=1
+  HELD_BUILD_LOCK=1
+  trap cleanup EXIT
+else
+  trap cleanup EXIT
+  take_lock "$RELEASES_LOCK" "RELEASES_DIR '$RELEASES_DIR'"
+  HELD_RELEASES_LOCK=1
+fi
 trap 'exit 1' HUP INT TERM
+
+# Leftovers from an interrupted deploy (we hold the lock, so none is in use).
+for d in "$RELEASES_DIR"/.incoming-*; do
+  [ ! -e "$d" ] || rm -rf -- "$d"
+done
+
+read_state
 
 publish() { # release id
   src="$RELEASES_DIR/$1"
   [ -f "$src/index.html" ] || die "release '$1' has no index.html; nothing published"
-  rsync -a --exclude /index.html "$src/" "$DEPLOY_DIR/"
-  rsync -a "$src/index.html" "$DEPLOY_DIR/"
-  rsync -a --delete "$src/" "$DEPLOY_DIR/"
+  is_ours "$src" || die "release '$1' has no version.json from this script; nothing published"
+  # No -a: owner/group/perms/times of DEPLOY_DIR itself are left alone.
+  # shellcheck disable=SC2086
+  rsync $RSYNC_PUBLISH --exclude /index.html "$src/" "$DEPLOY_DIR/"
+  # shellcheck disable=SC2086
+  rsync $RSYNC_PUBLISH "$src/index.html" "$DEPLOY_DIR/"
+  # shellcheck disable=SC2086
+  rsync $RSYNC_PUBLISH --delete "$src/" "$DEPLOY_DIR/"
 }
 
 write_state() { # live previous
@@ -216,6 +345,7 @@ write_state() { # live previous
 }
 
 if [ "$MODE" = rollback ]; then
+  check_deploy_dir
   [ -n "$PREVIOUS" ] || die "no previous release recorded in $STATE; nothing to roll back to"
   is_release_id "$PREVIOUS" && [ -d "$RELEASES_DIR/$PREVIOUS" ] ||
     die "previous release '$PREVIOUS' is missing from $RELEASES_DIR"
@@ -225,66 +355,129 @@ if [ "$MODE" = rollback ]; then
   exit 0
 fi
 
-# --- build merged code in the dedicated clone ---------------------------------
-REMOTE="$(git -C "$REPO" remote get-url origin)" ||
-  die "the repo at '$REPO' has no 'origin' remote"
+check_deploy_dir
 
-if [ -e "$BUILD_DIR" ]; then
-  # Only reuse a clone this script made (marked in its .git/config), and only
-  # at its top level, because it is reset and cleaned with git clean -fdx.
-  [ "$(git -C "$BUILD_DIR" rev-parse --show-toplevel 2>/dev/null || true)" = "$BUILD_DIR" ] &&
-    [ "$(git -C "$BUILD_DIR" config --get couchnight.deployClone 2>/dev/null || true)" = true ] ||
-    die "BUILD_DIR '$BUILD_DIR' exists but is not a deploy build clone; refusing to clean it"
-else
-  git clone --no-checkout --branch "$BRANCH" -- "$REMOTE" "$BUILD_DIR"
-  git -C "$BUILD_DIR" config couchnight.deployClone true
-fi
-git -C "$BUILD_DIR" remote set-url origin "$REMOTE"
-git -C "$BUILD_DIR" fetch --prune origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+# --- stage 1: check out merged code in the dedicated clone --------------------
+if [ "$STAGE" = 1 ]; then
+  take_lock "$BUILD_LOCK" "BUILD_DIR '$BUILD_DIR'"
+  HELD_BUILD_LOCK=1
 
-TIP="$(git -C "$BUILD_DIR" rev-parse --verify "refs/remotes/origin/$BRANCH^{commit}")"
-if [ -n "$REF" ]; then
-  SHA="$(git -C "$BUILD_DIR" rev-parse --verify --quiet "$REF^{commit}")" ||
-    die "--ref '$REF' is not a commit on origin/$BRANCH"
-  git -C "$BUILD_DIR" merge-base --is-ancestor "$SHA" "$TIP" ||
-    die "--ref '$REF' is not on origin/$BRANCH (not an ancestor of $TIP); refusing"
-  REF_LABEL="$REF"
+  REMOTE="$(git -C "$REPO" remote get-url origin)" ||
+    die "the repo at '$REPO' has no 'origin' remote"
+  if [ -e "$BUILD_DIR" ]; then
+    # Only reuse a clone this script made (marked in its own .git/config), and
+    # only at its top level, because it is reset and cleaned with git clean -fdx.
+    [ "$(git -C "$BUILD_DIR" rev-parse --show-toplevel 2>/dev/null || true)" = "$BUILD_DIR" ] &&
+      [ "$(git -C "$BUILD_DIR" config --local --get couchnight.deployClone 2>/dev/null || true)" = true ] ||
+      die "BUILD_DIR '$BUILD_DIR' exists but is not a deploy build clone; refusing to clean it"
+  else
+    git clone --no-checkout --branch "$BRANCH" -- "$REMOTE" "$BUILD_DIR"
+    git -C "$BUILD_DIR" config --local couchnight.deployClone true
+  fi
+  git -C "$BUILD_DIR" remote set-url origin "$REMOTE"
+  git -C "$BUILD_DIR" fetch --prune origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+
+  TIP="$(git -C "$BUILD_DIR" rev-parse --verify "refs/remotes/origin/$BRANCH^{commit}")"
+  if [ -n "$REF" ]; then
+    SHA="$(git -C "$BUILD_DIR" rev-parse --verify --quiet "$REF^{commit}")" ||
+      die "--ref '$REF' is not a commit on origin/$BRANCH"
+    git -C "$BUILD_DIR" merge-base --is-ancestor "$SHA" "$TIP" ||
+      die "--ref '$REF' is not on origin/$BRANCH (not an ancestor of $TIP); refusing"
+    REF_LABEL="$REF"
+  else
+    SHA="$TIP"
+    REF_LABEL="origin/$BRANCH"
+  fi
+
+  git -C "$BUILD_DIR" checkout --quiet --force --detach "$SHA"
+  git -C "$BUILD_DIR" reset --quiet --hard "$SHA"
+  git -C "$BUILD_DIR" clean -fdxq
+
+  # Hand over to the merged copy of this script, if it speaks this protocol.
+  # Stage 2 never re-execs, so this happens at most once.
+  merged="$BUILD_DIR/scripts/deploy.sh"
+  if [ -f "$merged" ] && grep -qx "# couchnight-deploy-protocol: $PROTOCOL" "$merged"; then
+    echo "deploy: continuing with the merged scripts/deploy.sh from ${SHA%"${SHA#????????????}"}"
+    trap - EXIT HUP INT TERM
+    set --
+    [ -z "$INIT" ] || set -- --init
+    exec env CN_DEPLOY_STAGE=2 CN_DEPLOY_SHA="$SHA" CN_DEPLOY_REF_LABEL="$REF_LABEL" \
+      CN_DEPLOY_CALLER_REPO="$REPO" DEPLOY_DIR="$DEPLOY_DIR" \
+      RELEASES_DIR="$RELEASES_DIR" BUILD_DIR="$BUILD_DIR" sh "$merged" "$@"
+  fi
+  echo "deploy: the merged code has no compatible scripts/deploy.sh; using this one"
 else
-  SHA="$TIP"
-  REF_LABEL="origin/$BRANCH"
+  SHA="${CN_DEPLOY_SHA:-}"
+  REF_LABEL="${CN_DEPLOY_REF_LABEL:-}"
+  [ -n "$SHA" ] && [ -n "$REF_LABEL" ] || die "stage 2 needs CN_DEPLOY_SHA and CN_DEPLOY_REF_LABEL"
+  [ "$(git -C "$BUILD_DIR" rev-parse HEAD)" = "$SHA" ] ||
+    die "build clone is not at $SHA"
+  [ -z "$(git -C "$BUILD_DIR" status --porcelain --ignored)" ] ||
+    die "build clone is not clean"
 fi
 ID="$(printf '%s' "$SHA" | cut -c1-12)"
 
-git -C "$BUILD_DIR" checkout --quiet --force --detach "$SHA"
-git -C "$BUILD_DIR" reset --quiet --hard "$SHA"
-git -C "$BUILD_DIR" clean -fdxq
+# --- build with a clean environment -------------------------------------------
+# Minimal PATH: where node and npm live (skipping any node_modules/.bin that
+# `npm run` put on PATH), plus the system directories.
+find_bin() { # name
+  old_ifs="$IFS"
+  IFS=:
+  for d in $PATH; do
+    case "$d" in
+      ''|*/node_modules|*/node_modules/*) continue ;;
+    esac
+    if [ -x "$d/$1" ]; then
+      IFS="$old_ifs"
+      echo "$d"
+      return 0
+    fi
+  done
+  IFS="$old_ifs"
+  die "'$1' not found on PATH"
+}
+BUILD_PATH="$(find_bin npm):$(find_bin node):/usr/local/bin:/usr/bin:/bin"
+BUILD_HOME="${HOME:-$(dirname -- "$BUILD_DIR")}"
+clean_env() {
+  env -i PATH="$BUILD_PATH" HOME="$BUILD_HOME" LANG=C.UTF-8 \
+    ${http_proxy:+"http_proxy=$http_proxy"} \
+    ${https_proxy:+"https_proxy=$https_proxy"} \
+    ${no_proxy:+"no_proxy=$no_proxy"} \
+    ${HTTP_PROXY:+"HTTP_PROXY=$HTTP_PROXY"} \
+    ${HTTPS_PROXY:+"HTTPS_PROXY=$HTTPS_PROXY"} \
+    ${NO_PROXY:+"NO_PROXY=$NO_PROXY"} \
+    "$@"
+}
 echo "deploy: building $ID ($REF_LABEL) in $BUILD_DIR"
 (
   CDPATH='' cd -P -- "$BUILD_DIR"
-  npm ci
-  npm run build
+  clean_env npm ci
+  clean_env npm run build
 )
 [ -f "$BUILD_DIR/dist/index.html" ] ||
   die "dist/index.html is missing after the build; nothing deployed"
 
 # --- store the release ----------------------------------------------------------
 INCOMING="$RELEASES_DIR/.incoming-$ID"
-rm -rf -- "$INCOMING"
 mkdir -- "$INCOMING"
-rsync -a "$BUILD_DIR/dist/" "$INCOMING/"
+rsync -rlt --chmod=D755,F644 "$BUILD_DIR/dist/" "$INCOMING/"
 cat > "$INCOMING/version.json" <<EOF
 {
   "commit": "$SHA",
   "shortCommit": "$ID",
   "commitDate": "$(git -C "$BUILD_DIR" show -s --format=%cI "$SHA")",
   "deployedAt": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
-  "ref": "$REF_LABEL"
+  "ref": "$REF_LABEL",
+  "deployedBy": "$MARKER"
 }
 EOF
+chmod 644 "$INCOMING/version.json"
 rm -rf -- "${RELEASES_DIR:?}/$ID"
 mv -- "$INCOMING" "$RELEASES_DIR/$ID"
 INCOMING=
 touch -- "$RELEASES_DIR/$ID"
+# The build clone is free again; the release lock is held until the end.
+release_build_lock
 
 publish "$ID"
 if [ "$ID" = "$LIVE" ]; then
@@ -295,7 +488,7 @@ else
 fi
 LIVE="$ID"
 
-# --- prune: keep the newest $KEEP, never the live or previous one -------------
+# --- prune: keep the newest $KEEP, plus live and previous if older ------------
 n=0
 for id in $(list_releases); do
   n=$((n + 1))

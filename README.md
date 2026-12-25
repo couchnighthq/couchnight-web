@@ -55,41 +55,69 @@ npm run deploy                  # publish the tip of origin/couchnight
 npm run deploy -- --list        # show kept releases and which one is live
 npm run deploy -- --rollback    # put the previous release back (no build)
 npm run deploy -- --ref <sha>   # publish an older commit of origin/couchnight
+npm run deploy -- --init        # once: take over a folder holding an older build
 ```
 
 **Only merged code is published.** `scripts/deploy.sh` never builds the
-checkout you run it from (its branch, uncommitted changes and untracked files
-make no difference). It keeps its own clone of this repo's `origin` in
+checkout you run it from; its branch, uncommitted changes and untracked files
+make no difference. It keeps its own clone of this repo's `origin` in
 `BUILD_DIR` (default `${XDG_CACHE_HOME:-$HOME/.cache}/couchnight-deploy/src`),
-fetches `couchnight`, checks out `origin/couchnight` detached, resets it and
-runs `git clean -fdx`, then `npm ci` and `npm run build`. `--ref` accepts only
-a commit sha that is an ancestor of `origin/couchnight`; anything else is
-refused. The script only reuses a `BUILD_DIR` it created itself.
+and only reuses a clone it created itself. For each deploy it:
+
+1. fetches `couchnight` and checks out `origin/couchnight` detached;
+2. resets the clone and runs `git clean -fdx`;
+3. hands over to the clone's own `scripts/deploy.sh`, so the checks that run
+   are the merged ones (it falls back to the running copy when the merged
+   commit has no compatible script);
+4. runs `npm ci` and `npm run build` with a clean environment (`env -i`, a
+   minimal `PATH`, `HOME`, and proxy settings only), so `VITE_*` or other
+   variables exported in your shell cannot change the bundle.
+
+`--ref` accepts only a commit sha that is an ancestor of `origin/couchnight`;
+anything else is refused.
 
 **Releases and undo.** Each build is stored as `RELEASES_DIR/<12-char sha>/`
 (default `/opt/mediastack/www/couchnight-web-releases`, next to the live
 folder) and then published to `DEPLOY_DIR` (default
 `/opt/mediastack/www/couchnight-web`). Both folders must already exist; the
-script does not create them, and refuses `/`, the repo, a folder containing
-the repo, overlapping folders, and a non-empty `DEPLOY_DIR` with no
-`index.html`. The newest 3 releases are kept; the live and the previous
-release are never pruned. `--rollback` re-publishes the previous release and
-swaps the two, so running it again undoes the rollback.
+script does not create them. It keeps the newest 3 releases, plus the live
+and previous ones if they are older. `--rollback` re-publishes the previous
+release and swaps the two, so running it again undoes the rollback.
+`--list` and `--rollback` don't need `HOME`, so they also work from cron.
 
-**What is live.** Each release contains `version.json` (`commit`,
-`shortCommit`, `commitDate`, `deployedAt` = when that release was built and
-first published, and `ref`), so `https://media.couchnight.net/version.json`
-shows the deployed commit. `RELEASES_DIR/state` (not served) records the
-`live` and `previous` release ids; `--list` shows both and warns if the
-served `version.json` disagrees with it. One deploy or rollback runs at a
-time (`RELEASES_DIR/.lock`).
+**What is live.** Each release contains `version.json`, so
+`https://media.couchnight.net/version.json` shows the deployed commit. Its
+fields are `commit`, `shortCommit`, `commitDate`, `deployedAt` (when that
+release was built and first published), `ref`, and
+`"deployedBy": "couchnight-deploy"`. `RELEASES_DIR/state` (not served)
+records the `live` and `previous` release ids; `--list` shows both and warns
+if the served `version.json` disagrees.
+
+**Which folders it will touch.** Publishing deletes everything in `DEPLOY_DIR`
+that isn't in the release, so `DEPLOY_DIR` must be empty or hold a
+`version.json` with `"deployedBy": "couchnight-deploy"`. A folder that holds
+an older build (for example one copied in by hand) is refused until you run
+`npm run deploy -- --init` once; `--init` still requires the folder to
+contain an `index.html`. The script also refuses `/`, the repo, a folder
+containing the repo, and overlapping `DEPLOY_DIR`, `RELEASES_DIR` and
+`BUILD_DIR`.
+
+**One at a time.** `RELEASES_DIR/.lock` covers the releases and the live
+folder. `.<name>.lock` next to `BUILD_DIR` covers the build clone from
+checkout until the build is stored, so deploys with different
+`RELEASES_DIR`s still can't share the clone. A second deploy refuses rather
+than waits. If a deploy was killed, the message names the pid and the
+`rm -r` command that clears the stale lock.
 
 **Publishing.** A release is synced into `DEPLOY_DIR` in three steps:
 everything except `index.html`, then `index.html`, then `rsync --delete` to
 remove files left from the previous build. Files are updated in place (never
 a folder swap, which Caddy's read-only bind mount would not see), so no Silo
-restart or Caddy reload is needed. Override the folders with `DEPLOY_DIR`,
-`RELEASES_DIR` and `BUILD_DIR`, e.g. to try the script in scratch folders.
+restart or Caddy reload is needed. The sync uses
+`rsync -rlt --omit-dir-times --chmod=D755,F644` (not `-a`), so files come out
+world-readable, and `DEPLOY_DIR`'s own owner, group and mode are left alone.
+Override the folders with `DEPLOY_DIR`, `RELEASES_DIR` and `BUILD_DIR`, for
+example to try the script in scratch folders.
 
 ### Dev server against the deployed API
 
